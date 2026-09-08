@@ -1,7 +1,13 @@
 package com.mineassist.command;
 
 import com.mineassist.MineAssist;
+import com.mineassist.context.PlayerContextCollector;
+import com.mineassist.dto.EquipmentDto;
+import com.mineassist.dto.ItemStackDto;
+import com.mineassist.dto.PlayerContextDto;
 import com.mojang.brigadier.Command;
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import java.util.Locale;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.commands.Commands;
@@ -15,7 +21,9 @@ public final class MineAssistCommands {
 		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
 			dispatcher.register(Commands.literal("ai")
 				.then(Commands.literal("status")
-					.executes(context -> showStatus(context.getSource()))))
+					.executes(context -> showStatus(context.getSource())))
+				.then(Commands.literal("context")
+					.executes(context -> showPlayerContext(context.getSource()))))
 		);
 	}
 
@@ -34,5 +42,57 @@ public final class MineAssistCommands {
 		source.sendSuccess(() -> Component.translatable("command.mineassist.status.backend_pending"), false);
 
 		return Command.SINGLE_SUCCESS;
+	}
+
+	private static int showPlayerContext(net.minecraft.commands.CommandSourceStack source)
+		throws CommandSyntaxException {
+		PlayerContextDto context = PlayerContextCollector.collect(source.getPlayerOrException());
+		EquipmentDto equipment = context.equipment();
+
+		source.sendSuccess(() -> Component.translatable("command.mineassist.context.header"), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.context.position",
+			formatDecimal(context.x()),
+			formatDecimal(context.y()),
+			formatDecimal(context.z()),
+			context.dimension()
+		), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.context.health",
+			formatDecimal(context.health()),
+			formatDecimal(context.maxHealth())
+		), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.context.hunger",
+			context.hunger(),
+			formatDecimal(context.saturation())
+		), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.context.hands",
+			formatItem(context.mainHand()),
+			formatItem(context.offHand())
+		), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.context.inventory",
+			context.inventory().size(),
+			net.minecraft.world.entity.player.Inventory.INVENTORY_SIZE
+		), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.context.equipment",
+			formatItem(equipment.head()),
+			formatItem(equipment.chest()),
+			formatItem(equipment.legs()),
+			formatItem(equipment.feet())
+		), false);
+
+		return Command.SINGLE_SUCCESS;
+	}
+
+	private static String formatItem(ItemStackDto item) {
+		return item.isEmpty() ? "-" : item.id() + " x" + item.count();
+	}
+
+	private static String formatDecimal(double value) {
+		return String.format(Locale.ROOT, "%.1f", value);
 	}
 }

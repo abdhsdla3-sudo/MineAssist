@@ -75,12 +75,13 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.1.0`
+- 프로젝트 버전: `0.2.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
-- Phase 1~2만 구현
-- Python Backend, RAG, LLM 및 Player Context는 아직 구현하지 않음
+- Phase 1~3 구현
+- Python Backend, RAG, LLM은 아직 구현하지 않음
 - `/ai status`는 현재 모드 로드 상태를 확인하며 Backend 상태는 미구현으로 표시
+- `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
 
 ## 작업 원칙
 

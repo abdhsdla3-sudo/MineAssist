@@ -2,5 +2,12 @@
   "command.mineassist.status.header": "[MineAssist] 모드 상태: 정상",
   "command.mineassist.status.mod_version": "모드 버전: %s",
   "command.mineassist.status.minecraft_version": "Minecraft: %s",
-  "command.mineassist.status.backend_pending": "AI Backend: 아직 구현되지 않음"
+  "command.mineassist.status.backend_pending": "AI Backend: 아직 구현되지 않음",
+  "command.mineassist.context.header": "[MineAssist] 플레이어 Context",
+  "command.mineassist.context.position": "위치: %s, %s, %s (%s)",
+  "command.mineassist.context.health": "체력: %s / %s",
+  "command.mineassist.context.hunger": "허기: %s / 20, 포화도: %s",
+  "command.mineassist.context.hands": "주손: %s, 보조손: %s",
+  "command.mineassist.context.inventory": "인벤토리 사용 슬롯: %s / %s",
+  "command.mineassist.context.equipment": "장비: 머리 %s, 흉갑 %s, 레깅스 %s, 부츠 %s"
 }

@@ -13,6 +13,16 @@ base {
 loom {
 	splitEnvironmentSourceSets()
 
+	runs {
+		client {
+			runDirectory = file('run/dev-client')
+		}
+
+		server {
+			runDirectory = file('run/dev-server')
+		}
+	}
+
 	mods {
 		mineassist {
 			sourceSet sourceSets.main

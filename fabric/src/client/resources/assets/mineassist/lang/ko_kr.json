@@ -16,6 +16,10 @@
   "command.mineassist.basic.pending": "AI 답변은 Backend/RAG/LLM 연결 후 제공됩니다.",
   "command.mineassist.basic.usage": "사용법: /basic <질문>",
   "command.mineassist.engineering.header": "[MineAssist/Engineering] 개발 요청 접수",
-  "command.mineassist.engineering.pending": "주변 구조 스캔은 다음 개발 단계에서 제공됩니다.",
+  "command.mineassist.engineering.no_target": "바라보는 블록이 없습니다. 8블록 이내의 블록을 바라보고 다시 시도하세요.",
+  "command.mineassist.engineering.target": "대상 블록: %s (%s, %s, %s)",
+  "command.mineassist.engineering.scan_summary": "주변 구조: Hopper %s, Chest %s, Furnace %s (반경 %s블록)",
+  "command.mineassist.engineering.scan_positions": "발견 위치(최대 8개): %s",
+  "command.mineassist.engineering.pending": "BlockState, BlockEntity와 인벤토리 상세 분석은 다음 개발 단계에서 제공됩니다.",
   "command.mineassist.engineering.usage": "사용법: /eng <질문>"
 }

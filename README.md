@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~4입니다.
+현재 구현 범위는 Phase 1~5입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -12,6 +12,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - `/ai context` 플레이어 Context 확인 명령
 - 개발용 `/basic <질문>`, `/eng <질문>` 명령
 - 위치, 체력, 허기, 주손·보조손, 인벤토리, 방어구 수집
+- 시선 블록 중심 반경 6블록의 Hopper·Chest·Furnace 구조 스캔
 - Python Backend, RAG, LLM 미구현
 
 ## 요구 사항
@@ -28,7 +29,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.2.1.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.3.0.jar`에 생성됩니다.
 
 ## 개발 클라이언트 실행
 

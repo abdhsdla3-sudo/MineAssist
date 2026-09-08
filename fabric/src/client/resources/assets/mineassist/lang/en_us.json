@@ -16,6 +16,10 @@
   "command.mineassist.basic.pending": "AI answers will be available after the Backend/RAG/LLM phases.",
   "command.mineassist.basic.usage": "Usage: /basic <question>",
   "command.mineassist.engineering.header": "[MineAssist/Engineering] Development request received",
-  "command.mineassist.engineering.pending": "Nearby structure scanning will be added in the next phase.",
+  "command.mineassist.engineering.no_target": "No targeted block. Look at a block within 8 blocks and try again.",
+  "command.mineassist.engineering.target": "Target block: %s (%s, %s, %s)",
+  "command.mineassist.engineering.scan_summary": "Nearby structure: Hopper %s, Chest %s, Furnace %s (radius %s blocks)",
+  "command.mineassist.engineering.scan_positions": "Detected positions (up to 8): %s",
+  "command.mineassist.engineering.pending": "Detailed BlockState, BlockEntity, and inventory analysis will be added in the next phase.",
   "command.mineassist.engineering.usage": "Usage: /eng <question>"
 }

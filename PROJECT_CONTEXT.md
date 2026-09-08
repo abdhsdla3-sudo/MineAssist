@@ -1,0 +1,93 @@
+# MineAssist 프로젝트 컨텍스트
+
+## 목표
+
+MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 읽고, 결정론적 분석과 Minecraft 지식 RAG 및 LLM을 결합하여 현재 게임 상황에 맞는 도움을 제공하는 Context-Aware AI Assistant다.
+
+핵심 흐름은 다음과 같다.
+
+```text
+Minecraft Context
+→ 필요한 데이터 선택
+→ 구조화 및 결정론적 분석
+→ 관련 지식 검색(RAG)
+→ LLM reasoning 및 사용자 설명
+```
+
+## 사용자 인터페이스
+
+최종 사용자는 `/ai <질문>` 하나를 사용한다. 내부 Intent Router가 Basic Assistant와 Engineering Assistant를 분기한다.
+
+- Basic: 생존, 아이템, 블록, 장비, 광질·네더 준비 평가
+- Engineering: Hopper, Chest, Furnace 및 Redstone·자동화 구조 진단
+
+개발 중에는 `/basic`, `/eng` 명령을 별도로 둘 수 있다.
+
+## 아키텍처
+
+```text
+Minecraft Java Edition
+→ Fabric Mod
+→ localhost HTTP/WebSocket + JSON
+→ Python AI Backend
+→ Rule Engine / RAG / LLM
+→ Fabric Mod
+→ Chat / HUD / Block Highlight
+```
+
+Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변환, Backend 통신과 결과 표시를 담당한다. Python은 Intent Router, World Parser, Structure Graph, Rule Engine, RAG, LLM Provider와 Response Generator를 담당한다.
+
+초기 대상은 Single-player다. BlockEntity 및 Inventory는 integrated server의 common/server-side logic에서 정확하게 읽으며, client-only 상태로 추측하지 않는다.
+
+## 데이터와 분석 원칙
+
+- 전체 월드를 LLM에 전달하지 않는다.
+- 질문이 들어왔을 때 필요한 Sensor만 선택한다.
+- 매 tick 전체 Scan·직렬화·AI 분석을 수행하지 않는다.
+- Raw State를 Filtered State, Structured State, Semantic Graph 순서로 변환한다.
+- 확실한 mechanics는 Rule Engine에서 결정론적으로 판단한다.
+- Java Edition과 Bedrock 지식 및 버전별 mechanics를 혼합하지 않는다.
+- Backend나 LLM이 꺼져 있어도 Minecraft는 정상 실행되어야 한다.
+- 초기에는 Fine-tuning, 장기 Memory, 전체 월드 지속 Scan을 구현하지 않는다.
+
+## 단계별 개발 계획
+
+1. Fabric project 실행 확인
+2. `/ai status`
+3. Player Context 수집
+4. 개발용 `/basic`, `/eng`
+5. 바라보는 블록 및 Hopper/Chest/Furnace 주변 Scan
+6. BlockState/BlockEntity/Inventory DTO 변환
+7. JSON serialization
+8. Fabric→Python localhost echo/health check
+9. Python World Parser
+10. Structure Graph
+11. Rule Engine: `HOPPER_LOCKED`, `NO_FUEL`, `OUTPUT_BLOCKED`
+12. Basic RAG
+13. Engineering RAG
+14. LLM 연결
+15. 구조화된 AI Response
+16. Chat/HUD 표시
+17. 문제 Block Highlight
+18. Intent Router와 `/ai <질문>` 통합
+19. Performance instrumentation
+20. 지원 구조 확장
+
+## 현재 범위
+
+- 프로젝트 버전: `0.1.0`
+- 대상 Minecraft: `1.21.10`
+- 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
+- Phase 1~2만 구현
+- Python Backend, RAG, LLM 및 Player Context는 아직 구현하지 않음
+- `/ai status`는 현재 모드 로드 상태를 확인하며 Backend 상태는 미구현으로 표시
+
+## 작업 원칙
+
+- 매 작업 전에 현재 구조와 변경 상태를 확인한다.
+- 한 번에 요청된 Phase만 구현한다.
+- 기존 구현 패턴을 우선하고 Mixin은 최소화한다.
+- 추측으로 Minecraft API를 사용하지 않는다.
+- 불필요한 dependency와 관련 없는 변경을 추가하지 않는다.
+- 변경 후 가능한 테스트, 빌드, 린트, 타입 검사를 수행한다.
+- 소스 버전을 파일 복제로 보존하지 않고 향후 Git commit, branch, tag로 관리한다.

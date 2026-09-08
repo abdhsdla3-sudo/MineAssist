@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "mineassist",
+  "version": "${version}",
+  "name": "MineAssist",
+  "description": "Minecraft context-aware AI assistant",
+  "authors": [
+    "abdhs3"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mineassist.MineAssist"
+    ],
+    "client": [
+      "com.mineassist.client.MineAssistClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

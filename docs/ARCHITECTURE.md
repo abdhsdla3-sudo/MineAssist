@@ -1,0 +1,32 @@
+# MineAssist 권장 모듈 구조
+
+현재는 `fabric` 모듈만 생성한다. 다른 모듈은 해당 Phase에서 필요한 최소 파일과 함께 추가한다.
+
+```text
+MineAssist/
+├─ fabric/
+│  └─ src/
+│     ├─ main/java/com/mineassist/
+│     │  ├─ command/
+│     │  ├─ context/       (Phase 3)
+│     │  ├─ scan/          (Phase 5)
+│     │  ├─ dto/           (Phase 6)
+│     │  └─ network/       (Phase 8)
+│     └─ client/java/com/mineassist/client/
+│        ├─ hud/            (Phase 16)
+│        └─ highlight/      (Phase 17)
+├─ backend/                 (Phase 8 이후)
+│  ├─ api/
+│  ├─ parser/
+│  ├─ graph/
+│  ├─ rules/
+│  ├─ rag/
+│  └─ llm/
+├─ knowledge/               (Phase 12 이후)
+├─ evaluation/              (평가 단계)
+├─ docs/
+├─ PROJECT_CONTEXT.md
+└─ README.md
+```
+
+Common/server-side 코드는 authoritative world state를 수집한다. Client 코드는 HUD와 렌더링 등 물리적 클라이언트 전용 기능만 담당한다.

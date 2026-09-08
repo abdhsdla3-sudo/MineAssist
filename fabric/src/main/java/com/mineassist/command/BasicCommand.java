@@ -1,0 +1,61 @@
+package com.mineassist.command;
+
+import static com.mojang.brigadier.arguments.StringArgumentType.getString;
+import static com.mojang.brigadier.arguments.StringArgumentType.greedyString;
+
+import com.mineassist.context.PlayerContextCollector;
+import com.mineassist.dto.ItemStackDto;
+import com.mineassist.dto.PlayerContextDto;
+import com.mojang.brigadier.Command;
+import com.mojang.brigadier.CommandDispatcher;
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import java.util.Locale;
+import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.Commands;
+import net.minecraft.network.chat.Component;
+
+public final class BasicCommand {
+	private BasicCommand() {
+	}
+
+	public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
+		dispatcher.register(Commands.literal("basic")
+		.executes(context -> showUsage(context.getSource()))
+		.then(Commands.argument("question", greedyString())
+			.executes(context -> handle(
+				context.getSource(),
+				getString(context, "question")
+			))));
+	}
+
+	private static int handle(CommandSourceStack source, String question) throws CommandSyntaxException {
+		PlayerContextDto playerContext = PlayerContextCollector.collect(source.getPlayerOrException());
+
+		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.header"), false);
+		source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.basic.context",
+			formatDecimal(playerContext.health()),
+			formatDecimal(playerContext.maxHealth()),
+			playerContext.hunger(),
+			playerContext.inventory().size(),
+			formatItem(playerContext.mainHand())
+		), false);
+		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.pending"), false);
+
+		return Command.SINGLE_SUCCESS;
+	}
+
+	private static int showUsage(CommandSourceStack source) {
+		source.sendFailure(Component.translatable("command.mineassist.basic.usage"));
+		return 0;
+	}
+
+	private static String formatItem(ItemStackDto item) {
+		return item.isEmpty() ? "-" : item.id() + " x" + item.count();
+	}
+
+	private static String formatDecimal(double value) {
+		return String.format(Locale.ROOT, "%.1f", value);
+	}
+}

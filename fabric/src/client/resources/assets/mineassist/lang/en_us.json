@@ -9,5 +9,13 @@
   "command.mineassist.context.hunger": "Hunger: %s / 20, saturation: %s",
   "command.mineassist.context.hands": "Main hand: %s, off hand: %s",
   "command.mineassist.context.inventory": "Occupied inventory slots: %s / %s",
-  "command.mineassist.context.equipment": "Equipment: head %s, chest %s, legs %s, feet %s"
+  "command.mineassist.context.equipment": "Equipment: head %s, chest %s, legs %s, feet %s",
+  "command.mineassist.request.question": "Question: %s",
+  "command.mineassist.basic.header": "[MineAssist/Basic] Development request received",
+  "command.mineassist.basic.context": "Current state: health %s/%s, hunger %s/20, inventory %s/36, main hand %s",
+  "command.mineassist.basic.pending": "AI answers will be available after the Backend/RAG/LLM phases.",
+  "command.mineassist.basic.usage": "Usage: /basic <question>",
+  "command.mineassist.engineering.header": "[MineAssist/Engineering] Development request received",
+  "command.mineassist.engineering.pending": "Nearby structure scanning will be added in the next phase.",
+  "command.mineassist.engineering.usage": "Usage: /eng <question>"
 }

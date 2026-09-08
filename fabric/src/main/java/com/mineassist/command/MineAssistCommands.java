@@ -18,13 +18,15 @@ public final class MineAssistCommands {
 	}
 
 	public static void register() {
-		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) ->
+		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
 			dispatcher.register(Commands.literal("ai")
 				.then(Commands.literal("status")
 					.executes(context -> showStatus(context.getSource())))
 				.then(Commands.literal("context")
-					.executes(context -> showPlayerContext(context.getSource()))))
-		);
+					.executes(context -> showPlayerContext(context.getSource()))));
+			BasicCommand.register(dispatcher);
+			EngineeringCommand.register(dispatcher);
+		});
 	}
 
 	private static int showStatus(net.minecraft.commands.CommandSourceStack source) {

@@ -9,5 +9,13 @@
   "command.mineassist.context.hunger": "허기: %s / 20, 포화도: %s",
   "command.mineassist.context.hands": "주손: %s, 보조손: %s",
   "command.mineassist.context.inventory": "인벤토리 사용 슬롯: %s / %s",
-  "command.mineassist.context.equipment": "장비: 머리 %s, 흉갑 %s, 레깅스 %s, 부츠 %s"
+  "command.mineassist.context.equipment": "장비: 머리 %s, 흉갑 %s, 레깅스 %s, 부츠 %s",
+  "command.mineassist.request.question": "질문: %s",
+  "command.mineassist.basic.header": "[MineAssist/Basic] 개발 요청 접수",
+  "command.mineassist.basic.context": "현재 상태: 체력 %s/%s, 허기 %s/20, 인벤토리 %s/36, 주손 %s",
+  "command.mineassist.basic.pending": "AI 답변은 Backend/RAG/LLM 연결 후 제공됩니다.",
+  "command.mineassist.basic.usage": "사용법: /basic <질문>",
+  "command.mineassist.engineering.header": "[MineAssist/Engineering] 개발 요청 접수",
+  "command.mineassist.engineering.pending": "주변 구조 스캔은 다음 개발 단계에서 제공됩니다.",
+  "command.mineassist.engineering.usage": "사용법: /eng <질문>"
 }

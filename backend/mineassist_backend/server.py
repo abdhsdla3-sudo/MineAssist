@@ -8,6 +8,7 @@ from typing import Any
 from urllib.parse import urlsplit
 
 from . import __version__
+from .graph import build_structure_graph
 from .parser import RequestValidationError, parse_request
 
 API_VERSION = 1
@@ -37,7 +38,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         path = self._path()
-        if path not in {"/echo", "/parse"}:
+        if path not in {"/echo", "/parse", "/graph"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
@@ -54,7 +55,19 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         except RequestValidationError as error:
             self._send_error(HTTPStatus.UNPROCESSABLE_ENTITY, "invalid_request", str(error))
             return
-        self._send_json(HTTPStatus.OK, {"status": "ok", "parsed": parsed.summary()})
+        if path == "/parse":
+            self._send_json(HTTPStatus.OK, {"status": "ok", "parsed": parsed.summary()})
+            return
+
+        if parsed.structure is None:
+            self._send_error(
+                HTTPStatus.UNPROCESSABLE_ENTITY,
+                "structure_required",
+                "Structure context is required to build a graph",
+            )
+            return
+        graph = build_structure_graph(parsed.structure)
+        self._send_json(HTTPStatus.OK, {"status": "ok", "graph": graph.summary()})
 
     def log_message(self, format: str, *args: Any) -> None:
         # Avoid logging request bodies or player context. Keep only standard metadata.

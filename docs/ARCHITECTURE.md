@@ -19,7 +19,8 @@ MineAssist/
 ├─ backend/
 │  ├─ mineassist_backend/   (Phase 8 health/echo API)
 │  │  ├─ parser.py          (Phase 9 World Parser)
-│  │  └─ models.py          (불변 domain model)
+│  │  ├─ models.py          (불변 domain model)
+│  │  └─ graph.py           (Phase 10 Structure Graph)
 │  ├─ tests/
 │  ├─ api/                  (향후 분석 API)
 │  ├─ parser/

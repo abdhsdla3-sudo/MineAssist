@@ -7,7 +7,7 @@ from http import HTTPStatus
 from http.client import HTTPConnection
 
 from mineassist_backend.server import create_server
-from tests.fixtures import engineering_request
+from tests.fixtures import automatic_smelter_request, engineering_request
 
 
 class ServerTest(unittest.TestCase):
@@ -70,6 +70,16 @@ class ServerTest(unittest.TestCase):
         status, payload = self.request("POST", "/parse", b"{}")
         self.assertEqual(HTTPStatus.UNPROCESSABLE_ENTITY, status)
         self.assertEqual("invalid_request", payload["code"])
+
+    def test_graph_endpoint(self) -> None:
+        status, payload = self.request(
+            "POST",
+            "/graph",
+            json.dumps(automatic_smelter_request(), ensure_ascii=False).encode("utf-8"),
+        )
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual(5, len(payload["graph"]["nodes"]))
+        self.assertEqual(4, len(payload["graph"]["edges"]))
 
     def test_unknown_endpoint(self) -> None:
         status, payload = self.request("GET", "/missing")

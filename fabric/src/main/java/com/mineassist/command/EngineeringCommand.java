@@ -3,14 +3,18 @@ package com.mineassist.command;
 import static com.mojang.brigadier.arguments.StringArgumentType.getString;
 import static com.mojang.brigadier.arguments.StringArgumentType.greedyString;
 
+import com.mineassist.context.PlayerContextCollector;
 import com.mineassist.context.StructureContextCollector;
 import com.mineassist.context.StructureScanResult;
 import com.mineassist.context.WorldStructureScanner;
+import com.mineassist.dto.AiRequestDto;
 import com.mineassist.dto.StructureBlockDto;
 import com.mineassist.dto.StructureContextDto;
+import com.mineassist.serialization.MineAssistJson;
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import java.nio.charset.StandardCharsets;
 import java.util.stream.Collectors;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
@@ -43,6 +47,11 @@ public final class EngineeringCommand {
 		}
 
 		StructureContextDto structureContext = StructureContextCollector.collect(player.level(), scanResult);
+		String json = MineAssistJson.serialize(AiRequestDto.engineering(
+			question,
+			PlayerContextCollector.collect(player),
+			structureContext
+		));
 		var targetPosition = structureContext.target().position();
 		source.sendSuccess(() -> Component.translatable(
 			"command.mineassist.engineering.target",
@@ -81,6 +90,10 @@ public final class EngineeringCommand {
 				formatPositions(structureContext)
 			), false);
 		}
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.request.json_size",
+			json.getBytes(StandardCharsets.UTF_8).length
+		), false);
 		source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.pending"), false);
 
 		return Command.SINGLE_SUCCESS;

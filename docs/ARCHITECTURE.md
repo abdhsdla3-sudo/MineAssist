@@ -11,6 +11,7 @@ MineAssist/
 │     │  ├─ context/       (Phase 3)
 │     │  ├─ scan/          (Phase 5)
 │     │  ├─ dto/           (Phase 6)
+│     │  ├─ serialization/ (Phase 7)
 │     │  └─ network/       (Phase 8)
 │     └─ client/java/com/mineassist/client/
 │        ├─ hud/            (Phase 16)

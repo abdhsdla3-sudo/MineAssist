@@ -4,11 +4,14 @@ import static com.mojang.brigadier.arguments.StringArgumentType.getString;
 import static com.mojang.brigadier.arguments.StringArgumentType.greedyString;
 
 import com.mineassist.context.PlayerContextCollector;
+import com.mineassist.dto.AiRequestDto;
 import com.mineassist.dto.ItemStackDto;
 import com.mineassist.dto.PlayerContextDto;
+import com.mineassist.serialization.MineAssistJson;
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import java.nio.charset.StandardCharsets;
 import java.util.Locale;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
@@ -30,6 +33,7 @@ public final class BasicCommand {
 
 	private static int handle(CommandSourceStack source, String question) throws CommandSyntaxException {
 		PlayerContextDto playerContext = PlayerContextCollector.collect(source.getPlayerOrException());
+		String json = MineAssistJson.serialize(AiRequestDto.basic(question, playerContext));
 
 		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.header"), false);
 		source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
@@ -40,6 +44,10 @@ public final class BasicCommand {
 			playerContext.hunger(),
 			playerContext.inventory().size(),
 			formatItem(playerContext.mainHand())
+		), false);
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.request.json_size",
+			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
 		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.pending"), false);
 

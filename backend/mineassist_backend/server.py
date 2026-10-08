@@ -8,6 +8,7 @@ from typing import Any
 from urllib.parse import urlsplit
 
 from . import __version__
+from .parser import RequestValidationError, parse_request
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -35,7 +36,8 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         )
 
     def do_POST(self) -> None:
-        if self._path() != "/echo":
+        path = self._path()
+        if path not in {"/echo", "/parse"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
@@ -43,7 +45,16 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         if request is None:
             return
 
-        self._send_json(HTTPStatus.OK, {"status": "ok", "request": request})
+        if path == "/echo":
+            self._send_json(HTTPStatus.OK, {"status": "ok", "request": request})
+            return
+
+        try:
+            parsed = parse_request(request)
+        except RequestValidationError as error:
+            self._send_error(HTTPStatus.UNPROCESSABLE_ENTITY, "invalid_request", str(error))
+            return
+        self._send_json(HTTPStatus.OK, {"status": "ok", "parsed": parsed.summary()})
 
     def log_message(self, format: str, *args: Any) -> None:
         # Avoid logging request bodies or player context. Keep only standard metadata.

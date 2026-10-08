@@ -1,0 +1,107 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+
+@dataclass(frozen=True)
+class Position:
+    x: int
+    y: int
+    z: int
+
+
+@dataclass(frozen=True)
+class ItemStack:
+    item_id: str
+    display_name: str
+    count: int
+    damage: int
+    max_damage: int
+
+
+@dataclass(frozen=True)
+class InventorySlot:
+    slot: int
+    section: str
+    item: ItemStack
+
+
+@dataclass(frozen=True)
+class ContainerSnapshot:
+    size: int
+    occupied_slots: tuple[InventorySlot, ...]
+
+
+@dataclass(frozen=True)
+class BlockEntitySnapshot:
+    entity_type: str
+    inventory: ContainerSnapshot | None
+
+
+@dataclass(frozen=True)
+class BlockSnapshot:
+    role: str
+    position: Position
+    block_id: str
+    properties: dict[str, str]
+    block_entity: BlockEntitySnapshot | None
+
+
+@dataclass(frozen=True)
+class PlayerSnapshot:
+    x: float
+    y: float
+    z: float
+    dimension: str
+    health: float
+    max_health: float
+    hunger: int
+    saturation: float
+    main_hand: ItemStack
+    off_hand: ItemStack
+    inventory: tuple[InventorySlot, ...]
+    equipment: dict[str, ItemStack]
+
+
+@dataclass(frozen=True)
+class StructureSnapshot:
+    target: BlockSnapshot
+    blocks: tuple[BlockSnapshot, ...]
+
+
+@dataclass(frozen=True)
+class ParsedRequest:
+    schema_version: int
+    mode: str
+    question: str
+    player: PlayerSnapshot
+    structure: StructureSnapshot | None
+
+    def summary(self) -> dict:
+        structure_summary = None
+        if self.structure is not None:
+            role_counts: dict[str, int] = {}
+            occupied_slots = 0
+            for block in self.structure.blocks:
+                role_counts[block.role] = role_counts.get(block.role, 0) + 1
+                if block.block_entity is not None and block.block_entity.inventory is not None:
+                    occupied_slots += len(block.block_entity.inventory.occupied_slots)
+            structure_summary = {
+                "targetBlockId": self.structure.target.block_id,
+                "blockCount": len(self.structure.blocks),
+                "roleCounts": role_counts,
+                "occupiedContainerSlots": occupied_slots,
+            }
+
+        return {
+            "schemaVersion": self.schema_version,
+            "mode": self.mode,
+            "question": self.question,
+            "player": {
+                "dimension": self.player.dimension,
+                "health": self.player.health,
+                "hunger": self.player.hunger,
+                "occupiedInventorySlots": len(self.player.inventory),
+            },
+            "structure": structure_summary,
+        }

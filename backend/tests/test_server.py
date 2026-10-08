@@ -7,6 +7,7 @@ from http import HTTPStatus
 from http.client import HTTPConnection
 
 from mineassist_backend.server import create_server
+from tests.fixtures import engineering_request
 
 
 class ServerTest(unittest.TestCase):
@@ -53,6 +54,22 @@ class ServerTest(unittest.TestCase):
         status, payload = self.request("POST", "/echo", b"{")
         self.assertEqual(HTTPStatus.BAD_REQUEST, status)
         self.assertEqual("invalid_json", payload["code"])
+
+    def test_parse_endpoint(self) -> None:
+        request = engineering_request()
+        status, payload = self.request(
+            "POST",
+            "/parse",
+            json.dumps(request, ensure_ascii=False).encode("utf-8"),
+        )
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual("minecraft:hopper", payload["parsed"]["structure"]["targetBlockId"])
+        self.assertEqual({"HOPPER": 1}, payload["parsed"]["structure"]["roleCounts"])
+
+    def test_parse_endpoint_reports_validation_error(self) -> None:
+        status, payload = self.request("POST", "/parse", b"{}")
+        self.assertEqual(HTTPStatus.UNPROCESSABLE_ENTITY, status)
+        self.assertEqual("invalid_request", payload["code"])
 
     def test_unknown_endpoint(self) -> None:
         status, payload = self.request("GET", "/missing")

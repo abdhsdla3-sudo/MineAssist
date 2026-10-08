@@ -1,0 +1,105 @@
+package com.mineassist.context;
+
+import com.mineassist.dto.BlockEntityDto;
+import com.mineassist.dto.BlockPositionDto;
+import com.mineassist.dto.BlockStateDto;
+import com.mineassist.dto.ContainerDto;
+import com.mineassist.dto.InventorySlotDto;
+import com.mineassist.dto.StructureBlockDto;
+import com.mineassist.dto.StructureContextDto;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.TreeMap;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.Container;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.Property;
+
+public final class StructureContextCollector {
+	private StructureContextCollector() {
+	}
+
+	public static StructureContextDto collect(ServerLevel level, StructureScanResult scanResult) {
+		BlockPos targetPosition = scanResult.targetPosition().orElseThrow();
+		BlockState targetState = scanResult.targetState().orElseThrow();
+		StructureBlockDto target = toDto(level, "TARGET", targetPosition, targetState);
+		List<StructureBlockDto> structureBlocks = scanResult.structureBlocks().stream()
+			.map(block -> toDto(level, block.type().name(), block.position(), block.state()))
+			.toList();
+
+		return new StructureContextDto(target, structureBlocks);
+	}
+
+	private static StructureBlockDto toDto(
+		ServerLevel level,
+		String role,
+		BlockPos position,
+		BlockState state
+	) {
+		return new StructureBlockDto(
+			role,
+			new BlockPositionDto(position.getX(), position.getY(), position.getZ()),
+			toBlockStateDto(state),
+			toBlockEntityDto(level.getBlockEntity(position))
+		);
+	}
+
+	private static BlockStateDto toBlockStateDto(BlockState state) {
+		Map<String, String> properties = new TreeMap<>();
+		for (Map.Entry<Property<?>, Comparable<?>> entry : state.getValues().entrySet()) {
+			properties.put(entry.getKey().getName(), entry.getValue().toString());
+		}
+
+		return new BlockStateDto(
+			BuiltInRegistries.BLOCK.getKey(state.getBlock()).toString(),
+			properties
+		);
+	}
+
+	private static BlockEntityDto toBlockEntityDto(BlockEntity blockEntity) {
+		if (blockEntity == null) {
+			return null;
+		}
+
+		ContainerDto inventory = blockEntity instanceof Container container
+			? toContainerDto(blockEntity, container)
+			: null;
+		return new BlockEntityDto(
+			BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(blockEntity.getType()).toString(),
+			inventory
+		);
+	}
+
+	private static ContainerDto toContainerDto(BlockEntity blockEntity, Container container) {
+		List<InventorySlotDto> occupiedSlots = new ArrayList<>();
+		for (int slot = 0; slot < container.getContainerSize(); slot++) {
+			ItemStack stack = container.getItem(slot);
+			if (!stack.isEmpty()) {
+				occupiedSlots.add(new InventorySlotDto(
+					slot,
+					getSlotRole(blockEntity, slot),
+					ItemStackDtoMapper.toDto(stack)
+				));
+			}
+		}
+		return new ContainerDto(container.getContainerSize(), occupiedSlots);
+	}
+
+	private static String getSlotRole(BlockEntity blockEntity, int slot) {
+		if (blockEntity instanceof AbstractFurnaceBlockEntity) {
+			return switch (slot) {
+				case 0 -> "input";
+				case 1 -> "fuel";
+				case 2 -> "output";
+				default -> "container";
+			};
+		}
+		return "container";
+	}
+}

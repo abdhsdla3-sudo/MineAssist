@@ -3,15 +3,15 @@ package com.mineassist.command;
 import static com.mojang.brigadier.arguments.StringArgumentType.getString;
 import static com.mojang.brigadier.arguments.StringArgumentType.greedyString;
 
-import com.mineassist.context.StructureBlockRef;
-import com.mineassist.context.StructureBlockType;
+import com.mineassist.context.StructureContextCollector;
 import com.mineassist.context.StructureScanResult;
 import com.mineassist.context.WorldStructureScanner;
+import com.mineassist.dto.StructureBlockDto;
+import com.mineassist.dto.StructureContextDto;
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import java.util.stream.Collectors;
-import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
@@ -42,19 +42,19 @@ public final class EngineeringCommand {
 			return 0;
 		}
 
-		var targetPosition = scanResult.targetPosition().orElseThrow();
-		var targetState = scanResult.targetState().orElseThrow();
+		StructureContextDto structureContext = StructureContextCollector.collect(player.level(), scanResult);
+		var targetPosition = structureContext.target().position();
 		source.sendSuccess(() -> Component.translatable(
 			"command.mineassist.engineering.target",
-			BuiltInRegistries.BLOCK.getKey(targetState.getBlock()).toString(),
-			targetPosition.getX(),
-			targetPosition.getY(),
-			targetPosition.getZ()
+			structureContext.target().state().blockId(),
+			targetPosition.x(),
+			targetPosition.y(),
+			targetPosition.z()
 		), false);
 
-		long hopperCount = count(scanResult, StructureBlockType.HOPPER);
-		long chestCount = count(scanResult, StructureBlockType.CHEST);
-		long furnaceCount = count(scanResult, StructureBlockType.FURNACE);
+		long hopperCount = count(structureContext, "HOPPER");
+		long chestCount = count(structureContext, "CHEST");
+		long furnaceCount = count(structureContext, "FURNACE");
 		source.sendSuccess(() -> Component.translatable(
 			"command.mineassist.engineering.scan_summary",
 			hopperCount,
@@ -62,11 +62,23 @@ public final class EngineeringCommand {
 			furnaceCount,
 			WorldStructureScanner.SCAN_RADIUS
 		), false);
+		long containerCount = structureContext.structureBlocks().stream()
+			.filter(block -> block.blockEntity() != null && block.blockEntity().inventory() != null)
+			.count();
+		long occupiedSlotCount = structureContext.structureBlocks().stream()
+			.filter(block -> block.blockEntity() != null && block.blockEntity().inventory() != null)
+			.mapToLong(block -> block.blockEntity().inventory().occupiedSlots().size())
+			.sum();
+		source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.engineering.inventory_summary",
+			containerCount,
+			occupiedSlotCount
+		), false);
 
-		if (!scanResult.structureBlocks().isEmpty()) {
+		if (!structureContext.structureBlocks().isEmpty()) {
 			source.sendSuccess(() -> Component.translatable(
 				"command.mineassist.engineering.scan_positions",
-				formatPositions(scanResult)
+				formatPositions(structureContext)
 			), false);
 		}
 		source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.pending"), false);
@@ -79,25 +91,25 @@ public final class EngineeringCommand {
 		return 0;
 	}
 
-	private static long count(StructureScanResult scanResult, StructureBlockType type) {
-		return scanResult.structureBlocks().stream()
-			.filter(block -> block.type() == type)
+	private static long count(StructureContextDto structureContext, String role) {
+		return structureContext.structureBlocks().stream()
+			.filter(block -> block.role().equals(role))
 			.count();
 	}
 
-	private static String formatPositions(StructureScanResult scanResult) {
-		return scanResult.structureBlocks().stream()
+	private static String formatPositions(StructureContextDto structureContext) {
+		return structureContext.structureBlocks().stream()
 			.limit(8)
 			.map(EngineeringCommand::formatPosition)
 			.collect(Collectors.joining(", "));
 	}
 
-	private static String formatPosition(StructureBlockRef block) {
+	private static String formatPosition(StructureBlockDto block) {
 		return "%s@(%d,%d,%d)".formatted(
-			block.type(),
-			block.position().getX(),
-			block.position().getY(),
-			block.position().getZ()
+			block.role(),
+			block.position().x(),
+			block.position().y(),
+			block.position().z()
 		);
 	}
 }

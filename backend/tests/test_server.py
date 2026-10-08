@@ -1,0 +1,64 @@
+from __future__ import annotations
+
+import json
+import threading
+import unittest
+from http import HTTPStatus
+from http.client import HTTPConnection
+
+from mineassist_backend.server import create_server
+
+
+class ServerTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.server = create_server(port=0)
+        cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+        cls.port = cls.server.server_port
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        cls.server.shutdown()
+        cls.server.server_close()
+        cls.thread.join(timeout=2)
+
+    def request(self, method: str, path: str, body: bytes | None = None) -> tuple[int, dict]:
+        connection = HTTPConnection("127.0.0.1", self.port, timeout=2)
+        headers = {"Content-Type": "application/json; charset=utf-8"} if body is not None else {}
+        connection.request(method, path, body=body, headers=headers)
+        response = connection.getresponse()
+        payload = json.loads(response.read().decode("utf-8"))
+        connection.close()
+        return response.status, payload
+
+    def test_health(self) -> None:
+        status, payload = self.request("GET", "/health")
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual("ok", payload["status"])
+        self.assertEqual("mineassist-backend", payload["service"])
+        self.assertEqual(1, payload["apiVersion"])
+
+    def test_echo_preserves_utf8_json(self) -> None:
+        request = {"mode": "engineering", "question": "호퍼가 왜 멈췄어?"}
+        status, payload = self.request(
+            "POST",
+            "/echo",
+            json.dumps(request, ensure_ascii=False).encode("utf-8"),
+        )
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual(request, payload["request"])
+
+    def test_invalid_json(self) -> None:
+        status, payload = self.request("POST", "/echo", b"{")
+        self.assertEqual(HTTPStatus.BAD_REQUEST, status)
+        self.assertEqual("invalid_json", payload["code"])
+
+    def test_unknown_endpoint(self) -> None:
+        status, payload = self.request("GET", "/missing")
+        self.assertEqual(HTTPStatus.NOT_FOUND, status)
+        self.assertEqual("not_found", payload["code"])
+
+
+if __name__ == "__main__":
+    unittest.main()

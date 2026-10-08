@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~7입니다.
+현재 구현 범위는 Phase 1~8입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -15,11 +15,13 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 시선 블록 중심 반경 6블록의 Hopper·Chest·Furnace 구조 스캔
 - BlockState 속성, BlockEntity 종류와 컨테이너 인벤토리 DTO 변환
 - Basic/Engineering 요청 스키마 v1 및 UTF-8 JSON 직렬화
-- Python Backend, RAG, LLM 미구현
+- Python Backend health/echo API와 비동기 localhost 통신
+- RAG, LLM 미구현
 
 ## 요구 사항
 
 - Java 21
+- Python 3.11 이상(Backend 실행 시)
 - 인터넷 연결(첫 Gradle 빌드 시 Minecraft/Fabric 의존성 다운로드)
 
 ## 빌드
@@ -31,7 +33,19 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.5.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.6.0.jar`에 생성됩니다.
+
+## Backend 실행
+
+별도 dependency 설치 없이 Windows 명령 프롬프트에서 실행할 수 있습니다.
+
+```bat
+cd /d "D:\마인크래프트 모드 파일\MineAssist\backend"
+py -3 -m unittest discover -v
+py -3 -m mineassist_backend
+```
+
+Backend를 실행한 뒤 게임에서 `/ai status`로 연결 상태를 확인합니다. Backend가 꺼져 있어도 Minecraft는 계속 정상 실행됩니다.
 
 ## 개발 클라이언트 실행
 

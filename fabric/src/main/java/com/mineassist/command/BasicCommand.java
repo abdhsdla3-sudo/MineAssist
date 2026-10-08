@@ -49,6 +49,7 @@ public final class BasicCommand {
 			"command.mineassist.request.json_size",
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
+		BackendCommandSupport.sendEcho(source, json);
 		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.pending"), false);
 
 		return Command.SINGLE_SUCCESS;

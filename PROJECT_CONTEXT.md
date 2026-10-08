@@ -75,12 +75,12 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.5.0`
+- 프로젝트 버전: `0.6.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
-- Phase 1~7 구현
-- Python Backend, RAG, LLM은 아직 구현하지 않음
-- `/ai status`는 현재 모드 로드 상태를 확인하며 Backend 상태는 미구현으로 표시
+- Phase 1~8 구현
+- Python Backend는 표준 라이브러리 기반 health/echo API까지만 구현했고 RAG, LLM은 아직 구현하지 않음
+- `/ai status`는 모드 버전과 비동기 Backend health 상태를 확인
 - `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
 - 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하며 미구현 AI 분석 상태를 명확히 표시
 - `/eng`는 8블록 이내의 시선 블록을 기준으로 반경 6블록의 Hopper, Chest, Furnace를 서버에서 스캔
@@ -88,6 +88,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - Furnace 인벤토리는 `input`, `fuel`, `output` 슬롯 역할을 구분
 - 요청 JSON schema version은 `1`이며 `basic`은 Player Context, `engineering`은 Player와 Structure Context를 포함
 - Gson은 Minecraft 제공 버전을 사용하고 별도 JSON dependency를 추가하지 않음
+- Fabric은 `127.0.0.1:8765`의 `/health`, `/echo`를 Java `HttpClient`로 비동기 호출하며 실패 시 게임을 중단하지 않음
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 
 ## 작업 원칙

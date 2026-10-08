@@ -1,6 +1,6 @@
 # MineAssist 권장 모듈 구조
 
-현재는 `fabric` 모듈만 생성한다. 다른 모듈은 해당 Phase에서 필요한 최소 파일과 함께 추가한다.
+현재는 `fabric` 모듈과 표준 라이브러리 기반 `backend` 모듈을 사용한다. 다른 모듈은 해당 Phase에서 필요한 최소 파일과 함께 추가한다.
 
 ```text
 MineAssist/
@@ -16,8 +16,10 @@ MineAssist/
 │     └─ client/java/com/mineassist/client/
 │        ├─ hud/            (Phase 16)
 │        └─ highlight/      (Phase 17)
-├─ backend/                 (Phase 8 이후)
-│  ├─ api/
+├─ backend/
+│  ├─ mineassist_backend/   (Phase 8 health/echo API)
+│  ├─ tests/
+│  ├─ api/                  (향후 분석 API)
 │  ├─ parser/
 │  ├─ graph/
 │  ├─ rules/

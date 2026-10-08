@@ -1,0 +1,112 @@
+from __future__ import annotations
+
+import argparse
+import json
+from http import HTTPStatus
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from typing import Any
+from urllib.parse import urlsplit
+
+from . import __version__
+
+API_VERSION = 1
+DEFAULT_HOST = "127.0.0.1"
+DEFAULT_PORT = 8765
+MAX_REQUEST_BYTES = 1_048_576
+
+
+class MineAssistRequestHandler(BaseHTTPRequestHandler):
+    protocol_version = "HTTP/1.1"
+    server_version = "MineAssistBackend"
+
+    def do_GET(self) -> None:
+        if self._path() != "/health":
+            self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
+            return
+
+        self._send_json(
+            HTTPStatus.OK,
+            {
+                "status": "ok",
+                "service": "mineassist-backend",
+                "version": __version__,
+                "apiVersion": API_VERSION,
+            },
+        )
+
+    def do_POST(self) -> None:
+        if self._path() != "/echo":
+            self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
+            return
+
+        request = self._read_json_object()
+        if request is None:
+            return
+
+        self._send_json(HTTPStatus.OK, {"status": "ok", "request": request})
+
+    def log_message(self, format: str, *args: Any) -> None:
+        # Avoid logging request bodies or player context. Keep only standard metadata.
+        super().log_message(format, *args)
+
+    def _path(self) -> str:
+        return urlsplit(self.path).path
+
+    def _read_json_object(self) -> dict[str, Any] | None:
+        content_length = self.headers.get("Content-Length")
+        if content_length is None:
+            self._send_error(HTTPStatus.LENGTH_REQUIRED, "length_required", "Content-Length is required")
+            return None
+
+        try:
+            length = int(content_length)
+        except ValueError:
+            self._send_error(HTTPStatus.BAD_REQUEST, "invalid_length", "Invalid Content-Length")
+            return None
+
+        if length < 0 or length > MAX_REQUEST_BYTES:
+            self._send_error(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "payload_too_large", "Request body is too large")
+            return None
+
+        try:
+            payload = json.loads(self.rfile.read(length).decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            self._send_error(HTTPStatus.BAD_REQUEST, "invalid_json", "Request body must be valid UTF-8 JSON")
+            return None
+
+        if not isinstance(payload, dict):
+            self._send_error(HTTPStatus.BAD_REQUEST, "invalid_payload", "JSON root must be an object")
+            return None
+        return payload
+
+    def _send_error(self, status: HTTPStatus, code: str, message: str) -> None:
+        self._send_json(status, {"status": "error", "code": code, "message": message})
+
+    def _send_json(self, status: HTTPStatus, payload: dict[str, Any]) -> None:
+        body = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+        self.send_response(status.value)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Connection", "close")
+        self.end_headers()
+        self.wfile.write(body)
+
+
+def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT) -> ThreadingHTTPServer:
+    return ThreadingHTTPServer((host, port), MineAssistRequestHandler)
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="MineAssist local backend")
+    parser.add_argument("--host", default=DEFAULT_HOST)
+    parser.add_argument("--port", type=int, default=DEFAULT_PORT)
+    args = parser.parse_args()
+
+    server = create_server(args.host, args.port)
+    print(f"MineAssist Backend {__version__} listening on http://{args.host}:{server.server_port}", flush=True)
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()

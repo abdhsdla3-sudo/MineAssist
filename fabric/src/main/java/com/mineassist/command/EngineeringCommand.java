@@ -94,6 +94,7 @@ public final class EngineeringCommand {
 			"command.mineassist.request.json_size",
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
+		BackendCommandSupport.sendEcho(source, json);
 		source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.pending"), false);
 
 		return Command.SINGLE_SUCCESS;

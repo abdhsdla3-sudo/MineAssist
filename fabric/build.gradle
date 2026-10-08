@@ -75,6 +75,14 @@ tasks.register('jsonSerializationTest', JavaExec) {
 	mainClass = 'com.mineassist.serialization.MineAssistJsonTest'
 }
 
+tasks.register('backendIntegrationTest', JavaExec) {
+	group = 'verification'
+	description = 'Checks Java health and echo calls against a running local Backend.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.BackendClientIntegrationTest'
+}
+
 tasks.named('test') {
 	failOnNoDiscoveredTests = false
 }

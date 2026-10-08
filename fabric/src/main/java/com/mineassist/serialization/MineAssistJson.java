@@ -16,4 +16,8 @@ public final class MineAssistJson {
 	public static String serialize(AiRequestDto request) {
 		return GSON.toJson(request);
 	}
+
+	public static <T> T deserialize(String json, Class<T> type) {
+		return GSON.fromJson(json, type);
+	}
 }

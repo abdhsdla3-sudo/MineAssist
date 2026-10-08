@@ -7,3 +7,5 @@ fabric/run/
 out/
 *.iml
 *.log
+__pycache__/
+*.pyc

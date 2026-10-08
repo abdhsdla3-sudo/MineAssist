@@ -41,7 +41,7 @@ public final class MineAssistCommands {
 			"command.mineassist.status.minecraft_version",
 			MineAssist.TARGET_MINECRAFT_VERSION
 		), false);
-		source.sendSuccess(() -> Component.translatable("command.mineassist.status.backend_pending"), false);
+		BackendCommandSupport.checkHealth(source);
 
 		return Command.SINGLE_SUCCESS;
 	}

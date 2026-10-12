@@ -1,6 +1,7 @@
 package com.mineassist.test;
 
 import com.mineassist.client.hud.AssistantHud;
+import com.mineassist.client.highlight.ProblemHighlight;
 import com.mineassist.context.PlayerContextCollector;
 import com.mineassist.context.StructureContextCollector;
 import com.mineassist.context.WorldStructureScanner;
@@ -21,6 +22,7 @@ import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
 import net.minecraft.world.Container;
 import net.minecraft.world.level.block.HopperBlock;
 import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.level.Level;
 
 public final class MineAssistClientGameTest implements FabricClientGameTest {
 	@Override
@@ -182,6 +184,13 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			});
 			context.waitFor(client -> current() != null && current().answer().contains("등록된 제련 제작법이 없습니다") && !current().answer().contains("연료가 없고"), 600);
 			context.takeScreenshot("mineassist-invalid-smelting-input");
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 차원 전환 중 분석 결과 확인");
+				server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), "execute in minecraft:the_nether run tp @a 0 64 0");
+			});
+			context.waitFor(client -> client.level != null && client.level.dimension().equals(Level.NETHER) && client.screen == null && current() == null && markerTargetsEmpty(), 600);
+			context.takeScreenshot("mineassist-dimension-cleared");
 		}
 		context.waitFor(client -> current() == null);
 	}
@@ -225,6 +234,16 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			return (AssistantDisplayPayload) field.get(null);
 		} catch (ReflectiveOperationException error) {
 			throw new AssertionError("HUD state not available", error);
+		}
+	}
+
+	private static boolean markerTargetsEmpty() {
+		try {
+			Field field = ProblemHighlight.class.getDeclaredField("targets");
+			field.setAccessible(true);
+			return ((List<?>) field.get(null)).isEmpty();
+		} catch (ReflectiveOperationException error) {
+			throw new AssertionError("Problem marker state not available", error);
 		}
 	}
 

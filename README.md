@@ -5,6 +5,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 현재 구현 범위는 Phase 1~11, Phase 12~13의 지식 검색(키워드/선택적 로컬 임베딩), Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시, Phase 18~19의 질문 분기·성능 측정입니다.
 
 - Minecraft Java Edition 1.21.10
+- [설치와 첫 실행 안내](GETTING_STARTED.md)
 - Fabric Loader 0.17.3
 - Fabric API 0.136.0+1.21.10
 - Fabric 기반 프로젝트 구성
@@ -47,7 +48,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.21.1.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.21.2.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -124,6 +125,7 @@ Copyright (c) abdhs3. All rights reserved.
 ## 실제 월드 자동 테스트
 
 Backend를 기본 `disabled` 설정으로 먼저 실행하고 다른 CMD 창에서 다음 명령을 실행합니다. 테스트 전용 싱글플레이 월드를 만들며 기존 사용자 월드는 사용하지 않습니다. 테스트 실행 폴더 `fabric/build/run/clientGameTest`는 다음 실행에서 다시 생성되므로 그 안에 개인 파일을 보관하지 마세요.
+실제 화로 제작법 조회와 차원 전환 중 HUD/문제 표시 초기화도 검사합니다. `check`에는 실제 배포 JAR의 제작자·버전·라이선스·한국어 UTF-8·번역 키 대칭·지원 버전·테스트/외부 모드 미포함 검사도 포함됩니다.
 
 ```bat
 cd /d "D:\마인크래프트 모드 파일\MineAssist"

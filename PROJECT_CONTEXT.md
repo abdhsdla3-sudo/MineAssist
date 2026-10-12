@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.21.1`
+- 프로젝트 버전: `0.21.2`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -109,6 +109,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - Phase 17 초기 문제 위치 표시는 주황색 파티클로 블록 모서리를 15초 표시. 최대 8블록, 거리 32블록, 로드된 비공기 블록만 처리. 전용 wireframe/X-ray 렌더러가 아니며 파티클 설정에 따라 안 보일 수 있음. 서버는 응답 좌표가 실제 스캔 목록에 있는지 검증
 - `-PclientGameTests :fabric:runClientGameTest`는 테스트 전용 싱글플레이 월드에서 실제 Player/BlockEntity 수집과 Backend 왕복·채팅/HUD를 검증. 배포 JAR에 테스트 코드는 포함하지 않음
 - Backend를 종료하고 `-PofflineGameTests`를 더하면 health/Basic/질문 분기의 실제 연결 실패, 재시도 대기 해제, 허위 HUD 없음과 월드 작업 지속을 검증
+- 실제 Nether 차원 이동 중 HUD/문제 표시 초기화 검증. 배포 JAR 검사로 실제 metadata와 client/common entrypoint, 한국어 UTF-8, 번역 키, 외부 모드/테스트 코드 미포함, 정확한 1.21.10 버전 제한을 확인
 - Phase 18 `/ai <질문>`은 질문만 `/route`에 보내 Python 키워드 Intent Router로 분기한 뒤 필요한 Context를 수집. Basic은 주변 구조 스캔 없음. `/basic`, `/eng`는 명시적 모드 선택으로 유지
 - Phase 19는 스캔 블록 수·관련 블록 수·스킵 수, scan/context/serialization/HTTP/total 시간과 Backend graph/rules/retrieval/LLM 시간을 측정. `-PdebugMetrics`로 개발 표시 활성화. 그래프는 요청 내 재사용
 - 안정성 보강: 불변 snapshot mapping, 인벤토리 슬롯 검증, HTTP 연결 8개/읽기 5초 제한, JSON 깊이·숫자 검증. Hopper push/pull은 각각 보존하며 다른 호퍼가 잠긴 호퍼에서 당길 수 있는 경우를 처리

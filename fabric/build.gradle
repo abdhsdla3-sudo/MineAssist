@@ -141,6 +141,15 @@ tasks.register('backendSafetyTest', JavaExec) {
 	mainClass = 'com.mineassist.network.BackendClientSafetyTest'
 }
 
+tasks.register('distributionJarTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates the actual deployable JAR, version predicates, and UTF-8 language resources.'
+	dependsOn testClasses, tasks.named('remapJar')
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.serialization.DistributionJarTest'
+	args project.version.toString(), tasks.named('remapJar').get().archiveFile.get().asFile.absolutePath
+}
+
 tasks.named('test') {
 	failOnNoDiscoveredTests = false
 }
@@ -150,6 +159,7 @@ tasks.named('check') {
 	dependsOn tasks.named('assistantResponseTest')
 	dependsOn tasks.named('assistantDisplayTest')
 	dependsOn tasks.named('backendSafetyTest')
+	dependsOn tasks.named('distributionJarTest')
 }
 
 java {

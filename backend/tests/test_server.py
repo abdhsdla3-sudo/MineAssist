@@ -117,6 +117,24 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(HTTPStatus.OK, status)
         self.assertEqual("engineering_hopper_lock", payload["retrieval"]["documents"][0]["id"])
 
+    def test_assist_endpoint_returns_structured_fallback(self) -> None:
+        status, payload = self.request("POST", "/assist", json.dumps(engineering_request()).encode("utf-8"))
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual(1, payload["response"]["responseVersion"])
+        self.assertEqual("engineering", payload["response"]["mode"])
+        self.assertEqual("disabled", payload["response"]["llmStatus"])
+
+    def test_assist_rejects_busy_without_blocking(self) -> None:
+        self.server.assistant_slots.acquire()
+        self.server.assistant_slots.acquire()
+        try:
+            status, payload = self.request("POST", "/assist", json.dumps(engineering_request()).encode("utf-8"))
+            self.assertEqual(HTTPStatus.TOO_MANY_REQUESTS, status)
+            self.assertEqual("assistant_busy", payload["code"])
+        finally:
+            self.server.assistant_slots.release()
+            self.server.assistant_slots.release()
+
 
 if __name__ == "__main__":
     unittest.main()

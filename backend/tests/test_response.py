@@ -1,0 +1,77 @@
+from __future__ import annotations
+
+import json
+import unittest
+
+from mineassist_backend.llm import DisabledProvider
+from mineassist_backend.parser import parse_request
+from mineassist_backend.rag import KnowledgeRetriever, load_documents
+from mineassist_backend.response import build_prompt, generate_response
+from tests.fixtures import engineering_request
+
+
+class FakeProvider:
+    def generate(self, system_prompt: str, user_prompt: str) -> str:
+        self.prompt = json.loads(user_prompt)
+        return "호퍼 신호를 확인하세요."
+
+
+class ResponseTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.retriever = KnowledgeRetriever(load_documents())
+
+    def request(self, locked: bool = False):
+        request = engineering_request()
+        if locked:
+            request["structure"]["structureBlocks"][0]["state"]["properties"]["enabled"] = "false"
+        return parse_request(request)
+
+    def test_locked_hopper_has_rule_targets_and_source(self) -> None:
+        result = generate_response(self.request(True), self.retriever, DisabledProvider())
+        payload = result.to_dict()
+        self.assertEqual("hopper_locked", payload["cause"])
+        self.assertEqual([{"x": 1, "y": 64, "z": -3}], payload["targets"])
+        self.assertEqual("disabled", payload["llmStatus"])
+        self.assertTrue(payload["suggestions"])
+        self.assertTrue(any(hit["mechanic"] == "hopper_lock" for hit in payload["sources"]))
+
+    def test_no_issue_does_not_claim_structure_is_healthy(self) -> None:
+        result = generate_response(self.request(), self.retriever, DisabledProvider())
+        self.assertEqual("no_confirmed_issue", result.cause)
+        self.assertEqual((), result.targets)
+        self.assertIn("정상이라는 뜻은 아닙니다", result.answer)
+
+    def test_unavailable_llm_falls_back_without_losing_findings(self) -> None:
+        result = generate_response(self.request(True), self.retriever, DisabledProvider(), llm_enabled=True)
+        self.assertEqual("unavailable", result.llm_status)
+        self.assertEqual("HOPPER_LOCKED", result.findings[0].code)
+        self.assertIn("잠긴 호퍼", result.answer)
+
+    def test_llm_only_controls_explanation_not_targets(self) -> None:
+        provider = FakeProvider()
+        result = generate_response(self.request(True), self.retriever, provider, llm_enabled=True)
+        self.assertEqual("generated", result.llm_status)
+        self.assertEqual("호퍼 신호를 확인하세요.", result.answer)
+        self.assertEqual(1, len(result.targets))
+        self.assertNotIn("structureBlocks", json.dumps(provider.prompt))
+        self.assertIn("connections", provider.prompt["structure"])
+
+    def test_basic_uses_observed_health_and_knowledge(self) -> None:
+        request = engineering_request()
+        request.update(mode="basic", question="나 지금 광질 가도 돼?", structure=None)
+        request["player"]["health"] = 7
+        result = generate_response(parse_request(request), self.retriever, DisabledProvider())
+        self.assertIn("7/20", result.answer)
+        self.assertIn("안전을 보장하지", result.answer)
+        self.assertEqual((), result.targets)
+
+    def test_prompt_does_not_send_raw_world_or_display_names(self) -> None:
+        request = self.request(True)
+        prompt = build_prompt(request, (), ())
+        self.assertNotIn("displayName", prompt)
+        self.assertNotIn("occupiedSlots", prompt)
+        self.assertNotIn('"x":1.5', prompt)
+
+
+if __name__ == "__main__":
+    unittest.main()

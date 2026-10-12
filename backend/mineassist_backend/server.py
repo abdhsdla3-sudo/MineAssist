@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import threading
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
@@ -13,6 +14,7 @@ from .parser import RequestValidationError, parse_request
 from .rules import analyze_request
 from .rag import KnowledgeRetriever, load_documents, retrieval_query
 from .llm import LLMConfig, create_provider
+from .response import generate_response
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -42,7 +44,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         path = self._path()
-        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve"}:
+        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
@@ -61,6 +63,17 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             return
         if path == "/parse":
             self._send_json(HTTPStatus.OK, {"status": "ok", "parsed": parsed.summary()})
+            return
+
+        if path == "/assist":
+            if not self.server.assistant_slots.acquire(blocking=False):
+                self._send_error(HTTPStatus.TOO_MANY_REQUESTS, "assistant_busy", "Assistant is busy; retry later")
+                return
+            try:
+                result = generate_response(parsed, self.server.retriever, self.server.llm_provider, llm_enabled=self.server.llm_config.provider != "disabled")
+                self._send_json(HTTPStatus.OK, {"status": "ok", "response": result.to_dict()})
+            finally:
+                self.server.assistant_slots.release()
             return
 
         if path == "/retrieve":
@@ -140,6 +153,7 @@ class MineAssistServer(ThreadingHTTPServer):
         self.retriever = KnowledgeRetriever(load_documents())
         self.llm_config = llm_config
         self.llm_provider = create_provider(llm_config)
+        self.assistant_slots = threading.BoundedSemaphore(2)
         super().__init__((host, port), MineAssistRequestHandler)
 
 

@@ -23,7 +23,8 @@ MineAssist/
 │  │  ├─ graph.py           (Phase 10 Structure Graph)
 │  │  ├─ rules.py           (Phase 11 Rule Engine)
 │  │  ├─ rag.py             (Phase 12~13 키워드 검색 기반)
-│  │  └─ llm.py             (Phase 14 local Ollama provider)
+│  │  ├─ llm.py             (Phase 14 local Ollama provider)
+│  │  └─ response.py        (Phase 15 구조화 응답)
 │  ├─ tests/
 │  ├─ api/                  (향후 분석 API)
 │  ├─ parser/

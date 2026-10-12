@@ -54,6 +54,14 @@ class BlockSnapshot:
 
 
 @dataclass(frozen=True)
+class PlayerSupplies:
+    consumable_food_count: int
+    usable_pickaxe_count: int
+    torch_count: int
+    has_low_durability_pickaxe: bool
+
+
+@dataclass(frozen=True)
 class PlayerSnapshot:
     x: float
     y: float
@@ -67,6 +75,7 @@ class PlayerSnapshot:
     off_hand: ItemStack
     inventory: tuple[InventorySlot, ...]
     equipment: Mapping[str, ItemStack]
+    supplies: PlayerSupplies | None = None
 
     def __post_init__(self) -> None:
         object.__setattr__(self, "equipment", MappingProxyType(dict(self.equipment)))

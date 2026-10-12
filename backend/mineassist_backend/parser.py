@@ -11,11 +11,12 @@ from .models import (
     ItemStack,
     ParsedRequest,
     PlayerSnapshot,
+    PlayerSupplies,
     Position,
     StructureSnapshot,
 )
 
-SUPPORTED_SCHEMA_VERSIONS = {1, 2}
+SUPPORTED_SCHEMA_VERSIONS = {1, 2, 3}
 SUPPORTED_MODES = {"basic", "engineering"}
 
 
@@ -77,6 +78,7 @@ def _parse_player(value: dict[str, Any], path: str, schema_version: int) -> Play
             for index, slot in enumerate(_list(value, "inventory", path))
         ),
         equipment=equipment,
+        supplies=_parse_supplies(value, path, schema_version),
     )
     if not 0 <= player.hunger <= 20 or player.health < 0 or player.max_health <= 0 or player.health > player.max_health or player.saturation < 0:
         raise RequestValidationError(f"{path}: invalid health, hunger, or saturation")
@@ -86,6 +88,20 @@ def _parse_player(value: dict[str, Any], path: str, schema_version: int) -> Play
         if not 0 <= slot.slot < 36 or slot.section != ("hotbar" if slot.slot < 9 else "main"):
             raise RequestValidationError(f"{path}.inventory: invalid slot index or section")
     return player
+
+
+def _parse_supplies(player: dict[str, Any], path: str, schema_version: int) -> PlayerSupplies | None:
+    if schema_version < 3:
+        return None
+    path += ".supplies"
+    value = _object(player, "supplies", path.removesuffix(".supplies"))
+    counts = tuple(_integer(value, key, path) for key in ("consumableFoodCount", "usablePickaxeCount", "torchCount"))
+    low_durability = value.get("hasLowDurabilityPickaxe")
+    if any(count < 0 for count in counts) or not isinstance(low_durability, bool):
+        raise RequestValidationError(f"{path}: invalid supply counts or durability flag")
+    if low_durability and counts[1] == 0:
+        raise RequestValidationError(f"{path}: low durability requires a usable pickaxe")
+    return PlayerSupplies(*counts, low_durability)
 
 
 def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> StructureSnapshot:

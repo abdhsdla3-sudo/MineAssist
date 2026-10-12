@@ -14,7 +14,8 @@ public record PlayerContextDto(
 	ItemStackDto mainHand,
 	ItemStackDto offHand,
 	List<InventorySlotDto> inventory,
-	EquipmentDto equipment
+	EquipmentDto equipment,
+	PlayerSuppliesDto supplies
 ) {
 	public PlayerContextDto {
 		inventory = List.copyOf(inventory);

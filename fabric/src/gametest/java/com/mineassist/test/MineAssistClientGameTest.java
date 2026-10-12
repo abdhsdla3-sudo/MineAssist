@@ -20,6 +20,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
 import net.minecraft.world.Container;
 import net.minecraft.world.level.block.HopperBlock;
+import net.minecraft.world.entity.EquipmentSlot;
 
 public final class MineAssistClientGameTest implements FabricClientGameTest {
 	@Override
@@ -66,6 +67,22 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			context.waitFor(client -> current() != null && current().mode().equals("basic") && current().answer().contains("7/20"), 600);
 			singleplayer.getClientWorld().waitForChunksRender();
 			context.takeScreenshot("mineassist-basic-answer");
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
+				player.getInventory().setItem(9, new ItemStack(Items.BREAD, 3));
+				player.getInventory().setItem(10, new ItemStack(Items.TORCH, 16));
+				ItemStack pickaxe = new ItemStack(Items.IRON_PICKAXE);
+				pickaxe.setDamageValue(pickaxe.getMaxDamage() - 1);
+				player.getInventory().setItem(0, pickaxe);
+				player.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.TORCH, 5));
+				var supplies = PlayerContextCollector.collect(player).supplies();
+				if (supplies.consumableFoodCount() != 3 || supplies.usablePickaxeCount() != 1 || supplies.torchCount() != 21 || !supplies.hasLowDurabilityPickaxe()) {
+					throw new AssertionError("Supplies must use actual components/tags and not double-count the main hand");
+				}
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 나 지금 광질 가도 돼?");
+			});
+			context.waitFor(client -> current() != null && current().answer().contains("소모형 음식 3개") && current().answer().contains("횃불 21개"), 600);
+			context.takeScreenshot("mineassist-observed-supplies");
 
 			BlockPos hopper = new BlockPos(0, 4, 3);
 			BlockPos furnace = new BlockPos(1, 4, 3);

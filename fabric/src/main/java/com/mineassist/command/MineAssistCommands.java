@@ -95,6 +95,10 @@ public final class MineAssistCommands {
 			formatItem(equipment.legs()),
 			formatItem(equipment.feet())
 		), false);
+		var supplies = context.supplies();
+		source.sendSuccess(() -> Component.translatable("command.mineassist.context.supplies",
+			supplies.consumableFoodCount(), supplies.usablePickaxeCount(), supplies.torchCount(),
+			Component.translatable(supplies.hasLowDurabilityPickaxe() ? "command.mineassist.context.durability.low" : "command.mineassist.context.durability.not_low")), false);
 
 		return Command.SINGLE_SUCCESS;
 	}

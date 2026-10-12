@@ -8,6 +8,7 @@ import com.mineassist.dto.BlockStateDto;
 import com.mineassist.dto.EquipmentDto;
 import com.mineassist.dto.ItemStackDto;
 import com.mineassist.dto.PlayerContextDto;
+import com.mineassist.dto.PlayerSuppliesDto;
 import com.mineassist.dto.StructureBlockDto;
 import com.mineassist.dto.StructureContextDto;
 import java.util.List;
@@ -31,7 +32,8 @@ public final class MineAssistJsonTest {
 			empty,
 			empty,
 			List.of(),
-			new EquipmentDto(empty, empty, empty, empty)
+			new EquipmentDto(empty, empty, empty, empty),
+			new PlayerSuppliesDto(3, 1, 16, false)
 		);
 		StructureBlockDto target = new StructureBlockDto(
 			"TARGET",
@@ -43,7 +45,8 @@ public final class MineAssistJsonTest {
 		String json = MineAssistJson.serialize(AiRequestDto.engineering("호퍼 상태 확인", player, structure));
 		JsonObject root = JsonParser.parseString(json).getAsJsonObject();
 
-		require(root.get("schemaVersion").getAsInt() == 2, "schemaVersion");
+		require(root.get("schemaVersion").getAsInt() == 3, "schemaVersion");
+		require(root.getAsJsonObject("player").getAsJsonObject("supplies").get("torchCount").getAsInt() == 16, "supplies");
 		require(root.getAsJsonObject("player")
 			.getAsJsonObject("mainHand")
 			.get("maxStackSize")

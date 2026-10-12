@@ -14,7 +14,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 위치, 체력, 허기, 주손·보조손, 인벤토리, 방어구 수집
 - 시선 블록 중심 반경 6블록의 Hopper·Chest·Furnace 구조 스캔
 - BlockState 속성, BlockEntity 종류와 컨테이너 인벤토리 DTO 변환
-- Basic/Engineering 요청 스키마 v2 및 UTF-8 JSON 직렬화
+- Basic/Engineering 요청 스키마 v3 및 UTF-8 JSON 직렬화 (Backend는 v1/v2도 읽음)
 - Python Backend health/echo API와 비동기 localhost 통신
 - 요청 schema 검증과 불변 domain model 기반 Python World Parser
 - Hopper push/pull 방향을 사용하는 결정론적 Structure Graph
@@ -45,7 +45,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.18.3.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.19.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -138,3 +138,7 @@ gradlew.bat -PclientGameTests -PdebugMetrics :fabric:runClientGameTest --no-daem
 ```
 
 `contextMs`는 스캔과 DTO 수집을 포함하며 `scanMs`는 그 부분 시간입니다. `HTTP`는 Backend 분석 시간을 포함하는 왕복 시간이고 `total`은 `/ai` 분기부터 응답 표시까지 포함합니다. Backend `timings`의 `backendTotalMs`는 구조 분석·규칙·검색·모델·응답 생성 시간이며 HTTP 전송/JSON 파싱 시간은 제외합니다. 비활성 모델의 `llmMs`는 0입니다. 이 숫자들은 서로 겹치는 구간이 있어 단순 합산하지 않습니다. 구조 그래프는 한 요청에서 한 번 생성해 규칙 분석과 LLM 요약에서 재사용합니다.
+
+## 실제 휴대품 기반 준비 점검
+
+`/ai 나 지금 광질 가도 돼?` 같은 Basic 생존 질문은 체력·허기와 함께 실제 휴대품 수를 사용합니다. 36개 인벤토리와 보조손을 집계하며 주손은 중복하지 않습니다. 음식은 실제 `FOOD`와 `CONSUMABLE` component가 모두 있는 아이템, 곡괭이는 `PICKAXES` tag와 사용 가능 내구도, 횃불은 vanilla 횃불/영혼 횃불만 확인합니다. 내구도 10% 이하 곡괭이는 예비 도구 점검을 제안합니다. 음식의 유해 효과나 도구 채굴 등급, 다른 조명, 주변 위험과 안전성은 판정하지 않습니다. 이전 v1/v2 스냅샷은 속성 정보가 없어 보유 여부를 추측하지 않습니다. `/ai context`에서도 이 집계를 확인할 수 있습니다.

@@ -7,7 +7,7 @@ public record AiRequestDto(
 	PlayerContextDto player,
 	StructureContextDto structure
 ) {
-	public static final int CURRENT_SCHEMA_VERSION = 2;
+	public static final int CURRENT_SCHEMA_VERSION = 3;
 
 	public static AiRequestDto basic(String question, PlayerContextDto player) {
 		return new AiRequestDto(CURRENT_SCHEMA_VERSION, "basic", question, player, null);

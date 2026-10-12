@@ -10,6 +10,7 @@ from .llm import LLMProvider, LLMUnavailableError
 from .models import ParsedRequest, Position
 from .rag import KnowledgeRetriever, RetrievalHit, retrieval_query
 from .rules import Finding, analyze_request
+from .readiness import describe_supplies
 
 MAX_FINDINGS = 32
 MAX_TARGETS = 64
@@ -75,6 +76,12 @@ def _player_summary(request: ParsedRequest) -> dict:
         "mainHand": player.main_hand.item_id,
         "offHand": player.off_hand.item_id,
         "equipment": {key: item.item_id for key, item in player.equipment.items()},
+        "supplies": None if player.supplies is None else {
+            "consumableFoodCount": player.supplies.consumable_food_count,
+            "usablePickaxeCount": player.supplies.usable_pickaxe_count,
+            "torchCount": player.supplies.torch_count,
+            "hasLowDurabilityPickaxe": player.supplies.has_low_durability_pickaxe,
+        },
     }
 
 
@@ -127,11 +134,15 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
     else:
         player = request.player
         answer = f"현재 체력 {player.health:g}/{player.max_health:g}, 허기 {player.hunger}/20입니다."
+        suggestions = ()
+        if sources and sources[0].document.mechanic == "survival":
+            summary, suggestions, limitation = describe_supplies(player)
+            answer += summary
+            limitations.append(limitation)
         if sources:
             answer += " " + sources[0].document.text
         else:
             answer += " 이 질문에 대한 지식이 부족해 구체적인 답변을 확정할 수 없습니다."
-        suggestions = ("탐험 전 음식, 도구와 조명 보유 상태를 확인하세요.",) if sources and sources[0].document.mechanic == "survival" else ()
         cause = "context_summary"
     llm_status = "disabled"
     llm_started = perf_counter()

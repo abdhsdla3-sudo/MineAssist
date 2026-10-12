@@ -25,6 +25,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - `/assist` 구조화 응답과 모델 오류 시 한국어 규칙·지식 fallback
 - `/basic`, `/eng` 분석 결과를 채팅에 표시, 중복 요청 방지와 응답 검증
 - 클라이언트 HUD에 답변 요약을 15초 표시 (최대 3줄)
+- 긴 답변은 HUD에 채팅 안내를 표시하고 좁은 창에서는 toast 영역을 확보·패널 밖 텍스트를 자름
 - 문제 블록 최대 8개를 주황색 파티클로 15초 표시 (32블록 이내, 로드된 블록만)
 - `/ai <질문>` 통합 명령: 질문을 먼저 분기한 뒤 필요한 플레이어/구조 정보만 수집
 - 스캔·Context·JSON·HTTP·전체 요청 시간과 Backend graph/rules/retrieval/LLM 시간 측정
@@ -46,7 +47,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.21.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.21.1.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 

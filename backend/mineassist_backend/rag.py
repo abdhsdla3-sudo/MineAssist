@@ -6,6 +6,8 @@ import unicodedata
 import math
 from dataclasses import dataclass
 from pathlib import Path
+from datetime import date
+from urllib.parse import urlsplit
 from .embeddings import EmbeddingProvider, EmbeddingUnavailableError, normalize_vector
 
 KNOWLEDGE_DIRECTORY = Path(__file__).resolve().parents[2] / "knowledge"
@@ -55,6 +57,8 @@ def load_documents(directory: Path = KNOWLEDGE_DIRECTORY) -> tuple[KnowledgeDocu
     documents = []
     identifiers: set[str] = set()
     for path in sorted(directory.glob("*.json")):
+        if path.stat().st_size > 1_048_576:
+            raise ValueError(f"Knowledge file is too large: {path.name}")
         rows = json.loads(path.read_text(encoding="utf-8"))
         if not isinstance(rows, list):
             raise ValueError(f"Knowledge root must be a list: {path.name}")
@@ -62,8 +66,19 @@ def load_documents(directory: Path = KNOWLEDGE_DIRECTORY) -> tuple[KnowledgeDocu
             fields = ("id", "title", "edition", "minecraft_version", "category", "mechanic", "source", "verified_on", "text")
             if not isinstance(row, dict) or any(not isinstance(row.get(field), str) or not row[field].strip() for field in fields):
                 raise ValueError(f"Invalid knowledge metadata: {path.name}")
+            limits = {"id": 100, "title": 200, "edition": 16, "minecraft_version": 32, "category": 32, "mechanic": 64, "source": 500, "verified_on": 10, "text": 1600}
+            if any(len(row[field]) > limit or "§" in row[field] or any(not character.isprintable() and not (field == "text" and character == "\n") for character in row[field]) for field, limit in limits.items()):
+                raise ValueError(f"Invalid knowledge text size or control characters: {path.name}")
+            if row["edition"] not in {"java", "bedrock"} or row["category"] not in {"basic", "engineering"}:
+                raise ValueError(f"Invalid knowledge edition or category: {path.name}")
+            source = urlsplit(row["source"])
+            if source.scheme != "https" or source.hostname is None or source.username is not None or source.password is not None:
+                raise ValueError(f"Knowledge source must be an HTTPS reference: {path.name}")
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["verified_on"]):
+                raise ValueError(f"Invalid knowledge verification date: {path.name}")
+            date.fromisoformat(row["verified_on"])
             keywords = row.get("keywords")
-            if not isinstance(keywords, list) or not keywords or any(not isinstance(word, str) or not word.strip() for word in keywords):
+            if not isinstance(keywords, list) or not 1 <= len(keywords) <= 64 or any(not isinstance(word, str) or not word.strip() or len(word) > 100 or "§" in word or not word.isprintable() for word in keywords):
                 raise ValueError(f"Invalid knowledge keywords: {path.name}")
             if row["id"] in identifiers:
                 raise ValueError(f"Duplicate knowledge id: {row['id']}")
@@ -84,8 +99,8 @@ class KnowledgeRetriever:
         if embedding_provider is not None:
             try:
                 vectors = []
-                for offset in range(0, len(documents), 32):
-                    batch = documents[offset:offset + 32]
+                for offset in range(0, len(documents), 16):
+                    batch = documents[offset:offset + 16]
                     embeddings = embedding_provider.embed(tuple(document.title + "\n" + document.text for document in batch), timeout_seconds=10)
                     if len(embeddings) != len(batch):
                         raise EmbeddingUnavailableError("Document embedding count mismatch")

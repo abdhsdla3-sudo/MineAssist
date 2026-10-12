@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.21.0`
+- 프로젝트 버전: `0.21.1`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -104,6 +104,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - Phase 15 `/assist`는 규칙 분석·검색·선택적 LLM 설명을 구조화. 코드와 좌표는 규칙 결과만 사용, LLM 미설정/오류는 한국어 fallback
 - Phase 16 채팅과 HUD 표시: 응답·제안·문제 좌표 최대 8개·출처·제한을 채팅에 표시. HUD는 최대 3줄/15초, 차원 변경과 접속 종료 시 초기화. 플레이어별 분석 1개, 질문 500자, HTTP 응답 1MiB 제한
 - 개발용 Context 채팅은 디버그 모드에서만 표시. 기본 제안은 3개, 출처는 제목 링크로 합치며 알려진 Minecraft HTTPS 출처만 클릭 가능. 모드와 모델 상태 라벨을 한국어/영어로 현지화
+- HUD 긴 답변은 채팅 안내를 표시. 좁은 창에서 toast 영역을 확보하고 패널 밖 텍스트를 clip. 검증 후 비거나 과대한 LLM 설명은 규칙 fallback을 유지
 - 분석 대기 상태는 접속 종료/서버 종료 시 정리하고 이전 요청의 callback은 새로운 요청을 해제하거나 표시하지 않음. 직접 Basic/Engineering 명령의 수집 예외도 대기를 해제. 시선 대상이 없는 반복 요청 후 정상 재요청을 월드 테스트로 검증
 - Phase 17 초기 문제 위치 표시는 주황색 파티클로 블록 모서리를 15초 표시. 최대 8블록, 거리 32블록, 로드된 비공기 블록만 처리. 전용 wireframe/X-ray 렌더러가 아니며 파티클 설정에 따라 안 보일 수 있음. 서버는 응답 좌표가 실제 스캔 목록에 있는지 검증
 - `-PclientGameTests :fabric:runClientGameTest`는 테스트 전용 싱글플레이 월드에서 실제 Player/BlockEntity 수집과 Backend 왕복·채팅/HUD를 검증. 배포 JAR에 테스트 코드는 포함하지 않음

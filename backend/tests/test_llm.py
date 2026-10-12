@@ -101,7 +101,7 @@ class LLMTest(unittest.TestCase):
         self.assertEqual([], FakeOllamaHandler.get_paths)
 
     def test_invalid_or_incomplete_response(self) -> None:
-        for result in (None, [], {"done": False}, {"done": True, "message": {"content": ""}}, {"error": "failure"}):
+        for result in (None, [], {"done": False}, {"done": True, "message": {"content": ""}}, {"done": True, "message": {"content": "\x00§\t"}}, {"error": "failure"}):
             with self.subTest(result=result):
                 FakeOllamaHandler.result = result
                 with self.assertRaises(LLMUnavailableError):

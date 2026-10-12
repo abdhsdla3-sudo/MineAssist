@@ -2,6 +2,9 @@ from __future__ import annotations
 
 from dataclasses import replace
 import unittest
+import json
+from tempfile import TemporaryDirectory
+from pathlib import Path
 
 from mineassist_backend.rag import KnowledgeRetriever, load_documents, retrieval_query
 
@@ -47,6 +50,33 @@ class RetrievalTest(unittest.TestCase):
     def test_engineering_does_not_use_basic_documents(self) -> None:
         self.assertEqual((), self.retriever.retrieve("횃불", "engineering"))
         self.assertEqual("furnace_fuel", self.retriever.retrieve("화로에 연료가 없어", "engineering")[0].document.mechanic)
+
+    def test_loader_rejects_unsafe_or_oversized_metadata(self) -> None:
+        document = self.documents[0]
+        row = {"id": document.document_id, "title": document.title, "edition": document.edition, "minecraft_version": document.minecraft_version,
+               "category": document.category, "mechanic": document.mechanic, "source": document.source, "verified_on": document.verified_on,
+               "text": document.text, "keywords": list(document.keywords)}
+        for replacement in ({"title": "x" * 201}, {"text": "x" * 1601}, {"source": "file:///C:/secret"}, {"source": "https://user@example.com"},
+                            {"verified_on": "2026-99-99"}, {"verified_on": "20260101"}, {"text": "§색상"}, {"title": "줄\n제목"},
+                            {"keywords": ["x"] * 65}, {"keywords": ["\x00"]}, {"edition": "unknown"}, {"category": "unknown"}):
+            with self.subTest(replacement=replacement), TemporaryDirectory() as directory:
+                path = Path(directory)
+                (path / "test.json").write_text(json.dumps([{**row, **replacement}], ensure_ascii=False), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    load_documents(path)
+
+    def test_loader_preserves_utf8_and_rejects_duplicate_ids(self) -> None:
+        document = self.documents[0]
+        row = {"id": document.document_id, "title": document.title, "edition": document.edition, "minecraft_version": document.minecraft_version,
+               "category": document.category, "mechanic": document.mechanic, "source": document.source, "verified_on": document.verified_on,
+               "text": document.text, "keywords": list(document.keywords)}
+        with TemporaryDirectory() as directory:
+            path = Path(directory)
+            (path / "test.json").write_text(json.dumps([row], ensure_ascii=False), encoding="utf-8")
+            self.assertEqual(document, load_documents(path)[0])
+            (path / "duplicate.json").write_text(json.dumps([row], ensure_ascii=False), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                load_documents(path)
 
 
 if __name__ == "__main__":

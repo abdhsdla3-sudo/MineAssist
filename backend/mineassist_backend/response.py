@@ -6,7 +6,7 @@ from collections import Counter
 from dataclasses import dataclass
 
 from .graph import StructureGraph, build_structure_graph
-from .llm import LLMProvider, LLMUnavailableError
+from .llm import LLMProvider, LLMUnavailableError, clean_answer
 from .models import ParsedRequest, Position
 from .rag import KnowledgeRetriever, RetrievalHit, retrieval_query
 from .rules import Finding, analyze_request
@@ -153,7 +153,7 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
     llm_started = perf_counter()
     if llm_enabled:
         try:
-            answer = provider.generate(SYSTEM_PROMPT, build_prompt(request, findings, sources, graph))
+            answer = clean_answer(provider.generate(SYSTEM_PROMPT, build_prompt(request, findings, sources, graph)))
             llm_status = "generated"
             limitations.append("AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다.")
         except LLMUnavailableError:

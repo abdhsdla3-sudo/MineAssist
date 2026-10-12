@@ -19,6 +19,7 @@ public final class AssistantHud {
 	private static long expiresAt;
 	private static List<FormattedCharSequence> lines = List.of();
 	private static int cachedWidth;
+	private static boolean truncated;
 
 	private AssistantHud() {
 	}
@@ -46,22 +47,30 @@ public final class AssistantHud {
 				if (current == null || client.level == null || client.player == null || client.screen != null) {
 					return;
 				}
-				int width = Math.min(280, graphics.guiWidth() - 24);
+				// Reserve the vanilla toast area on narrow game windows.
+				int width = Math.min(280, graphics.guiWidth() - 184);
 				if (width < 80) {
 					return;
 				}
 				if (cachedWidth != width) {
-					lines = client.font.split(Component.literal(current.answer()), width).stream().limit(3).toList();
+					var wrapped = client.font.split(Component.literal(current.answer()), width);
+					lines = wrapped.stream().limit(3).toList();
+					truncated = wrapped.size() > 3;
 					cachedWidth = width;
 				}
-				int height = 24 + lines.size() * (client.font.lineHeight + 2);
+				int height = 24 + (lines.size() + (truncated ? 1 : 0)) * (client.font.lineHeight + 2);
 				graphics.fill(6, 6, width + 18, height + 6, 0xB0000000);
+				graphics.enableScissor(6, 6, width + 18, height + 6);
 				graphics.drawString(client.font, Component.translatable("hud.mineassist.header", AssistantText.mode(current.mode()), AssistantText.model(current.llmStatus())), 12, 12, 0xFFFFCC66);
 				int y = 26;
 				for (FormattedCharSequence line : lines) {
 					graphics.drawString(client.font, line, 12, y, 0xFFFFFFFF);
 					y += client.font.lineHeight + 2;
 				}
+				if (truncated) {
+					graphics.drawString(client.font, Component.translatable("hud.mineassist.more"), 12, y, 0xFFBBBBBB);
+				}
+				graphics.disableScissor();
 			});
 	}
 
@@ -69,5 +78,6 @@ public final class AssistantHud {
 		current = null;
 		lines = List.of();
 		cachedWidth = 0;
+		truncated = false;
 	}
 }

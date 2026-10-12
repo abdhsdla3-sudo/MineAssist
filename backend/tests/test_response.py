@@ -56,6 +56,30 @@ class ResponseTest(unittest.TestCase):
         self.assertNotIn("structureBlocks", json.dumps(provider.prompt))
         self.assertIn("connections", provider.prompt["structure"])
 
+    def test_invalid_llm_text_preserves_fallback_and_rule_targets(self) -> None:
+        class InvalidProvider:
+            def __init__(self, answer):
+                self.answer = answer
+
+            def generate(self, system_prompt, user_prompt):
+                return self.answer
+
+        for answer in (None, 1, "", " \n\t§\x00", "x" * 4001):
+            with self.subTest(answer=str(answer)[:40]):
+                response = generate_response(self.request(True), self.retriever, InvalidProvider(answer), llm_enabled=True)
+                self.assertEqual("unavailable", response.llm_status)
+                self.assertIn("잠긴 호퍼", response.answer)
+                self.assertEqual(1, len(response.targets))
+
+    def test_llm_formatting_and_controls_are_not_delivered_to_chat(self) -> None:
+        class FormattingProvider:
+            def generate(self, system_prompt, user_prompt):
+                return "§호퍼\x00 신호\t 확인\n다음 줄"
+
+        response = generate_response(self.request(True), self.retriever, FormattingProvider(), llm_enabled=True)
+        self.assertEqual("호퍼 신호 확인\n다음 줄", response.answer)
+        self.assertEqual("generated", response.llm_status)
+
     def test_basic_uses_observed_health_and_knowledge(self) -> None:
         request = engineering_request()
         request.update(mode="basic", question="나 지금 광질 가도 돼?", structure=None)

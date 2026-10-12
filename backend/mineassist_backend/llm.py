@@ -19,6 +19,15 @@ class LLMUnavailableError(RuntimeError):
     pass
 
 
+def clean_answer(value: object) -> str:
+    if not isinstance(value, str) or len(value) > MAX_ANSWER_CHARACTERS:
+        raise LLMUnavailableError("LLM returned an invalid answer")
+    cleaned = "".join(character for character in value if character != "§" and (character.isprintable() or character == "\n")).strip()
+    if not cleaned:
+        raise LLMUnavailableError("LLM returned an empty answer after text validation")
+    return cleaned
+
+
 @dataclass(frozen=True)
 class LLMConfig:
     provider: str = "disabled"
@@ -154,9 +163,7 @@ class OllamaProvider:
             raise LLMUnavailableError("LLM returned an incomplete response")
         message = result.get("message")
         answer = message.get("content") if isinstance(message, dict) else None
-        if not isinstance(answer, str) or not answer.strip() or len(answer) > MAX_ANSWER_CHARACTERS:
-            raise LLMUnavailableError("LLM returned an invalid answer")
-        return answer.strip()
+        return clean_answer(answer)
 
 
 def create_provider(config: LLMConfig) -> LLMProvider:

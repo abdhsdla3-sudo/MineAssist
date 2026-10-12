@@ -12,6 +12,18 @@ class FakeOllamaHandler(BaseHTTPRequestHandler):
     result: object = {"done": True, "message": {"content": "호퍼 신호를 확인하세요."}}
     status = 200
     received: dict = {}
+    installed: object = {"models": [{"name": "test-model:latest"}]}
+    loaded: object = {"models": []}
+    get_paths: list[str] = []
+
+    def do_GET(self) -> None:
+        type(self).get_paths.append(self.path)
+        result = type(self).installed if self.path == "/api/tags" else type(self).loaded
+        body = json.dumps(result).encode("utf-8")
+        self.send_response(type(self).status)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
 
     def do_POST(self) -> None:
         type(self).received = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
@@ -41,6 +53,9 @@ class LLMTest(unittest.TestCase):
     def setUp(self) -> None:
         FakeOllamaHandler.status = 200
         FakeOllamaHandler.result = {"done": True, "message": {"content": "호퍼 신호를 확인하세요."}}
+        FakeOllamaHandler.installed = {"models": [{"name": "test-model:latest"}]}
+        FakeOllamaHandler.loaded = {"models": []}
+        FakeOllamaHandler.get_paths = []
         self.provider = OllamaProvider(LLMConfig("ollama", "test-model", f"http://127.0.0.1:{self.server.server_port}", 1))
 
     def test_default_is_disabled_without_download_or_request(self) -> None:
@@ -53,6 +68,37 @@ class LLMTest(unittest.TestCase):
         self.assertEqual("test-model", FakeOllamaHandler.received["model"])
         self.assertFalse(FakeOllamaHandler.received["stream"])
         self.assertEqual("왜 멈췄어?", FakeOllamaHandler.received["messages"][1]["content"])
+
+    def test_status_distinguishes_installed_and_loaded_without_generation(self) -> None:
+        self.assertEqual("model_available", self.provider.status()["availability"])
+        self.assertEqual(["/api/tags", "/api/ps"], FakeOllamaHandler.get_paths)
+        FakeOllamaHandler.loaded = {"models": [{"model": "test-model:latest"}]}
+        self.assertEqual("model_loaded", self.provider.status()["availability"])
+
+    def test_status_missing_model_never_loads_or_downloads(self) -> None:
+        FakeOllamaHandler.installed = {"models": [{"model": "other-model"}]}
+        status = self.provider.status()
+        self.assertEqual("model_missing", status["availability"])
+        self.assertFalse(status["loaded"])
+        self.assertEqual(["/api/tags"], FakeOllamaHandler.get_paths)
+
+    def test_status_handles_failure_and_invalid_lists(self) -> None:
+        for models in (None, [], {"models": None}, {"models": [{}]}, {"models": [None]}, {"models": [{"model": ""}]}):
+            with self.subTest(models=models):
+                FakeOllamaHandler.installed = models
+                self.assertEqual("unavailable", self.provider.status()["availability"])
+        FakeOllamaHandler.status = 500
+        self.assertEqual("unavailable", self.provider.status()["availability"])
+
+    def test_running_list_failure_does_not_erase_installed_state(self) -> None:
+        FakeOllamaHandler.loaded = {}
+        status = self.provider.status()
+        self.assertEqual("model_available", status["availability"])
+        self.assertIsNone(status["loaded"])
+
+    def test_disabled_status_does_not_probe(self) -> None:
+        self.assertEqual("disabled", create_provider(LLMConfig()).status()["availability"])
+        self.assertEqual([], FakeOllamaHandler.get_paths)
 
     def test_invalid_or_incomplete_response(self) -> None:
         for result in (None, [], {"done": False}, {"done": True, "message": {"content": ""}}, {"error": "failure"}):

@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~11, Phase 12~13의 키워드 검색 기반, Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시입니다.
+현재 구현 범위는 Phase 1~11, Phase 12~13의 키워드 검색 기반, Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시, Phase 18~19의 질문 분기·성능 측정입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -45,7 +45,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.17.1.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.18.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -83,7 +83,7 @@ set "MINEASSIST_LLM_TIMEOUT=20"
 py -3 -m mineassist_backend
 ```
 
-Ollama URL은 로컬 HTTP 주소만 허용합니다. timeout은 1~60초입니다. `/health`의 `configured`는 설정 여부일 뿐 모델 실행 가능 여부를 보장하지 않으며 `availability=not_checked`로 표시합니다.
+Ollama URL은 로컬 HTTP 주소만 허용합니다. 추론 timeout은 1~60초입니다. `/ai status`와 `/health`는 설정 여부와 실제 상태를 구분합니다. 기본값은 `disabled`이고, 설정한 경우 `unavailable`(연결/조회 실패), `model_missing`(선택 모델 없음), `model_available`(설치됨), `model_loaded`(메모리 로드됨)으로 표시합니다. 읽기 전용 `/api/tags`, `/api/ps` 조회만 사용하며 다운로드·로드·추론은 하지 않습니다. 설치/메모리 로드 확인은 실제 답변 생성 성공을 보장하지 않습니다. 설치 목록만 조회되고 메모리 조회가 실패한 경우 `loaded=null`로 구분합니다. 상태 조회는 각각 0.75초 socket timeout을 적용합니다.
 
 ## 개발 클라이언트 실행
 

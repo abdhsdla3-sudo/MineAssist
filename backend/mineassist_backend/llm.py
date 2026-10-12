@@ -59,8 +59,13 @@ class LLMConfig:
 class LLMProvider(Protocol):
     def generate(self, system_prompt: str, user_prompt: str) -> str: ...
 
+    def status(self) -> dict[str, object]: ...
+
 
 class DisabledProvider:
+    def status(self) -> dict[str, object]:
+        return {"provider": "disabled", "configured": False, "model": None, "availability": "disabled", "loaded": False}
+
     def generate(self, system_prompt: str, user_prompt: str) -> str:
         raise LLMUnavailableError("LLM is disabled")
 
@@ -76,6 +81,47 @@ class OllamaProvider:
         config.validate()
         self.config = config
         self.opener = build_opener(ProxyHandler({}), _RejectRedirect())
+
+    def status(self) -> dict[str, object]:
+        result: dict[str, object] = {"provider": "ollama", "configured": True, "model": self.config.model, "availability": "unavailable", "loaded": None}
+        try:
+            installed = self._model_names("/api/tags")
+        except LLMUnavailableError:
+            return result
+        if _canonical_model_name(self.config.model) not in installed:
+            result["availability"] = "model_missing"
+            result["loaded"] = False
+            return result
+        result["availability"] = "model_available"
+        try:
+            result["loaded"] = _canonical_model_name(self.config.model) in self._model_names("/api/ps")
+        except LLMUnavailableError:
+            return result
+        if result["loaded"]:
+            result["availability"] = "model_loaded"
+        return result
+
+    def _model_names(self, endpoint: str) -> set[str]:
+        # Read-only probes never load, generate, pull, or unload a model.
+        request = Request(self.config.base_url.rstrip("/") + endpoint, headers={"Accept": "application/json"}, method="GET")
+        try:
+            with self.opener.open(request, timeout=0.75) as response:
+                body = response.read(MAX_RESPONSE_BYTES + 1)
+            if len(body) > MAX_RESPONSE_BYTES:
+                raise LLMUnavailableError("LLM status response is too large")
+            result = json.loads(body.decode("utf-8"))
+        except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
+            raise LLMUnavailableError("Local LLM status check failed") from error
+        models = result.get("models") if isinstance(result, dict) else None
+        if not isinstance(models, list):
+            raise LLMUnavailableError("LLM returned an invalid model list")
+        names = set()
+        for model in models:
+            name = model.get("model", model.get("name")) if isinstance(model, dict) else None
+            if not isinstance(name, str) or not name.strip() or len(name) > 200:
+                raise LLMUnavailableError("LLM returned an invalid model name")
+            names.add(_canonical_model_name(name))
+        return names
 
     def generate(self, system_prompt: str, user_prompt: str) -> str:
         if len(system_prompt) + len(user_prompt) > MAX_PROMPT_CHARACTERS:
@@ -116,3 +162,7 @@ class OllamaProvider:
 def create_provider(config: LLMConfig) -> LLMProvider:
     config.validate()
     return DisabledProvider() if config.provider == "disabled" else OllamaProvider(config)
+
+
+def _canonical_model_name(name: str) -> str:
+    return name if ":" in name.rsplit("/", 1)[-1] else name + ":latest"

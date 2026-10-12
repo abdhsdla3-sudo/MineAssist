@@ -45,6 +45,8 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(1, payload["apiVersion"])
         self.assertEqual("disabled", payload["llm"]["provider"])
         self.assertFalse(payload["llm"]["configured"])
+        self.assertEqual("disabled", payload["llm"]["availability"])
+        self.assertFalse(payload["llm"]["loaded"])
 
     def test_echo_preserves_utf8_json(self) -> None:
         request = {"mode": "engineering", "question": "호퍼가 왜 멈췄어?"}

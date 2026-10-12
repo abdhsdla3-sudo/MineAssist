@@ -40,6 +40,15 @@ public final class BackendCommandSupport {
 					response.version(),
 					response.apiVersion()
 				), false);
+				var llm = response.llm();
+				if (llm == null) {
+					source.sendSuccess(() -> Component.translatable("command.mineassist.status.llm.unknown"), false);
+				} else {
+					source.sendSuccess(() -> Component.translatable("command.mineassist.status.llm." + llm.availability(), llm.model()), false);
+					if (llm.availability().equals("model_available") && llm.loaded() == null) {
+						source.sendSuccess(() -> Component.translatable("command.mineassist.status.llm.runtime_unknown"), false);
+					}
+				}
 			})
 		);
 	}

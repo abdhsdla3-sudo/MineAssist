@@ -75,12 +75,12 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.17.1`
+- 프로젝트 버전: `0.18.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
 - Python Backend는 health/echo/parse/graph/analyze/retrieve API를 구현. 지식 검색은 키워드 기반이며 임베딩/Vector DB는 미구현. Phase 14 Ollama provider 연결 계층은 구현했으나 모델 설치와 실제 추론은 미검증
-- `/ai status`는 모드 버전과 비동기 Backend health 상태를 확인
+- `/ai status`는 모드 버전·비동기 Backend 연결·선택한 로컬 Ollama 모델의 설치/메모리 로드 상태를 구분. 읽기 전용 조회이며 설치/추론을 유발하지 않음
 - `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
 - 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하고 Backend `/assist` 결과를 채팅에 표시
 - `/eng`는 8블록 이내의 시선 블록을 기준으로 반경 6블록의 Hopper, Chest, Furnace를 서버에서 스캔
@@ -95,7 +95,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `/analyze`는 Rule Engine 근거와 대상 좌표를 반환. Furnace 삽입과 큰 상자의 부분 스냅샷은 OUTPUT_BLOCKED 판정에서 제외
 - `/retrieve`는 한 번 로드한 UTF-8 지식에서 Edition/버전/모드로 필터링하고 키워드 점수로 정렬. 결과 없음은 추측하지 않음
 - Engineering 검색에는 실제 Rule Engine finding code를 추가해 모호한 질문에도 관련 mechanics를 선택
-- LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. 실제 추론 가능 여부는 health에서 아직 검사하지 않음
+- LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. health는 설치/로드를 확인하되 실제 추론 성공은 보장하지 않음. 사용자가 설치와 모델 선택은 나중에 하기로 결정했으므로 다운로드/설치를 실행하지 않음
 - Phase 15 `/assist`는 규칙 분석·검색·선택적 LLM 설명을 구조화. 코드와 좌표는 규칙 결과만 사용, LLM 미설정/오류는 한국어 fallback
 - Phase 16 채팅과 HUD 표시: 응답·제안·문제 좌표 최대 8개·출처·제한을 채팅에 표시. HUD는 최대 3줄/15초, 차원 변경과 접속 종료 시 초기화. 플레이어별 분석 1개, 질문 500자, HTTP 응답 1MiB 제한
 - Phase 17 초기 문제 위치 표시는 주황색 파티클로 블록 모서리를 15초 표시. 최대 8블록, 거리 32블록, 로드된 비공기 블록만 처리. 전용 wireframe/X-ray 렌더러가 아니며 파티클 설정에 따라 안 보일 수 있음. 서버는 응답 좌표가 실제 스캔 목록에 있는지 검증

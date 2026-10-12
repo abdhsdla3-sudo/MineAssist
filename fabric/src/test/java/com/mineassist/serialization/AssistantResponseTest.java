@@ -1,12 +1,28 @@
 package com.mineassist.serialization;
 
 import com.mineassist.dto.BackendAssistantDto;
+import com.mineassist.dto.BackendHealthDto;
 
 public final class AssistantResponseTest {
 	private AssistantResponseTest() {
 	}
 
 	public static void main(String[] args) {
+		String health = """
+			{"status":"ok","service":"mineassist-backend","version":"0.11.0","apiVersion":1,
+			"llm":{"provider":"ollama","configured":true,"model":"local-model","availability":"model_loaded","loaded":true}}
+			""";
+		if (!Boolean.TRUE.equals(MineAssistJson.deserialize(health, BackendHealthDto.class).llm().loaded())) {
+			throw new AssertionError("LLM status missing");
+		}
+		for (String invalid : new String[]{health.replace("model_loaded", "invented"), health.replace("\"loaded\":true", "\"loaded\":false"), health.replace("\"apiVersion\":1", "\"apiVersion\":2")}) {
+			try {
+				MineAssistJson.deserialize(invalid, BackendHealthDto.class);
+				throw new AssertionError("Invalid health response accepted");
+			} catch (RuntimeException expected) {
+				// Invalid local service responses must fail safely.
+			}
+		}
 		String valid = """
 			{"status":"ok","response":{"responseVersion":1,"mode":"engineering",
 			"cause":"hopper_locked","answer":"호퍼 신호를 확인하세요.",

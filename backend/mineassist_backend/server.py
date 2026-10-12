@@ -45,7 +45,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 "service": "mineassist-backend",
                 "version": __version__,
                 "apiVersion": API_VERSION,
-                "llm": {"provider": self.server.llm_config.provider, "configured": self.server.llm_config.provider != "disabled", "availability": "not_checked"},
+                "llm": self.server.llm_provider.status(),
             },
         )
 

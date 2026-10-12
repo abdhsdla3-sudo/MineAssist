@@ -4,6 +4,7 @@ public record ItemStackDto(
 	String id,
 	String displayName,
 	int count,
+	int maxStackSize,
 	int damage,
 	int maxDamage
 ) {

@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~10입니다.
+현재 구현 범위는 Phase 1~11입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -14,10 +14,11 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 위치, 체력, 허기, 주손·보조손, 인벤토리, 방어구 수집
 - 시선 블록 중심 반경 6블록의 Hopper·Chest·Furnace 구조 스캔
 - BlockState 속성, BlockEntity 종류와 컨테이너 인벤토리 DTO 변환
-- Basic/Engineering 요청 스키마 v1 및 UTF-8 JSON 직렬화
+- Basic/Engineering 요청 스키마 v2 및 UTF-8 JSON 직렬화
 - Python Backend health/echo API와 비동기 localhost 통신
 - 요청 schema 검증과 불변 domain model 기반 Python World Parser
 - Hopper push/pull 방향을 사용하는 결정론적 Structure Graph
+- Rule Engine: `HOPPER_LOCKED`, `NO_FUEL`, 보수적인 `OUTPUT_BLOCKED` 판정
 - RAG, LLM 미구현
 
 ## 요구 사항
@@ -35,7 +36,9 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.8.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.9.0.jar`에 생성됩니다.
+
+Rule Engine은 현재 Backend의 `/analyze` endpoint에서 검증할 수 있습니다. 게임의 `/eng`는 아직 echo까지만 호출합니다. `NO_FUEL`은 입력 존재·연료 없음·`lit=false`를 확인하며 제작법 유효성까지 판단하지 않습니다. `OUTPUT_BLOCKED`는 목적지 슬롯이 모두 최대 스택일 때만 반환하고 Furnace 삽입 및 큰 상자 한쪽 상태는 판단에서 제외합니다.
 
 ## Backend 실행
 

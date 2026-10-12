@@ -18,7 +18,7 @@ public final class MineAssistJsonTest {
 	}
 
 	public static void main(String[] args) {
-		ItemStackDto empty = new ItemStackDto("minecraft:air", "Air", 0, 0, 0);
+		ItemStackDto empty = new ItemStackDto("minecraft:air", "Air", 0, 64, 0, 0);
 		PlayerContextDto player = new PlayerContextDto(
 			1.5D,
 			64.0D,
@@ -43,7 +43,11 @@ public final class MineAssistJsonTest {
 		String json = MineAssistJson.serialize(AiRequestDto.engineering("호퍼 상태 확인", player, structure));
 		JsonObject root = JsonParser.parseString(json).getAsJsonObject();
 
-		require(root.get("schemaVersion").getAsInt() == 1, "schemaVersion");
+		require(root.get("schemaVersion").getAsInt() == 2, "schemaVersion");
+		require(root.getAsJsonObject("player")
+			.getAsJsonObject("mainHand")
+			.get("maxStackSize")
+			.getAsInt() == 64, "maxStackSize");
 		require(root.get("mode").getAsString().equals("engineering"), "mode");
 		require(root.get("question").getAsString().equals("호퍼 상태 확인"), "UTF-8 question");
 		require(root.getAsJsonObject("structure")

@@ -1,0 +1,88 @@
+from __future__ import annotations
+
+import unittest
+
+from mineassist_backend.parser import parse_request
+from mineassist_backend.rules import analyze_request
+from tests.fixtures import automatic_smelter_request, item
+
+
+class RuleEngineTest(unittest.TestCase):
+    def test_missing_lit_state_is_not_assumed_false(self) -> None:
+        request = automatic_smelter_request()
+        furnace = request["structure"]["structureBlocks"][2]
+        furnace["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": 0, "section": "input", "item": item("minecraft:raw_iron")}
+        ]
+        self.assertNotIn("NO_FUEL", self._codes(analyze_request(parse_request(request))))
+
+    def test_double_chest_half_does_not_prove_blocked_output(self) -> None:
+        request = automatic_smelter_request()
+        hopper = request["structure"]["structureBlocks"][3]
+        chest = request["structure"]["structureBlocks"][4]
+        hopper["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": 0, "section": "container", "item": item()}
+        ]
+        chest["state"]["properties"]["type"] = "left"
+        chest["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": slot, "section": "container", "item": item(count=64)}
+            for slot in range(27)
+        ]
+        self.assertNotIn("OUTPUT_BLOCKED", self._codes(analyze_request(parse_request(request))))
+
+    def test_hopper_locked(self) -> None:
+        request = automatic_smelter_request()
+        request["structure"]["structureBlocks"][1]["state"]["properties"]["enabled"] = "false"
+        analysis = analyze_request(parse_request(request))
+        self.assertIn("HOPPER_LOCKED", self._codes(analysis))
+
+    def test_no_fuel(self) -> None:
+        request = automatic_smelter_request()
+        furnace = request["structure"]["structureBlocks"][2]
+        furnace["state"]["properties"]["lit"] = "false"
+        furnace["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": 0, "section": "input", "item": item("minecraft:raw_iron")}
+        ]
+        analysis = analyze_request(parse_request(request))
+        self.assertIn("NO_FUEL", self._codes(analysis))
+
+    def test_lit_furnace_does_not_report_no_fuel(self) -> None:
+        request = automatic_smelter_request()
+        furnace = request["structure"]["structureBlocks"][2]
+        furnace["state"]["properties"]["lit"] = "true"
+        furnace["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": 0, "section": "input", "item": item("minecraft:raw_iron")}
+        ]
+        analysis = analyze_request(parse_request(request))
+        self.assertNotIn("NO_FUEL", self._codes(analysis))
+
+    def test_output_blocked(self) -> None:
+        request = automatic_smelter_request()
+        output_hopper = request["structure"]["structureBlocks"][3]
+        output_chest = request["structure"]["structureBlocks"][4]
+        output_hopper["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": 0, "section": "container", "item": item(count=1)}
+        ]
+        output_chest["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": slot, "section": "container", "item": item(count=64)}
+            for slot in range(output_chest["blockEntity"]["inventory"]["size"])
+        ]
+        analysis = analyze_request(parse_request(request))
+        self.assertIn("OUTPUT_BLOCKED", self._codes(analysis))
+
+    def test_partial_destination_does_not_report_output_blocked(self) -> None:
+        request = automatic_smelter_request()
+        output_hopper = request["structure"]["structureBlocks"][3]
+        output_chest = request["structure"]["structureBlocks"][4]
+        output_hopper["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": 0, "section": "container", "item": item(count=1)}
+        ]
+        output_chest["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": 0, "section": "container", "item": item(count=63)}
+        ]
+        analysis = analyze_request(parse_request(request))
+        self.assertNotIn("OUTPUT_BLOCKED", self._codes(analysis))
+
+    @staticmethod
+    def _codes(analysis) -> set[str]:
+        return {finding.code for finding in analysis.findings}

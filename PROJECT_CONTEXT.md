@@ -75,10 +75,10 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.8.0`
+- 프로젝트 버전: `0.9.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
-- Phase 1~10 구현
+- Phase 1~11 구현
 - Python Backend는 health/echo/parse/graph API, World Parser와 Structure Graph까지 구현했고 RAG, LLM은 아직 구현하지 않음
 - `/ai status`는 모드 버전과 비동기 Backend health 상태를 확인
 - `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
@@ -86,11 +86,12 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `/eng`는 8블록 이내의 시선 블록을 기준으로 반경 6블록의 Hopper, Chest, Furnace를 서버에서 스캔
 - 스캔 결과를 좌표, 정렬된 BlockState 속성, BlockEntity 종류, 컨테이너 크기와 사용 슬롯 DTO로 변환
 - Furnace 인벤토리는 `input`, `fuel`, `output` 슬롯 역할을 구분
-- 요청 JSON schema version은 `1`이며 `basic`은 Player Context, `engineering`은 Player와 Structure Context를 포함
+- 요청 JSON schema version은 `2`이며 아이템별 `maxStackSize`를 포함. Backend는 v1도 읽으며 누락된 최대 스택 크기는 추측하지 않음
 - Gson은 Minecraft 제공 버전을 사용하고 별도 JSON dependency를 추가하지 않음
 - Fabric은 `127.0.0.1:8765`의 `/health`, `/echo`를 Java `HttpClient`로 비동기 호출하며 실패 시 게임을 중단하지 않음
 - World Parser는 schema version, 모드, Player/Structure/BlockEntity/Inventory 필드를 검증하고 불변 dataclass로 변환
 - Structure Graph는 Hopper facing push와 바로 위 인벤토리 pull 관계만 연결하고 누락된 연결을 추측하지 않음
+- `/analyze`는 Rule Engine 근거와 대상 좌표를 반환. Furnace 삽입과 큰 상자의 부분 스냅샷은 OUTPUT_BLOCKED 판정에서 제외
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 
 ## 작업 원칙

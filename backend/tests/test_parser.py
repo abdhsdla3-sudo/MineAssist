@@ -7,6 +7,18 @@ from tests.fixtures import engineering_request, player_context
 
 
 class ParserTest(unittest.TestCase):
+    def test_duplicate_block_positions_are_rejected(self) -> None:
+        request = engineering_request()
+        request["structure"]["structureBlocks"] *= 2
+        with self.assertRaisesRegex(RequestValidationError, "duplicate block position"):
+            parse_request(request)
+
+    def test_nonfinite_player_coordinates_are_rejected(self) -> None:
+        request = engineering_request()
+        request["player"]["x"] = float("nan")
+        with self.assertRaisesRegex(RequestValidationError, "finite number"):
+            parse_request(request)
+
     def test_parses_engineering_context(self) -> None:
         parsed = parse_request(engineering_request())
         self.assertEqual("engineering", parsed.mode)
@@ -38,6 +50,29 @@ class ParserTest(unittest.TestCase):
         request = engineering_request()
         request["schemaVersion"] = 99
         with self.assertRaisesRegex(RequestValidationError, "unsupported version"):
+            parse_request(request)
+
+    def test_schema_v1_remains_readable_without_max_stack_size(self) -> None:
+        player = player_context()
+        player["mainHand"].pop("maxStackSize")
+        player["offHand"].pop("maxStackSize")
+        for item_value in player["equipment"].values():
+            item_value.pop("maxStackSize")
+        parsed = parse_request(
+            {
+                "schemaVersion": 1,
+                "mode": "basic",
+                "question": "이전 버전 요청",
+                "player": player,
+                "structure": None,
+            }
+        )
+        self.assertIsNone(parsed.player.main_hand.max_stack_size)
+
+    def test_schema_v2_requires_max_stack_size(self) -> None:
+        request = engineering_request()
+        request["player"]["mainHand"].pop("maxStackSize")
+        with self.assertRaisesRegex(RequestValidationError, "maxStackSize: missing"):
             parse_request(request)
 
     def test_rejects_out_of_range_container_slot(self) -> None:

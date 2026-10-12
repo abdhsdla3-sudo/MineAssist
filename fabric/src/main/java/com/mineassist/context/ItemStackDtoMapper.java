@@ -13,6 +13,7 @@ public final class ItemStackDtoMapper {
 			BuiltInRegistries.ITEM.getKey(stack.getItem()).toString(),
 			stack.getHoverName().getString(),
 			stack.getCount(),
+			stack.getMaxStackSize(),
 			stack.getDamageValue(),
 			stack.getMaxDamage()
 		);

@@ -15,6 +15,7 @@ class ItemStack:
     item_id: str
     display_name: str
     count: int
+    max_stack_size: int | None
     damage: int
     max_damage: int
 

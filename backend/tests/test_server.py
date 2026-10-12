@@ -81,6 +81,18 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(5, len(payload["graph"]["nodes"]))
         self.assertEqual(4, len(payload["graph"]["edges"]))
 
+    def test_analyze_endpoint(self) -> None:
+        request = automatic_smelter_request()
+        request["structure"]["structureBlocks"][1]["state"]["properties"]["enabled"] = "false"
+        status, payload = self.request(
+            "POST",
+            "/analyze",
+            json.dumps(request, ensure_ascii=False).encode("utf-8"),
+        )
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual(1, payload["analysis"]["issueCount"])
+        self.assertEqual("HOPPER_LOCKED", payload["analysis"]["findings"][0]["code"])
+
     def test_unknown_endpoint(self) -> None:
         status, payload = self.request("GET", "/missing")
         self.assertEqual(HTTPStatus.NOT_FOUND, status)

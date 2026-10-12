@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import math
 from typing import Any
 
 from .models import (
@@ -14,7 +15,7 @@ from .models import (
     StructureSnapshot,
 )
 
-SUPPORTED_SCHEMA_VERSION = 1
+SUPPORTED_SCHEMA_VERSIONS = {1, 2}
 SUPPORTED_MODES = {"basic", "engineering"}
 
 
@@ -24,7 +25,7 @@ class RequestValidationError(ValueError):
 
 def parse_request(payload: dict[str, Any]) -> ParsedRequest:
     schema_version = _integer(payload, "schemaVersion", "request")
-    if schema_version != SUPPORTED_SCHEMA_VERSION:
+    if schema_version not in SUPPORTED_SCHEMA_VERSIONS:
         raise RequestValidationError(f"request.schemaVersion: unsupported version {schema_version}")
 
     mode = _string(payload, "mode", "request")
@@ -35,11 +36,12 @@ def parse_request(payload: dict[str, Any]) -> ParsedRequest:
     if not question:
         raise RequestValidationError("request.question: must not be empty")
 
-    player = _parse_player(_object(payload, "player", "request"), "request.player")
+    player = _parse_player(_object(payload, "player", "request"), "request.player", schema_version)
     raw_structure = payload.get("structure")
     structure = None if raw_structure is None else _parse_structure(
         _as_object(raw_structure, "request.structure"),
         "request.structure",
+        schema_version,
     )
     if mode == "engineering" and structure is None:
         raise RequestValidationError("request.structure: required for engineering mode")
@@ -47,10 +49,14 @@ def parse_request(payload: dict[str, Any]) -> ParsedRequest:
     return ParsedRequest(schema_version, mode, question, player, structure)
 
 
-def _parse_player(value: dict[str, Any], path: str) -> PlayerSnapshot:
+def _parse_player(value: dict[str, Any], path: str, schema_version: int) -> PlayerSnapshot:
     equipment_value = _object(value, "equipment", path)
     equipment = {
-        name: _parse_item(_object(equipment_value, name, f"{path}.equipment"), f"{path}.equipment.{name}")
+        name: _parse_item(
+            _object(equipment_value, name, f"{path}.equipment"),
+            f"{path}.equipment.{name}",
+            schema_version,
+        )
         for name in ("head", "chest", "legs", "feet")
     }
     return PlayerSnapshot(
@@ -62,27 +68,38 @@ def _parse_player(value: dict[str, Any], path: str) -> PlayerSnapshot:
         max_health=_number(value, "maxHealth", path),
         hunger=_integer(value, "hunger", path),
         saturation=_number(value, "saturation", path),
-        main_hand=_parse_item(_object(value, "mainHand", path), f"{path}.mainHand"),
-        off_hand=_parse_item(_object(value, "offHand", path), f"{path}.offHand"),
+        main_hand=_parse_item(_object(value, "mainHand", path), f"{path}.mainHand", schema_version),
+        off_hand=_parse_item(_object(value, "offHand", path), f"{path}.offHand", schema_version),
         inventory=tuple(
-            _parse_slot(slot, f"{path}.inventory[{index}]")
+            _parse_slot(slot, f"{path}.inventory[{index}]", schema_version)
             for index, slot in enumerate(_list(value, "inventory", path))
         ),
         equipment=equipment,
     )
 
 
-def _parse_structure(value: dict[str, Any], path: str) -> StructureSnapshot:
-    return StructureSnapshot(
-        target=_parse_block(_object(value, "target", path), f"{path}.target"),
+def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> StructureSnapshot:
+    structure = StructureSnapshot(
+        target=_parse_block(_object(value, "target", path), f"{path}.target", schema_version),
         blocks=tuple(
-            _parse_block(block, f"{path}.structureBlocks[{index}]")
+            _parse_block(block, f"{path}.structureBlocks[{index}]", schema_version)
             for index, block in enumerate(_list(value, "structureBlocks", path))
         ),
     )
+    if len({block.position for block in structure.blocks}) != len(structure.blocks):
+        raise RequestValidationError(f"{path}: duplicate block position")
+    supported = {
+        "HOPPER": {"minecraft:hopper"},
+        "CHEST": {"minecraft:chest", "minecraft:trapped_chest"},
+        "FURNACE": {"minecraft:furnace"},
+    }
+    for block in structure.blocks:
+        if block.block_id not in supported.get(block.role, set()):
+            raise RequestValidationError(f"{path}: unsupported block role/id combination")
+    return structure
 
 
-def _parse_block(value: dict[str, Any], path: str) -> BlockSnapshot:
+def _parse_block(value: dict[str, Any], path: str, schema_version: int) -> BlockSnapshot:
     position = _object(value, "position", path)
     state = _object(value, "state", path)
     raw_properties = _object(state, "properties", f"{path}.state")
@@ -97,6 +114,7 @@ def _parse_block(value: dict[str, Any], path: str) -> BlockSnapshot:
     block_entity = None if raw_block_entity is None else _parse_block_entity(
         _as_object(raw_block_entity, f"{path}.blockEntity"),
         f"{path}.blockEntity",
+        schema_version,
     )
     return BlockSnapshot(
         role=_string(value, "role", path),
@@ -111,45 +129,60 @@ def _parse_block(value: dict[str, Any], path: str) -> BlockSnapshot:
     )
 
 
-def _parse_block_entity(value: dict[str, Any], path: str) -> BlockEntitySnapshot:
+def _parse_block_entity(value: dict[str, Any], path: str, schema_version: int) -> BlockEntitySnapshot:
     raw_inventory = value.get("inventory")
     inventory = None if raw_inventory is None else _parse_container(
         _as_object(raw_inventory, f"{path}.inventory"),
         f"{path}.inventory",
+        schema_version,
     )
     return BlockEntitySnapshot(_string(value, "type", path), inventory)
 
 
-def _parse_container(value: dict[str, Any], path: str) -> ContainerSnapshot:
+def _parse_container(value: dict[str, Any], path: str, schema_version: int) -> ContainerSnapshot:
     size = _integer(value, "size", path)
     slots = tuple(
-        _parse_slot(slot, f"{path}.occupiedSlots[{index}]")
+        _parse_slot(slot, f"{path}.occupiedSlots[{index}]", schema_version)
         for index, slot in enumerate(_list(value, "occupiedSlots", path))
     )
     if size < 0 or any(slot.slot < 0 or slot.slot >= size for slot in slots):
         raise RequestValidationError(f"{path}: slot index outside container size")
+    if len({slot.slot for slot in slots}) != len(slots):
+        raise RequestValidationError(f"{path}: duplicate slot index")
     return ContainerSnapshot(size, slots)
 
 
-def _parse_slot(value: Any, path: str) -> InventorySlot:
+def _parse_slot(value: Any, path: str, schema_version: int) -> InventorySlot:
     slot = _as_object(value, path)
     return InventorySlot(
         slot=_integer(slot, "slot", path),
         section=_string(slot, "section", path),
-        item=_parse_item(_object(slot, "item", path), f"{path}.item"),
+        item=_parse_item(_object(slot, "item", path), f"{path}.item", schema_version),
     )
 
 
-def _parse_item(value: dict[str, Any], path: str) -> ItemStack:
+def _parse_item(value: dict[str, Any], path: str, schema_version: int) -> ItemStack:
     count = _integer(value, "count", path)
     damage = _integer(value, "damage", path)
     max_damage = _integer(value, "maxDamage", path)
+    raw_max_stack_size = value.get("maxStackSize")
+    if raw_max_stack_size is None:
+        if schema_version >= 2:
+            raise RequestValidationError(f"{path}.maxStackSize: missing required field")
+        max_stack_size = None
+    elif isinstance(raw_max_stack_size, bool) or not isinstance(raw_max_stack_size, int):
+        raise RequestValidationError(f"{path}.maxStackSize: expected integer")
+    else:
+        max_stack_size = raw_max_stack_size
     if count < 0 or damage < 0 or max_damage < 0:
         raise RequestValidationError(f"{path}: item counts and damage must not be negative")
+    if max_stack_size is not None and max_stack_size <= 0:
+        raise RequestValidationError(f"{path}.maxStackSize: must be positive")
     return ItemStack(
         item_id=_string(value, "id", path),
         display_name=_string(value, "displayName", path),
         count=count,
+        max_stack_size=max_stack_size,
         damage=damage,
         max_damage=max_damage,
     )
@@ -192,4 +225,7 @@ def _number(value: dict[str, Any], key: str, path: str) -> float:
     result = value.get(key)
     if isinstance(result, bool) or not isinstance(result, (int, float)):
         raise RequestValidationError(f"{path}.{key}: expected number")
-    return float(result)
+    number = float(result)
+    if not math.isfinite(number):
+        raise RequestValidationError(f"{path}.{key}: expected finite number")
+    return number

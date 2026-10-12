@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 from . import __version__
 from .graph import build_structure_graph
 from .parser import RequestValidationError, parse_request
+from .rules import analyze_request
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -38,7 +39,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         path = self._path()
-        if path not in {"/echo", "/parse", "/graph"}:
+        if path not in {"/echo", "/parse", "/graph", "/analyze"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
@@ -57,6 +58,13 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             return
         if path == "/parse":
             self._send_json(HTTPStatus.OK, {"status": "ok", "parsed": parsed.summary()})
+            return
+
+        if path == "/analyze":
+            self._send_json(
+                HTTPStatus.OK,
+                {"status": "ok", "analysis": analyze_request(parsed).to_dict()},
+            )
             return
 
         if parsed.structure is None:

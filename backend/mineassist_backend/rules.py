@@ -1,0 +1,156 @@
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Any
+
+from .graph import StructureGraph, build_structure_graph
+from .models import BlockSnapshot, ContainerSnapshot, ParsedRequest, Position
+
+
+@dataclass(frozen=True)
+class Finding:
+    code: str
+    severity: str
+    message: str
+    targets: tuple[Position, ...]
+    evidence: dict[str, Any]
+
+    def to_dict(self) -> dict:
+        return {
+            "code": self.code,
+            "severity": self.severity,
+            "message": self.message,
+            "targets": [{"x": value.x, "y": value.y, "z": value.z} for value in self.targets],
+            "evidence": self.evidence,
+        }
+
+
+@dataclass(frozen=True)
+class RuleAnalysis:
+    findings: tuple[Finding, ...]
+
+    def to_dict(self) -> dict:
+        return {
+            "issueCount": len(self.findings),
+            "findings": [finding.to_dict() for finding in self.findings],
+        }
+
+
+def analyze_request(request: ParsedRequest) -> RuleAnalysis:
+    if request.structure is None:
+        return RuleAnalysis(())
+
+    graph = build_structure_graph(request.structure)
+    findings = [
+        *_find_locked_hoppers(request.structure.blocks),
+        *_find_furnaces_without_fuel(request.structure.blocks),
+        *_find_blocked_outputs(graph),
+    ]
+    findings.sort(key=lambda value: (value.code, _position_key(value.targets[0])))
+    return RuleAnalysis(tuple(findings))
+
+
+def _find_locked_hoppers(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
+    return [
+        Finding(
+            code="HOPPER_LOCKED",
+            severity="error",
+            message="The hopper is powered and cannot transfer items.",
+            targets=(block.position,),
+            evidence={"enabled": "false"},
+        )
+        for block in blocks
+        if block.role == "HOPPER" and block.properties.get("enabled") == "false"
+    ]
+
+
+def _find_furnaces_without_fuel(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
+    findings: list[Finding] = []
+    for block in blocks:
+        if block.role != "FURNACE" or block.properties.get("lit") != "false":
+            continue
+        inventory = _inventory(block)
+        if inventory is None:
+            continue
+        input_present = _has_item_in_section(inventory, "input")
+        fuel_present = _has_item_in_section(inventory, "fuel")
+        if input_present and not fuel_present:
+            findings.append(
+                Finding(
+                    code="NO_FUEL",
+                    severity="error",
+                    message="The furnace has input but no fuel and is not lit.",
+                    targets=(block.position,),
+                    evidence={"inputPresent": True, "fuelPresent": False, "lit": False},
+                )
+            )
+    return findings
+
+
+def _find_blocked_outputs(graph: StructureGraph) -> list[Finding]:
+    blocks_by_node = {node.node_id: node.block for node in graph.nodes}
+    findings: list[Finding] = []
+    for edge in graph.edges:
+        source = blocks_by_node[edge.source]
+        destination = blocks_by_node[edge.target]
+        # Furnace insertion is face/recipe dependent; merged chests require both
+        # halves. Do not infer either from a single generic container snapshot.
+        if destination.role == "FURNACE":
+            continue
+        if destination.role == "CHEST" and destination.properties.get("type", "single") != "single":
+            continue
+        if source.role == "HOPPER" and source.properties.get("enabled") == "false":
+            continue
+        if destination.role == "HOPPER" and edge.edge_type == "HOPPER_PULL" and destination.properties.get("enabled") == "false":
+            continue
+        destination_inventory = _inventory(destination)
+        if not _has_transferable_output(source) or not _is_full(destination_inventory):
+            continue
+        findings.append(
+            Finding(
+                code="OUTPUT_BLOCKED",
+                severity="error",
+                message="The destination inventory is full, so item transfer is blocked.",
+                targets=(destination.position,),
+                evidence={
+                    "source": edge.source,
+                    "destination": edge.target,
+                    "edgeType": edge.edge_type,
+                    "destinationSize": destination_inventory.size,
+                },
+            )
+        )
+    return findings
+
+
+def _inventory(block: BlockSnapshot) -> ContainerSnapshot | None:
+    if block.block_entity is None:
+        return None
+    return block.block_entity.inventory
+
+
+def _has_item_in_section(inventory: ContainerSnapshot, section: str) -> bool:
+    return any(slot.section == section and slot.item.count > 0 for slot in inventory.occupied_slots)
+
+
+def _has_transferable_output(block: BlockSnapshot) -> bool:
+    inventory = _inventory(block)
+    if inventory is None:
+        return False
+    if block.role == "FURNACE":
+        return _has_item_in_section(inventory, "output")
+    return any(slot.item.count > 0 for slot in inventory.occupied_slots)
+
+
+def _is_full(inventory: ContainerSnapshot | None) -> bool:
+    if inventory is None or inventory.size <= 0 or len(inventory.occupied_slots) < inventory.size:
+        return False
+    return all(
+        slot.item.max_stack_size is not None
+        and slot.item.count >= slot.item.max_stack_size
+        for slot in inventory.occupied_slots
+    )
+
+
+def _position_key(position: Position) -> tuple[int, int, int]:
+    return position.x, position.y, position.z

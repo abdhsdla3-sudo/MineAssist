@@ -8,11 +8,14 @@ import com.mineassist.network.AssistantDisplayPayload;
 import com.mineassist.network.RequestMetrics;
 import com.mineassist.ui.AssistantText;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.minecraft.core.BlockPos;
 import java.util.Set;
 import java.util.Map;
 import java.util.Locale;
 import java.util.UUID;
+import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.network.chat.Component;
@@ -27,6 +30,11 @@ public final class BackendCommandSupport {
 
 	public static boolean isDebugEnabled() {
 		return DEBUG_METRICS;
+	}
+
+	public static void registerLifecycleCallbacks() {
+		ServerPlayConnectionEvents.DISCONNECT.register((handler, server) -> PENDING_PLAYERS.remove(handler.player.getUUID()));
+		ServerLifecycleEvents.SERVER_STOPPED.register(server -> PENDING_PLAYERS.clear());
 	}
 
 	public static void checkHealth(CommandSourceStack source) {
@@ -90,8 +98,12 @@ public final class BackendCommandSupport {
 			return 0;
 		}
 		var dimension = player.level().dimension();
+		Long requestStarted = PENDING_PLAYERS.get(player.getUUID());
 		source.sendSuccess(() -> Component.translatable("command.mineassist.request.routing"), false);
 		BackendClient.getInstance().route(question).whenComplete((route, error) -> source.getServer().execute(() -> {
+			if (!Objects.equals(requestStarted, PENDING_PLAYERS.get(player.getUUID()))) {
+				return;
+			}
 			if (source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) {
 				cancelRequest(source);
 				return;
@@ -108,9 +120,7 @@ public final class BackendCommandSupport {
 					BasicCommand.runAccepted(source, question);
 				}
 			} catch (CommandSyntaxException | RuntimeException failure) {
-				cancelRequest(source);
-				MineAssist.LOGGER.debug("MineAssist context collection failed", failure);
-				source.sendFailure(Component.translatable("command.mineassist.request.collection_failed"));
+				collectionFailed(source, failure);
 			}
 		}));
 		return Command.SINGLE_SUCCESS;
@@ -120,6 +130,13 @@ public final class BackendCommandSupport {
 		PENDING_PLAYERS.remove(source.getPlayer().getUUID());
 	}
 
+	public static int collectionFailed(CommandSourceStack source, Exception failure) {
+		cancelRequest(source);
+		MineAssist.LOGGER.debug("MineAssist context collection failed", failure);
+		source.sendFailure(Component.translatable("command.mineassist.request.collection_failed"));
+		return 0;
+	}
+
 	public static void sendAssistant(CommandSourceStack source, String json, String expectedMode, Set<BlockPositionDto> allowedTargets, RequestMetrics metrics) {
 		var player = source.getPlayer();
 		var dimension = player.level().dimension();
@@ -127,11 +144,11 @@ public final class BackendCommandSupport {
 		Long requestStarted = PENDING_PLAYERS.get(player.getUUID());
 		source.sendSuccess(() -> Component.translatable("command.mineassist.backend.analyzing"), false);
 		BackendClient.getInstance().assist(json).whenComplete((envelope, error) -> {
-			if (requestStarted != null) {
-				PENDING_PLAYERS.remove(player.getUUID(), requestStarted);
-			}
 			double networkMs = (System.nanoTime() - networkStarted) / 1_000_000.0;
 			source.getServer().execute(() -> {
+				if (requestStarted == null || !PENDING_PLAYERS.remove(player.getUUID(), requestStarted)) {
+					return;
+				}
 				// Do not deliver a previous session's result after reconnecting.
 				if (source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) {
 					return;

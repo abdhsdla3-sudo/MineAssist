@@ -37,7 +37,11 @@ public final class EngineeringCommand {
 	}
 
 	private static int handle(CommandSourceStack source, String question) throws CommandSyntaxException {
-		return run(source, question, false);
+		try {
+			return run(source, question, false);
+		} catch (RuntimeException failure) {
+			return BackendCommandSupport.collectionFailed(source, failure);
+		}
 	}
 
 	public static int runAccepted(CommandSourceStack source, String question) throws CommandSyntaxException {

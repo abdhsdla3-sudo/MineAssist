@@ -45,6 +45,13 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			context.takeScreenshot("mineassist-model-status");
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), "tp @p ~ ~ ~ 0 -90");
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 대상 없음 확인");
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 대상 없음 재시도");
+			});
+			context.waitFor(client -> chatMessages(client).stream().filter(message -> message.content().getString().startsWith("바라보는 블록이 없습니다")).count() == 2, 600);
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
 				player.setHealth(7);
 				player.getFoodData().setFoodLevel(13);
 				var snapshot = PlayerContextCollector.collect(player);

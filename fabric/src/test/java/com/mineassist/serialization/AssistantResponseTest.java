@@ -2,12 +2,24 @@ package com.mineassist.serialization;
 
 import com.mineassist.dto.BackendAssistantDto;
 import com.mineassist.dto.BackendHealthDto;
+import com.mineassist.dto.KnowledgeSourceDto;
+import com.mineassist.ui.AssistantText;
+import net.minecraft.network.chat.ClickEvent;
 
 public final class AssistantResponseTest {
 	private AssistantResponseTest() {
 	}
 
 	public static void main(String[] args) {
+		var link = AssistantText.source(new KnowledgeSourceDto("hopper", "호퍼", "https://www.minecraft.net/en-us/article/hopper"));
+		if (!link.getString().equals("호퍼") || !(link.getStyle().getClickEvent() instanceof ClickEvent.OpenUrl)) {
+			throw new AssertionError("Primary reference title/link missing");
+		}
+		for (String unsafe : new String[]{"https:relative", "file:///C:/secret", "javascript:alert(1)", "https://example.com", "https://user@www.minecraft.net", "https://www.minecraft.net:1234", "invalid URI"}) {
+			if (AssistantText.source(new KnowledgeSourceDto("test", "읽기 전용 제목", unsafe)).getStyle().getClickEvent() != null) {
+				throw new AssertionError("Unsafe reference was made clickable");
+			}
+		}
 		String health = """
 			{"status":"ok","service":"mineassist-backend","version":"0.11.0","apiVersion":1,
 			"llm":{"provider":"ollama","configured":true,"model":"local-model","availability":"model_loaded","loaded":true}}

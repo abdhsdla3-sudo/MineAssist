@@ -45,7 +45,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.18.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.18.1.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -130,6 +130,7 @@ gradlew.bat -PclientGameTests :fabric:runClientGameTest --no-daemon --console=pl
 ## 성능 확인
 
 개발 실행이나 실제 월드 테스트에 `-PdebugMetrics`를 추가하면 숫자만 포함한 시간 측정 결과를 로그와 채팅에 표시합니다. 배포 클라이언트에서는 Java 실행 옵션 `-Dmineassist.debug=true`로 활성화할 수 있습니다. 기본값은 숨김입니다.
+개발용 Context 요약·스캔 목록·JSON 크기도 이 옵션에서만 표시합니다. 기본 채팅은 답변과 최대 3개 제안, 문제 위치, 짧은 출처 제목과 제한에 집중합니다. 출처 제목은 알려진 Minecraft HTTPS 문서만 클릭 가능하며 주소나 명령을 자동 실행하지 않습니다. HUD와 채팅의 모드/모델 라벨은 게임 언어 설정에 맞춰 표시합니다.
 
 ```bat
 gradlew.bat -PclientGameTests -PdebugMetrics :fabric:runClientGameTest --no-daemon --console=plain

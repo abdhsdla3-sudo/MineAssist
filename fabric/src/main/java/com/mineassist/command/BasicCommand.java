@@ -52,20 +52,22 @@ public final class BasicCommand {
 		String json = MineAssistJson.serialize(AiRequestDto.basic(question, playerContext));
 		long serialized = System.nanoTime();
 
-		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.header"), false);
-		source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
-		source.sendSuccess(() -> Component.translatable(
-			"command.mineassist.basic.context",
-			formatDecimal(playerContext.health()),
-			formatDecimal(playerContext.maxHealth()),
-			playerContext.hunger(),
-			playerContext.inventory().size(),
-			formatItem(playerContext.mainHand())
-		), false);
-		source.sendSuccess(() -> Component.translatable(
-			"command.mineassist.request.json_size",
-			json.getBytes(StandardCharsets.UTF_8).length
-		), false);
+		if (BackendCommandSupport.isDebugEnabled()) {
+			source.sendSuccess(() -> Component.translatable("command.mineassist.basic.header"), false);
+			source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
+			source.sendSuccess(() -> Component.translatable(
+				"command.mineassist.basic.context",
+				formatDecimal(playerContext.health()),
+				formatDecimal(playerContext.maxHealth()),
+				playerContext.hunger(),
+				playerContext.inventory().size(),
+				formatItem(playerContext.mainHand())
+			), false);
+			source.sendSuccess(() -> Component.translatable(
+				"command.mineassist.request.json_size",
+				json.getBytes(StandardCharsets.UTF_8).length
+			), false);
+		}
 		BackendCommandSupport.sendAssistant(source, json, "basic", Set.of(), new RequestMetrics(
 			(collected - started) / 1_000_000.0, (serialized - collected) / 1_000_000.0, 0, 0, 0, 0));
 

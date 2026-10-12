@@ -6,6 +6,7 @@ import com.mineassist.dto.AssistantResponseDto;
 import com.mineassist.dto.BlockPositionDto;
 import com.mineassist.network.AssistantDisplayPayload;
 import com.mineassist.network.RequestMetrics;
+import com.mineassist.ui.AssistantText;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.core.BlockPos;
 import java.util.Set;
@@ -22,6 +23,10 @@ public final class BackendCommandSupport {
 	private static final Map<UUID, Long> PENDING_PLAYERS = new ConcurrentHashMap<>();
 	private static final boolean DEBUG_METRICS = Boolean.getBoolean("mineassist.debug");
 	private BackendCommandSupport() {
+	}
+
+	public static boolean isDebugEnabled() {
+		return DEBUG_METRICS;
 	}
 
 	public static void checkHealth(CommandSourceStack source) {
@@ -44,7 +49,7 @@ public final class BackendCommandSupport {
 				if (llm == null) {
 					source.sendSuccess(() -> Component.translatable("command.mineassist.status.llm.unknown"), false);
 				} else {
-					source.sendSuccess(() -> Component.translatable("command.mineassist.status.llm." + llm.availability(), llm.model()), false);
+					source.sendSuccess(() -> Component.translatable("command.mineassist.status.llm." + llm.availability(), llm.model() == null ? "" : llm.model()), false);
 					if (llm.availability().equals("model_available") && llm.loaded() == null) {
 						source.sendSuccess(() -> Component.translatable("command.mineassist.status.llm.runtime_unknown"), false);
 					}
@@ -160,16 +165,23 @@ public final class BackendCommandSupport {
 	}
 
 	private static void showResponse(CommandSourceStack source, AssistantResponseDto response) {
-		source.sendSuccess(() -> Component.translatable("command.mineassist.response.header", response.mode(), response.llmStatus()), false);
+		source.sendSuccess(() -> Component.translatable("command.mineassist.response.header", AssistantText.mode(response.mode()), AssistantText.model(response.llmStatus())), false);
 		source.sendSuccess(() -> Component.literal(response.answer()), false);
-		for (String suggestion : response.suggestions()) {
+		for (String suggestion : response.suggestions().stream().limit(DEBUG_METRICS ? 32 : 3).toList()) {
 			source.sendSuccess(() -> Component.translatable("command.mineassist.response.suggestion", suggestion), false);
 		}
 		response.targets().stream().limit(8).forEach(position -> source.sendSuccess(() -> Component.translatable(
 			"command.mineassist.response.target", position.x(), position.y(), position.z()
 		), false));
-		for (var reference : response.sources()) {
-			source.sendSuccess(() -> Component.translatable("command.mineassist.response.source", reference.title(), reference.source()), false);
+		if (!response.sources().isEmpty()) {
+			var references = Component.empty();
+			for (var reference : response.sources()) {
+				if (!references.getSiblings().isEmpty()) {
+					references.append(Component.literal(" · "));
+				}
+				references.append(AssistantText.source(reference));
+			}
+			source.sendSuccess(() -> Component.translatable("command.mineassist.response.sources", references), false);
 		}
 		for (String limitation : response.limitations()) {
 			source.sendSuccess(() -> Component.translatable("command.mineassist.response.limitation", limitation), false);

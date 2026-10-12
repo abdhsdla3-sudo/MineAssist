@@ -6,10 +6,14 @@ import com.mineassist.context.StructureContextCollector;
 import com.mineassist.context.WorldStructureScanner;
 import com.mineassist.network.AssistantDisplayPayload;
 import java.lang.reflect.Field;
+import java.util.List;
 import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContext;
 import net.minecraft.core.BlockPos;
+import net.minecraft.client.GuiMessage;
+import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.components.ChatComponent;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
@@ -20,7 +24,25 @@ import net.minecraft.world.level.block.HopperBlock;
 public final class MineAssistClientGameTest implements FabricClientGameTest {
 	@Override
 	public void runTest(ClientGameTestContext context) {
+		var reload = context.computeOnClient(client -> {
+			client.options.languageCode = "ko_kr";
+			client.getLanguageManager().setSelected("ko_kr");
+			return client.reloadResourcePacks();
+		});
+		context.waitFor(client -> reload.isDone(), 600);
+		reload.join();
 		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai status");
+			});
+			context.waitFor(client -> chatMessages(client).stream().anyMatch(message -> message.content().getString().startsWith("실제 AI 모델: 미설정")), 600);
+			context.runOnClient(client -> {
+				if (chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("check server logs"))) {
+					throw new AssertionError("Model status was not encoded as a normal chat packet");
+				}
+			});
+			context.takeScreenshot("mineassist-model-status");
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				player.setHealth(7);
@@ -127,6 +149,17 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			return (AssistantDisplayPayload) field.get(null);
 		} catch (ReflectiveOperationException error) {
 			throw new AssertionError("HUD state not available", error);
+		}
+	}
+
+	@SuppressWarnings("unchecked")
+	private static List<GuiMessage> chatMessages(Minecraft client) {
+		try {
+			Field field = ChatComponent.class.getDeclaredField("allMessages");
+			field.setAccessible(true);
+			return (List<GuiMessage>) field.get(client.gui.getChat());
+		} catch (ReflectiveOperationException error) {
+			throw new AssertionError("Chat history not available", error);
 		}
 	}
 }

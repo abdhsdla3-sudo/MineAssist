@@ -2,6 +2,7 @@ package com.mineassist.client.hud;
 
 import com.mineassist.network.AssistantDisplayPayload;
 import com.mineassist.client.highlight.ProblemHighlight;
+import com.mineassist.ui.AssistantText;
 import java.util.List;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
@@ -55,7 +56,7 @@ public final class AssistantHud {
 				}
 				int height = 24 + lines.size() * (client.font.lineHeight + 2);
 				graphics.fill(6, 6, width + 18, height + 6, 0xB0000000);
-				graphics.drawString(client.font, Component.translatable("hud.mineassist.header", current.mode(), current.llmStatus()), 12, 12, 0xFFFFCC66);
+				graphics.drawString(client.font, Component.translatable("hud.mineassist.header", AssistantText.mode(current.mode()), AssistantText.model(current.llmStatus())), 12, 12, 0xFFFFCC66);
 				int y = 26;
 				for (FormattedCharSequence line : lines) {
 					graphics.drawString(client.font, line, 12, y, 0xFFFFFFFF);

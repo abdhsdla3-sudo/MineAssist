@@ -52,8 +52,10 @@ public final class EngineeringCommand {
 		long started = System.nanoTime();
 		StructureScanResult scanResult = WorldStructureScanner.scan(player);
 
-		source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.header"), false);
-		source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
+		if (BackendCommandSupport.isDebugEnabled()) {
+			source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.header"), false);
+			source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
+		}
 		if (scanResult.targetPosition().isEmpty() || scanResult.targetState().isEmpty()) {
 			BackendCommandSupport.cancelRequest(source);
 			source.sendFailure(Component.translatable("command.mineassist.engineering.no_target"));
@@ -69,48 +71,50 @@ public final class EngineeringCommand {
 		long collected = System.nanoTime();
 		String json = MineAssistJson.serialize(request);
 		long serialized = System.nanoTime();
-		var targetPosition = structureContext.target().position();
-		source.sendSuccess(() -> Component.translatable(
-			"command.mineassist.engineering.target",
-			structureContext.target().state().blockId(),
-			targetPosition.x(),
-			targetPosition.y(),
-			targetPosition.z()
-		), false);
-
-		long hopperCount = count(structureContext, "HOPPER");
-		long chestCount = count(structureContext, "CHEST");
-		long furnaceCount = count(structureContext, "FURNACE");
-		source.sendSuccess(() -> Component.translatable(
-			"command.mineassist.engineering.scan_summary",
-			hopperCount,
-			chestCount,
-			furnaceCount,
-			WorldStructureScanner.SCAN_RADIUS
-		), false);
-		long containerCount = structureContext.structureBlocks().stream()
-			.filter(block -> block.blockEntity() != null && block.blockEntity().inventory() != null)
-			.count();
-		long occupiedSlotCount = structureContext.structureBlocks().stream()
-			.filter(block -> block.blockEntity() != null && block.blockEntity().inventory() != null)
-			.mapToLong(block -> block.blockEntity().inventory().occupiedSlots().size())
-			.sum();
-		source.sendSuccess(() -> Component.translatable(
-			"command.mineassist.engineering.inventory_summary",
-			containerCount,
-			occupiedSlotCount
-		), false);
-
-		if (!structureContext.structureBlocks().isEmpty()) {
+		if (BackendCommandSupport.isDebugEnabled()) {
+			var targetPosition = structureContext.target().position();
 			source.sendSuccess(() -> Component.translatable(
-				"command.mineassist.engineering.scan_positions",
-				formatPositions(structureContext)
+				"command.mineassist.engineering.target",
+				structureContext.target().state().blockId(),
+				targetPosition.x(),
+				targetPosition.y(),
+				targetPosition.z()
+			), false);
+
+			long hopperCount = count(structureContext, "HOPPER");
+			long chestCount = count(structureContext, "CHEST");
+			long furnaceCount = count(structureContext, "FURNACE");
+			source.sendSuccess(() -> Component.translatable(
+				"command.mineassist.engineering.scan_summary",
+				hopperCount,
+				chestCount,
+				furnaceCount,
+				WorldStructureScanner.SCAN_RADIUS
+			), false);
+			long containerCount = structureContext.structureBlocks().stream()
+				.filter(block -> block.blockEntity() != null && block.blockEntity().inventory() != null)
+				.count();
+			long occupiedSlotCount = structureContext.structureBlocks().stream()
+				.filter(block -> block.blockEntity() != null && block.blockEntity().inventory() != null)
+				.mapToLong(block -> block.blockEntity().inventory().occupiedSlots().size())
+				.sum();
+			source.sendSuccess(() -> Component.translatable(
+				"command.mineassist.engineering.inventory_summary",
+				containerCount,
+				occupiedSlotCount
+			), false);
+
+			if (!structureContext.structureBlocks().isEmpty()) {
+				source.sendSuccess(() -> Component.translatable(
+					"command.mineassist.engineering.scan_positions",
+					formatPositions(structureContext)
+				), false);
+			}
+			source.sendSuccess(() -> Component.translatable(
+				"command.mineassist.request.json_size",
+				json.getBytes(StandardCharsets.UTF_8).length
 			), false);
 		}
-		source.sendSuccess(() -> Component.translatable(
-			"command.mineassist.request.json_size",
-			json.getBytes(StandardCharsets.UTF_8).length
-		), false);
 		BackendCommandSupport.sendAssistant(source, json, "engineering", structureContext.structureBlocks().stream()
 			.map(StructureBlockDto::position).collect(Collectors.toUnmodifiableSet()), new RequestMetrics(
 			(collected - started) / 1_000_000.0, (serialized - collected) / 1_000_000.0,

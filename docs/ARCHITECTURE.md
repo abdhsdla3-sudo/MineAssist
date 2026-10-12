@@ -20,7 +20,9 @@ MineAssist/
 │  ├─ mineassist_backend/   (Phase 8 health/echo API)
 │  │  ├─ parser.py          (Phase 9 World Parser)
 │  │  ├─ models.py          (불변 domain model)
-│  │  └─ graph.py           (Phase 10 Structure Graph)
+│  │  ├─ graph.py           (Phase 10 Structure Graph)
+│  │  ├─ rules.py           (Phase 11 Rule Engine)
+│  │  └─ rag.py             (Phase 12 키워드 검색 기반)
 │  ├─ tests/
 │  ├─ api/                  (향후 분석 API)
 │  ├─ parser/
@@ -28,7 +30,7 @@ MineAssist/
 │  ├─ rules/
 │  ├─ rag/
 │  └─ llm/
-├─ knowledge/               (Phase 12 이후)
+├─ knowledge/               (출처 포함 UTF-8 한국어 지식)
 ├─ evaluation/              (평가 단계)
 ├─ docs/
 ├─ PROJECT_CONTEXT.md

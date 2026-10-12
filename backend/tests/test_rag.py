@@ -1,0 +1,43 @@
+from __future__ import annotations
+
+from dataclasses import replace
+import unittest
+
+from mineassist_backend.rag import KnowledgeRetriever, load_documents
+
+
+class RetrievalTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.documents = load_documents()
+        self.retriever = KnowledgeRetriever(self.documents)
+
+    def test_korean_with_particles(self) -> None:
+        hits = self.retriever.retrieve("횃불을 만드는 데 목탄도 돼?", "basic")
+        self.assertEqual("basic_torch", hits[0].document.document_id)
+        self.assertEqual(2, hits[0].score)
+
+    def test_survival_question(self) -> None:
+        hits = self.retriever.retrieve("나 지금 광질 가도 돼?", "basic")
+        self.assertEqual("basic_survival", hits[0].document.document_id)
+
+    def test_unknown_question_has_no_invented_source(self) -> None:
+        self.assertEqual((), self.retriever.retrieve("엘리트라 비행 속도?", "basic"))
+
+    def test_edition_version_category_are_exact_filters(self) -> None:
+        document = next(doc for doc in self.documents if doc.document_id == "basic_torch")
+        retriever = KnowledgeRetriever((replace(document, edition="bedrock"), replace(document, minecraft_version="1.20"), replace(document, category="engineering")))
+        self.assertEqual((), retriever.retrieve("횃불", "basic"))
+
+    def test_english_word_boundaries(self) -> None:
+        self.assertEqual((), self.retriever.retrieve("lightingness craftingness foodstuff", "basic"))
+        self.assertEqual("basic_crafting", self.retriever.retrieve("CRAFT with planks", "basic")[0].document.document_id)
+
+    def test_stable_order_and_limit(self) -> None:
+        self.assertEqual(self.retriever.retrieve("횃불 광질 제작", "basic"), self.retriever.retrieve("횃불 광질 제작", "basic"))
+        self.assertEqual(1, len(self.retriever.retrieve("횃불 광질 제작", "basic", limit=1)))
+        with self.assertRaises(ValueError):
+            self.retriever.retrieve("횃불", "basic", limit=0)
+
+
+if __name__ == "__main__":
+    unittest.main()

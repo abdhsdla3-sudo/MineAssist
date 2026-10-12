@@ -98,6 +98,14 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(HTTPStatus.NOT_FOUND, status)
         self.assertEqual("not_found", payload["code"])
 
+    def test_retrieve_basic_endpoint(self) -> None:
+        request = engineering_request()
+        request.update(mode="basic", question="횃불을 어떻게 만들어?", structure=None)
+        status, payload = self.request("POST", "/retrieve", json.dumps(request, ensure_ascii=False).encode("utf-8"))
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual("lexical", payload["retrieval"]["method"])
+        self.assertEqual("basic_torch", payload["retrieval"]["documents"][0]["id"])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~11입니다.
+현재 구현 범위는 Phase 1~11 및 Phase 12의 키워드 검색 기반입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -19,7 +19,8 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 요청 schema 검증과 불변 domain model 기반 Python World Parser
 - Hopper push/pull 방향을 사용하는 결정론적 Structure Graph
 - Rule Engine: `HOPPER_LOCKED`, `NO_FUEL`, 보수적인 `OUTPUT_BLOCKED` 판정
-- RAG, LLM 미구현
+- Basic 지식 검색: 생존·횃불·작업대의 한국어 요약, 출처와 Edition/버전 필터
+- 임베딩/Vector DB와 LLM 미구현
 
 ## 요구 사항
 
@@ -36,7 +37,9 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.9.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.10.0.jar`에 생성됩니다.
+
+`/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다. 게임 명령에는 아직 연결하지 않았습니다.
 
 Rule Engine은 현재 Backend의 `/analyze` endpoint에서 검증할 수 있습니다. 게임의 `/eng`는 아직 echo까지만 호출합니다. `NO_FUEL`은 입력 존재·연료 없음·`lit=false`를 확인하며 제작법 유효성까지 판단하지 않습니다. `OUTPUT_BLOCKED`는 목적지 슬롯이 모두 최대 스택일 때만 반환하고 Furnace 삽입 및 큰 상자 한쪽 상태는 판단에서 제외합니다.
 

@@ -75,11 +75,11 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.9.0`
+- 프로젝트 버전: `0.10.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
-- Python Backend는 health/echo/parse/graph API, World Parser와 Structure Graph까지 구현했고 RAG, LLM은 아직 구현하지 않음
+- Python Backend는 health/echo/parse/graph/analyze/retrieve API를 구현. Basic 지식 검색은 키워드 기반이며 임베딩/Vector DB, LLM은 아직 구현하지 않음
 - `/ai status`는 모드 버전과 비동기 Backend health 상태를 확인
 - `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
 - 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하며 미구현 AI 분석 상태를 명확히 표시
@@ -92,6 +92,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - World Parser는 schema version, 모드, Player/Structure/BlockEntity/Inventory 필드를 검증하고 불변 dataclass로 변환
 - Structure Graph는 Hopper facing push와 바로 위 인벤토리 pull 관계만 연결하고 누락된 연결을 추측하지 않음
 - `/analyze`는 Rule Engine 근거와 대상 좌표를 반환. Furnace 삽입과 큰 상자의 부분 스냅샷은 OUTPUT_BLOCKED 판정에서 제외
+- `/retrieve`는 한 번 로드한 UTF-8 지식에서 Edition/버전/모드로 필터링하고 키워드 점수로 정렬. 결과 없음은 추측하지 않음
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 
 ## 작업 원칙

@@ -11,6 +11,7 @@ from . import __version__
 from .graph import build_structure_graph
 from .parser import RequestValidationError, parse_request
 from .rules import analyze_request
+from .rag import KnowledgeRetriever, load_documents
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -39,7 +40,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         path = self._path()
-        if path not in {"/echo", "/parse", "/graph", "/analyze"}:
+        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
@@ -58,6 +59,11 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             return
         if path == "/parse":
             self._send_json(HTTPStatus.OK, {"status": "ok", "parsed": parsed.summary()})
+            return
+
+        if path == "/retrieve":
+            hits = self.server.retriever.retrieve(parsed.question, parsed.mode)
+            self._send_json(HTTPStatus.OK, {"status": "ok", "retrieval": {"method": "lexical", "documents": [hit.to_dict() for hit in hits]}})
             return
 
         if path == "/analyze":
@@ -124,8 +130,15 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
 
-def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT) -> ThreadingHTTPServer:
-    return ThreadingHTTPServer((host, port), MineAssistRequestHandler)
+class MineAssistServer(ThreadingHTTPServer):
+    def __init__(self, host: str, port: int) -> None:
+        # Load once at startup, never read files on every game request.
+        self.retriever = KnowledgeRetriever(load_documents())
+        super().__init__((host, port), MineAssistRequestHandler)
+
+
+def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT) -> MineAssistServer:
+    return MineAssistServer(host, port)
 
 
 def main() -> None:

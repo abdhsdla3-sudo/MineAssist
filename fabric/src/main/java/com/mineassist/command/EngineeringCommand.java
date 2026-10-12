@@ -98,7 +98,8 @@ public final class EngineeringCommand {
 			"command.mineassist.request.json_size",
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
-		BackendCommandSupport.sendAssistant(source, json);
+		BackendCommandSupport.sendAssistant(source, json, "engineering", structureContext.structureBlocks().stream()
+			.map(StructureBlockDto::position).collect(Collectors.toUnmodifiableSet()));
 
 		return Command.SINGLE_SUCCESS;
 	}

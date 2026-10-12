@@ -3,6 +3,7 @@ package com.mineassist.command;
 import com.mineassist.MineAssist;
 import com.mineassist.network.BackendClient;
 import com.mineassist.dto.AssistantResponseDto;
+import com.mineassist.dto.BlockPositionDto;
 import com.mineassist.network.AssistantDisplayPayload;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.core.BlockPos;
@@ -67,7 +68,7 @@ public final class BackendCommandSupport {
 		PENDING_PLAYERS.remove(source.getPlayer().getUUID());
 	}
 
-	public static void sendAssistant(CommandSourceStack source, String json) {
+	public static void sendAssistant(CommandSourceStack source, String json, String expectedMode, Set<BlockPositionDto> allowedTargets) {
 		var player = source.getPlayer();
 		var dimension = player.level().dimension();
 		source.sendSuccess(() -> Component.translatable("command.mineassist.backend.analyzing"), false);
@@ -82,7 +83,8 @@ public final class BackendCommandSupport {
 					source.sendFailure(Component.translatable("command.mineassist.response.stale"));
 					return;
 				}
-				if (error != null || envelope == null) {
+				if (error != null || envelope == null || !expectedMode.equals(envelope.response().mode())
+					|| !allowedTargets.containsAll(envelope.response().targets())) {
 					MineAssist.LOGGER.debug("MineAssist assistant request failed", error);
 					source.sendFailure(Component.translatable("command.mineassist.backend.unavailable"));
 					return;

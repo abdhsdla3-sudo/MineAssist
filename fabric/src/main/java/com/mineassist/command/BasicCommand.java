@@ -13,6 +13,7 @@ import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import java.nio.charset.StandardCharsets;
 import java.util.Locale;
+import java.util.Set;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
@@ -53,7 +54,7 @@ public final class BasicCommand {
 			"command.mineassist.request.json_size",
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
-		BackendCommandSupport.sendAssistant(source, json);
+		BackendCommandSupport.sendAssistant(source, json, "basic", Set.of());
 
 		return Command.SINGLE_SUCCESS;
 	}

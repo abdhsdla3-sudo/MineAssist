@@ -1,6 +1,7 @@
 package com.mineassist.client.hud;
 
 import com.mineassist.network.AssistantDisplayPayload;
+import com.mineassist.client.highlight.ProblemHighlight;
 import java.util.List;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
@@ -28,6 +29,7 @@ public final class AssistantHud {
 				return;
 			}
 			current = payload;
+			ProblemHighlight.show(payload.dimension(), payload.targets());
 			expiresAt = System.nanoTime() + 15_000_000_000L;
 			cachedWidth = 0;
 		});

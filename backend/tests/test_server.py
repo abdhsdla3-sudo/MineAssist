@@ -106,6 +106,14 @@ class ServerTest(unittest.TestCase):
         self.assertEqual("lexical", payload["retrieval"]["method"])
         self.assertEqual("basic_torch", payload["retrieval"]["documents"][0]["id"])
 
+    def test_retrieve_engineering_uses_actual_findings(self) -> None:
+        request = engineering_request()
+        request["question"] = "이거 왜 안 돼?"
+        request["structure"]["structureBlocks"][0]["state"]["properties"]["enabled"] = "false"
+        status, payload = self.request("POST", "/retrieve", json.dumps(request, ensure_ascii=False).encode("utf-8"))
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual("engineering_hopper_lock", payload["retrieval"]["documents"][0]["id"])
+
 
 if __name__ == "__main__":
     unittest.main()

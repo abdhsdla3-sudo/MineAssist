@@ -95,3 +95,8 @@ class KnowledgeRetriever:
             if score:
                 hits.append(RetrievalHit(document, score))
         return tuple(sorted(hits, key=lambda hit: (-hit.score, hit.document.document_id))[:limit])
+
+
+def retrieval_query(question: str, finding_codes: tuple[str, ...] = ()) -> str:
+    # Deterministic findings can select mechanics even when the question is vague.
+    return " ".join((question, *finding_codes))

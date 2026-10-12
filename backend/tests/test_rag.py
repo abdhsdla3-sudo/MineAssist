@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import replace
 import unittest
 
-from mineassist_backend.rag import KnowledgeRetriever, load_documents
+from mineassist_backend.rag import KnowledgeRetriever, load_documents, retrieval_query
 
 
 class RetrievalTest(unittest.TestCase):
@@ -37,6 +37,16 @@ class RetrievalTest(unittest.TestCase):
         self.assertEqual(1, len(self.retriever.retrieve("횃불 광질 제작", "basic", limit=1)))
         with self.assertRaises(ValueError):
             self.retriever.retrieve("횃불", "basic", limit=0)
+
+    def test_engineering_lock_rule_retrieves_grounded_mechanic(self) -> None:
+        query = retrieval_query("왜 멈췄어?", ("HOPPER_LOCKED",))
+        hits = self.retriever.retrieve(query, "engineering")
+        self.assertEqual("hopper_lock", hits[0].document.mechanic)
+        self.assertTrue(hits[0].document.source.startswith("https://www.minecraft.net/"))
+
+    def test_engineering_does_not_use_basic_documents(self) -> None:
+        self.assertEqual((), self.retriever.retrieve("횃불", "engineering"))
+        self.assertEqual("furnace_fuel", self.retriever.retrieve("화로에 연료가 없어", "engineering")[0].document.mechanic)
 
 
 if __name__ == "__main__":

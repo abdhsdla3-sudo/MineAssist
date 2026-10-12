@@ -11,7 +11,7 @@ from . import __version__
 from .graph import build_structure_graph
 from .parser import RequestValidationError, parse_request
 from .rules import analyze_request
-from .rag import KnowledgeRetriever, load_documents
+from .rag import KnowledgeRetriever, load_documents, retrieval_query
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -62,7 +62,9 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             return
 
         if path == "/retrieve":
-            hits = self.server.retriever.retrieve(parsed.question, parsed.mode)
+            findings = analyze_request(parsed).findings if parsed.mode == "engineering" else ()
+            query = retrieval_query(parsed.question, tuple(finding.code for finding in findings))
+            hits = self.server.retriever.retrieve(query, parsed.mode)
             self._send_json(HTTPStatus.OK, {"status": "ok", "retrieval": {"method": "lexical", "documents": [hit.to_dict() for hit in hits]}})
             return
 

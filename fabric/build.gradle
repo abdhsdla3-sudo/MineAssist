@@ -81,6 +81,12 @@ if (providers.gradleProperty('debugMetrics').isPresent()) {
 	}
 }
 
+if (providers.gradleProperty('offlineGameTests').isPresent()) {
+	loom.runs.configureEach {
+		vmArg '-Dmineassist.test.offline=true'
+	}
+}
+
 processResources {
 	inputs.property 'version', project.version
 

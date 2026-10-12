@@ -32,6 +32,10 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 		});
 		context.waitFor(client -> reload.isDone(), 600);
 		reload.join();
+		if (Boolean.getBoolean("mineassist.test.offline")) {
+			runOfflineTest(context);
+			return;
+		}
 		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
@@ -164,6 +168,38 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			});
 		}
 		context.waitFor(client -> current() == null);
+	}
+
+	private static void runOfflineTest(ClientGameTestContext context) {
+		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai status");
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "basic 연결 실패 확인");
+			});
+			context.waitFor(client -> unavailableCount(client) >= 2, 600);
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 연결 실패 후 재시도");
+				server.overworld().setBlock(new BlockPos(0, 4, 3), Blocks.STONE.defaultBlockState(), 3);
+			});
+			context.waitFor(client -> unavailableCount(client) >= 3, 600);
+			context.runOnClient(client -> {
+				if (current() != null || chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("이전 분석이 진행 중"))) {
+					throw new AssertionError("Offline failures must not leave a HUD answer or a stuck request");
+				}
+			});
+			singleplayer.getServer().runOnServer(server -> {
+				if (!server.overworld().getBlockState(new BlockPos(0, 4, 3)).is(Blocks.STONE)) {
+					throw new AssertionError("World operations should continue after Backend failures");
+				}
+			});
+			context.takeScreenshot("mineassist-backend-offline");
+		}
+	}
+
+	private static long unavailableCount(Minecraft client) {
+		return chatMessages(client).stream().filter(message -> message.content().getString().startsWith("AI Backend에 연결할 수 없습니다")).count();
 	}
 
 	private static AssistantDisplayPayload current() {

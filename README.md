@@ -131,6 +131,12 @@ gradlew.bat -PclientGameTests :fabric:runClientGameTest --no-daemon --console=pl
 
 선택적으로 `"-PcompatModsDir=%COMPAT_MODS_DIR%"`도 지정하면 Sodium을 테스트 폴더에만 복사합니다. 테스트용 모드는 배포 JAR에 포함되지 않습니다. 체력·허기 수집, Hopper/Furnace 실제 인벤토리, 규칙 진단, 가득 찬 단일 상자, 표준 BlockState 이름, 잠긴 상단 호퍼에서 하단 호퍼의 추출, HTTP 왕복, 채팅·HUD 전달, 접속 종료 시 HUD 초기화를 검사합니다. 스크린샷은 테스트 폴더의 `screenshots`에 생성됩니다. 실제 LLM 추론은 이 테스트에 포함되지 않습니다.
 
+Backend를 종료한 상태에서 다음 명령으로 실제 연결 실패 테스트를 실행할 수 있습니다. health/Basic/질문 분기 실패 뒤 재시도와 월드 작업이 정상인지, 허위 HUD 답변이나 남은 대기가 없는지 검사합니다. 다른 Backend가 기본 포트에서 실행 중이면 이 테스트는 기대한 실패 조건을 충족하지 못합니다.
+
+```bat
+gradlew.bat -PclientGameTests -PofflineGameTests :fabric:runClientGameTest --no-daemon --console=plain
+```
+
 ## 성능 확인
 
 개발 실행이나 실제 월드 테스트에 `-PdebugMetrics`를 추가하면 숫자만 포함한 시간 측정 결과를 로그와 채팅에 표시합니다. 배포 클라이언트에서는 Java 실행 옵션 `-Dmineassist.debug=true`로 활성화할 수 있습니다. 기본값은 숨김입니다.

@@ -1,0 +1,30 @@
+from __future__ import annotations
+
+import re
+import unicodedata
+from dataclasses import dataclass
+
+from .parser import RequestValidationError
+
+
+@dataclass(frozen=True)
+class Route:
+    mode: str
+    sensor_profile: str
+    reason: str
+
+    def to_dict(self) -> dict:
+        return {"mode": self.mode, "sensorProfile": self.sensor_profile, "reason": self.reason}
+
+
+def route_question(question: object) -> Route:
+    if not isinstance(question, str) or not question.strip() or len(question) > 500:
+        raise RequestValidationError("question must be a non-blank string of up to 500 characters")
+    query = unicodedata.normalize("NFKC", question).casefold()
+    if any(word in query for word in ("제작법", "조합법", "레시피")) or re.search(r"\b(recipe|crafting)\b", query):
+        return Route("basic", "player", "recipe_question")
+    korean = ("호퍼", "화로", "제련기", "공장", "레드스톤", "회로", "분류기", "자동화")
+    english = r"\b(hopper|furnace|smelter|factory|redstone|circuit|sorter|automation)\b"
+    if any(word in query for word in korean) or re.search(english, query):
+        return Route("engineering", "player_structure", "engineering_keyword")
+    return Route("basic", "player", "basic_default")

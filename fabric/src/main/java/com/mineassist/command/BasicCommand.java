@@ -33,8 +33,16 @@ public final class BasicCommand {
 	}
 
 	private static int handle(CommandSourceStack source, String question) throws CommandSyntaxException {
+		return run(source, question, false);
+	}
+
+	public static int runAccepted(CommandSourceStack source, String question) throws CommandSyntaxException {
+		return run(source, question, true);
+	}
+
+	private static int run(CommandSourceStack source, String question, boolean accepted) throws CommandSyntaxException {
 		var player = source.getPlayerOrException();
-		if (!BackendCommandSupport.beginRequest(source, question)) {
+		if (!accepted && !BackendCommandSupport.beginRequest(source, question)) {
 			return 0;
 		}
 		PlayerContextDto playerContext = PlayerContextCollector.collect(player);

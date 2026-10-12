@@ -26,6 +26,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - `/basic`, `/eng` 분석 결과를 채팅에 표시, 중복 요청 방지와 응답 검증
 - 클라이언트 HUD에 답변 요약을 15초 표시 (최대 3줄)
 - 문제 블록 최대 8개를 주황색 파티클로 15초 표시 (32블록 이내, 로드된 블록만)
+- `/ai <질문>` 통합 명령: 질문을 먼저 분기한 뒤 필요한 플레이어/구조 정보만 수집
 - 임베딩/Vector DB 미구현, 실제 LLM 모델 설치·추론 미검증
 
 ## 요구 사항
@@ -43,7 +44,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.15.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.16.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -91,9 +92,13 @@ gradlew.bat :fabric:runClient --no-daemon --console=plain
 ```text
 /ai status
 /ai context
+/ai 나 지금 광질 가도 돼?
+/ai 이 공장 왜 안 돌아가?
 /basic 나 지금 광질 가도 돼?
 /eng 이 공장 왜 안 돌아가?
 ```
+
+`/ai` 분기는 초기 키워드 규칙입니다. 제작법/조합법/recipe/crafting 질문은 Basic, 호퍼·화로·공장·레드스톤 등 구조 키워드는 Engineering, 나머지는 Basic으로 선택합니다. Basic은 주변 구조를 스캔하지 않습니다. 의도와 다르게 분기되면 `/basic` 또는 `/eng`로 직접 지정하세요. `status`, `context`는 예약된 하위 명령입니다. 모든 Minecraft mechanics를 지원하지 않으며 임베딩 기반 RAG와 실제 모델 추론은 아직 미검증입니다.
 
 최적화 모드와 함께 개발 클라이언트를 테스트할 때는 다음처럼 외부 모드 폴더를 지정할 수 있습니다. 현재는 핵심 최적화 모드인 Sodium만 `fabric\run\compat-client\mods`에 테스트용으로 복사하며, MineAssist 결과 JAR에는 포함하지 않습니다.
 

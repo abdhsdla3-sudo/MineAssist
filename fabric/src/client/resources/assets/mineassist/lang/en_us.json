@@ -37,5 +37,8 @@
   "command.mineassist.response.source": "Source: %s — %s",
   "command.mineassist.response.limitation": "Note: %s",
   "command.mineassist.response.stale": "Your dimension changed during analysis. Ask again for a fresh result.",
-  "hud.mineassist.header": "MineAssist · %s · %s"
+  "hud.mineassist.header": "MineAssist · %s · %s",
+  "command.mineassist.request.routing": "Selecting the context needed for your question...",
+  "command.mineassist.request.collection_failed": "Could not collect the current game context. Try again.",
+  "command.mineassist.ai.usage": "Usage: /ai <question> | /ai status | /ai context"
 }

@@ -15,6 +15,7 @@ from .rules import analyze_request
 from .rag import KnowledgeRetriever, load_documents, retrieval_query
 from .llm import LLMConfig, create_provider
 from .response import generate_response
+from .router import route_question
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -44,7 +45,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         path = self._path()
-        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist"}:
+        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist", "/route"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
@@ -54,6 +55,15 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
         if path == "/echo":
             self._send_json(HTTPStatus.OK, {"status": "ok", "request": request})
+            return
+
+        if path == "/route":
+            try:
+                route = route_question(request.get("question"))
+            except RequestValidationError as error:
+                self._send_error(HTTPStatus.UNPROCESSABLE_ENTITY, "invalid_request", str(error))
+                return
+            self._send_json(HTTPStatus.OK, {"status": "ok", **route.to_dict()})
             return
 
         try:

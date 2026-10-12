@@ -12,6 +12,8 @@ import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.network.chat.Component;
+import com.mojang.brigadier.exceptions.CommandSyntaxException;
+import com.mojang.brigadier.Command;
 
 public final class BackendCommandSupport {
 	private static final Set<UUID> PENDING_PLAYERS = ConcurrentHashMap.newKeySet();
@@ -62,6 +64,38 @@ public final class BackendCommandSupport {
 			return false;
 		}
 		return true;
+	}
+
+	public static int routeQuestion(CommandSourceStack source, String question) throws CommandSyntaxException {
+		var player = source.getPlayerOrException();
+		if (!beginRequest(source, question)) {
+			return 0;
+		}
+		var dimension = player.level().dimension();
+		source.sendSuccess(() -> Component.translatable("command.mineassist.request.routing"), false);
+		BackendClient.getInstance().route(question).whenComplete((route, error) -> source.getServer().execute(() -> {
+			if (source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) {
+				cancelRequest(source);
+				return;
+			}
+			if (!player.level().dimension().equals(dimension) || error != null || route == null) {
+				cancelRequest(source);
+				source.sendFailure(Component.translatable(error != null || route == null ? "command.mineassist.backend.unavailable" : "command.mineassist.response.stale"));
+				return;
+			}
+			try {
+				if (route.mode().equals("engineering")) {
+					EngineeringCommand.runAccepted(source, question);
+				} else {
+					BasicCommand.runAccepted(source, question);
+				}
+			} catch (CommandSyntaxException | RuntimeException failure) {
+				cancelRequest(source);
+				MineAssist.LOGGER.debug("MineAssist context collection failed", failure);
+				source.sendFailure(Component.translatable("command.mineassist.request.collection_failed"));
+			}
+		}));
+		return Command.SINGLE_SUCCESS;
 	}
 
 	public static void cancelRequest(CommandSourceStack source) {

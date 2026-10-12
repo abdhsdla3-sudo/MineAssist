@@ -37,5 +37,8 @@
   "command.mineassist.response.source": "자료: %s — %s",
   "command.mineassist.response.limitation": "참고: %s",
   "command.mineassist.response.stale": "분석 중 차원이 바뀌어 이전 결과를 표시하지 않았습니다. 다시 질문하세요.",
-  "hud.mineassist.header": "MineAssist · %s · %s"
+  "hud.mineassist.header": "MineAssist · %s · %s",
+  "command.mineassist.request.routing": "질문에 필요한 정보를 선택 중입니다...",
+  "command.mineassist.request.collection_failed": "현재 게임 정보를 수집하지 못했습니다. 다시 시도하세요.",
+  "command.mineassist.ai.usage": "사용법: /ai <질문> | /ai status | /ai context"
 }

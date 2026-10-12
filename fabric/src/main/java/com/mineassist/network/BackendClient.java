@@ -2,6 +2,8 @@ package com.mineassist.network;
 
 import com.mineassist.dto.BackendEchoDto;
 import com.mineassist.dto.BackendAssistantDto;
+import com.mineassist.dto.BackendRouteDto;
+import com.google.gson.JsonObject;
 import com.mineassist.dto.BackendHealthDto;
 import com.mineassist.serialization.MineAssistJson;
 import java.net.URI;
@@ -61,6 +63,18 @@ public final class BackendClient {
 			.POST(HttpRequest.BodyPublishers.ofString(json, StandardCharsets.UTF_8))
 			.build();
 		return send(request, BackendAssistantDto.class);
+	}
+
+	public CompletableFuture<BackendRouteDto> route(String question) {
+		JsonObject payload = new JsonObject();
+		payload.addProperty("question", question);
+		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/route"))
+			.timeout(REQUEST_TIMEOUT)
+			.header("Accept", "application/json")
+			.header("Content-Type", "application/json; charset=utf-8")
+			.POST(HttpRequest.BodyPublishers.ofString(payload.toString(), StandardCharsets.UTF_8))
+			.build();
+		return send(request, BackendRouteDto.class);
 	}
 
 	private <T> CompletableFuture<T> send(HttpRequest request, Class<T> responseType) {

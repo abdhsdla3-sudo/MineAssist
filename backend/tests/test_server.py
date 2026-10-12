@@ -135,6 +135,12 @@ class ServerTest(unittest.TestCase):
             self.server.assistant_slots.release()
             self.server.assistant_slots.release()
 
+    def test_route_does_not_require_or_receive_world_context(self) -> None:
+        status, payload = self.request("POST", "/route", json.dumps({"question": "이 공장 왜 안 돌아가?"}, ensure_ascii=False).encode("utf-8"))
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual("engineering", payload["mode"])
+        self.assertEqual("player_structure", payload["sensorProfile"])
+
 
 if __name__ == "__main__":
     unittest.main()

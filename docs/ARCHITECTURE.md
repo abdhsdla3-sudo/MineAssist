@@ -24,7 +24,8 @@ MineAssist/
 │  │  ├─ rules.py           (Phase 11 Rule Engine)
 │  │  ├─ rag.py             (Phase 12~13 키워드 검색 기반)
 │  │  ├─ llm.py             (Phase 14 local Ollama provider)
-│  │  └─ response.py        (Phase 15 구조화 응답)
+│  │  ├─ response.py        (Phase 15 구조화 응답)
+│  │  └─ router.py          (Phase 18 Intent Router)
 │  ├─ tests/
 │  ├─ api/                  (향후 분석 API)
 │  ├─ parser/

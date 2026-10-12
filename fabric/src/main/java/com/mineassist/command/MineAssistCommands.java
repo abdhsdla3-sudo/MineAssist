@@ -1,5 +1,8 @@
 package com.mineassist.command;
 
+import static com.mojang.brigadier.arguments.StringArgumentType.getString;
+import static com.mojang.brigadier.arguments.StringArgumentType.greedyString;
+
 import com.mineassist.MineAssist;
 import com.mineassist.context.PlayerContextCollector;
 import com.mineassist.dto.EquipmentDto;
@@ -20,10 +23,16 @@ public final class MineAssistCommands {
 	public static void register() {
 		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
 			dispatcher.register(Commands.literal("ai")
+				.executes(context -> {
+					context.getSource().sendFailure(Component.translatable("command.mineassist.ai.usage"));
+					return 0;
+				})
 				.then(Commands.literal("status")
 					.executes(context -> showStatus(context.getSource())))
 				.then(Commands.literal("context")
-					.executes(context -> showPlayerContext(context.getSource()))));
+					.executes(context -> showPlayerContext(context.getSource())))
+				.then(Commands.argument("question", greedyString())
+					.executes(context -> BackendCommandSupport.routeQuestion(context.getSource(), getString(context, "question")))));
 			BasicCommand.register(dispatcher);
 			EngineeringCommand.register(dispatcher);
 		});

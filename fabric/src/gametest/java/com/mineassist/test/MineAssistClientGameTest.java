@@ -30,7 +30,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			});
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
-				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "basic 나 지금 광질 가도 돼?");
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 나 지금 광질 가도 돼?");
 			});
 			context.waitFor(client -> current() != null && current().mode().equals("basic") && current().answer().contains("7/20"), 600);
 			singleplayer.getClientWorld().waitForChunksRender();
@@ -62,7 +62,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			});
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
-				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 이 공장 왜 안 돌아가?");
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 이 공장 왜 안 돌아가?");
 			});
 			context.waitFor(client -> current() != null && current().mode().equals("engineering") && current().targets().contains(hopper) && current().targets().contains(furnace), 600);
 			context.waitTicks(20);

@@ -41,6 +41,28 @@ dependencies {
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }
 
+if (providers.gradleProperty('clientGameTests').isPresent()) {
+	fabricApi {
+		configureTests {
+			createSourceSet = true
+			modId = 'mineassist-test'
+			enableGameTests = false
+			enableClientGameTests = true
+		}
+	}
+	if (compatModsDir) {
+		tasks.register('prepareGameTestCompatMods', Copy) {
+			dependsOn tasks.named('deleteGameTestRunDir')
+			from compatModsDir
+			include 'sodium-fabric-*.jar'
+			into layout.buildDirectory.dir('run/clientGameTest/mods')
+		}
+		tasks.named('runClientGameTest') {
+			dependsOn tasks.named('prepareGameTestCompatMods')
+		}
+	}
+}
+
 if (compatModsDir) {
 	tasks.register('prepareCompatMods', Sync) {
 		from compatModsDir

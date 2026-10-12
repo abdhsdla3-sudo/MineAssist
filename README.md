@@ -105,3 +105,14 @@ gradlew.bat :fabric:runClient "-PcompatModsDir=%COMPAT_MODS_DIR%" --no-daemon --
 ## 라이선스
 
 Copyright (c) abdhs3. All rights reserved.
+
+## 실제 월드 자동 테스트
+
+Backend를 기본 `disabled` 설정으로 먼저 실행하고 다른 CMD 창에서 다음 명령을 실행합니다. 테스트 전용 싱글플레이 월드를 만들며 기존 사용자 월드는 사용하지 않습니다. 테스트 실행 폴더 `fabric/build/run/clientGameTest`는 다음 실행에서 다시 생성되므로 그 안에 개인 파일을 보관하지 마세요.
+
+```bat
+cd /d "D:\마인크래프트 모드 파일\MineAssist"
+gradlew.bat -PclientGameTests :fabric:runClientGameTest --no-daemon --console=plain
+```
+
+선택적으로 `"-PcompatModsDir=%COMPAT_MODS_DIR%"`도 지정하면 Sodium을 테스트 폴더에만 복사합니다. 테스트용 모드는 배포 JAR에 포함되지 않습니다. 체력·허기 수집, Hopper/Furnace 실제 인벤토리, 규칙 진단, HTTP 왕복, 채팅·HUD 전달, 접속 종료 시 HUD 초기화를 검사합니다. 스크린샷은 테스트 폴더의 `screenshots`에 생성됩니다. 실제 LLM 추론은 이 테스트에 포함되지 않습니다.

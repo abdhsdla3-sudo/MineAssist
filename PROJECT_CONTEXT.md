@@ -98,6 +98,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - Phase 15 `/assist`는 규칙 분석·검색·선택적 LLM 설명을 구조화. 코드와 좌표는 규칙 결과만 사용, LLM 미설정/오류는 한국어 fallback
 - Phase 16 채팅과 HUD 표시: 응답·제안·문제 좌표 최대 8개·출처·제한을 채팅에 표시. HUD는 최대 3줄/15초, 차원 변경과 접속 종료 시 초기화. 플레이어별 분석 1개, 질문 500자, HTTP 응답 1MiB 제한
 - Phase 17 초기 문제 위치 표시는 주황색 파티클로 블록 모서리를 15초 표시. 최대 8블록, 거리 32블록, 로드된 비공기 블록만 처리. 전용 wireframe/X-ray 렌더러가 아니며 파티클 설정에 따라 안 보일 수 있음. 서버는 응답 좌표가 실제 스캔 목록에 있는지 검증
+- `-PclientGameTests :fabric:runClientGameTest`는 테스트 전용 싱글플레이 월드에서 실제 Player/BlockEntity 수집과 Backend 왕복·채팅/HUD를 검증. 배포 JAR에 테스트 코드는 포함하지 않음
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 
 ## 작업 원칙

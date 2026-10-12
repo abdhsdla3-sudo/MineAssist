@@ -2,10 +2,15 @@ package com.mineassist.command;
 
 import com.mineassist.MineAssist;
 import com.mineassist.network.BackendClient;
+import com.mineassist.dto.AssistantResponseDto;
+import java.util.Set;
+import java.util.UUID;
+import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.network.chat.Component;
 
 public final class BackendCommandSupport {
+	private static final Set<UUID> PENDING_PLAYERS = ConcurrentHashMap.newKeySet();
 	private BackendCommandSupport() {
 	}
 
@@ -41,5 +46,58 @@ public final class BackendCommandSupport {
 				source.sendSuccess(() -> Component.translatable("command.mineassist.backend.echo_ok"), false);
 			})
 		);
+	}
+
+	public static boolean beginRequest(CommandSourceStack source, String question) {
+		if (question.isBlank() || question.length() > 500) {
+			source.sendFailure(Component.translatable("command.mineassist.request.invalid_question"));
+			return false;
+		}
+		if (!PENDING_PLAYERS.add(source.getPlayer().getUUID())) {
+			source.sendFailure(Component.translatable("command.mineassist.request.busy"));
+			return false;
+		}
+		return true;
+	}
+
+	public static void cancelRequest(CommandSourceStack source) {
+		PENDING_PLAYERS.remove(source.getPlayer().getUUID());
+	}
+
+	public static void sendAssistant(CommandSourceStack source, String json) {
+		var player = source.getPlayer();
+		source.sendSuccess(() -> Component.translatable("command.mineassist.backend.analyzing"), false);
+		BackendClient.getInstance().assist(json).whenComplete((envelope, error) -> {
+			PENDING_PLAYERS.remove(player.getUUID());
+			source.getServer().execute(() -> {
+				// Do not deliver a previous session's result after reconnecting.
+				if (source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) {
+					return;
+				}
+				if (error != null || envelope == null) {
+					MineAssist.LOGGER.debug("MineAssist assistant request failed", error);
+					source.sendFailure(Component.translatable("command.mineassist.backend.unavailable"));
+					return;
+				}
+				showResponse(source, envelope.response());
+			});
+		});
+	}
+
+	private static void showResponse(CommandSourceStack source, AssistantResponseDto response) {
+		source.sendSuccess(() -> Component.translatable("command.mineassist.response.header", response.mode(), response.llmStatus()), false);
+		source.sendSuccess(() -> Component.literal(response.answer()), false);
+		for (String suggestion : response.suggestions()) {
+			source.sendSuccess(() -> Component.translatable("command.mineassist.response.suggestion", suggestion), false);
+		}
+		response.targets().stream().limit(8).forEach(position -> source.sendSuccess(() -> Component.translatable(
+			"command.mineassist.response.target", position.x(), position.y(), position.z()
+		), false));
+		for (var reference : response.sources()) {
+			source.sendSuccess(() -> Component.translatable("command.mineassist.response.source", reference.title(), reference.source()), false);
+		}
+		for (String limitation : response.limitations()) {
+			source.sendSuccess(() -> Component.translatable("command.mineassist.response.limitation", limitation), false);
+		}
 	}
 }

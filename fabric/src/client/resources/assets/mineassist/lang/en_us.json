@@ -27,5 +27,13 @@
   "command.mineassist.engineering.inventory_summary": "Container context: %s containers, %s occupied slots",
   "command.mineassist.engineering.scan_positions": "Detected positions (up to 8): %s",
   "command.mineassist.engineering.pending": "Python Backend connectivity will be added in the next phase.",
-  "command.mineassist.engineering.usage": "Usage: /eng <question>"
+  "command.mineassist.engineering.usage": "Usage: /eng <question>",
+  "command.mineassist.request.invalid_question": "Enter a non-blank question of up to 500 characters.",
+  "command.mineassist.request.busy": "Your previous analysis is still running. Wait before asking again.",
+  "command.mineassist.backend.analyzing": "Analyzing the current snapshot... (up to 65 seconds)",
+  "command.mineassist.response.header": "[MineAssist/%s] Answer (model status: %s)",
+  "command.mineassist.response.suggestion": "Check: %s",
+  "command.mineassist.response.target": "Issue position: (%s, %s, %s)",
+  "command.mineassist.response.source": "Source: %s — %s",
+  "command.mineassist.response.limitation": "Note: %s"
 }

@@ -1,6 +1,7 @@
 package com.mineassist.network;
 
 import com.mineassist.dto.BackendEchoDto;
+import com.mineassist.dto.BackendAssistantDto;
 import com.mineassist.dto.BackendHealthDto;
 import com.mineassist.serialization.MineAssistJson;
 import java.net.URI;
@@ -52,13 +53,30 @@ public final class BackendClient {
 		return send(request, BackendEchoDto.class);
 	}
 
+	public CompletableFuture<BackendAssistantDto> assist(String json) {
+		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/assist"))
+			.timeout(Duration.ofSeconds(65))
+			.header("Accept", "application/json")
+			.header("Content-Type", "application/json; charset=utf-8")
+			.POST(HttpRequest.BodyPublishers.ofString(json, StandardCharsets.UTF_8))
+			.build();
+		return send(request, BackendAssistantDto.class);
+	}
+
 	private <T> CompletableFuture<T> send(HttpRequest request, Class<T> responseType) {
-		return httpClient.sendAsync(request, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8))
+		HttpResponse.BodyHandler<String> handler = info -> new LimitedBodySubscriber<>(
+			HttpResponse.BodySubscribers.ofString(StandardCharsets.UTF_8), 1_048_576
+		);
+		return httpClient.sendAsync(request, handler)
 			.thenApply(response -> {
 				if (response.statusCode() < 200 || response.statusCode() >= 300) {
 					throw new BackendRequestException("Backend returned HTTP " + response.statusCode());
 				}
-				return MineAssistJson.deserialize(response.body(), responseType);
+				T result = MineAssistJson.deserialize(response.body(), responseType);
+				if (result == null) {
+					throw new BackendRequestException("Backend returned a null response");
+				}
+				return result;
 			});
 	}
 

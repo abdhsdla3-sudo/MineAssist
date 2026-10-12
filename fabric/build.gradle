@@ -83,12 +83,21 @@ tasks.register('backendIntegrationTest', JavaExec) {
 	mainClass = 'com.mineassist.network.BackendClientIntegrationTest'
 }
 
+tasks.register('assistantResponseTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates structured assistant response contracts and UTF-8 text.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.serialization.AssistantResponseTest'
+}
+
 tasks.named('test') {
 	failOnNoDiscoveredTests = false
 }
 
 tasks.named('check') {
 	dependsOn tasks.named('jsonSerializationTest')
+	dependsOn tasks.named('assistantResponseTest')
 }
 
 java {

@@ -37,11 +37,15 @@ public final class EngineeringCommand {
 
 	private static int handle(CommandSourceStack source, String question) throws CommandSyntaxException {
 		ServerPlayer player = source.getPlayerOrException();
+		if (!BackendCommandSupport.beginRequest(source, question)) {
+			return 0;
+		}
 		StructureScanResult scanResult = WorldStructureScanner.scan(player);
 
 		source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.header"), false);
 		source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
 		if (scanResult.targetPosition().isEmpty() || scanResult.targetState().isEmpty()) {
+			BackendCommandSupport.cancelRequest(source);
 			source.sendFailure(Component.translatable("command.mineassist.engineering.no_target"));
 			return 0;
 		}
@@ -94,8 +98,7 @@ public final class EngineeringCommand {
 			"command.mineassist.request.json_size",
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
-		BackendCommandSupport.sendEcho(source, json);
-		source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.pending"), false);
+		BackendCommandSupport.sendAssistant(source, json);
 
 		return Command.SINGLE_SUCCESS;
 	}

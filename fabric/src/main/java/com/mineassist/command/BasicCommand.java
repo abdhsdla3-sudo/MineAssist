@@ -32,7 +32,11 @@ public final class BasicCommand {
 	}
 
 	private static int handle(CommandSourceStack source, String question) throws CommandSyntaxException {
-		PlayerContextDto playerContext = PlayerContextCollector.collect(source.getPlayerOrException());
+		var player = source.getPlayerOrException();
+		if (!BackendCommandSupport.beginRequest(source, question)) {
+			return 0;
+		}
+		PlayerContextDto playerContext = PlayerContextCollector.collect(player);
 		String json = MineAssistJson.serialize(AiRequestDto.basic(question, playerContext));
 
 		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.header"), false);
@@ -49,8 +53,7 @@ public final class BasicCommand {
 			"command.mineassist.request.json_size",
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
-		BackendCommandSupport.sendEcho(source, json);
-		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.pending"), false);
+		BackendCommandSupport.sendAssistant(source, json);
 
 		return Command.SINGLE_SUCCESS;
 	}

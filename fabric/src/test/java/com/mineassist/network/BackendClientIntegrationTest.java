@@ -1,5 +1,12 @@
 package com.mineassist.network;
 
+import com.mineassist.dto.AiRequestDto;
+import com.mineassist.dto.EquipmentDto;
+import com.mineassist.dto.ItemStackDto;
+import com.mineassist.dto.PlayerContextDto;
+import com.mineassist.serialization.MineAssistJson;
+import java.util.List;
+
 public final class BackendClientIntegrationTest {
 	private BackendClientIntegrationTest() {
 	}
@@ -14,6 +21,13 @@ public final class BackendClientIntegrationTest {
 		var echo = client.echo("{\"mode\":\"test\",\"question\":\"한글 연결 확인\"}").get();
 		if (!"ok".equals(echo.status())) {
 			throw new AssertionError("Unexpected Backend echo response: " + echo);
+		}
+		ItemStackDto empty = new ItemStackDto("minecraft:air", "Air", 0, 64, 0, 0);
+		PlayerContextDto player = new PlayerContextDto(0, 64, 0, "minecraft:overworld", 7, 20, 20, 5,
+			empty, empty, List.of(), new EquipmentDto(empty, empty, empty, empty));
+		var assistant = client.assist(MineAssistJson.serialize(AiRequestDto.basic("나 지금 광질 가도 돼?", player))).get();
+		if (!assistant.response().mode().equals("basic") || !assistant.response().answer().contains("7/20")) {
+			throw new AssertionError("Assistant ignored observed health");
 		}
 	}
 }

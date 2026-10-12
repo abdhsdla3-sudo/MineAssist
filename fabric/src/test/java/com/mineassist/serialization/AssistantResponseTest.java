@@ -1,0 +1,39 @@
+package com.mineassist.serialization;
+
+import com.mineassist.dto.BackendAssistantDto;
+
+public final class AssistantResponseTest {
+	private AssistantResponseTest() {
+	}
+
+	public static void main(String[] args) {
+		String valid = """
+			{"status":"ok","response":{"responseVersion":1,"mode":"engineering",
+			"cause":"hopper_locked","answer":"호퍼 신호를 확인하세요.",
+			"targets":[{"x":1,"y":64,"z":-3}],"suggestions":["신호 점검"],
+			"sources":[{"id":"hopper","title":"호퍼","source":"https://www.minecraft.net/"}],
+			"llmStatus":"disabled","limitations":["스냅샷만 분석합니다."]}}
+			""";
+		var envelope = MineAssistJson.deserialize(valid, BackendAssistantDto.class);
+		if (!envelope.response().answer().equals("호퍼 신호를 확인하세요.") || envelope.response().targets().size() != 1) {
+			throw new AssertionError("Response contract or UTF-8 text changed");
+		}
+		for (String invalid : new String[]{
+			"{\"status\":\"ok\"}",
+			valid.replace("\"responseVersion\":1", "\"responseVersion\":2"),
+			valid.replace("\"llmStatus\":\"disabled\"", "\"llmStatus\":\"unknown\""),
+			valid.replace("\"targets\":[{\"x\":1,\"y\":64,\"z\":-3}]", "\"targets\":null"),
+			valid.replace("호퍼 신호를 확인하세요.", "")
+		}) {
+			boolean rejected = false;
+			try {
+				MineAssistJson.deserialize(invalid, BackendAssistantDto.class);
+			} catch (RuntimeException expected) {
+				rejected = true;
+			}
+			if (!rejected) {
+				throw new AssertionError("Invalid assistant response accepted");
+			}
+		}
+	}
+}

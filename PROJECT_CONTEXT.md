@@ -75,14 +75,14 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.13.0`
+- 프로젝트 버전: `0.14.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
 - Python Backend는 health/echo/parse/graph/analyze/retrieve API를 구현. 지식 검색은 키워드 기반이며 임베딩/Vector DB는 미구현. Phase 14 Ollama provider 연결 계층은 구현했으나 모델 설치와 실제 추론은 미검증
 - `/ai status`는 모드 버전과 비동기 Backend health 상태를 확인
 - `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
-- 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하며 미구현 AI 분석 상태를 명확히 표시
+- 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하고 Backend `/assist` 결과를 채팅에 표시
 - `/eng`는 8블록 이내의 시선 블록을 기준으로 반경 6블록의 Hopper, Chest, Furnace를 서버에서 스캔
 - 스캔 결과를 좌표, 정렬된 BlockState 속성, BlockEntity 종류, 컨테이너 크기와 사용 슬롯 DTO로 변환
 - Furnace 인벤토리는 `input`, `fuel`, `output` 슬롯 역할을 구분
@@ -95,7 +95,8 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `/retrieve`는 한 번 로드한 UTF-8 지식에서 Edition/버전/모드로 필터링하고 키워드 점수로 정렬. 결과 없음은 추측하지 않음
 - Engineering 검색에는 실제 Rule Engine finding code를 추가해 모호한 질문에도 관련 mechanics를 선택
 - LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. 실제 추론 가능 여부는 health에서 아직 검사하지 않음
-- Phase 15 `/assist`는 규칙 분석·검색·선택적 LLM 설명을 구조화. 코드와 좌표는 규칙 결과만 사용, LLM 미설정/오류는 한국어 fallback. 게임 연결은 아직 echo
+- Phase 15 `/assist`는 규칙 분석·검색·선택적 LLM 설명을 구조화. 코드와 좌표는 규칙 결과만 사용, LLM 미설정/오류는 한국어 fallback
+- Phase 16 채팅 표시: 응답·제안·문제 좌표 최대 8개·출처·제한을 표시. 플레이어별 분석 1개, 질문 500자, HTTP 응답 1MiB 제한. HUD/Highlight는 미구현
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 
 ## 작업 원칙

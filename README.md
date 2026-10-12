@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~11, Phase 12~13의 키워드 검색 기반, Phase 14~15의 Ollama 연결·구조화 응답입니다.
+현재 구현 범위는 Phase 1~11, Phase 12~13의 키워드 검색 기반, Phase 14~16의 Ollama 연결·구조화 응답·채팅 표시입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -23,6 +23,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - Engineering 지식 검색: 호퍼 잠금·운반·화로 연료, Rule Engine 결과를 검색에 활용
 - 로컬 Ollama provider 추상화, 기본 비활성화, 제한된 응답 크기 및 timeout
 - `/assist` 구조화 응답과 모델 오류 시 한국어 규칙·지식 fallback
+- `/basic`, `/eng` 분석 결과를 채팅에 표시, 중복 요청 방지와 응답 검증
 - 임베딩/Vector DB 미구현, 실제 LLM 모델 설치·추론 미검증
 
 ## 요구 사항
@@ -40,13 +41,13 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.13.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.14.0.jar`에 생성됩니다.
 
-`/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다. 게임 명령에는 아직 연결하지 않았습니다.
+`/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
-Rule Engine은 현재 Backend의 `/analyze` endpoint에서 검증할 수 있습니다. 게임의 `/eng`는 아직 echo까지만 호출합니다. `NO_FUEL`은 입력 존재·연료 없음·`lit=false`를 확인하며 제작법 유효성까지 판단하지 않습니다. `OUTPUT_BLOCKED`는 목적지 슬롯이 모두 최대 스택일 때만 반환하고 Furnace 삽입 및 큰 상자 한쪽 상태는 판단에서 제외합니다.
+Rule Engine은 Backend의 `/analyze` endpoint 및 게임 `/eng`에서 사용합니다. `NO_FUEL`은 입력 존재·연료 없음·`lit=false`를 확인하며 제작법 유효성까지 판단하지 않습니다. `OUTPUT_BLOCKED`는 목적지 슬롯이 모두 최대 스택일 때만 반환하고 Furnace 삽입 및 큰 상자 한쪽 상태는 판단에서 제외합니다.
 
-`/assist`는 Rule Engine→지식 검색→선택적 Ollama 설명을 순서대로 수행합니다. `responseVersion`, `mode`, `cause`, `answer`, `targets`, `suggestions`, `findings`, `sources`, `llmStatus`, `limitations`를 반환합니다. 원인·대상 좌표는 모델이 아닌 규칙 결과로 결정합니다. 모델 미설정/오류 시 기본 한국어 설명을 반환하고, 동시 분석은 2개로 제한합니다. LLM에는 전체 블록·인벤토리 원문 대신 플레이어 요약과 최대 64개 연결 및 32개 finding을 전달합니다. 게임 연결은 다음 단계입니다.
+`/assist`는 Rule Engine→지식 검색→선택적 Ollama 설명을 순서대로 수행합니다. `responseVersion`, `mode`, `cause`, `answer`, `targets`, `suggestions`, `findings`, `sources`, `llmStatus`, `limitations`를 반환합니다. 원인·대상 좌표는 모델이 아닌 규칙 결과로 결정합니다. 모델 미설정/오류 시 기본 한국어 설명을 반환하고, 동시 분석은 2개로 제한합니다. LLM에는 전체 블록·인벤토리 원문 대신 플레이어 요약과 최대 64개 연결 및 32개 finding을 전달합니다. `/basic`, `/eng`는 이 응답을 채팅으로 표시합니다. HUD와 블록 Highlight는 아직 없습니다.
 
 ## Backend 실행
 
@@ -62,7 +63,7 @@ Backend를 실행한 뒤 게임에서 `/ai status`로 연결 상태를 확인합
 
 ### Ollama 설정 (설치·모델 선택 후)
 
-현재는 모델이 없어도 Backend를 사용할 수 있으며 LLM 기본값은 `disabled`입니다. 연결 계층은 공식 Ollama `/api/chat`의 비스트리밍 요청을 사용하며 Backend `/assist`에서 호출합니다. 아직 게임 응답에는 연결하지 않았습니다. 실제 모델 다운로드나 자동 설치는 하지 않습니다.
+현재는 모델이 없어도 규칙 분석과 지식 요약을 사용할 수 있으며 LLM 기본값은 `disabled`입니다. 연결 계층은 공식 Ollama `/api/chat`의 비스트리밍 요청을 사용하며 Backend `/assist`에서 호출합니다. 실제 모델 다운로드나 자동 설치는 하지 않습니다.
 
 ```bat
 set "MINEASSIST_LLM_PROVIDER=ollama"

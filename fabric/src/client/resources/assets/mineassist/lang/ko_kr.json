@@ -27,5 +27,13 @@
   "command.mineassist.engineering.inventory_summary": "컨테이너 Context: %s개, 사용 중인 슬롯 %s개",
   "command.mineassist.engineering.scan_positions": "발견 위치(최대 8개): %s",
   "command.mineassist.engineering.pending": "Python Backend 연결은 다음 개발 단계에서 제공됩니다.",
-  "command.mineassist.engineering.usage": "사용법: /eng <질문>"
+  "command.mineassist.engineering.usage": "사용법: /eng <질문>",
+  "command.mineassist.request.invalid_question": "질문은 공백이 아닌 500자 이내로 입력하세요.",
+  "command.mineassist.request.busy": "이전 분석이 진행 중입니다. 결과를 받은 뒤 다시 질문하세요.",
+  "command.mineassist.backend.analyzing": "현재 스냅샷을 분석 중입니다... (최대 65초)",
+  "command.mineassist.response.header": "[MineAssist/%s] 답변 (모델 상태: %s)",
+  "command.mineassist.response.suggestion": "점검: %s",
+  "command.mineassist.response.target": "문제 위치: (%s, %s, %s)",
+  "command.mineassist.response.source": "자료: %s — %s",
+  "command.mineassist.response.limitation": "참고: %s"
 }

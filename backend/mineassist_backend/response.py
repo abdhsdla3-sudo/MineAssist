@@ -120,6 +120,8 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         limitations.append("스캔 범위 밖의 연결, 제작법 유효성, 모든 레드스톤 회로는 확인하지 않습니다.")
     if not sources:
         limitations.append("해당 질문에 일치하는 지식 자료를 찾지 못했습니다.")
+    if any(hit.method == "hybrid" for hit in sources):
+        limitations.append("임베딩 유사도는 자료의 관련성이나 답변 정확성을 보장하지 않습니다.")
     if len(all_findings) > MAX_FINDINGS:
         limitations.append("문제 목록이 많아 일부만 표시합니다.")
     if findings:

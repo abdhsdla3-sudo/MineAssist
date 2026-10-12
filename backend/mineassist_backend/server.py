@@ -4,6 +4,7 @@ import argparse
 import json
 import threading
 import socket
+import os
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
@@ -15,6 +16,7 @@ from .parser import RequestValidationError, parse_request
 from .rules import analyze_request
 from .rag import KnowledgeRetriever, load_documents, retrieval_query
 from .llm import LLMConfig, create_provider
+from .embeddings import OllamaEmbeddingProvider
 from .response import generate_response
 from .router import route_question
 
@@ -46,6 +48,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 "version": __version__,
                 "apiVersion": API_VERSION,
                 "llm": self.server.llm_provider.status(),
+                "retrieval": self.server.retriever.status(),
             },
         )
 
@@ -96,7 +99,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             findings = analyze_request(parsed).findings if parsed.mode == "engineering" else ()
             query = retrieval_query(parsed.question, tuple(finding.code for finding in findings))
             hits = self.server.retriever.retrieve(query, parsed.mode)
-            self._send_json(HTTPStatus.OK, {"status": "ok", "retrieval": {"method": "lexical", "documents": [hit.to_dict() for hit in hits]}})
+            self._send_json(HTTPStatus.OK, {"status": "ok", "retrieval": {"method": hits[0].method if hits else "none", "documents": [hit.to_dict() for hit in hits]}})
             return
 
         if path == "/analyze":
@@ -179,9 +182,9 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
 
 class MineAssistServer(ThreadingHTTPServer):
-    def __init__(self, host: str, port: int, llm_config: LLMConfig) -> None:
+    def __init__(self, host: str, port: int, llm_config: LLMConfig, embedding_config: LLMConfig | None = None) -> None:
         # Load once at startup, never read files on every game request.
-        self.retriever = KnowledgeRetriever(load_documents())
+        self.retriever = KnowledgeRetriever(load_documents(), None if embedding_config is None else OllamaEmbeddingProvider(embedding_config))
         self.llm_config = llm_config
         self.llm_provider = create_provider(llm_config)
         self.assistant_slots = threading.BoundedSemaphore(2)
@@ -227,8 +230,8 @@ def _check_json_depth(value: Any) -> None:
             pending.extend((child, depth + 1) for child in current)
 
 
-def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None) -> MineAssistServer:
-    return MineAssistServer(host, port, LLMConfig.from_environment() if llm_config is None else llm_config)
+def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None, embedding_config: LLMConfig | None = None) -> MineAssistServer:
+    return MineAssistServer(host, port, LLMConfig.from_environment() if llm_config is None else llm_config, embedding_config)
 
 
 def main() -> None:
@@ -237,7 +240,9 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=DEFAULT_PORT)
     args = parser.parse_args()
 
-    server = create_server(args.host, args.port)
+    embedding_model = os.environ.get("MINEASSIST_EMBEDDING_MODEL", "").strip()
+    embedding_config = None if not embedding_model else LLMConfig("ollama", embedding_model, os.environ.get("MINEASSIST_EMBEDDING_URL", "http://127.0.0.1:11434"))
+    server = create_server(args.host, args.port, embedding_config=embedding_config)
     print(f"MineAssist Backend {__version__} listening on http://{args.host}:{server.server_port}", flush=True)
     try:
         server.serve_forever()

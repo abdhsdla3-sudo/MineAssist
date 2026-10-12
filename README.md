@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~11, Phase 12~13의 키워드 검색 기반, Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시, Phase 18~19의 질문 분기·성능 측정입니다.
+현재 구현 범위는 Phase 1~11, Phase 12~13의 지식 검색(키워드/선택적 로컬 임베딩), Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시, Phase 18~19의 질문 분기·성능 측정입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -28,7 +28,8 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 문제 블록 최대 8개를 주황색 파티클로 15초 표시 (32블록 이내, 로드된 블록만)
 - `/ai <질문>` 통합 명령: 질문을 먼저 분기한 뒤 필요한 플레이어/구조 정보만 수집
 - 스캔·Context·JSON·HTTP·전체 요청 시간과 Backend graph/rules/retrieval/LLM 시간 측정
-- 임베딩/Vector DB 미구현, 실제 LLM 모델 설치·추론 미검증
+- 선택적 로컬 임베딩 연결과 메모리 내 cosine 검색 인덱스, 실패 시 키워드 fallback
+- 외부 Vector DB 미사용, 실제 LLM/임베딩 모델 설치·품질 미검증
 
 ## 요구 사항
 
@@ -45,9 +46,9 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.19.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.20.0.jar`에 생성됩니다.
 
-`/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
+`/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
 Rule Engine은 Backend의 `/analyze` endpoint 및 게임 `/eng`에서 사용합니다. `NO_FUEL`은 입력 존재·연료 없음·`lit=false`를 확인하며 제작법 유효성까지 판단하지 않습니다. `OUTPUT_BLOCKED`는 목적지 슬롯이 모두 최대 스택일 때만 반환하고 Furnace 삽입 및 큰 상자 한쪽 상태는 판단에서 제외합니다.
 
@@ -104,7 +105,7 @@ gradlew.bat :fabric:runClient --no-daemon --console=plain
 /eng 이 공장 왜 안 돌아가?
 ```
 
-`/ai` 분기는 초기 키워드 규칙입니다. 제작법/조합법/recipe/crafting 질문은 Basic, 호퍼·화로·공장·레드스톤 등 구조 키워드는 Engineering, 나머지는 Basic으로 선택합니다. Basic은 주변 구조를 스캔하지 않습니다. 의도와 다르게 분기되면 `/basic` 또는 `/eng`로 직접 지정하세요. `status`, `context`는 예약된 하위 명령입니다. 모든 Minecraft mechanics를 지원하지 않으며 임베딩 기반 RAG와 실제 모델 추론은 아직 미검증입니다.
+`/ai` 분기는 초기 키워드 규칙입니다. 제작법/조합법/recipe/crafting 질문은 Basic, 호퍼·화로·공장·레드스톤 등 구조 키워드는 Engineering, 나머지는 Basic으로 선택합니다. Basic은 주변 구조를 스캔하지 않습니다. 의도와 다르게 분기되면 `/basic` 또는 `/eng`로 직접 지정하세요. `status`, `context`는 예약된 하위 명령입니다. 모든 Minecraft mechanics를 지원하지 않으며 실제 임베딩 검색 품질과 모델 추론은 아직 미검증입니다.
 
 최적화 모드와 함께 개발 클라이언트를 테스트할 때는 다음처럼 외부 모드 폴더를 지정할 수 있습니다. 현재는 핵심 최적화 모드인 Sodium만 `fabric\run\compat-client\mods`에 테스트용으로 복사하며, MineAssist 결과 JAR에는 포함하지 않습니다.
 
@@ -142,3 +143,15 @@ gradlew.bat -PclientGameTests -PdebugMetrics :fabric:runClientGameTest --no-daem
 ## 실제 휴대품 기반 준비 점검
 
 `/ai 나 지금 광질 가도 돼?` 같은 Basic 생존 질문은 체력·허기와 함께 실제 휴대품 수를 사용합니다. 36개 인벤토리와 보조손을 집계하며 주손은 중복하지 않습니다. 음식은 실제 `FOOD`와 `CONSUMABLE` component가 모두 있는 아이템, 곡괭이는 `PICKAXES` tag와 사용 가능 내구도, 횃불은 vanilla 횃불/영혼 횃불만 확인합니다. 내구도 10% 이하 곡괭이는 예비 도구 점검을 제안합니다. 음식의 유해 효과나 도구 채굴 등급, 다른 조명, 주변 위험과 안전성은 판정하지 않습니다. 이전 v1/v2 스냅샷은 속성 정보가 없어 보유 여부를 추측하지 않습니다. `/ai context`에서도 이 집계를 확인할 수 있습니다.
+
+## 선택적 로컬 임베딩 검색 (모델 선택·설치 후)
+
+기본값은 비활성입니다. 채팅 모델과 임베딩 모델은 별도 선택이며 모델을 자동 설치하지 않습니다. 이미 설치된 한국어 지원 임베딩 모델을 선택한 뒤에만 다음 변수를 지정하세요.
+
+```bat
+set "MINEASSIST_EMBEDDING_MODEL=선택한_임베딩_모델명"
+set "MINEASSIST_EMBEDDING_URL=http://127.0.0.1:11434"
+py -3 -X utf8 -m mineassist_backend
+```
+
+[Ollama `/api/embed`](https://docs.ollama.com/api/embed)의 배열 입력과 `truncate=false`를 사용합니다. 설정했을 때만 시작 시 공개 지식 문서를 임베딩하고 메모리에 보관합니다. 질문 시에는 질문/규칙 코드만 임베딩하며 원시 월드·좌표·인벤토리를 보내지 않습니다. Edition/버전/모드 필터는 유지하고 키워드 점수에 cosine 유사도를 더합니다. 키워드가 없는 문서는 cosine 0.6 이상만 후보로 사용하되 이 초기 임계값은 실제 한국어 모델로 조정/평가되지 않았습니다. 인덱싱 실패는 재시작 전까지 키워드 검색으로, 질문 임베딩 오류는 해당 요청만 키워드 검색으로 대체합니다. 문서 batch socket timeout은 10초, 질문은 2초이며 응답 최대 1MiB/벡터 최대 4096차원입니다. 외부 Vector DB나 새 dependency는 없습니다. `/health.retrieval`은 설정/인덱스 준비 상태를, `/retrieve`의 결과는 해당 요청의 검색 방식을 표시합니다. 설치된 모델도 임베딩 호출 시 메모리에 로드될 수 있으므로 나중에 모델을 선택하기 전에는 이 설정을 활성화하지 않습니다.

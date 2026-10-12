@@ -3,8 +3,10 @@ from __future__ import annotations
 import json
 import re
 import unicodedata
+import math
 from dataclasses import dataclass
 from pathlib import Path
+from .embeddings import EmbeddingProvider, EmbeddingUnavailableError, normalize_vector
 
 KNOWLEDGE_DIRECTORY = Path(__file__).resolve().parents[2] / "knowledge"
 
@@ -30,7 +32,8 @@ class KnowledgeDocument:
 @dataclass(frozen=True)
 class RetrievalHit:
     document: KnowledgeDocument
-    score: int
+    score: float
+    method: str = "lexical"
 
     def to_dict(self) -> dict:
         return {
@@ -44,6 +47,7 @@ class RetrievalHit:
             "verifiedOn": self.document.verified_on,
             "text": self.document.text,
             "score": self.score,
+            "retrievalMethod": self.method,
         }
 
 
@@ -71,19 +75,49 @@ def load_documents(directory: Path = KNOWLEDGE_DIRECTORY) -> tuple[KnowledgeDocu
 
 
 class KnowledgeRetriever:
-    """Small deterministic lexical index; not an embedding/vector database."""
+    """Lexical baseline with optional in-memory cosine index; no vector DB dependency."""
 
-    def __init__(self, documents: tuple[KnowledgeDocument, ...]) -> None:
+    def __init__(self, documents: tuple[KnowledgeDocument, ...], embedding_provider: EmbeddingProvider | None = None) -> None:
         self.documents = documents
+        self.embedding_provider = embedding_provider
+        self.vectors: dict[str, tuple[float, ...]] = {}
+        if embedding_provider is not None:
+            try:
+                vectors = []
+                for offset in range(0, len(documents), 32):
+                    batch = documents[offset:offset + 32]
+                    embeddings = embedding_provider.embed(tuple(document.title + "\n" + document.text for document in batch), timeout_seconds=10)
+                    if len(embeddings) != len(batch):
+                        raise EmbeddingUnavailableError("Document embedding count mismatch")
+                    vectors.extend(normalize_vector(vector) for vector in embeddings)
+                if len({len(vector) for vector in vectors}) != 1:
+                    raise EmbeddingUnavailableError("Document embedding dimensions mismatch")
+                self.vectors = {document.document_id: vector for document, vector in zip(documents, vectors, strict=True)}
+            except EmbeddingUnavailableError:
+                # Failed indexing never prevents the ordinary lexical assistant from starting.
+                self.vectors = {}
+
+    def status(self) -> dict:
+        return {"configured": self.embedding_provider is not None, "indexReady": bool(self.vectors), "method": "hybrid" if self.vectors else "lexical"}
 
     def retrieve(self, question: str, category: str, *, edition: str = "java", minecraft_version: str = "1.21.10", limit: int = 3) -> tuple[RetrievalHit, ...]:
         if not 1 <= limit <= 10:
             raise ValueError("Retrieval limit must be between 1 and 10")
         query = _normalize(question)
+        candidates = tuple(document for document in self.documents if (document.edition, document.minecraft_version, document.category) == (edition, minecraft_version, category))
+        query_vector = None
+        if candidates and self.vectors and self.embedding_provider is not None:
+            try:
+                embeddings = self.embedding_provider.embed((question,))
+                if len(embeddings) != 1:
+                    raise EmbeddingUnavailableError("Query embedding count mismatch")
+                query_vector = normalize_vector(embeddings[0])
+                if len(query_vector) != len(next(iter(self.vectors.values()))):
+                    raise EmbeddingUnavailableError("Query embedding dimension mismatch")
+            except EmbeddingUnavailableError:
+                query_vector = None
         hits = []
-        for document in self.documents:
-            if (document.edition, document.minecraft_version, document.category) != (edition, minecraft_version, category):
-                continue
+        for document in candidates:
             score = 0
             for keyword in {_normalize(word) for word in document.keywords}:
                 # Korean particles attach to nouns; English short words need boundaries.
@@ -92,8 +126,9 @@ class KnowledgeRetriever:
                 else:
                     matched = re.search(r"(?<![a-z0-9_])" + re.escape(keyword) + r"(?![a-z0-9_])", query) is not None
                 score += int(matched)
-            if score:
-                hits.append(RetrievalHit(document, score))
+            similarity = 0.0 if query_vector is None else math.fsum(left * right for left, right in zip(query_vector, self.vectors[document.document_id], strict=True))
+            if score or query_vector is not None and similarity >= 0.6:
+                hits.append(RetrievalHit(document, score + max(0.0, similarity), "lexical" if query_vector is None else "hybrid"))
         return tuple(sorted(hits, key=lambda hit: (-hit.score, hit.document.document_id))[:limit])
 
 

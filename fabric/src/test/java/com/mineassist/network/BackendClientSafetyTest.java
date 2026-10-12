@@ -6,6 +6,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.TimeUnit;
+import java.util.concurrent.TimeoutException;
 import java.util.concurrent.atomic.AtomicInteger;
 
 public final class BackendClientSafetyTest {
@@ -44,6 +45,13 @@ public final class BackendClientSafetyTest {
 			};
 			byte[] body = json.getBytes(StandardCharsets.UTF_8);
 			exchange.sendResponseHeaders(status, body.length);
+			if (selected == 7) {
+				try {
+					Thread.sleep(4_000);
+				} catch (InterruptedException interrupted) {
+					Thread.currentThread().interrupt();
+				}
+			}
 			try (var output = exchange.getResponseBody()) {
 				output.write(body);
 			} catch (java.io.IOException ignored) {
@@ -58,9 +66,12 @@ public final class BackendClientSafetyTest {
 			if (!"test".equals(client.health().get(5, TimeUnit.SECONDS).version())) {
 				throw new AssertionError("Valid local health response was lost");
 			}
-			for (int selected = 1; selected <= 6; selected++) {
+			for (int selected = 1; selected <= 7; selected++) {
 				behavior.set(selected);
-				assertFails(client.health());
+				Throwable failure = assertFails(client.health());
+				if (selected == 7 && !(failure instanceof TimeoutException || failure instanceof java.net.http.HttpTimeoutException)) {
+					throw new AssertionError("Stalled response body must hit the total request deadline", failure);
+				}
 			}
 			if (redirectVisits.get() != 0) {
 				throw new AssertionError("Backend redirects must not be followed");
@@ -72,12 +83,13 @@ public final class BackendClientSafetyTest {
 		}
 	}
 
-	private static void assertFails(CompletableFuture<?> future) throws Exception {
+	private static Throwable assertFails(CompletableFuture<?> future) throws Exception {
 		try {
 			future.get(5, TimeUnit.SECONDS);
 			throw new AssertionError("Unsafe or invalid Backend request succeeded");
 		} catch (ExecutionException expected) {
 			// The error must be asynchronous so normal command handling can recover.
+			return expected.getCause();
 		}
 	}
 }

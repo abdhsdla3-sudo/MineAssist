@@ -46,7 +46,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.20.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.20.1.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -61,6 +61,7 @@ Rule Engine은 Backend의 `/analyze` endpoint 및 게임 `/eng`에서 사용합�
 ## Backend 실행
 
 별도 dependency 설치 없이 Windows 명령 프롬프트에서 실행할 수 있습니다.
+프로젝트 폴더의 `start-backend.cmd`를 실행하면 Python 버전을 확인한 뒤 시작합니다. CMD에서 `start-backend.cmd --check`를 실행하면 Python/채팅 모델 설정만 확인하고 서버나 모델을 실행하지 않습니다. 임베딩 설정 및 실제 모델 가용성은 이 사전 검사에 포함되지 않습니다. 한국어 출력은 UTF-8, CMD 파일 줄바꿈은 CRLF입니다.
 
 ```bat
 cd /d "D:\마인크래프트 모드 파일\MineAssist\backend"
@@ -70,6 +71,7 @@ py -3 -m mineassist_backend
 
 Backend를 실행한 뒤 게임에서 `/ai status`로 연결 상태를 확인합니다. Backend가 꺼져 있어도 Minecraft는 계속 정상 실행됩니다.
 Fabric의 Backend 주소는 기본 `http://127.0.0.1:8765`이며 Java 옵션 `-Dmineassist.backendUrl=...`로 변경할 수 있습니다. 허용 주소는 HTTP의 `localhost`, `127.0.0.1`, `[::1]`입니다. 경로·자격 증명·query·fragment·원격 호스트·잘못된 포트는 요청을 차단하고 연결 불가로 처리합니다. 잘못된 설정 때문에 기본 주소로 자동 전송하지 않으며 HTTP redirect도 따라가지 않습니다.
+Fabric 요청은 본문 수신/파싱을 포함한 전체 완료에도 시간 제한을 적용합니다. health/echo/route는 3초, assist는 65초이며 초과하면 전송을 취소합니다. 헤더만 먼저 도착하고 본문이 지연되는 상황을 독립 모의 서버 테스트로 검증합니다.
 
 Backend는 요청 최대 1MiB, 읽기 제한 5초, 동시 HTTP 연결 8개, 동시 분석 2개로 제한합니다. JSON 깊이·비정상 숫자·중복 인벤토리 슬롯·블록별 슬롯 역할을 검증합니다. 로컬 개발용 서버이며 인터넷에 노출하는 용도로 설계하지 않았습니다.
 

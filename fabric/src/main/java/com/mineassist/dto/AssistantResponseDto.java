@@ -12,7 +12,8 @@ public record AssistantResponseDto(
 	List<String> suggestions,
 	List<KnowledgeSourceDto> sources,
 	String llmStatus,
-	List<String> limitations
+	List<String> limitations,
+	BackendTimingsDto timings
 ) {
 	public AssistantResponseDto {
 		if (responseVersion != 1 || !List.of("basic", "engineering").contains(mode)

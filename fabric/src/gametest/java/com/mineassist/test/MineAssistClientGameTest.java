@@ -51,6 +51,9 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), "tp @p 0.5 4 0.5 0 22");
 				var scan = WorldStructureScanner.scan(player);
+				if (scan.scannedBlocks() + scan.skippedBlocks() != 2197 || scan.elapsedNanos() < 0) {
+					throw new AssertionError("Scan instrumentation is inconsistent");
+				}
 				var structure = StructureContextCollector.collect(level, scan);
 				if (!structure.target().state().blockId().equals("minecraft:hopper") || structure.structureBlocks().size() != 2) {
 					throw new AssertionError("World scanner did not read placed hopper/furnace");

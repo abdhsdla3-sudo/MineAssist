@@ -1,10 +1,11 @@
 from __future__ import annotations
 
 import json
+from time import perf_counter
 from collections import Counter
 from dataclasses import dataclass
 
-from .graph import build_structure_graph
+from .graph import StructureGraph, build_structure_graph
 from .llm import LLMProvider, LLMUnavailableError
 from .models import ParsedRequest, Position
 from .rag import KnowledgeRetriever, RetrievalHit, retrieval_query
@@ -40,6 +41,7 @@ class AssistantResponse:
     sources: tuple[RetrievalHit, ...]
     llm_status: str
     limitations: tuple[str, ...]
+    timings: dict[str, float]
 
     def to_dict(self) -> dict:
         return {
@@ -53,6 +55,7 @@ class AssistantResponse:
             "sources": [hit.to_dict() for hit in self.sources],
             "llmStatus": self.llm_status,
             "limitations": list(self.limitations),
+            "timings": self.timings,
         }
 
 
@@ -75,7 +78,7 @@ def _player_summary(request: ParsedRequest) -> dict:
     }
 
 
-def build_prompt(request: ParsedRequest, findings: tuple[Finding, ...], sources: tuple[RetrievalHit, ...]) -> str:
+def build_prompt(request: ParsedRequest, findings: tuple[Finding, ...], sources: tuple[RetrievalHit, ...], graph: StructureGraph | None = None) -> str:
     context = {
         "mode": request.mode,
         "question": request.question,
@@ -84,7 +87,7 @@ def build_prompt(request: ParsedRequest, findings: tuple[Finding, ...], sources:
         "knowledge": [hit.to_dict() for hit in sources],
     }
     if request.structure is not None:
-        graph = build_structure_graph(request.structure)
+        graph = build_structure_graph(request.structure) if graph is None else graph
         context["structure"] = {
             "targetBlockId": request.structure.target.block_id,
             "scannedContainerCount": len(graph.nodes),
@@ -96,10 +99,15 @@ def build_prompt(request: ParsedRequest, findings: tuple[Finding, ...], sources:
 
 
 def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, provider: LLMProvider, *, llm_enabled: bool = False) -> AssistantResponse:
-    all_findings = analyze_request(request).findings
+    started = perf_counter()
+    graph = None if request.structure is None else build_structure_graph(request.structure)
+    graph_finished = perf_counter()
+    all_findings = analyze_request(request, graph).findings
+    rules_finished = perf_counter()
     findings = all_findings[:MAX_FINDINGS]
     query = retrieval_query(request.question, tuple(dict.fromkeys(finding.code for finding in findings)))
     sources = retriever.retrieve(query, request.mode)
+    retrieval_finished = perf_counter()
     limitations = ["질문 시점의 스냅샷만 분석합니다."]
     if request.mode == "engineering":
         limitations.append("스캔 범위 밖의 연결, 제작법 유효성, 모든 레드스톤 회로는 확인하지 않습니다.")
@@ -126,15 +134,24 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         suggestions = ("탐험 전 음식, 도구와 조명 보유 상태를 확인하세요.",) if sources and sources[0].document.mechanic == "survival" else ()
         cause = "context_summary"
     llm_status = "disabled"
+    llm_started = perf_counter()
     if llm_enabled:
         try:
-            answer = provider.generate(SYSTEM_PROMPT, build_prompt(request, findings, sources))
+            answer = provider.generate(SYSTEM_PROMPT, build_prompt(request, findings, sources, graph))
             llm_status = "generated"
             limitations.append("AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다.")
         except LLMUnavailableError:
             llm_status = "unavailable"
             limitations.append("로컬 AI 모델을 사용할 수 없어 규칙과 지식 요약으로 응답했습니다.")
+    llm_finished = perf_counter()
     targets = tuple(dict.fromkeys(position for finding in findings for position in finding.targets))[:MAX_TARGETS]
     # Prevent chat formatting/control injection from external model output.
     answer = "".join(character for character in answer if character != "§" and (character.isprintable() or character == "\n"))
-    return AssistantResponse(request.mode, cause, answer, targets, suggestions, findings, sources, llm_status, tuple(limitations))
+    timings = {
+        "graphMs": (graph_finished - started) * 1000,
+        "rulesMs": (rules_finished - graph_finished) * 1000,
+        "retrievalMs": (retrieval_finished - rules_finished) * 1000,
+        "llmMs": (llm_finished - llm_started) * 1000 if llm_enabled else 0.0,
+        "backendTotalMs": (perf_counter() - started) * 1000,
+    }
+    return AssistantResponse(request.mode, cause, answer, targets, suggestions, findings, sources, llm_status, tuple(limitations), timings)

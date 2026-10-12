@@ -8,6 +8,7 @@ import com.mineassist.dto.AiRequestDto;
 import com.mineassist.dto.ItemStackDto;
 import com.mineassist.dto.PlayerContextDto;
 import com.mineassist.serialization.MineAssistJson;
+import com.mineassist.network.RequestMetrics;
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
@@ -45,8 +46,11 @@ public final class BasicCommand {
 		if (!accepted && !BackendCommandSupport.beginRequest(source, question)) {
 			return 0;
 		}
+		long started = System.nanoTime();
 		PlayerContextDto playerContext = PlayerContextCollector.collect(player);
+		long collected = System.nanoTime();
 		String json = MineAssistJson.serialize(AiRequestDto.basic(question, playerContext));
+		long serialized = System.nanoTime();
 
 		source.sendSuccess(() -> Component.translatable("command.mineassist.basic.header"), false);
 		source.sendSuccess(() -> Component.translatable("command.mineassist.request.question", question), false);
@@ -62,7 +66,8 @@ public final class BasicCommand {
 			"command.mineassist.request.json_size",
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
-		BackendCommandSupport.sendAssistant(source, json, "basic", Set.of());
+		BackendCommandSupport.sendAssistant(source, json, "basic", Set.of(), new RequestMetrics(
+			(collected - started) / 1_000_000.0, (serialized - collected) / 1_000_000.0, 0, 0, 0, 0));
 
 		return Command.SINGLE_SUCCESS;
 	}

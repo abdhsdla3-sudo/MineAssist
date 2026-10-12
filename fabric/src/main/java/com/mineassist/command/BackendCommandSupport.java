@@ -5,9 +5,12 @@ import com.mineassist.network.BackendClient;
 import com.mineassist.dto.AssistantResponseDto;
 import com.mineassist.dto.BlockPositionDto;
 import com.mineassist.network.AssistantDisplayPayload;
+import com.mineassist.network.RequestMetrics;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.minecraft.core.BlockPos;
 import java.util.Set;
+import java.util.Map;
+import java.util.Locale;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 import net.minecraft.commands.CommandSourceStack;
@@ -16,7 +19,8 @@ import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import com.mojang.brigadier.Command;
 
 public final class BackendCommandSupport {
-	private static final Set<UUID> PENDING_PLAYERS = ConcurrentHashMap.newKeySet();
+	private static final Map<UUID, Long> PENDING_PLAYERS = new ConcurrentHashMap<>();
+	private static final boolean DEBUG_METRICS = Boolean.getBoolean("mineassist.debug");
 	private BackendCommandSupport() {
 	}
 
@@ -59,7 +63,7 @@ public final class BackendCommandSupport {
 			source.sendFailure(Component.translatable("command.mineassist.request.invalid_question"));
 			return false;
 		}
-		if (!PENDING_PLAYERS.add(source.getPlayer().getUUID())) {
+		if (PENDING_PLAYERS.putIfAbsent(source.getPlayer().getUUID(), System.nanoTime()) != null) {
 			source.sendFailure(Component.translatable("command.mineassist.request.busy"));
 			return false;
 		}
@@ -102,12 +106,17 @@ public final class BackendCommandSupport {
 		PENDING_PLAYERS.remove(source.getPlayer().getUUID());
 	}
 
-	public static void sendAssistant(CommandSourceStack source, String json, String expectedMode, Set<BlockPositionDto> allowedTargets) {
+	public static void sendAssistant(CommandSourceStack source, String json, String expectedMode, Set<BlockPositionDto> allowedTargets, RequestMetrics metrics) {
 		var player = source.getPlayer();
 		var dimension = player.level().dimension();
+		long networkStarted = System.nanoTime();
+		Long requestStarted = PENDING_PLAYERS.get(player.getUUID());
 		source.sendSuccess(() -> Component.translatable("command.mineassist.backend.analyzing"), false);
 		BackendClient.getInstance().assist(json).whenComplete((envelope, error) -> {
-			PENDING_PLAYERS.remove(player.getUUID());
+			if (requestStarted != null) {
+				PENDING_PLAYERS.remove(player.getUUID(), requestStarted);
+			}
+			double networkMs = (System.nanoTime() - networkStarted) / 1_000_000.0;
 			source.getServer().execute(() -> {
 				// Do not deliver a previous session's result after reconnecting.
 				if (source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) {
@@ -124,6 +133,14 @@ public final class BackendCommandSupport {
 					return;
 				}
 				showResponse(source, envelope.response());
+				if (DEBUG_METRICS) {
+					double totalMs = (System.nanoTime() - (requestStarted == null ? networkStarted : requestStarted)) / 1_000_000.0;
+					String details = String.format(Locale.ROOT,
+						"scan=%.2fms (%d read, %d relevant, %d skipped), context=%.2fms, JSON=%.2fms, HTTP=%.2fms, total=%.2fms",
+						metrics.scanMs(), metrics.scannedBlocks(), metrics.relevantBlocks(), metrics.skippedBlocks(), metrics.contextMs(), metrics.serializationMs(), networkMs, totalMs);
+					MineAssist.LOGGER.info("MineAssist timings: {} backend={}", details, envelope.response().timings());
+					source.sendSuccess(() -> Component.literal("[MineAssist/debug] " + details), false);
+				}
 				if (ServerPlayNetworking.canSend(player, AssistantDisplayPayload.TYPE)) {
 					var response = envelope.response();
 					ServerPlayNetworking.send(player, new AssistantDisplayPayload(dimension.location().toString(), response.mode(), response.llmStatus(), response.answer(),

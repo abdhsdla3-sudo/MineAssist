@@ -11,6 +11,7 @@ import com.mineassist.dto.AiRequestDto;
 import com.mineassist.dto.StructureBlockDto;
 import com.mineassist.dto.StructureContextDto;
 import com.mineassist.serialization.MineAssistJson;
+import com.mineassist.network.RequestMetrics;
 import com.mojang.brigadier.Command;
 import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
@@ -48,6 +49,7 @@ public final class EngineeringCommand {
 		if (!accepted && !BackendCommandSupport.beginRequest(source, question)) {
 			return 0;
 		}
+		long started = System.nanoTime();
 		StructureScanResult scanResult = WorldStructureScanner.scan(player);
 
 		source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.header"), false);
@@ -59,11 +61,14 @@ public final class EngineeringCommand {
 		}
 
 		StructureContextDto structureContext = StructureContextCollector.collect(player.level(), scanResult);
-		String json = MineAssistJson.serialize(AiRequestDto.engineering(
+		AiRequestDto request = AiRequestDto.engineering(
 			question,
 			PlayerContextCollector.collect(player),
 			structureContext
-		));
+		);
+		long collected = System.nanoTime();
+		String json = MineAssistJson.serialize(request);
+		long serialized = System.nanoTime();
 		var targetPosition = structureContext.target().position();
 		source.sendSuccess(() -> Component.translatable(
 			"command.mineassist.engineering.target",
@@ -107,7 +112,9 @@ public final class EngineeringCommand {
 			json.getBytes(StandardCharsets.UTF_8).length
 		), false);
 		BackendCommandSupport.sendAssistant(source, json, "engineering", structureContext.structureBlocks().stream()
-			.map(StructureBlockDto::position).collect(Collectors.toUnmodifiableSet()));
+			.map(StructureBlockDto::position).collect(Collectors.toUnmodifiableSet()), new RequestMetrics(
+			(collected - started) / 1_000_000.0, (serialized - collected) / 1_000_000.0,
+			scanResult.elapsedNanos() / 1_000_000.0, scanResult.scannedBlocks(), structureContext.structureBlocks().size(), scanResult.skippedBlocks()));
 
 		return Command.SINGLE_SUCCESS;
 	}

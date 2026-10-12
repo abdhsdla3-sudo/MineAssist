@@ -36,11 +36,11 @@ class RuleAnalysis:
         }
 
 
-def analyze_request(request: ParsedRequest) -> RuleAnalysis:
+def analyze_request(request: ParsedRequest, graph: StructureGraph | None = None) -> RuleAnalysis:
     if request.structure is None:
         return RuleAnalysis(())
 
-    graph = build_structure_graph(request.structure)
+    graph = build_structure_graph(request.structure) if graph is None else graph
     findings = [
         *_find_locked_hoppers(request.structure.blocks),
         *_find_furnaces_without_fuel(request.structure.blocks),

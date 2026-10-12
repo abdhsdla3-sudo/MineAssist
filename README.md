@@ -27,6 +27,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 클라이언트 HUD에 답변 요약을 15초 표시 (최대 3줄)
 - 문제 블록 최대 8개를 주황색 파티클로 15초 표시 (32블록 이내, 로드된 블록만)
 - `/ai <질문>` 통합 명령: 질문을 먼저 분기한 뒤 필요한 플레이어/구조 정보만 수집
+- 스캔·Context·JSON·HTTP·전체 요청 시간과 Backend graph/rules/retrieval/LLM 시간 측정
 - 임베딩/Vector DB 미구현, 실제 LLM 모델 설치·추론 미검증
 
 ## 요구 사항
@@ -44,7 +45,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.16.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.17.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -121,3 +122,13 @@ gradlew.bat -PclientGameTests :fabric:runClientGameTest --no-daemon --console=pl
 ```
 
 선택적으로 `"-PcompatModsDir=%COMPAT_MODS_DIR%"`도 지정하면 Sodium을 테스트 폴더에만 복사합니다. 테스트용 모드는 배포 JAR에 포함되지 않습니다. 체력·허기 수집, Hopper/Furnace 실제 인벤토리, 규칙 진단, HTTP 왕복, 채팅·HUD 전달, 접속 종료 시 HUD 초기화를 검사합니다. 스크린샷은 테스트 폴더의 `screenshots`에 생성됩니다. 실제 LLM 추론은 이 테스트에 포함되지 않습니다.
+
+## 성능 확인
+
+개발 실행이나 실제 월드 테스트에 `-PdebugMetrics`를 추가하면 숫자만 포함한 시간 측정 결과를 로그와 채팅에 표시합니다. 배포 클라이언트에서는 Java 실행 옵션 `-Dmineassist.debug=true`로 활성화할 수 있습니다. 기본값은 숨김입니다.
+
+```bat
+gradlew.bat -PclientGameTests -PdebugMetrics :fabric:runClientGameTest --no-daemon --console=plain
+```
+
+`contextMs`는 스캔과 DTO 수집을 포함하며 `scanMs`는 그 부분 시간입니다. `HTTP`는 Backend 분석 시간을 포함하는 왕복 시간이고 `total`은 `/ai` 분기부터 응답 표시까지 포함합니다. Backend `timings`의 `backendTotalMs`는 구조 분석·규칙·검색·모델·응답 생성 시간이며 HTTP 전송/JSON 파싱 시간은 제외합니다. 비활성 모델의 `llmMs`는 0입니다. 이 숫자들은 서로 겹치는 구간이 있어 단순 합산하지 않습니다. 구조 그래프는 한 요청에서 한 번 생성해 규칙 분석과 LLM 요약에서 재사용합니다.

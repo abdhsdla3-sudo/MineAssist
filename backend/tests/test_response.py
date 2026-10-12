@@ -72,6 +72,13 @@ class ResponseTest(unittest.TestCase):
         self.assertNotIn("occupiedSlots", prompt)
         self.assertNotIn('"x":1.5', prompt)
 
+    def test_timings_are_nonnegative_and_disabled_llm_has_zero_cost(self) -> None:
+        result = generate_response(self.request(True), self.retriever, DisabledProvider())
+        self.assertEqual({"graphMs", "rulesMs", "retrievalMs", "llmMs", "backendTotalMs"}, set(result.timings))
+        self.assertTrue(all(value >= 0 for value in result.timings.values()))
+        self.assertEqual(0, result.timings["llmMs"])
+        self.assertGreaterEqual(result.timings["backendTotalMs"], sum(value for key, value in result.timings.items() if key != "backendTotalMs"))
+
 
 if __name__ == "__main__":
     unittest.main()

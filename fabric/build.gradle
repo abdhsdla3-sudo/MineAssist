@@ -75,6 +75,12 @@ if (compatModsDir) {
 	}
 }
 
+if (providers.gradleProperty('debugMetrics').isPresent()) {
+	loom.runs.configureEach {
+		vmArg '-Dmineassist.debug=true'
+	}
+}
+
 processResources {
 	inputs.property 'version', project.version
 

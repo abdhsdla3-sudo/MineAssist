@@ -22,6 +22,7 @@ public final class WorldStructureScanner {
 	}
 
 	public static StructureScanResult scan(ServerPlayer player) {
+		long started = System.nanoTime();
 		Vec3 eyePosition = player.getEyePosition();
 		Vec3 rayEnd = eyePosition.add(player.getViewVector(1.0F).scale(LOOK_DISTANCE));
 		HitResult hitResult = player.level().clip(new ClipContext(
@@ -39,36 +40,43 @@ public final class WorldStructureScanner {
 		ServerLevel level = player.level();
 		BlockPos targetPosition = blockHitResult.getBlockPos().immutable();
 		BlockState targetState = level.getBlockState(targetPosition);
-		List<StructureBlockRef> structureBlocks = scanAround(level, targetPosition);
+		NearbyScan nearby = scanAround(level, targetPosition);
 
 		return new StructureScanResult(
 			Optional.of(targetPosition),
 			Optional.of(targetState),
-			structureBlocks
+			nearby.blocks(), nearby.scanned(), nearby.skipped(), System.nanoTime() - started
 		);
 	}
 
-	private static List<StructureBlockRef> scanAround(ServerLevel level, BlockPos center) {
+	private record NearbyScan(List<StructureBlockRef> blocks, int scanned, int skipped) {
+	}
+
+	private static NearbyScan scanAround(ServerLevel level, BlockPos center) {
 		BlockPos minimum = center.offset(-SCAN_RADIUS, -SCAN_RADIUS, -SCAN_RADIUS);
 		BlockPos maximum = center.offset(SCAN_RADIUS, SCAN_RADIUS, SCAN_RADIUS);
 		List<StructureBlockRef> results = new ArrayList<>();
+		int scanned = 0;
+		int skipped = 0;
 
 		for (BlockPos position : BlockPos.betweenClosed(minimum, maximum)) {
 			if (!level.isInWorldBounds(position) || !level.hasChunk(
 				SectionPos.blockToSectionCoord(position.getX()),
 				SectionPos.blockToSectionCoord(position.getZ())
 			)) {
+				skipped++;
 				continue;
 			}
 
 			BlockState state = level.getBlockState(position);
+			scanned++;
 			StructureBlockType type = classify(state);
 			if (type != null) {
 				results.add(new StructureBlockRef(type, position.immutable(), state));
 			}
 		}
 
-		return results;
+		return new NearbyScan(results, scanned, skipped);
 	}
 
 	private static StructureBlockType classify(BlockState state) {

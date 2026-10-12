@@ -1,13 +1,37 @@
 from __future__ import annotations
 
 import unittest
+from copy import deepcopy
 
 from mineassist_backend.parser import parse_request
 from mineassist_backend.rules import analyze_request
-from tests.fixtures import automatic_smelter_request, item
+from tests.fixtures import automatic_smelter_request, engineering_request, item
 
 
 class RuleEngineTest(unittest.TestCase):
+    def test_enabled_hopper_can_pull_from_locked_hopper(self) -> None:
+        request = engineering_request()
+        upper = request["structure"]["structureBlocks"][0]
+        lower = deepcopy(upper)
+        lower["position"]["y"] -= 1
+        upper["state"]["properties"]["enabled"] = "false"
+        upper["blockEntity"]["inventory"]["occupiedSlots"] = [{"slot": 0, "section": "container", "item": item()}]
+        lower["blockEntity"]["inventory"]["occupiedSlots"] = [{"slot": index, "section": "container", "item": item(count=64)} for index in range(5)]
+        request["structure"]["structureBlocks"].append(lower)
+        findings = analyze_request(parse_request(request)).findings
+        blocked = [finding for finding in findings if finding.code == "OUTPUT_BLOCKED"]
+        self.assertEqual(1, len(blocked))
+        self.assertEqual("HOPPER_PULL", blocked[0].evidence["edgeType"])
+
+    def test_missing_chest_type_is_not_assumed_single(self) -> None:
+        request = automatic_smelter_request()
+        hopper = request["structure"]["structureBlocks"][3]
+        chest = request["structure"]["structureBlocks"][4]
+        chest["state"]["properties"].pop("type")
+        hopper["blockEntity"]["inventory"]["occupiedSlots"] = [{"slot": 0, "section": "container", "item": item()}]
+        chest["blockEntity"]["inventory"]["occupiedSlots"] = [{"slot": index, "section": "container", "item": item(count=64)} for index in range(27)]
+        self.assertNotIn("OUTPUT_BLOCKED", self._codes(analyze_request(parse_request(request))))
+
     def test_missing_lit_state_is_not_assumed_false(self) -> None:
         request = automatic_smelter_request()
         furnace = request["structure"]["structureBlocks"][2]

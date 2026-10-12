@@ -3,10 +3,58 @@ from __future__ import annotations
 import unittest
 
 from mineassist_backend.parser import RequestValidationError, parse_request
-from tests.fixtures import engineering_request, player_context
+from tests.fixtures import engineering_request, player_context, item
 
 
 class ParserTest(unittest.TestCase):
+    def test_snapshot_mappings_cannot_be_mutated(self) -> None:
+        raw = engineering_request()
+        parsed = parse_request(raw)
+        with self.assertRaises(TypeError):
+            parsed.structure.blocks[0].properties["enabled"] = "false"
+        with self.assertRaises(TypeError):
+            parsed.player.equipment["head"] = parsed.player.main_hand
+        raw["structure"]["structureBlocks"][0]["state"]["properties"]["enabled"] = "false"
+        self.assertEqual("true", parsed.structure.blocks[0].properties["enabled"])
+
+    def test_duplicate_and_invalid_player_inventory_rejected(self) -> None:
+        for slots in (
+            [{"slot": 0, "section": "hotbar", "item": item()}] * 2,
+            [{"slot": 36, "section": "main", "item": item()}],
+            [{"slot": 0, "section": "fuel", "item": item()}],
+        ):
+            raw = engineering_request()
+            raw["player"]["inventory"] = slots
+            with self.subTest(slots=slots), self.assertRaises(RequestValidationError):
+                parse_request(raw)
+
+    def test_invalid_player_statistics_rejected(self) -> None:
+        for field, value in (("health", -1), ("health", 21), ("maxHealth", 0), ("hunger", 21), ("saturation", -1), ("x", 10 ** 1000)):
+            raw = engineering_request()
+            raw["player"][field] = value
+            with self.subTest(field=field), self.assertRaises(RequestValidationError):
+                parse_request(raw)
+
+    def test_role_inventory_contract_rejected(self) -> None:
+        raw = engineering_request()
+        raw["structure"]["structureBlocks"][0]["blockEntity"]["inventory"]["size"] = 27
+        with self.assertRaises(RequestValidationError):
+            parse_request(raw)
+        raw = engineering_request()
+        raw["structure"]["structureBlocks"][0]["state"]["properties"]["facing"] = "up"
+        with self.assertRaises(RequestValidationError):
+            parse_request(raw)
+
+    def test_basic_rejects_structure_and_oversized_question(self) -> None:
+        raw = engineering_request()
+        raw["mode"] = "basic"
+        with self.assertRaises(RequestValidationError):
+            parse_request(raw)
+        raw = engineering_request()
+        raw["question"] = "x" * 501
+        with self.assertRaises(RequestValidationError):
+            parse_request(raw)
+
     def test_duplicate_block_positions_are_rejected(self) -> None:
         request = engineering_request()
         request["structure"]["structureBlocks"] *= 2

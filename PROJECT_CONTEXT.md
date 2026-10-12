@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.17.0`
+- 프로젝트 버전: `0.17.1`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -85,6 +85,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하고 Backend `/assist` 결과를 채팅에 표시
 - `/eng`는 8블록 이내의 시선 블록을 기준으로 반경 6블록의 Hopper, Chest, Furnace를 서버에서 스캔
 - 스캔 결과를 좌표, 정렬된 BlockState 속성, BlockEntity 종류, 컨테이너 크기와 사용 슬롯 DTO로 변환
+- BlockState 속성은 Minecraft Property의 표준 문자열로 직렬화하며 실제 상자의 `type=single`을 월드 테스트로 검증
 - Furnace 인벤토리는 `input`, `fuel`, `output` 슬롯 역할을 구분
 - 요청 JSON schema version은 `2`이며 아이템별 `maxStackSize`를 포함. Backend는 v1도 읽으며 누락된 최대 스택 크기는 추측하지 않음
 - Gson은 Minecraft 제공 버전을 사용하고 별도 JSON dependency를 추가하지 않음
@@ -101,6 +102,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `-PclientGameTests :fabric:runClientGameTest`는 테스트 전용 싱글플레이 월드에서 실제 Player/BlockEntity 수집과 Backend 왕복·채팅/HUD를 검증. 배포 JAR에 테스트 코드는 포함하지 않음
 - Phase 18 `/ai <질문>`은 질문만 `/route`에 보내 Python 키워드 Intent Router로 분기한 뒤 필요한 Context를 수집. Basic은 주변 구조 스캔 없음. `/basic`, `/eng`는 명시적 모드 선택으로 유지
 - Phase 19는 스캔 블록 수·관련 블록 수·스킵 수, scan/context/serialization/HTTP/total 시간과 Backend graph/rules/retrieval/LLM 시간을 측정. `-PdebugMetrics`로 개발 표시 활성화. 그래프는 요청 내 재사용
+- 안정성 보강: 불변 snapshot mapping, 인벤토리 슬롯 검증, HTTP 연결 8개/읽기 5초 제한, JSON 깊이·숫자 검증. Hopper push/pull은 각각 보존하며 다른 호퍼가 잠긴 호퍼에서 당길 수 있는 경우를 처리
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 
 ## 작업 원칙

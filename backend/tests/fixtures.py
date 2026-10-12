@@ -70,6 +70,8 @@ def engineering_request() -> dict:
 def automatic_smelter_request() -> dict:
     def block(role: str, block_id: str, y: int, facing: str | None = None) -> dict:
         properties = {} if facing is None else {"enabled": "true", "facing": facing}
+        if role == "CHEST":
+            properties["type"] = "single"
         inventory_size = {"CHEST": 27, "HOPPER": 5, "FURNACE": 3}[role]
         return {
             "role": role,

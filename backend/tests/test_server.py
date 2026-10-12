@@ -2,7 +2,10 @@ from __future__ import annotations
 
 import json
 import threading
+import socket
+import time
 import unittest
+from unittest.mock import patch
 from http import HTTPStatus
 from http.client import HTTPConnection
 
@@ -57,6 +60,51 @@ class ServerTest(unittest.TestCase):
         status, payload = self.request("POST", "/echo", b"{")
         self.assertEqual(HTTPStatus.BAD_REQUEST, status)
         self.assertEqual("invalid_json", payload["code"])
+
+    def test_nonfinite_and_deep_json_rejected_without_breaking_server(self) -> None:
+        for body in (b'{"number":NaN}', b'{"value":' + b'[' * 1100 + b'0' + b']' * 1100 + b'}', b'{"value":' + b'9' * 5000 + b'}'):
+            with self.subTest(size=len(body)):
+                status, payload = self.request("POST", "/echo", body)
+                self.assertEqual(HTTPStatus.BAD_REQUEST, status)
+                self.assertEqual("invalid_json", payload["code"])
+        self.assertEqual(HTTPStatus.OK, self.request("GET", "/health")[0])
+
+    def test_incomplete_body_times_out(self) -> None:
+        connection = HTTPConnection("127.0.0.1", self.port, timeout=2)
+        with patch("mineassist_backend.server.REQUEST_READ_TIMEOUT", 0.1):
+            connection.request("POST", "/echo", body=b"{", headers={"Content-Length": "10"})
+            response = connection.getresponse()
+            self.assertEqual(HTTPStatus.REQUEST_TIMEOUT, response.status)
+            self.assertEqual("request_timeout", json.loads(response.read())["code"])
+        connection.close()
+
+    def test_connection_limit_returns_busy(self) -> None:
+        server = create_server(port=0, llm_config=LLMConfig())
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        clients = []
+        try:
+            for _ in range(8):
+                client = socket.create_connection(("127.0.0.1", server.server_port), timeout=2)
+                client.sendall(b"GET /health HTTP/1.1\r\n")
+                clients.append(client)
+            deadline = time.monotonic() + 2
+            while server.connection_slots._value != 0 and time.monotonic() < deadline:
+                time.sleep(0.01)
+            connection = HTTPConnection("127.0.0.1", server.server_port, timeout=2)
+            connection.request("GET", "/health")
+            response = connection.getresponse()
+            payload = json.loads(response.read())
+            connection.close()
+            self.assertEqual(HTTPStatus.SERVICE_UNAVAILABLE, response.status)
+            self.assertEqual("server_busy", payload["code"])
+        finally:
+            for client in clients:
+                client.shutdown(socket.SHUT_RDWR)
+                client.close()
+            server.shutdown()
+            server.server_close()
+            thread.join(timeout=2)
 
     def test_parse_endpoint(self) -> None:
         request = engineering_request()

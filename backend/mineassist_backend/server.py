@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import threading
+import socket
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
@@ -21,11 +22,16 @@ API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
 DEFAULT_PORT = 8765
 MAX_REQUEST_BYTES = 1_048_576
+REQUEST_READ_TIMEOUT = 5.0
 
 
 class MineAssistRequestHandler(BaseHTTPRequestHandler):
     protocol_version = "HTTP/1.1"
     server_version = "MineAssistBackend"
+
+    def setup(self) -> None:
+        super().setup()
+        self.connection.settimeout(REQUEST_READ_TIMEOUT)
 
     def do_GET(self) -> None:
         if self._path() != "/health":
@@ -134,8 +140,19 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             return None
 
         try:
-            payload = json.loads(self.rfile.read(length).decode("utf-8"))
-        except (UnicodeDecodeError, json.JSONDecodeError):
+            body = self.rfile.read(length)
+            if len(body) != length:
+                self._send_error(HTTPStatus.BAD_REQUEST, "incomplete_body", "Incomplete request body")
+                return None
+            payload = json.loads(body.decode("utf-8"), parse_constant=_reject_json_constant)
+            _check_json_depth(payload)
+        except TimeoutError:
+            self._send_error(HTTPStatus.REQUEST_TIMEOUT, "request_timeout", "Request body read timed out")
+            return None
+        except OSError:
+            self.close_connection = True
+            return None
+        except (UnicodeDecodeError, ValueError, RecursionError):
             self._send_error(HTTPStatus.BAD_REQUEST, "invalid_json", "Request body must be valid UTF-8 JSON")
             return None
 
@@ -149,12 +166,16 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
     def _send_json(self, status: HTTPStatus, payload: dict[str, Any]) -> None:
         body = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
-        self.send_response(status.value)
-        self.send_header("Content-Type", "application/json; charset=utf-8")
-        self.send_header("Content-Length", str(len(body)))
-        self.send_header("Connection", "close")
-        self.end_headers()
-        self.wfile.write(body)
+        try:
+            self.send_response(status.value)
+            self.send_header("Content-Type", "application/json; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Connection", "close")
+            self.end_headers()
+            self.wfile.write(body)
+        except OSError:
+            # Disconnects during response delivery are not backend failures.
+            self.close_connection = True
 
 
 class MineAssistServer(ThreadingHTTPServer):
@@ -164,7 +185,46 @@ class MineAssistServer(ThreadingHTTPServer):
         self.llm_config = llm_config
         self.llm_provider = create_provider(llm_config)
         self.assistant_slots = threading.BoundedSemaphore(2)
+        self.connection_slots = threading.BoundedSemaphore(8)
         super().__init__((host, port), MineAssistRequestHandler)
+
+    def process_request(self, request: socket.socket, client_address: tuple[str, int]) -> None:
+        if not self.connection_slots.acquire(blocking=False):
+            body = b'{"status":"error","code":"server_busy","message":"Server is busy"}'
+            try:
+                request.sendall(b"HTTP/1.1 503 Service Unavailable\r\nContent-Type: application/json\r\nConnection: close\r\nContent-Length: " + str(len(body)).encode("ascii") + b"\r\n\r\n" + body)
+            except OSError:
+                pass
+            finally:
+                self.shutdown_request(request)
+            return
+        try:
+            super().process_request(request, client_address)
+        except Exception:
+            self.connection_slots.release()
+            raise
+
+    def process_request_thread(self, request: socket.socket, client_address: tuple[str, int]) -> None:
+        try:
+            super().process_request_thread(request, client_address)
+        finally:
+            self.connection_slots.release()
+
+
+def _reject_json_constant(value: str) -> None:
+    raise ValueError("JSON numeric constants must be finite")
+
+
+def _check_json_depth(value: Any) -> None:
+    pending = [(value, 0)]
+    while pending:
+        current, depth = pending.pop()
+        if depth > 32:
+            raise ValueError("JSON nesting is too deep")
+        if isinstance(current, dict):
+            pending.extend((child, depth + 1) for child in current.values())
+        elif isinstance(current, list):
+            pending.extend((child, depth + 1) for child in current)
 
 
 def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None) -> MineAssistServer:

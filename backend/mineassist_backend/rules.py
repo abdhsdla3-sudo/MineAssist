@@ -55,7 +55,7 @@ def _find_locked_hoppers(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
         Finding(
             code="HOPPER_LOCKED",
             severity="error",
-            message="The hopper is powered and cannot transfer items.",
+            message="The hopper is powered and cannot perform its own transfers.",
             targets=(block.position,),
             evidence={"enabled": "false"},
         )
@@ -90,6 +90,7 @@ def _find_furnaces_without_fuel(blocks: tuple[BlockSnapshot, ...]) -> list[Findi
 def _find_blocked_outputs(graph: StructureGraph) -> list[Finding]:
     blocks_by_node = {node.node_id: node.block for node in graph.nodes}
     findings: list[Finding] = []
+    reported_pairs: set[tuple[str, str]] = set()
     for edge in graph.edges:
         source = blocks_by_node[edge.source]
         destination = blocks_by_node[edge.target]
@@ -97,15 +98,19 @@ def _find_blocked_outputs(graph: StructureGraph) -> list[Finding]:
         # halves. Do not infer either from a single generic container snapshot.
         if destination.role == "FURNACE":
             continue
-        if destination.role == "CHEST" and destination.properties.get("type", "single") != "single":
+        if destination.role == "CHEST" and destination.properties.get("type") != "single":
             continue
-        if source.role == "HOPPER" and source.properties.get("enabled") == "false":
+        if edge.edge_type == "HOPPER_PUSH" and source.properties.get("enabled") != "true":
             continue
-        if destination.role == "HOPPER" and edge.edge_type == "HOPPER_PULL" and destination.properties.get("enabled") == "false":
+        if edge.edge_type == "HOPPER_PULL" and destination.properties.get("enabled") != "true":
             continue
         destination_inventory = _inventory(destination)
         if not _has_transferable_output(source) or not _is_full(destination_inventory):
             continue
+        pair = (edge.source, edge.target)
+        if pair in reported_pairs:
+            continue
+        reported_pairs.add(pair)
         findings.append(
             Finding(
                 code="OUTPUT_BLOCKED",

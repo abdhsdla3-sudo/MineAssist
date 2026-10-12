@@ -14,6 +14,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
+import net.minecraft.world.Container;
+import net.minecraft.world.level.block.HopperBlock;
 
 public final class MineAssistClientGameTest implements FabricClientGameTest {
 	@Override
@@ -71,6 +73,49 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			context.waitTicks(20);
 			singleplayer.getClientWorld().waitForChunksRender();
 			context.takeScreenshot("mineassist-engineering-answer");
+
+			BlockPos destination = hopper.below();
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				level.setBlock(hopper.west(), Blocks.AIR.defaultBlockState(), 3);
+				level.setBlock(destination, Blocks.CHEST.defaultBlockState(), 3);
+				Container chest = (Container) level.getBlockEntity(destination);
+				for (int slot = 0; slot < chest.getContainerSize(); slot++) {
+					chest.setItem(slot, new ItemStack(Items.COBBLESTONE, 64));
+				}
+				((Container) level.getBlockEntity(hopper)).setItem(0, new ItemStack(Items.COBBLESTONE));
+				var player = server.getPlayerList().getPlayers().getFirst();
+				var structure = StructureContextCollector.collect(level, WorldStructureScanner.scan(player));
+				var chestSnapshot = structure.structureBlocks().stream()
+					.filter(block -> block.position().y() == destination.getY() && block.state().blockId().equals("minecraft:chest"))
+					.findFirst().orElseThrow();
+				if (!"single".equals(chestSnapshot.state().properties().get("type"))) {
+					throw new AssertionError("Block state properties must use canonical Minecraft names");
+				}
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 호퍼가 왜 아이템을 안 옮겨?");
+			});
+			context.waitFor(client -> current() != null && current().targets().contains(destination) && !current().targets().contains(hopper), 600);
+			context.waitTicks(20);
+			context.takeScreenshot("mineassist-output-blocked");
+
+			BlockPos upper = new BlockPos(3, 5, 3);
+			BlockPos lower = upper.below();
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				level.setBlock(upper, Blocks.HOPPER.defaultBlockState(), 3);
+				level.setBlock(lower, Blocks.HOPPER.defaultBlockState(), 3);
+				level.setBlock(upper.west(), Blocks.REDSTONE_BLOCK.defaultBlockState(), 3);
+				((Container) level.getBlockEntity(upper)).setItem(0, new ItemStack(Items.COBBLESTONE, 64));
+			});
+			context.waitTicks(40);
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				if (level.getBlockState(upper).getValue(HopperBlock.ENABLED)
+					|| !level.getBlockState(lower).getValue(HopperBlock.ENABLED)
+					|| ((Container) level.getBlockEntity(lower)).getItem(0).isEmpty()) {
+					throw new AssertionError("Enabled lower hopper should pull from a locked upper hopper");
+				}
+			});
 		}
 		context.waitFor(client -> current() == null);
 	}

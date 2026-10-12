@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from types import MappingProxyType
+from typing import Mapping
 
 
 @dataclass(frozen=True)
@@ -44,8 +46,11 @@ class BlockSnapshot:
     role: str
     position: Position
     block_id: str
-    properties: dict[str, str]
+    properties: Mapping[str, str]
     block_entity: BlockEntitySnapshot | None
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "properties", MappingProxyType(dict(self.properties)))
 
 
 @dataclass(frozen=True)
@@ -61,7 +66,10 @@ class PlayerSnapshot:
     main_hand: ItemStack
     off_hand: ItemStack
     inventory: tuple[InventorySlot, ...]
-    equipment: dict[str, ItemStack]
+    equipment: Mapping[str, ItemStack]
+
+    def __post_init__(self) -> None:
+        object.__setattr__(self, "equipment", MappingProxyType(dict(self.equipment)))
 
 
 @dataclass(frozen=True)

@@ -33,8 +33,8 @@ def parse_request(payload: dict[str, Any]) -> ParsedRequest:
         raise RequestValidationError(f"request.mode: unsupported mode {mode!r}")
 
     question = _string(payload, "question", "request").strip()
-    if not question:
-        raise RequestValidationError("request.question: must not be empty")
+    if not question or len(question) > 500:
+        raise RequestValidationError("request.question: must be non-blank and at most 500 characters")
 
     player = _parse_player(_object(payload, "player", "request"), "request.player", schema_version)
     raw_structure = payload.get("structure")
@@ -45,6 +45,8 @@ def parse_request(payload: dict[str, Any]) -> ParsedRequest:
     )
     if mode == "engineering" and structure is None:
         raise RequestValidationError("request.structure: required for engineering mode")
+    if mode == "basic" and structure is not None:
+        raise RequestValidationError("request.structure: basic mode must not include a structure")
 
     return ParsedRequest(schema_version, mode, question, player, structure)
 
@@ -59,7 +61,7 @@ def _parse_player(value: dict[str, Any], path: str, schema_version: int) -> Play
         )
         for name in ("head", "chest", "legs", "feet")
     }
-    return PlayerSnapshot(
+    player = PlayerSnapshot(
         x=_number(value, "x", path),
         y=_number(value, "y", path),
         z=_number(value, "z", path),
@@ -76,6 +78,14 @@ def _parse_player(value: dict[str, Any], path: str, schema_version: int) -> Play
         ),
         equipment=equipment,
     )
+    if not 0 <= player.hunger <= 20 or player.health < 0 or player.max_health <= 0 or player.health > player.max_health or player.saturation < 0:
+        raise RequestValidationError(f"{path}: invalid health, hunger, or saturation")
+    if len(player.inventory) > 36 or len({slot.slot for slot in player.inventory}) != len(player.inventory):
+        raise RequestValidationError(f"{path}.inventory: too many or duplicate slots")
+    for slot in player.inventory:
+        if not 0 <= slot.slot < 36 or slot.section != ("hotbar" if slot.slot < 9 else "main"):
+            raise RequestValidationError(f"{path}.inventory: invalid slot index or section")
+    return player
 
 
 def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> StructureSnapshot:
@@ -96,6 +106,17 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
     for block in structure.blocks:
         if block.block_id not in supported.get(block.role, set()):
             raise RequestValidationError(f"{path}: unsupported block role/id combination")
+        inventory = None if block.block_entity is None else block.block_entity.inventory
+        if inventory is not None:
+            expected_size = {"HOPPER": 5, "CHEST": 27, "FURNACE": 3}[block.role]
+            if inventory.size != expected_size:
+                raise RequestValidationError(f"{path}: inventory size does not match block role")
+            for slot in inventory.occupied_slots:
+                expected_section = ("input", "fuel", "output")[slot.slot] if block.role == "FURNACE" else "container"
+                if slot.section != expected_section:
+                    raise RequestValidationError(f"{path}: inventory section does not match slot")
+        if block.role == "HOPPER" and block.properties.get("facing") == "up":
+            raise RequestValidationError(f"{path}: hopper cannot face up")
     return structure
 
 
@@ -204,6 +225,8 @@ def _list(value: dict[str, Any], key: str, path: str) -> list[Any]:
     result = value.get(key)
     if not isinstance(result, list):
         raise RequestValidationError(f"{path}.{key}: expected array")
+    if len(result) > 2197:
+        raise RequestValidationError(f"{path}.{key}: array is too large")
     return result
 
 
@@ -211,6 +234,8 @@ def _string(value: dict[str, Any], key: str, path: str) -> str:
     result = value.get(key)
     if not isinstance(result, str):
         raise RequestValidationError(f"{path}.{key}: expected string")
+    if len(result) > 4096:
+        raise RequestValidationError(f"{path}.{key}: string is too large")
     return result
 
 
@@ -218,6 +243,8 @@ def _integer(value: dict[str, Any], key: str, path: str) -> int:
     result = value.get(key)
     if isinstance(result, bool) or not isinstance(result, int):
         raise RequestValidationError(f"{path}.{key}: expected integer")
+    if not -(2 ** 31) <= result < 2 ** 31:
+        raise RequestValidationError(f"{path}.{key}: integer outside 32-bit range")
     return result
 
 
@@ -225,7 +252,10 @@ def _number(value: dict[str, Any], key: str, path: str) -> float:
     result = value.get(key)
     if isinstance(result, bool) or not isinstance(result, (int, float)):
         raise RequestValidationError(f"{path}.{key}: expected number")
-    number = float(result)
+    try:
+        number = float(result)
+    except OverflowError as error:
+        raise RequestValidationError(f"{path}.{key}: expected finite number") from error
     if not math.isfinite(number):
         raise RequestValidationError(f"{path}.{key}: expected finite number")
     return number

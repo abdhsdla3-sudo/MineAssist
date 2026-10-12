@@ -6,7 +6,6 @@ from .models import BlockSnapshot, Position, StructureSnapshot
 
 FACING_OFFSETS = {
     "down": (0, -1, 0),
-    "up": (0, 1, 0),
     "north": (0, 0, -1),
     "south": (0, 0, 1),
     "west": (-1, 0, 0),
@@ -66,7 +65,7 @@ def build_structure_graph(structure: StructureSnapshot) -> StructureGraph:
         for block in sorted(structure.blocks, key=lambda value: _position_key(value.position))
     )
     edges: list[GraphEdge] = []
-    connected_pairs: set[tuple[str, str]] = set()
+    connected_pairs: set[tuple[str, str, str]] = set()
 
     # A hopper pushes toward its facing direction.
     for block in structure.blocks:
@@ -93,12 +92,12 @@ def build_structure_graph(structure: StructureSnapshot) -> StructureGraph:
 
 def _add_edge(
     edges: list[GraphEdge],
-    connected_pairs: set[tuple[str, str]],
+    connected_pairs: set[tuple[str, str, str]],
     source: BlockSnapshot,
     target: BlockSnapshot,
     edge_type: str,
 ) -> None:
-    pair = (_node_id(source.position), _node_id(target.position))
+    pair = (_node_id(source.position), _node_id(target.position), edge_type)
     if pair in connected_pairs:
         return
     connected_pairs.add(pair)

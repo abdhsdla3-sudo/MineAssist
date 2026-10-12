@@ -101,7 +101,7 @@ class OllamaProvider:
             if len(body) > MAX_RESPONSE_BYTES:
                 raise LLMUnavailableError("LLM response is too large")
             result = json.loads(body.decode("utf-8"))
-        except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, json.JSONDecodeError) as error:
+        except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
             # Do not expose upstream bodies, model prompts, or context in errors.
             raise LLMUnavailableError("Local LLM request failed") from error
         if not isinstance(result, dict) or result.get("error") or result.get("done") is not True:

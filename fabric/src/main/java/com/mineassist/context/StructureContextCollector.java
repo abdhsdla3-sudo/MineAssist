@@ -52,14 +52,18 @@ public final class StructureContextCollector {
 
 	private static BlockStateDto toBlockStateDto(BlockState state) {
 		Map<String, String> properties = new TreeMap<>();
-		for (Map.Entry<Property<?>, Comparable<?>> entry : state.getValues().entrySet()) {
-			properties.put(entry.getKey().getName(), entry.getValue().toString());
+		for (Property<?> property : state.getValues().keySet()) {
+			properties.put(property.getName(), propertyValueName(property, state));
 		}
 
 		return new BlockStateDto(
 			BuiltInRegistries.BLOCK.getKey(state.getBlock()).toString(),
 			properties
 		);
+	}
+
+	private static <T extends Comparable<T>> String propertyValueName(Property<T> property, BlockState state) {
+		return property.getName(state.getValue(property));
 	}
 
 	private static BlockEntityDto toBlockEntityDto(BlockEntity blockEntity) {

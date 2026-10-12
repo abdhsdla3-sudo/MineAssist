@@ -22,7 +22,8 @@ MineAssist/
 │  │  ├─ models.py          (불변 domain model)
 │  │  ├─ graph.py           (Phase 10 Structure Graph)
 │  │  ├─ rules.py           (Phase 11 Rule Engine)
-│  │  └─ rag.py             (Phase 12 키워드 검색 기반)
+│  │  ├─ rag.py             (Phase 12~13 키워드 검색 기반)
+│  │  └─ llm.py             (Phase 14 local Ollama provider)
 │  ├─ tests/
 │  ├─ api/                  (향후 분석 API)
 │  ├─ parser/

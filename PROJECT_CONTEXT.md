@@ -75,11 +75,11 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.11.0`
+- 프로젝트 버전: `0.12.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
-- Python Backend는 health/echo/parse/graph/analyze/retrieve API를 구현. Basic 지식 검색은 키워드 기반이며 임베딩/Vector DB, LLM은 아직 구현하지 않음
+- Python Backend는 health/echo/parse/graph/analyze/retrieve API를 구현. 지식 검색은 키워드 기반이며 임베딩/Vector DB는 미구현. Phase 14 Ollama provider 연결 계층은 구현했으나 모델 설치와 실제 추론은 미검증
 - `/ai status`는 모드 버전과 비동기 Backend health 상태를 확인
 - `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
 - 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하며 미구현 AI 분석 상태를 명확히 표시
@@ -94,6 +94,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `/analyze`는 Rule Engine 근거와 대상 좌표를 반환. Furnace 삽입과 큰 상자의 부분 스냅샷은 OUTPUT_BLOCKED 판정에서 제외
 - `/retrieve`는 한 번 로드한 UTF-8 지식에서 Edition/버전/모드로 필터링하고 키워드 점수로 정렬. 결과 없음은 추측하지 않음
 - Engineering 검색에는 실제 Rule Engine finding code를 추가해 모호한 질문에도 관련 mechanics를 선택
+- LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. 실제 추론 가능 여부는 health에서 아직 검사하지 않음
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 
 ## 작업 원칙

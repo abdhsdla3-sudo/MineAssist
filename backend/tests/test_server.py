@@ -7,13 +7,14 @@ from http import HTTPStatus
 from http.client import HTTPConnection
 
 from mineassist_backend.server import create_server
+from mineassist_backend.llm import LLMConfig
 from tests.fixtures import automatic_smelter_request, engineering_request
 
 
 class ServerTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.server = create_server(port=0)
+        cls.server = create_server(port=0, llm_config=LLMConfig())
         cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
         cls.thread.start()
         cls.port = cls.server.server_port
@@ -39,6 +40,8 @@ class ServerTest(unittest.TestCase):
         self.assertEqual("ok", payload["status"])
         self.assertEqual("mineassist-backend", payload["service"])
         self.assertEqual(1, payload["apiVersion"])
+        self.assertEqual("disabled", payload["llm"]["provider"])
+        self.assertFalse(payload["llm"]["configured"])
 
     def test_echo_preserves_utf8_json(self) -> None:
         request = {"mode": "engineering", "question": "호퍼가 왜 멈췄어?"}

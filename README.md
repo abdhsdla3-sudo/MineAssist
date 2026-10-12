@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~11 및 Phase 12~13의 키워드 검색 기반입니다.
+현재 구현 범위는 Phase 1~11, Phase 12~13의 키워드 검색 기반, Phase 14의 Ollama 연결 계층입니다.
 
 - Minecraft Java Edition 1.21.10
 - Fabric Loader 0.17.3
@@ -21,7 +21,8 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - Rule Engine: `HOPPER_LOCKED`, `NO_FUEL`, 보수적인 `OUTPUT_BLOCKED` 판정
 - Basic 지식 검색: 생존·횃불·작업대의 한국어 요약, 출처와 Edition/버전 필터
 - Engineering 지식 검색: 호퍼 잠금·운반·화로 연료, Rule Engine 결과를 검색에 활용
-- 임베딩/Vector DB와 LLM 미구현
+- 로컬 Ollama provider 추상화, 기본 비활성화, 제한된 응답 크기 및 timeout
+- 임베딩/Vector DB 미구현, 실제 LLM 모델 설치·추론 미검증
 
 ## 요구 사항
 
@@ -38,7 +39,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.11.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.12.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 현재는 키워드 검색으로 임베딩 기반 RAG가 아닙니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다. 게임 명령에는 아직 연결하지 않았습니다.
 
@@ -55,6 +56,20 @@ py -3 -m mineassist_backend
 ```
 
 Backend를 실행한 뒤 게임에서 `/ai status`로 연결 상태를 확인합니다. Backend가 꺼져 있어도 Minecraft는 계속 정상 실행됩니다.
+
+### Ollama 설정 (설치·모델 선택 후)
+
+현재는 모델이 없어도 Backend를 사용할 수 있으며 LLM 기본값은 `disabled`입니다. 연결 계층은 공식 Ollama `/api/chat`의 비스트리밍 요청을 사용합니다. 아직 게임 응답에는 연결하지 않았습니다. 실제 모델 다운로드나 자동 설치는 하지 않습니다.
+
+```bat
+set "MINEASSIST_LLM_PROVIDER=ollama"
+set "MINEASSIST_LLM_MODEL=선택한_로컬_모델명"
+set "MINEASSIST_LLM_URL=http://127.0.0.1:11434"
+set "MINEASSIST_LLM_TIMEOUT=20"
+py -3 -m mineassist_backend
+```
+
+Ollama URL은 로컬 HTTP 주소만 허용합니다. timeout은 1~60초입니다. `/health`의 `configured`는 설정 여부일 뿐 모델 실행 가능 여부를 보장하지 않으며 `availability=not_checked`로 표시합니다.
 
 ## 개발 클라이언트 실행
 

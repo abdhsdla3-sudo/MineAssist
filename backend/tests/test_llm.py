@@ -1,0 +1,86 @@
+from __future__ import annotations
+
+import json
+import threading
+import unittest
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+from mineassist_backend.llm import LLMConfig, LLMUnavailableError, MAX_RESPONSE_BYTES, OllamaProvider, create_provider
+
+
+class FakeOllamaHandler(BaseHTTPRequestHandler):
+    result: object = {"done": True, "message": {"content": "호퍼 신호를 확인하세요."}}
+    status = 200
+    received: dict = {}
+
+    def do_POST(self) -> None:
+        type(self).received = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        body = json.dumps(type(self).result, ensure_ascii=False).encode("utf-8")
+        self.send_response(type(self).status)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def log_message(self, format: str, *args) -> None:
+        pass
+
+
+class LLMTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), FakeOllamaHandler)
+        cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
+        cls.thread.start()
+
+    @classmethod
+    def tearDownClass(cls) -> None:
+        cls.server.shutdown()
+        cls.server.server_close()
+        cls.thread.join(timeout=2)
+
+    def setUp(self) -> None:
+        FakeOllamaHandler.status = 200
+        FakeOllamaHandler.result = {"done": True, "message": {"content": "호퍼 신호를 확인하세요."}}
+        self.provider = OllamaProvider(LLMConfig("ollama", "test-model", f"http://127.0.0.1:{self.server.server_port}", 1))
+
+    def test_default_is_disabled_without_download_or_request(self) -> None:
+        config = LLMConfig.from_environment({})
+        with self.assertRaises(LLMUnavailableError):
+            create_provider(config).generate("system", "user")
+
+    def test_local_chat_contract_and_utf8(self) -> None:
+        self.assertEqual("호퍼 신호를 확인하세요.", self.provider.generate("근거만 사용", "왜 멈췄어?"))
+        self.assertEqual("test-model", FakeOllamaHandler.received["model"])
+        self.assertFalse(FakeOllamaHandler.received["stream"])
+        self.assertEqual("왜 멈췄어?", FakeOllamaHandler.received["messages"][1]["content"])
+
+    def test_invalid_or_incomplete_response(self) -> None:
+        for result in (None, [], {"done": False}, {"done": True, "message": {"content": ""}}, {"error": "failure"}):
+            with self.subTest(result=result):
+                FakeOllamaHandler.result = result
+                with self.assertRaises(LLMUnavailableError):
+                    self.provider.generate("s", "u")
+
+    def test_http_failure_is_isolated(self) -> None:
+        FakeOllamaHandler.status = 500
+        with self.assertRaises(LLMUnavailableError):
+            self.provider.generate("s", "u")
+
+    def test_oversized_body_is_rejected(self) -> None:
+        FakeOllamaHandler.result = {"padding": "x" * MAX_RESPONSE_BYTES}
+        with self.assertRaises(LLMUnavailableError):
+            self.provider.generate("s", "u")
+
+    def test_remote_and_ambiguous_urls_are_rejected(self) -> None:
+        for url in ("http://example.com", "https://127.0.0.1", "http://127.0.0.1/path", "http://user@localhost", "http://localhost:0", "http://127.0.0.1:bad", "http://127.0.0.1?key=secret"):
+            with self.subTest(url=url), self.assertRaises(ValueError):
+                LLMConfig("ollama", "test", url).validate()
+
+    def test_config_rejects_missing_model_and_invalid_timeout(self) -> None:
+        for config in (LLMConfig("ollama"), LLMConfig("other"), LLMConfig(timeout_seconds=float("nan")), LLMConfig(timeout_seconds=0)):
+            with self.subTest(config=config), self.assertRaises(ValueError):
+                create_provider(config)
+
+
+if __name__ == "__main__":
+    unittest.main()

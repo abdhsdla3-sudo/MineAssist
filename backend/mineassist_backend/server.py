@@ -12,6 +12,7 @@ from .graph import build_structure_graph
 from .parser import RequestValidationError, parse_request
 from .rules import analyze_request
 from .rag import KnowledgeRetriever, load_documents, retrieval_query
+from .llm import LLMConfig, create_provider
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -35,6 +36,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 "service": "mineassist-backend",
                 "version": __version__,
                 "apiVersion": API_VERSION,
+                "llm": {"provider": self.server.llm_config.provider, "configured": self.server.llm_config.provider != "disabled", "availability": "not_checked"},
             },
         )
 
@@ -133,14 +135,16 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
 
 class MineAssistServer(ThreadingHTTPServer):
-    def __init__(self, host: str, port: int) -> None:
+    def __init__(self, host: str, port: int, llm_config: LLMConfig) -> None:
         # Load once at startup, never read files on every game request.
         self.retriever = KnowledgeRetriever(load_documents())
+        self.llm_config = llm_config
+        self.llm_provider = create_provider(llm_config)
         super().__init__((host, port), MineAssistRequestHandler)
 
 
-def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT) -> MineAssistServer:
-    return MineAssistServer(host, port)
+def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None) -> MineAssistServer:
+    return MineAssistServer(host, port, LLMConfig.from_environment() if llm_config is None else llm_config)
 
 
 def main() -> None:

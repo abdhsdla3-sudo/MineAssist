@@ -43,7 +43,7 @@ def analyze_request(request: ParsedRequest, graph: StructureGraph | None = None)
     graph = build_structure_graph(request.structure) if graph is None else graph
     findings = [
         *_find_locked_hoppers(request.structure.blocks),
-        *_find_furnaces_without_fuel(request.structure.blocks),
+        *_find_furnace_issues(request.structure.blocks),
         *_find_blocked_outputs(graph),
     ]
     findings.sort(key=lambda value: (value.code, _position_key(value.targets[0])))
@@ -64,24 +64,33 @@ def _find_locked_hoppers(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
     ]
 
 
-def _find_furnaces_without_fuel(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
+def _find_furnace_issues(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
     findings: list[Finding] = []
     for block in blocks:
-        if block.role != "FURNACE" or block.properties.get("lit") != "false":
+        if block.role != "FURNACE":
             continue
         inventory = _inventory(block)
         if inventory is None:
             continue
         input_present = _has_item_in_section(inventory, "input")
         fuel_present = _has_item_in_section(inventory, "fuel")
-        if input_present and not fuel_present:
+        input_recipe = block.block_entity.input_has_smelting_recipe
+        if input_present and input_recipe is False:
+            findings.append(Finding(
+                code="INVALID_SMELTING_INPUT",
+                severity="warning",
+                message="No registered smelting recipe matches the current furnace input.",
+                targets=(block.position,),
+                evidence={"inputPresent": True, "inputHasSmeltingRecipe": False},
+            ))
+        elif input_present and not fuel_present and block.properties.get("lit") == "false":
             findings.append(
                 Finding(
                     code="NO_FUEL",
                     severity="error",
                     message="The furnace has input but no fuel and is not lit.",
                     targets=(block.position,),
-                    evidence={"inputPresent": True, "fuelPresent": False, "lit": False},
+                    evidence={"inputPresent": True, "fuelPresent": False, "lit": False, "inputHasSmeltingRecipe": input_recipe},
                 )
             )
     return findings

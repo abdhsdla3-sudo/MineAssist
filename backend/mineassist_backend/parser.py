@@ -173,7 +173,13 @@ def _parse_block_entity(value: dict[str, Any], path: str, schema_version: int) -
         f"{path}.inventory",
         schema_version,
     )
-    return BlockEntitySnapshot(_string(value, "type", path), inventory)
+    input_recipe = value.get("inputHasSmeltingRecipe")
+    if input_recipe is not None and not isinstance(input_recipe, bool):
+        raise RequestValidationError(f"{path}.inputHasSmeltingRecipe: expected boolean or null")
+    entity_type = _string(value, "type", path)
+    if input_recipe is not None and entity_type != "minecraft:furnace":
+        raise RequestValidationError(f"{path}.inputHasSmeltingRecipe: only supported for a furnace")
+    return BlockEntitySnapshot(entity_type, inventory, input_recipe)
 
 
 def _parse_container(value: dict[str, Any], path: str, schema_version: int) -> ContainerSnapshot:

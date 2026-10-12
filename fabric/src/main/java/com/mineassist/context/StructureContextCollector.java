@@ -18,6 +18,9 @@ import net.minecraft.world.Container;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.FurnaceBlockEntity;
+import net.minecraft.world.item.crafting.RecipeType;
+import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.Property;
 
@@ -46,7 +49,7 @@ public final class StructureContextCollector {
 			role,
 			new BlockPositionDto(position.getX(), position.getY(), position.getZ()),
 			toBlockStateDto(state),
-			toBlockEntityDto(level.getBlockEntity(position))
+			toBlockEntityDto(level, level.getBlockEntity(position))
 		);
 	}
 
@@ -66,7 +69,7 @@ public final class StructureContextCollector {
 		return property.getName(state.getValue(property));
 	}
 
-	private static BlockEntityDto toBlockEntityDto(BlockEntity blockEntity) {
+	private static BlockEntityDto toBlockEntityDto(ServerLevel level, BlockEntity blockEntity) {
 		if (blockEntity == null) {
 			return null;
 		}
@@ -76,7 +79,10 @@ public final class StructureContextCollector {
 			: null;
 		return new BlockEntityDto(
 			BuiltInRegistries.BLOCK_ENTITY_TYPE.getKey(blockEntity.getType()).toString(),
-			inventory
+			inventory,
+			blockEntity instanceof FurnaceBlockEntity furnace
+				? level.recipeAccess().getRecipeFor(RecipeType.SMELTING, new SingleRecipeInput(furnace.getItem(0)), level).isPresent()
+				: null
 		);
 	}
 

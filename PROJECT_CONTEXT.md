@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.20.1`
+- 프로젝트 버전: `0.21.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -87,6 +87,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - 스캔 결과를 좌표, 정렬된 BlockState 속성, BlockEntity 종류, 컨테이너 크기와 사용 슬롯 DTO로 변환
 - BlockState 속성은 Minecraft Property의 표준 문자열로 직렬화하며 실제 상자의 `type=single`을 월드 테스트로 검증
 - Furnace 인벤토리는 `input`, `fuel`, `output` 슬롯 역할을 구분
+- 일반 화로는 서버 RecipeManager의 실제 SMELTING 제작법 존재를 inputHasSmeltingRecipe로 관측. v3에 추가한 선택적 boolean/null이며 이전 스냅샷 누락은 unknown. 없는 제작법 입력은 INVALID_SMELTING_INPUT으로 구분하고 NO_FUEL 중복을 피함. 출력 공간/모든 제작법/진행 가능성은 미판정
 - 요청 JSON schema version은 `3`이며 아이템별 `maxStackSize`와 플레이어 `supplies`를 포함. Backend는 v1/v2도 읽으며 누락된 최대 스택 크기/휴대품 속성은 추측하지 않음
 - supplies는 FOOD+CONSUMABLE component의 음식 수, PICKAXES tag의 사용 가능한 곡괭이 수, vanilla 횃불/영혼 횃불 수, 내구도 10% 이하 곡괭이 존재를 실제 서버 상태에서 수집. 36개 인벤토리+보조손만 집계하며 주손은 중복 계산하지 않음. Basic 생존 질문은 실제 수량과 보수적 점검 제안을 사용. 음식 부작용/채굴 등급/다른 조명/위험 안전성은 판정하지 않음
 - Gson은 Minecraft 제공 버전을 사용하고 별도 JSON dependency를 추가하지 않음

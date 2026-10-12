@@ -39,6 +39,7 @@ class ContainerSnapshot:
 class BlockEntitySnapshot:
     entity_type: str
     inventory: ContainerSnapshot | None
+    input_has_smelting_recipe: bool | None = None
 
 
 @dataclass(frozen=True)

@@ -3,10 +3,21 @@ from __future__ import annotations
 import unittest
 
 from mineassist_backend.parser import RequestValidationError, parse_request
-from tests.fixtures import engineering_request, player_context, item
+from tests.fixtures import engineering_request, automatic_smelter_request, player_context, item
 
 
 class ParserTest(unittest.TestCase):
+    def test_recipe_observation_requires_boolean_and_furnace(self) -> None:
+        for invalid in (1, "true", [], {}):
+            raw = automatic_smelter_request()
+            raw["structure"]["structureBlocks"][2]["blockEntity"]["inputHasSmeltingRecipe"] = invalid
+            with self.subTest(invalid=invalid), self.assertRaises(RequestValidationError):
+                parse_request(raw)
+        raw = engineering_request()
+        raw["structure"]["structureBlocks"][0]["blockEntity"]["inputHasSmeltingRecipe"] = True
+        with self.assertRaises(RequestValidationError):
+            parse_request(raw)
+
     def test_snapshot_mappings_cannot_be_mutated(self) -> None:
         raw = engineering_request()
         parsed = parse_request(raw)

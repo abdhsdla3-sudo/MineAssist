@@ -33,6 +33,6 @@
     "source": "https://www.minecraft.net/en-us/article/block-week-furnace",
     "verified_on": "2026-10-12",
     "text": "화로의 제련에는 제련 가능한 입력과 연료가 필요하다. 석탄과 목탄은 일반적인 연료다. 입력이 있어도 해당 제작법이 유효한지는 별도로 확인해야 한다. 연료 슬롯이 비었다는 스냅샷만으로 이미 진행 중인 연소까지 없다고 단정하지 않는다.",
-    "keywords": ["화로", "연료", "제련", "석탄", "목탄", "furnace", "fuel", "smelt", "NO_FUEL", "minecraft:furnace"]
+    "keywords": ["화로", "연료", "제련", "석탄", "목탄", "furnace", "fuel", "smelt", "NO_FUEL", "INVALID_SMELTING_INPUT", "minecraft:furnace"]
   }
 ]

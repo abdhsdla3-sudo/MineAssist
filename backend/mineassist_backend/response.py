@@ -27,6 +27,7 @@ SYSTEM_PROMPT = (
 RULE_EXPLANATIONS = {
     "HOPPER_LOCKED": ("레드스톤 신호를 받는 잠긴 호퍼를 발견했습니다.", "해당 호퍼의 신호 공급을 확인하세요. 의도적인 잠금 장치인지 먼저 확인하세요."),
     "NO_FUEL": ("입력은 있지만 연료가 없고 불이 꺼진 화로를 발견했습니다.", "제련 가능한 입력인지 확인한 뒤 적절한 연료를 넣어 보세요."),
+    "INVALID_SMELTING_INPUT": ("현재 화로 입력에 맞는 등록된 제련 제작법이 없습니다.", "입력 아이템과 해당 월드의 제작법을 확인하세요. 연료만 추가해도 제련된다고 단정하지 않습니다."),
     "OUTPUT_BLOCKED": ("운반 경로의 목적지 컨테이너가 가득 찼습니다.", "목적지 저장 공간과 다음 운반 경로를 확인하세요."),
 }
 
@@ -117,7 +118,9 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
     retrieval_finished = perf_counter()
     limitations = ["질문 시점의 스냅샷만 분석합니다."]
     if request.mode == "engineering":
-        limitations.append("스캔 범위 밖의 연결, 제작법 유효성, 모든 레드스톤 회로는 확인하지 않습니다.")
+        limitations.append("일반 화로의 입력 제작법 존재만 확인합니다. 출력 공간·스캔 범위 밖의 연결·모든 회로는 판정하지 않습니다.")
+        if request.structure is not None and any(block.role == "FURNACE" and (block.block_entity is None or block.block_entity.input_has_smelting_recipe is None) for block in request.structure.blocks):
+            limitations.append("일부 화로에는 제작법 관측 정보가 없는 이전 스냅샷이므로 입력 유효성을 추측하지 않습니다.")
     if not sources:
         limitations.append("해당 질문에 일치하는 지식 자료를 찾지 못했습니다.")
     if any(hit.method == "hybrid" for hit in sources):

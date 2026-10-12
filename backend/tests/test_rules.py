@@ -9,6 +9,26 @@ from tests.fixtures import automatic_smelter_request, engineering_request, item
 
 
 class RuleEngineTest(unittest.TestCase):
+    def test_invalid_smelting_input_is_not_reported_as_missing_fuel(self) -> None:
+        request = automatic_smelter_request()
+        furnace = request["structure"]["structureBlocks"][2]
+        furnace["state"]["properties"]["lit"] = "false"
+        furnace["blockEntity"]["inputHasSmeltingRecipe"] = False
+        furnace["blockEntity"]["inventory"]["occupiedSlots"] = [{"slot": 0, "section": "input", "item": item("minecraft:dirt")}]
+        codes = self._codes(analyze_request(parse_request(request)))
+        self.assertIn("INVALID_SMELTING_INPUT", codes)
+        self.assertNotIn("NO_FUEL", codes)
+
+    def test_recipe_exists_does_not_mean_furnace_can_complete_smelting(self) -> None:
+        request = automatic_smelter_request()
+        furnace = request["structure"]["structureBlocks"][2]
+        furnace["state"]["properties"]["lit"] = "false"
+        furnace["blockEntity"]["inputHasSmeltingRecipe"] = True
+        furnace["blockEntity"]["inventory"]["occupiedSlots"] = [{"slot": 0, "section": "input", "item": item("minecraft:cobblestone")}]
+        findings = analyze_request(parse_request(request)).findings
+        self.assertIn("NO_FUEL", self._codes(analyze_request(parse_request(request))))
+        self.assertTrue(next(finding for finding in findings if finding.code == "NO_FUEL").evidence["inputHasSmeltingRecipe"])
+
     def test_enabled_hopper_can_pull_from_locked_hopper(self) -> None:
         request = engineering_request()
         upper = request["structure"]["structureBlocks"][0]

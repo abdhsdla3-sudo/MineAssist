@@ -114,6 +114,9 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				if (furnaceSnapshot.blockEntity().inventory().occupiedSlots().size() != 1) {
 					throw new AssertionError("Furnace inventory snapshot is missing input");
 				}
+				if (!Boolean.TRUE.equals(furnaceSnapshot.blockEntity().inputHasSmeltingRecipe())) {
+					throw new AssertionError("Actual furnace recipe lookup must accept cobblestone");
+				}
 			});
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
@@ -166,6 +169,19 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 					throw new AssertionError("Enabled lower hopper should pull from a locked upper hopper");
 				}
 			});
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				((Container) level.getBlockEntity(furnace)).setItem(0, new ItemStack(Items.DIRT));
+				var player = server.getPlayerList().getPlayers().getFirst();
+				var structure = StructureContextCollector.collect(level, WorldStructureScanner.scan(player));
+				var snapshot = structure.structureBlocks().stream().filter(block -> block.role().equals("FURNACE")).findFirst().orElseThrow();
+				if (!Boolean.FALSE.equals(snapshot.blockEntity().inputHasSmeltingRecipe())) {
+					throw new AssertionError("Actual furnace recipe lookup must reject dirt");
+				}
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 화로 입력이 왜 안 구워져?");
+			});
+			context.waitFor(client -> current() != null && current().answer().contains("등록된 제련 제작법이 없습니다") && !current().answer().contains("연료가 없고"), 600);
+			context.takeScreenshot("mineassist-invalid-smelting-input");
 		}
 		context.waitFor(client -> current() == null);
 	}

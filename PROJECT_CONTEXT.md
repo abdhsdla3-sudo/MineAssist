@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.18.1`
+- 프로젝트 버전: `0.18.2`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -90,6 +90,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - 요청 JSON schema version은 `2`이며 아이템별 `maxStackSize`를 포함. Backend는 v1도 읽으며 누락된 최대 스택 크기는 추측하지 않음
 - Gson은 Minecraft 제공 버전을 사용하고 별도 JSON dependency를 추가하지 않음
 - Fabric은 `127.0.0.1:8765`의 `/health`, `/echo`를 Java `HttpClient`로 비동기 호출하며 실패 시 게임을 중단하지 않음
+- Fabric Backend URL은 로컬 HTTP origin만 허용하며 잘못된 사용자 설정은 비동기 오류로 처리. 원격 전송/redirect/과대 응답/잘못된 health JSON을 독립 HTTP 모의 서버 테스트로 검증
 - World Parser는 schema version, 모드, Player/Structure/BlockEntity/Inventory 필드를 검증하고 불변 dataclass로 변환
 - Structure Graph는 Hopper facing push와 바로 위 인벤토리 pull 관계만 연결하고 누락된 연결을 추측하지 않음
 - `/analyze`는 Rule Engine 근거와 대상 좌표를 반환. Furnace 삽입과 큰 상자의 부분 스냅샷은 OUTPUT_BLOCKED 판정에서 제외

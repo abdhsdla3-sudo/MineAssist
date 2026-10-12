@@ -26,7 +26,21 @@ public final class BackendClient {
 	private final URI baseUri;
 
 	public BackendClient(String baseUrl) {
-		baseUri = URI.create(stripTrailingSlash(baseUrl));
+		URI endpoint = null;
+		try {
+			URI candidate = URI.create(baseUrl);
+			String host = candidate.getHost();
+			if ("http".equals(candidate.getScheme()) && host != null
+				&& (host.equalsIgnoreCase("localhost") || host.equals("127.0.0.1") || host.equals("[::1]") || host.equals("::1"))
+				&& candidate.getUserInfo() == null && candidate.getQuery() == null && candidate.getFragment() == null
+				&& (candidate.getPath().isEmpty() || candidate.getPath().equals("/"))
+				&& (candidate.getPort() == -1 || candidate.getPort() > 0 && candidate.getPort() <= 65535)) {
+				endpoint = candidate;
+			}
+		} catch (IllegalArgumentException | NullPointerException ignored) {
+			// A malformed user setting disables requests rather than crashing class initialization.
+		}
+		baseUri = endpoint;
 		httpClient = HttpClient.newBuilder()
 			.connectTimeout(CONNECT_TIMEOUT)
 			.build();
@@ -37,6 +51,9 @@ public final class BackendClient {
 	}
 
 	public CompletableFuture<BackendHealthDto> health() {
+		if (baseUri == null) {
+			return invalidEndpoint();
+		}
 		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/health"))
 			.timeout(REQUEST_TIMEOUT)
 			.header("Accept", "application/json")
@@ -46,6 +63,9 @@ public final class BackendClient {
 	}
 
 	public CompletableFuture<BackendEchoDto> echo(String json) {
+		if (baseUri == null) {
+			return invalidEndpoint();
+		}
 		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/echo"))
 			.timeout(REQUEST_TIMEOUT)
 			.header("Accept", "application/json")
@@ -56,6 +76,9 @@ public final class BackendClient {
 	}
 
 	public CompletableFuture<BackendAssistantDto> assist(String json) {
+		if (baseUri == null) {
+			return invalidEndpoint();
+		}
 		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/assist"))
 			.timeout(Duration.ofSeconds(65))
 			.header("Accept", "application/json")
@@ -66,6 +89,9 @@ public final class BackendClient {
 	}
 
 	public CompletableFuture<BackendRouteDto> route(String question) {
+		if (baseUri == null) {
+			return invalidEndpoint();
+		}
 		JsonObject payload = new JsonObject();
 		payload.addProperty("question", question);
 		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/route"))
@@ -94,7 +120,7 @@ public final class BackendClient {
 			});
 	}
 
-	private static String stripTrailingSlash(String value) {
-		return value.endsWith("/") ? value.substring(0, value.length() - 1) : value;
+	private static <T> CompletableFuture<T> invalidEndpoint() {
+		return CompletableFuture.failedFuture(new BackendRequestException("Backend URL must be a local HTTP origin without credentials or path"));
 	}
 }

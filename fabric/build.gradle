@@ -127,6 +127,14 @@ tasks.register('assistantDisplayTest', JavaExec) {
 	mainClass = 'com.mineassist.network.AssistantDisplayPayloadTest'
 }
 
+tasks.register('backendSafetyTest', JavaExec) {
+	group = 'verification'
+	description = 'Checks local-only endpoints, redirects, invalid responses, and body limits.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.BackendClientSafetyTest'
+}
+
 tasks.named('test') {
 	failOnNoDiscoveredTests = false
 }
@@ -135,6 +143,7 @@ tasks.named('check') {
 	dependsOn tasks.named('jsonSerializationTest')
 	dependsOn tasks.named('assistantResponseTest')
 	dependsOn tasks.named('assistantDisplayTest')
+	dependsOn tasks.named('backendSafetyTest')
 }
 
 java {

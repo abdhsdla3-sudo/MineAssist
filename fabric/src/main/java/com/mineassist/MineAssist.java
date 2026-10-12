@@ -1,7 +1,9 @@
 package com.mineassist;
 
 import com.mineassist.command.MineAssistCommands;
+import com.mineassist.network.AssistantDisplayPayload;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -12,6 +14,7 @@ public final class MineAssist implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+		PayloadTypeRegistry.playS2C().register(AssistantDisplayPayload.TYPE, AssistantDisplayPayload.CODEC);
 		MineAssistCommands.register();
 		LOGGER.info("MineAssist initialized for Minecraft {}", TARGET_MINECRAFT_VERSION);
 	}

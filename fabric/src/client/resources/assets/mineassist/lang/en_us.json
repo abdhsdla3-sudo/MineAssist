@@ -35,5 +35,7 @@
   "command.mineassist.response.suggestion": "Check: %s",
   "command.mineassist.response.target": "Issue position: (%s, %s, %s)",
   "command.mineassist.response.source": "Source: %s — %s",
-  "command.mineassist.response.limitation": "Note: %s"
+  "command.mineassist.response.limitation": "Note: %s",
+  "command.mineassist.response.stale": "Your dimension changed during analysis. Ask again for a fresh result.",
+  "hud.mineassist.header": "MineAssist · %s · %s"
 }

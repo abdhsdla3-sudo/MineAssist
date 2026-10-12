@@ -91,6 +91,14 @@ tasks.register('assistantResponseTest', JavaExec) {
 	mainClass = 'com.mineassist.serialization.AssistantResponseTest'
 }
 
+tasks.register('assistantDisplayTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates display payload codec and size limits.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.AssistantDisplayPayloadTest'
+}
+
 tasks.named('test') {
 	failOnNoDiscoveredTests = false
 }
@@ -98,6 +106,7 @@ tasks.named('test') {
 tasks.named('check') {
 	dependsOn tasks.named('jsonSerializationTest')
 	dependsOn tasks.named('assistantResponseTest')
+	dependsOn tasks.named('assistantDisplayTest')
 }
 
 java {

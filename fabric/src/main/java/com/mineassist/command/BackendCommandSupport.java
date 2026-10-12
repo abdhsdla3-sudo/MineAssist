@@ -3,6 +3,9 @@ package com.mineassist.command;
 import com.mineassist.MineAssist;
 import com.mineassist.network.BackendClient;
 import com.mineassist.dto.AssistantResponseDto;
+import com.mineassist.network.AssistantDisplayPayload;
+import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
+import net.minecraft.core.BlockPos;
 import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -66,6 +69,7 @@ public final class BackendCommandSupport {
 
 	public static void sendAssistant(CommandSourceStack source, String json) {
 		var player = source.getPlayer();
+		var dimension = player.level().dimension();
 		source.sendSuccess(() -> Component.translatable("command.mineassist.backend.analyzing"), false);
 		BackendClient.getInstance().assist(json).whenComplete((envelope, error) -> {
 			PENDING_PLAYERS.remove(player.getUUID());
@@ -74,12 +78,21 @@ public final class BackendCommandSupport {
 				if (source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) {
 					return;
 				}
+				if (!player.level().dimension().equals(dimension)) {
+					source.sendFailure(Component.translatable("command.mineassist.response.stale"));
+					return;
+				}
 				if (error != null || envelope == null) {
 					MineAssist.LOGGER.debug("MineAssist assistant request failed", error);
 					source.sendFailure(Component.translatable("command.mineassist.backend.unavailable"));
 					return;
 				}
 				showResponse(source, envelope.response());
+				if (ServerPlayNetworking.canSend(player, AssistantDisplayPayload.TYPE)) {
+					var response = envelope.response();
+					ServerPlayNetworking.send(player, new AssistantDisplayPayload(dimension.location().toString(), response.mode(), response.llmStatus(), response.answer(),
+						response.targets().stream().limit(8).map(position -> new BlockPos(position.x(), position.y(), position.z())).toList()));
+				}
 			});
 		});
 	}

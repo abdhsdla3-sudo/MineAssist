@@ -35,5 +35,7 @@
   "command.mineassist.response.suggestion": "점검: %s",
   "command.mineassist.response.target": "문제 위치: (%s, %s, %s)",
   "command.mineassist.response.source": "자료: %s — %s",
-  "command.mineassist.response.limitation": "참고: %s"
+  "command.mineassist.response.limitation": "참고: %s",
+  "command.mineassist.response.stale": "분석 중 차원이 바뀌어 이전 결과를 표시하지 않았습니다. 다시 질문하세요.",
+  "hud.mineassist.header": "MineAssist · %s · %s"
 }

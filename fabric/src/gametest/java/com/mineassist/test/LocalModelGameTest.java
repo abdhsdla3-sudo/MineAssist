@@ -9,6 +9,7 @@ import java.util.concurrent.TimeUnit;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContext;
 import net.minecraft.core.BlockPos;
+import net.minecraft.world.Container;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Blocks;
@@ -69,6 +70,24 @@ public final class LocalModelGameTest {
 				}
 			});
 			context.takeScreenshot("mineassist-local-model-engineering");
+			var lockedResponse = context.computeOnClient(client -> current());
+			BlockPos box = hopper.below();
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				level.setBlock(hopper.west(), Blocks.AIR.defaultBlockState(), 3);
+				level.setBlock(box, Blocks.BLUE_SHULKER_BOX.defaultBlockState(), 3);
+				((Container) level.getBlockEntity(hopper)).setItem(0, new ItemStack(Items.RED_SHULKER_BOX));
+				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 셜커 상자에 왜 안 들어가?");
+			});
+			context.waitFor(client -> current() != null && current() != lockedResponse, 1800);
+			context.runOnClient(client -> {
+				requireGenerated(current(), "engineering");
+				if (!current().targets().equals(List.of(box)) || !current().answer().startsWith("확인: 셜커 상자 안에 다른 셜커 상자")) {
+					throw new AssertionError("Real model must retain the shulker nesting diagnosis and target");
+				}
+			});
+			context.takeScreenshot("mineassist-local-model-shulker");
 		}
 		context.waitFor(client -> current() == null);
 	}

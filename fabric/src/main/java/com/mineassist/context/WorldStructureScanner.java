@@ -6,10 +6,12 @@ import java.util.List;
 import java.util.Optional;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.SectionPos;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.ShulkerBoxBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
@@ -98,6 +100,10 @@ public final class WorldStructureScanner {
 		}
 		if (state.is(Blocks.BARREL)) {
 			return StructureBlockType.BARREL;
+		}
+		if (state.getBlock() instanceof ShulkerBoxBlock
+			&& BuiltInRegistries.BLOCK.getKey(state.getBlock()).getNamespace().equals("minecraft")) {
+			return StructureBlockType.SHULKER_BOX;
 		}
 		if (state.is(Blocks.BLAST_FURNACE)) {
 			return StructureBlockType.BLAST_FURNACE;

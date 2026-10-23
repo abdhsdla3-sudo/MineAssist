@@ -1,5 +1,17 @@
 [
   {
+    "id": "engineering_shulker_storage",
+    "title": "셜커 상자와 호퍼 운반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "shulker_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week--shulker-box",
+    "verified_on": "2026-10-24",
+    "text": "셜커 상자는 27슬롯 저장 공간이며 호퍼로 아이템을 넣고 꺼낼 수 있다. 셜커 상자 안에는 다른 셜커 상자를 넣을 수 없다. 덮개의 방향을 호퍼 운반 방향으로 혼동하지 않는다. 공간 부족과 셜커 상자 아이템의 중첩 삽입 제한은 구분하고, 함께 든 다른 아이템까지 모두 운반 불가라고 단정하지 않는다.",
+    "keywords": ["셜커", "셜커 상자", "셜커상자", "shulker", "shulker_box", "SHULKER_NESTING_REJECTED"]
+  },
+  {
     "id": "engineering_hopper_lock",
     "title": "레드스톤 신호로 잠긴 호퍼",
     "edition": "java",

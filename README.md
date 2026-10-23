@@ -16,13 +16,14 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 위치, 체력, 허기, 주손·보조손, 인벤토리, 방어구 수집
 - 시선 블록 중심 반경 6블록의 Hopper·Chest·Furnace 구조 스캔
 - Phase 20 초기 확장: Barrel(통)의 실제 27슬롯 수집과 호퍼 연결·가득 찬 목적지 진단
+- 기본색·16색 Shulker Box(셜커 상자)의 실제 27슬롯과 호퍼 연결, 가득 찬 목적지 및 셜커 상자 중첩 삽입 제한 진단
 - Blast Furnace(용광로)·Smoker(훈연기)의 실제 BLASTING/SMOKING 제작법·슬롯 관측, 연료 없음과 잘못된 입력 구분
 - BlockState 속성, BlockEntity 종류와 컨테이너 인벤토리 DTO 변환
 - Basic/Engineering 요청 스키마 v3 및 UTF-8 JSON 직렬화 (Backend는 v1/v2도 읽음)
 - Python Backend health/echo API와 비동기 localhost 통신
 - 요청 schema 검증과 불변 domain model 기반 Python World Parser
 - Hopper push/pull 방향을 사용하는 결정론적 Structure Graph
-- Rule Engine: `HOPPER_LOCKED`, `NO_FUEL`, `INVALID_SMELTING_INPUT`, 보수적인 `OUTPUT_BLOCKED` 판정
+- Rule Engine: `HOPPER_LOCKED`, `NO_FUEL`, `INVALID_SMELTING_INPUT`, 보수적인 `OUTPUT_BLOCKED`, `SHULKER_NESTING_REJECTED` 판정
 - Basic 지식 검색: 생존·횃불·작업대의 한국어 요약, 출처와 Edition/버전 필터
 - Engineering 지식 검색: 호퍼 잠금·운반·화로 연료, Rule Engine 결과를 검색에 활용
 - 로컬 Ollama provider 추상화, 기본 비활성화, 제한된 응답 크기 및 timeout
@@ -51,13 +52,15 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.26.2.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.27.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
 Rule Engine은 Backend의 `/analyze` endpoint 및 게임 `/eng`에서 사용합니다. 일반 화로는 서버의 실제 `SMELTING` 제작법을 조회해 입력에 맞는 제작법 존재를 관측합니다. 제작법이 없는 입력은 `INVALID_SMELTING_INPUT`으로 구분하며 연료만 추가하라고 확정하지 않습니다. `NO_FUEL`은 입력 존재·연료 없음·`lit=false`를 확인하고 제작법 없음이 관측된 경우 제외합니다. 이전 스냅샷의 제작법 관측 누락은 추측하지 않습니다. 제작법 존재만 확인하며 출력 공간/최종 진행 가능 여부는 판단하지 않습니다. `OUTPUT_BLOCKED`는 목적지 슬롯이 모두 최대 스택일 때만 반환하고 Furnace 삽입 및 큰 상자 한쪽 상태는 판단에서 제외합니다.
 
 호퍼 push/pull 연결은 따로 유지합니다. 잠금은 해당 호퍼 자신의 동작을 막지만 다른 호퍼의 당기기까지 막는다고 가정하지 않습니다. 동작 주체의 `enabled=true`와 상자의 `type=single`이 명시된 경우에만 가득 찬 목적지를 판정합니다. 같은 경로의 중복 문제는 한 번만 표시합니다.
+
+셜커 상자는 기본색과 16색 vanilla 블록만 지원하며 BlockEntity 종류는 모두 `minecraft:shulker_box`입니다. 덮개 방향을 호퍼 방향으로 해석하지 않습니다. 활성 호퍼가 셜커 상자를 향해 밀어 넣는 경로에서 호퍼 안의 셜커 상자 아이템은 `SHULKER_NESTING_REJECTED` 경고로 구분합니다. 함께 든 일반 아이템까지 전부 막혔다고 단정하지 않고 해당 슬롯 번호를 근거로 기록합니다. 이는 목적지 27슬롯이 모두 최대 스택인 `OUTPUT_BLOCKED`와 별개입니다. 아이템 형태로 휴대한 셜커 상자의 내부 내용이나 덮개 충돌·비교기·자동 설치/파괴 회로는 분석하지 않습니다.
 
 `/assist`는 Rule Engine→지식 검색→선택적 Ollama 설명을 순서대로 수행합니다. `responseVersion`, `mode`, `cause`, `answer`, `targets`, `suggestions`, `findings`, `sources`, `llmStatus`, `limitations`를 반환합니다. 원인·대상 좌표는 모델이 아닌 규칙 결과로 결정합니다. 모델 미설정/오류 시 기본 한국어 설명을 반환하고, 동시 분석은 2개로 제한합니다. LLM에는 전체 블록·인벤토리 원문 대신 플레이어 요약과 최대 64개 연결 및 32개 finding을 전달합니다. `/basic`, `/eng`는 이 응답을 채팅과 15초 HUD 요약으로 표시합니다. 차원 변경·접속 종료 시 표시를 지우며 분석 도중 차원이 바뀐 결과는 표시하지 않습니다.
 

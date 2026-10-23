@@ -100,6 +100,16 @@ def barrel_flow_request(*, above: bool = False, full: bool = True) -> dict:
     return request
 
 
+def shulker_flow_request(*, block_id: str = "minecraft:shulker_box", above: bool = False, full: bool = True) -> dict:
+    request = barrel_flow_request(above=above, full=full)
+    request["question"] = "셜커 상자에 아이템이 안 들어가"
+    box = request["structure"]["structureBlocks"][1]
+    box["role"] = "SHULKER_BOX"
+    box["state"] = {"blockId": block_id, "properties": {"facing": "up"}}
+    box["blockEntity"]["type"] = "minecraft:shulker_box"
+    return request
+
+
 def automatic_smelter_request() -> dict:
     def block(role: str, block_id: str, y: int, facing: str | None = None) -> dict:
         properties = {} if facing is None else {"enabled": "true", "facing": facing}

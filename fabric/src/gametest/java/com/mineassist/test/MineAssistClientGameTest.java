@@ -233,6 +233,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				&& current().answer().contains("가득 찼습니다"), 600);
 			context.waitTicks(20);
 			context.takeScreenshot("mineassist-barrel-output-blocked");
+			ShulkerContainerGameTest.run(context, singleplayer, hopper, destination, MineAssistClientGameTest::current);
 
 			BlockPos upper = new BlockPos(3, 5, 3);
 			BlockPos lower = upper.below();
@@ -347,6 +348,8 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			});
 			context.waitFor(client -> client.level != null && client.level.dimension().equals(Level.NETHER) && client.screen == null && current() == null && markerTargetsEmpty(), 600);
 			context.takeScreenshot("mineassist-dimension-cleared");
+			// Let the respawn/chunk packet tail finish before disconnecting the test world.
+			context.waitTicks(20);
 		}
 		context.waitFor(client -> current() == null);
 	}

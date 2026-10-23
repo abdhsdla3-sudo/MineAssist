@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from typing import Any
 
 from .graph import StructureGraph, build_structure_graph
-from .models import COOKING_RECIPE_TYPES, BlockSnapshot, ContainerSnapshot, ParsedRequest, Position
+from .models import COOKING_RECIPE_TYPES, SHULKER_BOX_IDS, BlockSnapshot, ContainerSnapshot, ParsedRequest, Position
 
 
 @dataclass(frozen=True)
@@ -45,6 +45,7 @@ def analyze_request(request: ParsedRequest, graph: StructureGraph | None = None)
         *_find_locked_hoppers(request.structure.blocks),
         *_find_furnace_issues(request.structure.blocks),
         *_find_blocked_outputs(graph),
+        *_find_shulker_nesting(graph),
     ]
     findings.sort(key=lambda value: (value.code, _position_key(value.targets[0])))
     return RuleAnalysis(tuple(findings))
@@ -137,6 +138,25 @@ def _find_blocked_outputs(graph: StructureGraph) -> list[Finding]:
                 },
             )
         )
+    return findings
+
+
+def _find_shulker_nesting(graph: StructureGraph) -> list[Finding]:
+    blocks = {node.node_id: node.block for node in graph.nodes}
+    findings = []
+    for edge in graph.edges:
+        source, destination = blocks[edge.source], blocks[edge.target]
+        if edge.edge_type != "HOPPER_PUSH" or destination.role != "SHULKER_BOX" or source.properties.get("enabled") != "true":
+            continue
+        inventory = _inventory(source)
+        rejected = [] if inventory is None else [slot.slot for slot in inventory.occupied_slots if slot.item.count > 0 and slot.item.item_id in SHULKER_BOX_IDS]
+        if rejected:
+            findings.append(Finding(
+                code="SHULKER_NESTING_REJECTED", severity="warning",
+                message="Shulker box items in the hopper cannot be inserted into another shulker box; other items are not classified by this check.",
+                targets=(destination.position,),
+                evidence={"source": edge.source, "destination": edge.target, "rejectedSlots": rejected},
+            ))
     return findings
 
 

@@ -5,6 +5,7 @@ from typing import Any
 
 from .models import (
     COOKING_RECIPE_TYPES,
+    SHULKER_BOX_IDS,
     BlockEntitySnapshot,
     BlockSnapshot,
     ContainerSnapshot,
@@ -121,6 +122,7 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
         "HOPPER": {"minecraft:hopper"},
         "CHEST": {"minecraft:chest", "minecraft:trapped_chest"},
         "BARREL": {"minecraft:barrel"},
+        "SHULKER_BOX": SHULKER_BOX_IDS,
         "FURNACE": {"minecraft:furnace"},
         "BLAST_FURNACE": {"minecraft:blast_furnace"},
         "SMOKER": {"minecraft:smoker"},
@@ -129,11 +131,13 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
         if block.block_id not in supported.get(block.role, set()):
             raise RequestValidationError(f"{path}: unsupported block role/id combination")
         expected_entities = {"minecraft:chest", "minecraft:trapped_chest"} if block.role == "CHEST" else {block.block_id}
+        if block.role == "SHULKER_BOX":
+            expected_entities = {"minecraft:shulker_box"}
         if block.block_entity is not None and block.block_entity.entity_type not in expected_entities:
             raise RequestValidationError(f"{path}: block entity type does not match block role")
         inventory = None if block.block_entity is None else block.block_entity.inventory
         if inventory is not None:
-            expected_size = 3 if block.role in COOKING_RECIPE_TYPES else {"HOPPER": 5, "CHEST": 27, "BARREL": 27}[block.role]
+            expected_size = 3 if block.role in COOKING_RECIPE_TYPES else {"HOPPER": 5, "CHEST": 27, "BARREL": 27, "SHULKER_BOX": 27}[block.role]
             if inventory.size != expected_size:
                 raise RequestValidationError(f"{path}: inventory size does not match block role")
             for slot in inventory.occupied_slots:

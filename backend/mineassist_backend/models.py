@@ -5,6 +5,12 @@ from types import MappingProxyType
 from typing import Mapping
 
 COOKING_RECIPE_TYPES = {"FURNACE": "smelting", "BLAST_FURNACE": "blasting", "SMOKER": "smoking"}
+SHULKER_BOX_IDS = frozenset({"minecraft:shulker_box"} | {
+    f"minecraft:{color}_shulker_box" for color in (
+        "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray",
+        "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black",
+    )
+})
 
 
 @dataclass(frozen=True)

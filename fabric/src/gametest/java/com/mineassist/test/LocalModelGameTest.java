@@ -40,7 +40,7 @@ public final class LocalModelGameTest {
 			context.waitFor(client -> current() != null, 1800);
 			context.runOnClient(client -> {
 				requireGenerated(current(), "basic");
-				if (!current().answer().startsWith("현재 체력 7/20로 절반 이하입니다.")) {
+				if (!current().answer().startsWith("확인: 현재 체력 7/20") || !current().answer().split("\n", 2)[0].contains("체력이 절반 이하")) {
 					throw new AssertionError("The observed low-health warning must precede model wording");
 				}
 			});
@@ -61,6 +61,9 @@ public final class LocalModelGameTest {
 			context.waitFor(client -> current() != null && current() != previous, 1800);
 			context.runOnClient(client -> {
 				requireGenerated(current(), "engineering");
+				if (!current().answer().startsWith("확인: 레드스톤 신호를 받는 잠긴 호퍼를 발견했습니다.")) {
+					throw new AssertionError("Confirmed diagnosis must precede the model explanation");
+				}
 				if (!current().targets().equals(List.of(hopper))) {
 					throw new AssertionError("Real model explanations must retain only the rule-grounded target");
 				}

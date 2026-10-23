@@ -57,7 +57,10 @@ class ResponseTest(unittest.TestCase):
         provider = FakeProvider()
         result = generate_response(self.request(True), self.retriever, provider, llm_enabled=True)
         self.assertEqual("generated", result.llm_status)
-        self.assertEqual("호퍼 신호를 확인하세요.", result.answer)
+        self.assertTrue(result.answer.startswith("확인: 레드스톤 신호를 받는 잠긴 호퍼를 발견했습니다."))
+        self.assertTrue(result.answer.endswith("AI 설명: 호퍼 신호를 확인하세요."))
+        self.assertIn("잠긴 호퍼", provider.prompt["assessment"]["summary"])
+        self.assertTrue(provider.prompt["assessment"]["limitations"])
         self.assertEqual(1, len(result.targets))
         self.assertNotIn("structureBlocks", json.dumps(provider.prompt))
         self.assertIn("connections", provider.prompt["structure"])
@@ -83,8 +86,21 @@ class ResponseTest(unittest.TestCase):
                 return "§호퍼\x00 신호\t 확인\n다음 줄"
 
         response = generate_response(self.request(True), self.retriever, FormattingProvider(), llm_enabled=True)
-        self.assertEqual("호퍼 신호 확인\n다음 줄", response.answer)
+        self.assertTrue(response.answer.endswith("AI 설명: 호퍼 신호 확인\n다음 줄"))
         self.assertEqual("generated", response.llm_status)
+
+    def test_incorrect_model_cannot_replace_confirmed_diagnosis_or_no_issue_limit(self) -> None:
+        class IncorrectProvider:
+            def generate(self, system_prompt, user_prompt):
+                return "모든 장치가 정상입니다."
+
+        for locked in (False, True):
+            with self.subTest(locked=locked):
+                result = generate_response(self.request(locked), self.retriever, IncorrectProvider(), llm_enabled=True)
+                first_line = result.answer.splitlines()[0]
+                self.assertIn("잠긴 호퍼" if locked else "정상이라는 뜻은 아닙니다", first_line)
+                self.assertIn("AI 설명: 모든 장치가 정상입니다.", result.answer)
+                self.assertEqual(1 if locked else 0, len(result.targets))
 
     def test_basic_uses_observed_health_and_knowledge(self) -> None:
         request = engineering_request()

@@ -48,7 +48,8 @@ class ReadinessTest(unittest.TestCase):
         provider = DriftingProvider()
         response = generate_response(parse_request(self.payload), self.retriever, provider, llm_enabled=True)
         self.assertEqual("generated", response.llm_status)
-        self.assertTrue(response.answer.startswith("현재 체력 7/20로 절반 이하입니다."))
+        self.assertTrue(response.answer.startswith("확인: 현재 체력 7/20"))
+        self.assertIn("체력이 절반 이하", response.answer.splitlines()[0])
         checks = provider.context["playerChecks"]
         self.assertTrue(checks["healthAtMostHalf"])
         self.assertIn("횃불 16개", checks["suppliesSummary"])

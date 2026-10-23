@@ -10,6 +10,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - Fabric API 0.136.0+1.21.10
 - Fabric 기반 프로젝트 구성
 - `/ai status` 명령
+- `K` 단축키 질문 창: 500자 질문, 광질/구조 예시, 상태 조회와 대기 취소 (조작 설정에서 키 변경 가능)
 - `/ai context` 플레이어 Context 확인 명령
 - 개발용 `/basic <질문>`, `/eng <질문>` 명령
 - 위치, 체력, 허기, 주손·보조손, 인벤토리, 방어구 수집
@@ -50,7 +51,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.24.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.25.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -103,6 +104,8 @@ gradlew.bat :fabric:runClient --no-daemon --console=plain
 ```
 
 월드에서 다음 명령을 실행합니다.
+
+채팅 대신 `K`로 질문 창을 열 수 있습니다. 조작 설정의 MineAssist 항목에서 키를 바꿀 수 있고, 다른 모드와 충돌하면 다시 지정하세요. 예시 버튼은 입력만 채우며 `질문 보내기` 또는 Enter로 전송합니다. 창 크기 변경 시 작성 중인 질문은 보존합니다. 창을 연 상태에서도 게임은 멈추지 않습니다. 상태/취소 버튼은 기존 `/ai status`, `/ai cancel` 명령을 사용하며, 원래 명령과 같은 서버 측 지원 조건이 적용됩니다.
 
 ```text
 /ai status

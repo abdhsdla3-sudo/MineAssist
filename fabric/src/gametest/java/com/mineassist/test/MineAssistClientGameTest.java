@@ -2,6 +2,8 @@ package com.mineassist.test;
 
 import com.mineassist.client.hud.AssistantHud;
 import com.mineassist.client.highlight.ProblemHighlight;
+import com.mineassist.client.screen.AssistantScreen;
+import com.mojang.blaze3d.platform.InputConstants;
 import com.mineassist.context.PlayerContextCollector;
 import com.mineassist.context.StructureContextCollector;
 import com.mineassist.context.WorldStructureScanner;
@@ -21,6 +23,11 @@ import net.minecraft.network.chat.Component;
 import java.nio.charset.StandardCharsets;
 import net.minecraft.client.GuiMessage;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.KeyMapping;
+import net.minecraft.client.gui.components.Button;
+import net.minecraft.client.gui.components.EditBox;
+import net.minecraft.client.input.KeyEvent;
+import org.lwjgl.glfw.GLFW;
 import net.minecraft.client.gui.components.ChatComponent;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -61,6 +68,33 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				}
 			});
 			context.takeScreenshot("mineassist-cancelled-questions");
+			context.runOnClient(client -> KeyMapping.click(InputConstants.Type.KEYSYM.getOrCreate(GLFW.GLFW_KEY_K)));
+			context.waitFor(client -> client.screen instanceof AssistantScreen, 600);
+			context.runOnClient(client -> {
+				var screen = client.screen;
+				var field = screen.children().stream().filter(EditBox.class::isInstance).map(EditBox.class::cast).findFirst().orElseThrow();
+				var send = screen.children().stream().filter(Button.class::isInstance).map(Button.class::cast)
+					.filter(button -> button.getMessage().getString().equals("질문 보내기")).findFirst().orElseThrow();
+				if (send.active || screen.isPauseScreen()) {
+					throw new AssertionError("Empty questions must not be sent and the window must not pause gameplay");
+				}
+				field.setValue("가".repeat(501));
+				if (field.getValue().length() != 500) {
+					throw new AssertionError("Question window must enforce the server's 500-character limit");
+				}
+				var mining = screen.children().stream().filter(Button.class::isInstance).map(Button.class::cast)
+					.filter(button -> button.getMessage().getString().equals("광질 준비 질문")).findFirst().orElseThrow();
+				mining.onPress(new KeyEvent(GLFW.GLFW_KEY_ENTER, 0, 0));
+				screen.resize(client, screen.width, screen.height);
+				var resizedField = screen.children().stream().filter(EditBox.class::isInstance).map(EditBox.class::cast).findFirst().orElseThrow();
+				if (!resizedField.getValue().equals("나 지금 광질 가도 돼?")) {
+					throw new AssertionError("Window resizing must preserve the selected question");
+				}
+			});
+			context.takeScreenshot("mineassist-question-window");
+			context.runOnClient(client -> client.screen.keyPressed(new KeyEvent(GLFW.GLFW_KEY_ENTER, 0, 0)));
+			context.waitFor(client -> client.screen == null && current() != null && current().mode().equals("basic"), 600);
+			context.takeScreenshot("mineassist-window-answer");
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai status");

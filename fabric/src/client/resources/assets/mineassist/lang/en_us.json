@@ -33,7 +33,7 @@
   "command.mineassist.engineering.header": "[MineAssist/Engineering] Development request received",
   "command.mineassist.engineering.no_target": "No targeted block. Look at a block within 8 blocks and try again.",
   "command.mineassist.engineering.target": "Target block: %s (%s, %s, %s)",
-  "command.mineassist.engineering.scan_summary": "Nearby structure: Hopper %s, Chest %s, Furnace %s, Barrel %s (radius %s blocks)",
+  "command.mineassist.engineering.scan_summary": "Nearby structure: Hopper %s, Chest %s, Furnace/BlastFurnace/Smoker %s, Barrel %s (radius %s blocks)",
   "command.mineassist.engineering.inventory_summary": "Container context: %s containers, %s occupied slots",
   "command.mineassist.engineering.scan_positions": "Detected positions (up to 8): %s",
   "command.mineassist.engineering.pending": "Python Backend connectivity will be added in the next phase.",

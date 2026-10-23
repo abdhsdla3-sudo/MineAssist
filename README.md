@@ -2,7 +2,7 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
-현재 구현 범위는 Phase 1~11, Phase 12~13의 지식 검색(키워드/선택적 로컬 임베딩), Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시, Phase 18~19의 질문 분기·성능 측정입니다.
+현재 구현 범위는 Phase 1~11, Phase 12~13의 지식 검색(키워드/선택적 로컬 임베딩), Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시, Phase 18~19의 질문 분기·성능 측정, Phase 20의 통·용광로·훈연기 초기 확장입니다.
 
 - Minecraft Java Edition 1.21.10
 - [설치와 첫 실행 안내](GETTING_STARTED.md)
@@ -15,6 +15,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 위치, 체력, 허기, 주손·보조손, 인벤토리, 방어구 수집
 - 시선 블록 중심 반경 6블록의 Hopper·Chest·Furnace 구조 스캔
 - Phase 20 초기 확장: Barrel(통)의 실제 27슬롯 수집과 호퍼 연결·가득 찬 목적지 진단
+- Blast Furnace(용광로)·Smoker(훈연기)의 실제 BLASTING/SMOKING 제작법·슬롯 관측, 연료 없음과 잘못된 입력 구분
 - BlockState 속성, BlockEntity 종류와 컨테이너 인벤토리 DTO 변환
 - Basic/Engineering 요청 스키마 v3 및 UTF-8 JSON 직렬화 (Backend는 v1/v2도 읽음)
 - Python Backend health/echo API와 비동기 localhost 통신
@@ -49,7 +50,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.22.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.23.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -151,6 +152,10 @@ gradlew.bat -PclientGameTests -PdebugMetrics :fabric:runClientGameTest --no-daem
 ```
 
 `contextMs`는 스캔과 DTO 수집을 포함하며 `scanMs`는 그 부분 시간입니다. `HTTP`는 Backend 분석 시간을 포함하는 왕복 시간이고 `total`은 `/ai` 분기부터 응답 표시까지 포함합니다. Backend `timings`의 `backendTotalMs`는 구조 분석·규칙·검색·모델·응답 생성 시간이며 HTTP 전송/JSON 파싱 시간은 제외합니다. 비활성 모델의 `llmMs`는 0입니다. 이 숫자들은 서로 겹치는 구간이 있어 단순 합산하지 않습니다. 구조 그래프는 한 요청에서 한 번 생성해 규칙 분석과 LLM 요약에서 재사용합니다.
+
+## 화로 계열 지원
+
+일반 화로·용광로·훈연기는 각각 서버의 `SMELTING`, `BLASTING`, `SMOKING` 제작법을 조회합니다. 용광로와 훈연기는 선택적 `inputHasCookingRecipe` 필드로, 일반 화로는 기존 `inputHasSmeltingRecipe` 필드로 관측합니다. schema v3를 유지하며 이전 관측 누락은 unknown으로 읽습니다. 이전 코드 `INVALID_SMELTING_INPUT`은 호환성을 위해 유지하지만 이 세 종류의 장치별 잘못된 입력을 뜻합니다. 연료 존재·불 켜짐·입력 제작법 존재만으로 출력 공간이나 최종 가동을 보장하지 않습니다. 호퍼가 이 장치로 삽입할 때는 면·제작법별 제약이 있으므로 일반 컨테이너의 가득 참 규칙을 적용하지 않습니다.
 
 ## 실제 휴대품 기반 준비 점검
 

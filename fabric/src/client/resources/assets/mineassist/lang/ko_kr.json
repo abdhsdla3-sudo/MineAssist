@@ -33,7 +33,7 @@
   "command.mineassist.engineering.header": "[MineAssist/Engineering] 개발 요청 접수",
   "command.mineassist.engineering.no_target": "바라보는 블록이 없습니다. 8블록 이내의 블록을 바라보고 다시 시도하세요.",
   "command.mineassist.engineering.target": "대상 블록: %s (%s, %s, %s)",
-  "command.mineassist.engineering.scan_summary": "주변 구조: Hopper %s, Chest %s, Furnace %s, Barrel %s (반경 %s블록)",
+  "command.mineassist.engineering.scan_summary": "주변 구조: Hopper %s, Chest %s, 화로계열 %s, Barrel %s (반경 %s블록)",
   "command.mineassist.engineering.inventory_summary": "컨테이너 Context: %s개, 사용 중인 슬롯 %s개",
   "command.mineassist.engineering.scan_positions": "발견 위치(최대 8개): %s",
   "command.mineassist.engineering.pending": "Python Backend 연결은 다음 개발 단계에서 제공됩니다.",

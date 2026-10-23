@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from typing import Any
 
 from .graph import StructureGraph, build_structure_graph
-from .models import BlockSnapshot, ContainerSnapshot, ParsedRequest, Position
+from .models import COOKING_RECIPE_TYPES, BlockSnapshot, ContainerSnapshot, ParsedRequest, Position
 
 
 @dataclass(frozen=True)
@@ -67,21 +67,24 @@ def _find_locked_hoppers(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
 def _find_furnace_issues(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
     findings: list[Finding] = []
     for block in blocks:
-        if block.role != "FURNACE":
+        if block.role not in COOKING_RECIPE_TYPES:
             continue
         inventory = _inventory(block)
         if inventory is None:
             continue
         input_present = _has_item_in_section(inventory, "input")
         fuel_present = _has_item_in_section(inventory, "fuel")
-        input_recipe = block.block_entity.input_has_smelting_recipe
+        input_recipe = block.block_entity.input_has_recipe
+        recipe_evidence = {"recipeType": COOKING_RECIPE_TYPES[block.role], "inputHasCookingRecipe": input_recipe}
+        if block.role == "FURNACE":
+            recipe_evidence["inputHasSmeltingRecipe"] = input_recipe
         if input_present and input_recipe is False:
             findings.append(Finding(
                 code="INVALID_SMELTING_INPUT",
                 severity="warning",
                 message="No registered smelting recipe matches the current furnace input.",
                 targets=(block.position,),
-                evidence={"inputPresent": True, "inputHasSmeltingRecipe": False},
+                evidence={"inputPresent": True, **recipe_evidence},
             ))
         elif input_present and not fuel_present and block.properties.get("lit") == "false":
             findings.append(
@@ -90,7 +93,7 @@ def _find_furnace_issues(blocks: tuple[BlockSnapshot, ...]) -> list[Finding]:
                     severity="error",
                     message="The furnace has input but no fuel and is not lit.",
                     targets=(block.position,),
-                    evidence={"inputPresent": True, "fuelPresent": False, "lit": False, "inputHasSmeltingRecipe": input_recipe},
+                    evidence={"inputPresent": True, "fuelPresent": False, "lit": False, **recipe_evidence},
                 )
             )
     return findings
@@ -105,7 +108,7 @@ def _find_blocked_outputs(graph: StructureGraph) -> list[Finding]:
         destination = blocks_by_node[edge.target]
         # Furnace insertion is face/recipe dependent; merged chests require both
         # halves. Do not infer either from a single generic container snapshot.
-        if destination.role == "FURNACE":
+        if destination.role in COOKING_RECIPE_TYPES:
             continue
         if destination.role == "CHEST" and destination.properties.get("type") != "single":
             continue
@@ -151,7 +154,7 @@ def _has_transferable_output(block: BlockSnapshot) -> bool:
     inventory = _inventory(block)
     if inventory is None:
         return False
-    if block.role == "FURNACE":
+    if block.role in COOKING_RECIPE_TYPES:
         return _has_item_in_section(inventory, "output")
     return any(slot.item.count > 0 for slot in inventory.occupied_slots)
 

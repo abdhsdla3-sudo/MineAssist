@@ -11,7 +11,7 @@ from http.client import HTTPConnection
 
 from mineassist_backend.server import create_server
 from mineassist_backend.llm import LLMConfig
-from tests.fixtures import automatic_smelter_request, engineering_request
+from tests.fixtures import automatic_smelter_request, cooking_request, engineering_request
 
 
 class ServerTest(unittest.TestCase):
@@ -48,6 +48,18 @@ class ServerTest(unittest.TestCase):
         self.assertEqual("disabled", payload["llm"]["availability"])
         self.assertFalse(payload["llm"]["loaded"])
         self.assertEqual({"configured": False, "indexReady": False, "method": "lexical"}, payload["retrieval"])
+
+    def test_cooking_devices_assist_over_http(self) -> None:
+        for role in ("BLAST_FURNACE", "SMOKER"):
+            with self.subTest(role=role):
+                raw = cooking_request(role, recipe=False)
+                status, payload = self.request("POST", "/assist", json.dumps(raw).encode("utf-8"))
+                self.assertEqual(HTTPStatus.OK, status)
+                result = payload["response"]
+                self.assertEqual("invalid_smelting_input", result["cause"])
+                self.assertEqual([{"x": 0, "y": 0, "z": 0}], result["targets"])
+                self.assertIn("등록된 가열 제작법이 없습니다", result["answer"])
+                self.assertNotIn("연료가 없고", result["answer"])
 
     def test_echo_preserves_utf8_json(self) -> None:
         request = {"mode": "engineering", "question": "호퍼가 왜 멈췄어?"}

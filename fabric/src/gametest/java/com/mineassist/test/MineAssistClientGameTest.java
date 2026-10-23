@@ -203,8 +203,51 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				}
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 화로 입력이 왜 안 구워져?");
 			});
-			context.waitFor(client -> current() != null && current().answer().contains("등록된 제련 제작법이 없습니다") && !current().answer().contains("연료가 없고"), 600);
+			context.waitFor(client -> current() != null && current().answer().contains("등록된 가열 제작법이 없습니다") && !current().answer().contains("연료가 없고"), 600);
 			context.takeScreenshot("mineassist-invalid-smelting-input");
+			BlockPos blastFurnace = new BlockPos(-2, 4, 3);
+			BlockPos smoker = new BlockPos(-1, 4, 3);
+			var previousCookingResponse = context.computeOnClient(client -> current());
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				((Container) level.getBlockEntity(furnace)).clearContent();
+				level.setBlock(blastFurnace, Blocks.BLAST_FURNACE.defaultBlockState(), 3);
+				level.setBlock(smoker, Blocks.SMOKER.defaultBlockState(), 3);
+				((Container) level.getBlockEntity(blastFurnace)).setItem(0, new ItemStack(Items.RAW_IRON));
+				((Container) level.getBlockEntity(smoker)).setItem(0, new ItemStack(Items.PORKCHOP));
+				var player = server.getPlayerList().getPlayers().getFirst();
+				var structure = StructureContextCollector.collect(level, WorldStructureScanner.scan(player));
+				for (String role : List.of("BLAST_FURNACE", "SMOKER")) {
+					var snapshot = structure.structureBlocks().stream().filter(block -> block.role().equals(role)).findFirst().orElseThrow();
+					if (!Boolean.TRUE.equals(snapshot.blockEntity().inputHasCookingRecipe()) || snapshot.blockEntity().inputHasSmeltingRecipe() != null
+						|| !snapshot.blockEntity().inventory().occupiedSlots().getFirst().section().equals("input")) {
+						throw new AssertionError("Cooking devices must use their own actual recipe type and input slot: " + role);
+					}
+				}
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 용광로와 훈연기가 왜 안 돌아가?");
+			});
+			context.waitFor(client -> current() != null && current() != previousCookingResponse && current().targets().contains(blastFurnace)
+				&& current().targets().contains(smoker) && current().answer().contains("연료가 없고"), 600);
+			context.takeScreenshot("mineassist-cooking-no-fuel");
+			var validCookingResponse = context.computeOnClient(client -> current());
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				((Container) level.getBlockEntity(blastFurnace)).setItem(0, new ItemStack(Items.COBBLESTONE));
+				((Container) level.getBlockEntity(smoker)).setItem(0, new ItemStack(Items.COBBLESTONE));
+				var player = server.getPlayerList().getPlayers().getFirst();
+				var structure = StructureContextCollector.collect(level, WorldStructureScanner.scan(player));
+				for (String role : List.of("BLAST_FURNACE", "SMOKER")) {
+					var snapshot = structure.structureBlocks().stream().filter(block -> block.role().equals(role)).findFirst().orElseThrow();
+					if (!Boolean.FALSE.equals(snapshot.blockEntity().inputHasCookingRecipe())) {
+						throw new AssertionError("Cobblestone is valid in a furnace but not a blast furnace or smoker: " + role);
+					}
+				}
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 용광로와 훈연기 입력 점검");
+			});
+			context.waitFor(client -> current() != null && current() != validCookingResponse && current().targets().contains(blastFurnace)
+				&& current().targets().contains(smoker) && current().answer().contains("등록된 가열 제작법이 없습니다")
+				&& !current().answer().contains("연료가 없고"), 600);
+			context.takeScreenshot("mineassist-cooking-invalid-input");
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 차원 전환 중 분석 결과 확인");

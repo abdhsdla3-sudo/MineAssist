@@ -4,6 +4,8 @@ from dataclasses import dataclass
 from types import MappingProxyType
 from typing import Mapping
 
+COOKING_RECIPE_TYPES = {"FURNACE": "smelting", "BLAST_FURNACE": "blasting", "SMOKER": "smoking"}
+
 
 @dataclass(frozen=True)
 class Position:
@@ -40,6 +42,11 @@ class BlockEntitySnapshot:
     entity_type: str
     inventory: ContainerSnapshot | None
     input_has_smelting_recipe: bool | None = None
+    input_has_cooking_recipe: bool | None = None
+
+    @property
+    def input_has_recipe(self) -> bool | None:
+        return self.input_has_cooking_recipe if self.input_has_cooking_recipe is not None else self.input_has_smelting_recipe
 
 
 @dataclass(frozen=True)

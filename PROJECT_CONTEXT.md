@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.22.0`
+- 프로젝트 버전: `0.23.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -115,6 +115,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - 안정성 보강: 불변 snapshot mapping, 인벤토리 슬롯 검증, HTTP 연결 8개/읽기 5초 제한, JSON 깊이·숫자 검증. Hopper push/pull은 각각 보존하며 다른 호퍼가 잠긴 호퍼에서 당길 수 있는 경우를 처리
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
 - Phase 20 첫 확장: BARREL(minecraft:barrel)의 실제 27슬롯 인벤토리 수집·검증, 호퍼 push/pull 그래프와 가득 찬 목적지 규칙을 지원. 통 방향을 호퍼 운반 방향으로 혼동하지 않음. 통/나무통/배럴/barrel 질문 분기와 실제 월드 검증 추가. 큰 상자는 계속 보수적으로 제외
+- Phase 20 화로 계열 확장: BLAST_FURNACE/SMOKER 스캔과 실제 BLASTING/SMOKING RecipeManager 조회. optional inputHasCookingRecipe 추가, 기존 일반 화로 inputHasSmeltingRecipe와 schema v3 호환 유지. 불량/상충 관측과 BlockEntity 종류 불일치 거부. INVALID_SMELTING_INPUT 코드는 호환성 유지하며 세 장치의 잘못된 입력에 사용. 장치로의 generic OUTPUT_BLOCKED는 제외하고 장치에서 호퍼로의 추출은 output 슬롯만 사용
 
 ## 작업 원칙
 

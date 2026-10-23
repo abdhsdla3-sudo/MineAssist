@@ -87,7 +87,7 @@ public final class EngineeringCommand {
 
 			long hopperCount = count(structureContext, "HOPPER");
 			long chestCount = count(structureContext, "CHEST");
-			long furnaceCount = count(structureContext, "FURNACE");
+			long furnaceCount = count(structureContext, "FURNACE") + count(structureContext, "BLAST_FURNACE") + count(structureContext, "SMOKER");
 			long barrelCount = count(structureContext, "BARREL");
 			source.sendSuccess(() -> Component.translatable(
 				"command.mineassist.engineering.scan_summary",

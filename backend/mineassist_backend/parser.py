@@ -4,6 +4,7 @@ import math
 from typing import Any
 
 from .models import (
+    COOKING_RECIPE_TYPES,
     BlockEntitySnapshot,
     BlockSnapshot,
     ContainerSnapshot,
@@ -119,17 +120,22 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
         "CHEST": {"minecraft:chest", "minecraft:trapped_chest"},
         "BARREL": {"minecraft:barrel"},
         "FURNACE": {"minecraft:furnace"},
+        "BLAST_FURNACE": {"minecraft:blast_furnace"},
+        "SMOKER": {"minecraft:smoker"},
     }
     for block in structure.blocks:
         if block.block_id not in supported.get(block.role, set()):
             raise RequestValidationError(f"{path}: unsupported block role/id combination")
+        expected_entities = {"minecraft:chest", "minecraft:trapped_chest"} if block.role == "CHEST" else {block.block_id}
+        if block.block_entity is not None and block.block_entity.entity_type not in expected_entities:
+            raise RequestValidationError(f"{path}: block entity type does not match block role")
         inventory = None if block.block_entity is None else block.block_entity.inventory
         if inventory is not None:
-            expected_size = {"HOPPER": 5, "CHEST": 27, "BARREL": 27, "FURNACE": 3}[block.role]
+            expected_size = 3 if block.role in COOKING_RECIPE_TYPES else {"HOPPER": 5, "CHEST": 27, "BARREL": 27}[block.role]
             if inventory.size != expected_size:
                 raise RequestValidationError(f"{path}: inventory size does not match block role")
             for slot in inventory.occupied_slots:
-                expected_section = ("input", "fuel", "output")[slot.slot] if block.role == "FURNACE" else "container"
+                expected_section = ("input", "fuel", "output")[slot.slot] if block.role in COOKING_RECIPE_TYPES else "container"
                 if slot.section != expected_section:
                     raise RequestValidationError(f"{path}: inventory section does not match slot")
         if block.role == "HOPPER" and block.properties.get("facing") == "up":
@@ -180,7 +186,14 @@ def _parse_block_entity(value: dict[str, Any], path: str, schema_version: int) -
     entity_type = _string(value, "type", path)
     if input_recipe is not None and entity_type != "minecraft:furnace":
         raise RequestValidationError(f"{path}.inputHasSmeltingRecipe: only supported for a furnace")
-    return BlockEntitySnapshot(entity_type, inventory, input_recipe)
+    cooking_recipe = value.get("inputHasCookingRecipe")
+    if cooking_recipe is not None and not isinstance(cooking_recipe, bool):
+        raise RequestValidationError(f"{path}.inputHasCookingRecipe: expected boolean or null")
+    if cooking_recipe is not None and entity_type not in {"minecraft:furnace", "minecraft:blast_furnace", "minecraft:smoker"}:
+        raise RequestValidationError(f"{path}.inputHasCookingRecipe: only supported for cooking devices")
+    if input_recipe is not None and cooking_recipe is not None and input_recipe != cooking_recipe:
+        raise RequestValidationError(f"{path}: conflicting input recipe observations")
+    return BlockEntitySnapshot(entity_type, inventory, input_recipe, cooking_recipe)
 
 
 def _parse_container(value: dict[str, Any], path: str, schema_version: int) -> ContainerSnapshot:

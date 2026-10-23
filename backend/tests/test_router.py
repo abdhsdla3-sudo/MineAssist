@@ -22,7 +22,7 @@ class RouterTest(unittest.TestCase):
                 self.assertEqual("player", route_question(question).sensor_profile)
 
     def test_engineering_questions_need_structure(self) -> None:
-        for question in ("이 공장 왜 안 돌아가?", "호퍼가 멈췄어", "이 회로 봐줘", "My HOPPER is locked"):
+        for question in ("이 공장 왜 안 돌아가?", "호퍼가 멈췄어", "이 회로 봐줘", "My HOPPER is locked", "용광로가 안돼", "훈연기 확인", "smoker is not cooking", "blast furnace is stuck"):
             with self.subTest(question=question):
                 self.assertEqual("engineering", route_question(question).mode)
                 self.assertEqual("player_structure", route_question(question).sensor_profile)

@@ -92,6 +92,12 @@ public final class WorldStructureScanner {
 		if (state.is(Blocks.BARREL)) {
 			return StructureBlockType.BARREL;
 		}
+		if (state.is(Blocks.BLAST_FURNACE)) {
+			return StructureBlockType.BLAST_FURNACE;
+		}
+		if (state.is(Blocks.SMOKER)) {
+			return StructureBlockType.SMOKER;
+		}
 		return null;
 	}
 }

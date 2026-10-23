@@ -4,5 +4,7 @@ public enum StructureBlockType {
 	HOPPER,
 	CHEST,
 	BARREL,
-	FURNACE
+	FURNACE,
+	BLAST_FURNACE,
+	SMOKER
 }

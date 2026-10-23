@@ -20,6 +20,13 @@ class RetrievalTest(unittest.TestCase):
         self.assertEqual("1.21.10", hits[0].document.minecraft_version)
         self.assertTrue(hits[0].document.source.endswith("block-week--barrel"))
 
+    def test_cooking_device_knowledge_is_specific(self) -> None:
+        for question, expected in (("훈연기 smoker", "smoker_input"), ("용광로 blasting", "blast_furnace_input")):
+            with self.subTest(question=question):
+                hits = self.retriever.retrieve(question, "engineering")
+                self.assertEqual(expected, hits[0].document.mechanic)
+                self.assertEqual("1.21.10", hits[0].document.minecraft_version)
+
     def test_korean_with_particles(self) -> None:
         hits = self.retriever.retrieve("횃불을 만드는 데 목탄도 돼?", "basic")
         self.assertEqual("basic_torch", hits[0].document.document_id)

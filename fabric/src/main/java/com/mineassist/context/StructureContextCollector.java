@@ -19,6 +19,8 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.AbstractFurnaceBlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.FurnaceBlockEntity;
+import net.minecraft.world.level.block.entity.BlastFurnaceBlockEntity;
+import net.minecraft.world.level.block.entity.SmokerBlockEntity;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.item.crafting.SingleRecipeInput;
 import net.minecraft.world.level.block.state.BlockState;
@@ -82,8 +84,19 @@ public final class StructureContextCollector {
 			inventory,
 			blockEntity instanceof FurnaceBlockEntity furnace
 				? level.recipeAccess().getRecipeFor(RecipeType.SMELTING, new SingleRecipeInput(furnace.getItem(0)), level).isPresent()
-				: null
+				: null,
+			hasCookingRecipe(level, blockEntity)
 		);
+	}
+
+	private static Boolean hasCookingRecipe(ServerLevel level, BlockEntity blockEntity) {
+		if (blockEntity instanceof BlastFurnaceBlockEntity furnace) {
+			return level.recipeAccess().getRecipeFor(RecipeType.BLASTING, new SingleRecipeInput(furnace.getItem(0)), level).isPresent();
+		}
+		if (blockEntity instanceof SmokerBlockEntity smoker) {
+			return level.recipeAccess().getRecipeFor(RecipeType.SMOKING, new SingleRecipeInput(smoker.getItem(0)), level).isPresent();
+		}
+		return null;
 	}
 
 	private static ContainerDto toContainerDto(BlockEntity blockEntity, Container container) {

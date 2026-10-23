@@ -67,6 +67,20 @@ def engineering_request() -> dict:
     }
 
 
+def cooking_request(role: str, *, recipe: bool | None = True, lit: bool = False) -> dict:
+    request = automatic_smelter_request()
+    furnace = request["structure"]["structureBlocks"][2]
+    block_id = {"FURNACE": "minecraft:furnace", "BLAST_FURNACE": "minecraft:blast_furnace", "SMOKER": "minecraft:smoker"}[role]
+    furnace["role"] = role
+    furnace["state"]["blockId"] = block_id
+    furnace["state"]["properties"]["lit"] = str(lit).lower()
+    furnace["blockEntity"]["type"] = block_id
+    furnace["blockEntity"]["inputHasCookingRecipe"] = recipe
+    furnace["blockEntity"]["inventory"]["occupiedSlots"] = [{"slot": 0, "section": "input", "item": item()}]
+    request["structure"]["target"] = {**furnace, "role": "TARGET"}
+    return request
+
+
 def barrel_flow_request(*, above: bool = False, full: bool = True) -> dict:
     request = engineering_request()
     hopper = request["structure"]["structureBlocks"][0]

@@ -41,7 +41,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 ## 요구 사항
 
 - Java 21
-- Python 3.11 이상(Backend 실행 시)
+- Python 3.11 이상(Backend 실행 및 전체 검증 시)
 - 인터넷 연결(첫 Gradle 빌드 시 Minecraft/Fabric 의존성 다운로드)
 
 ## 빌드
@@ -53,7 +53,11 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.28.2.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.28.3.jar`에 생성됩니다.
+
+루트 `check`는 `backendTest`(Python unittest)와 `:fabric:check`(Java/배포 JAR 검사)를 모두 실행합니다. Windows는 `py -3`, 그 외에는 `python3`를 사용합니다. Backend 테스트 프로세스에서는 실제 채팅/임베딩 모델을 비활성화하고 모의 로컬 HTTP 서버만 사용합니다. 실제 게임 테스트는 별도의 opt-in 명령이며 기본 `check`에 포함하지 않습니다.
+
+Windows에서는 프로젝트 폴더의 `verify-project.cmd`로 Python/Backend 설정 확인 후 `check build`를 실행할 수 있습니다. 다른 폴더에서 실행해도 프로젝트를 기준으로 처리하며 실패 시 0이 아닌 종료 코드를 반환합니다. 설치·모델 다운로드·실제 게임 실행·Git 전송은 하지 않습니다. Java 21과 Python 3.11 이상은 미리 준비해야 합니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 

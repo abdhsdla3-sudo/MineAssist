@@ -48,6 +48,21 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
+				for (String command : List.of("ai cancel", "ai 취소할 질문", "ai cancel", "basic 취소할 직접 질문", "ai cancel", "ai cancel")) {
+					server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), command);
+				}
+			});
+			context.waitFor(client -> chatMessages(client).stream().filter(message -> message.content().getString().startsWith("분석 대기를 취소했습니다")).count() == 2
+				&& chatMessages(client).stream().filter(message -> message.content().getString().startsWith("취소할 분석 대기가 없습니다")).count() == 2, 600);
+			context.waitTicks(10);
+			context.runOnClient(client -> {
+				if (current() != null || chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("[MineAssist/기본] 답변"))) {
+					throw new AssertionError("Cancelled questions must not deliver delayed chat or HUD answers");
+				}
+			});
+			context.takeScreenshot("mineassist-cancelled-questions");
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai status");
 			});
 			context.waitFor(client -> chatMessages(client).stream().anyMatch(message -> message.content().getString().startsWith("실제 AI 모델: 미설정")), 600);

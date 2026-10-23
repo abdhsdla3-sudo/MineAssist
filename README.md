@@ -50,7 +50,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.23.1.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.24.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -59,6 +59,8 @@ Rule Engine은 Backend의 `/analyze` endpoint 및 게임 `/eng`에서 사용합�
 호퍼 push/pull 연결은 따로 유지합니다. 잠금은 해당 호퍼 자신의 동작을 막지만 다른 호퍼의 당기기까지 막는다고 가정하지 않습니다. 동작 주체의 `enabled=true`와 상자의 `type=single`이 명시된 경우에만 가득 찬 목적지를 판정합니다. 같은 경로의 중복 문제는 한 번만 표시합니다.
 
 `/assist`는 Rule Engine→지식 검색→선택적 Ollama 설명을 순서대로 수행합니다. `responseVersion`, `mode`, `cause`, `answer`, `targets`, `suggestions`, `findings`, `sources`, `llmStatus`, `limitations`를 반환합니다. 원인·대상 좌표는 모델이 아닌 규칙 결과로 결정합니다. 모델 미설정/오류 시 기본 한국어 설명을 반환하고, 동시 분석은 2개로 제한합니다. LLM에는 전체 블록·인벤토리 원문 대신 플레이어 요약과 최대 64개 연결 및 32개 finding을 전달합니다. `/basic`, `/eng`는 이 응답을 채팅과 15초 HUD 요약으로 표시합니다. 차원 변경·접속 종료 시 표시를 지우며 분석 도중 차원이 바뀐 결과는 표시하지 않습니다.
+
+`/ai cancel`은 자신의 진행 중인 분기/분석 대기를 취소하고 새 질문을 허용합니다. 취소한 요청의 뒤늦은 응답은 채팅/HUD에 표시하지 않고 새 요청 상태를 해제하지도 않습니다. HTTP 전송도 취소하지만 이미 시작된 Python/Ollama 작업의 중단은 보장하지 않으며, 바로 재질문하면 Backend가 바쁜 상태일 수 있습니다. 이미 표시된 이전 답변과 HUD는 삭제하지 않고 기존 15초 표시 규칙을 유지합니다. 접속 종료와 서버 종료도 남은 요청 전송을 취소합니다.
 
 문제 위치 표시는 파티클 기반 초기 구현이며 전용 wireframe/X-ray 렌더러가 아닙니다. 주황색 파티클을 블록 모서리에 15초 동안 표시합니다. 최대 8블록, 거리 32블록, 로드된 비공기 블록만 처리하며 파티클 설정에 따라 보이지 않을 수 있습니다. 답변 좌표는 서버가 실제 스캔 목록과 대조합니다. 표시 중 추가 구조 스캔·AI 요청은 수행하지 않습니다.
 

@@ -116,7 +116,7 @@ public final class BackendClient {
 			HttpResponse.BodySubscribers.ofString(StandardCharsets.UTF_8), 1_048_576
 		);
 		var transport = httpClient.sendAsync(request, handler);
-		return transport.thenApply(response -> {
+		var completion = transport.thenApply(response -> {
 				if (response.statusCode() < 200 || response.statusCode() >= 300) {
 					throw new BackendRequestException("Backend returned HTTP " + response.statusCode());
 				}
@@ -125,13 +125,14 @@ public final class BackendClient {
 					throw new BackendRequestException("Backend returned a null response");
 				}
 				return result;
-			}).orTimeout(request.timeout().orElse(REQUEST_TIMEOUT).toMillis(), TimeUnit.MILLISECONDS)
-			.whenComplete((result, error) -> {
+			}).orTimeout(request.timeout().orElse(REQUEST_TIMEOUT).toMillis(), TimeUnit.MILLISECONDS);
+		completion.whenComplete((result, error) -> {
 				if (error != null) {
 					// HttpRequest timeout alone does not bound a body stalled after headers.
 					transport.cancel(true);
 				}
 			});
+		return completion;
 	}
 
 	private static boolean validRequestBody(String json) {

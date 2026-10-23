@@ -2,11 +2,14 @@ package com.mineassist.network;
 
 import com.sun.net.httpserver.HttpServer;
 import java.net.InetSocketAddress;
+import java.net.ServerSocket;
 import java.nio.charset.StandardCharsets;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.atomic.AtomicReference;
 import java.util.concurrent.atomic.AtomicInteger;
 
 public final class BackendClientSafetyTest {
@@ -14,6 +17,7 @@ public final class BackendClientSafetyTest {
 	}
 
 	public static void main(String[] args) throws Exception {
+		assertCancellationClosesTransport();
 		for (String url : new String[]{null, "", "invalid URI", "http://example.com", "https://127.0.0.1", "http://user@localhost", "http://127.0.0.1/path", "http://127.0.0.1?token=secret", "http://localhost:0", "http://localhost:65536", "http://127.0.0.1#fragment"}) {
 			var client = new BackendClient(url);
 			assertFails(client.health());
@@ -95,6 +99,51 @@ public final class BackendClientSafetyTest {
 			client.health().get(5, TimeUnit.SECONDS);
 		} finally {
 			server.stop(0);
+		}
+	}
+
+	private static void assertCancellationClosesTransport() throws Exception {
+		try (var listener = new ServerSocket(0, 1, java.net.InetAddress.getByName("127.0.0.1"))) {
+			var headersSent = new CountDownLatch(1);
+			var disconnected = new CountDownLatch(1);
+			var failure = new AtomicReference<Throwable>();
+			Thread peer = new Thread(() -> {
+				try (var connection = listener.accept()) {
+					connection.setSoTimeout(2_000);
+					var input = new java.io.BufferedReader(new java.io.InputStreamReader(connection.getInputStream(), StandardCharsets.US_ASCII));
+					String line;
+					while ((line = input.readLine()) != null && !line.isEmpty()) {
+						// Read the complete request before simulating a stalled response body.
+					}
+					var output = connection.getOutputStream();
+					output.write("HTTP/1.1 200 OK\r\nContent-Length: 10\r\n\r\n".getBytes(StandardCharsets.US_ASCII));
+					output.flush();
+					headersSent.countDown();
+					if (input.read() != -1) {
+						throw new AssertionError("Cancellation should close the stalled HTTP connection");
+					}
+				} catch (Throwable error) {
+					failure.set(error);
+				} finally {
+					disconnected.countDown();
+				}
+			}, "mineassist-cancellation-test");
+			peer.setDaemon(true);
+			peer.start();
+			var client = new BackendClient("http://127.0.0.1:" + listener.getLocalPort());
+			var pending = client.health();
+			try {
+				if (!headersSent.await(2, TimeUnit.SECONDS)) {
+					throw new AssertionError("Cancellation test did not receive response headers", failure.get());
+				}
+				pending.cancel(true);
+				if (!disconnected.await(2, TimeUnit.SECONDS) || failure.get() != null) {
+					throw new AssertionError("Cancellation must reach the actual HTTP transport", failure.get());
+				}
+			} finally {
+				pending.cancel(true);
+				peer.join(2_500);
+			}
 		}
 	}
 

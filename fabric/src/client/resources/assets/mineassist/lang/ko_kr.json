@@ -39,7 +39,9 @@
   "command.mineassist.engineering.pending": "Python Backend 연결은 다음 개발 단계에서 제공됩니다.",
   "command.mineassist.engineering.usage": "사용법: /eng <질문>",
   "command.mineassist.request.invalid_question": "질문은 공백이 아닌 500자 이내로 입력하세요.",
-  "command.mineassist.request.busy": "이전 분석이 진행 중입니다. 결과를 받은 뒤 다시 질문하세요.",
+  "command.mineassist.request.busy": "이전 분석이 진행 중입니다. 기다리거나 /ai cancel로 대기를 취소하세요.",
+  "command.mineassist.request.cancelled": "분석 대기를 취소했습니다. 새 질문을 할 수 있습니다. 이미 시작된 Backend·모델 작업의 종료를 보장하지는 않습니다.",
+  "command.mineassist.request.not_pending": "취소할 분석 대기가 없습니다.",
   "command.mineassist.backend.analyzing": "현재 스냅샷을 분석 중입니다... (최대 65초)",
   "command.mineassist.response.header": "[MineAssist/%s] 답변 (모델 상태: %s)",
   "command.mineassist.response.suggestion": "점검: %s",
@@ -56,5 +58,5 @@
   "hud.mineassist.more": "채팅에서 전체 보기",
   "command.mineassist.request.routing": "질문에 필요한 정보를 선택 중입니다...",
   "command.mineassist.request.collection_failed": "현재 게임 정보를 수집하지 못했습니다. 다시 시도하세요.",
-  "command.mineassist.ai.usage": "사용법: /ai <질문> | /ai status | /ai context"
+  "command.mineassist.ai.usage": "사용법: /ai <질문> | /ai status | /ai context | /ai cancel"
 }

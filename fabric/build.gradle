@@ -150,6 +150,14 @@ tasks.register('distributionJarTest', JavaExec) {
 	args project.version.toString(), tasks.named('remapJar').get().archiveFile.get().asFile.absolutePath
 }
 
+tasks.register('pendingAnalysisTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates staged analysis cancellation and retry identity.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.PendingAnalysisTest'
+}
+
 tasks.named('test') {
 	failOnNoDiscoveredTests = false
 }
@@ -160,6 +168,7 @@ tasks.named('check') {
 	dependsOn tasks.named('assistantDisplayTest')
 	dependsOn tasks.named('backendSafetyTest')
 	dependsOn tasks.named('distributionJarTest')
+	dependsOn tasks.named('pendingAnalysisTest')
 }
 
 java {

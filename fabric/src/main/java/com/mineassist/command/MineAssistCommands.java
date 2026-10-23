@@ -31,6 +31,8 @@ public final class MineAssistCommands {
 					.executes(context -> showStatus(context.getSource())))
 				.then(Commands.literal("context")
 					.executes(context -> showPlayerContext(context.getSource())))
+				.then(Commands.literal("cancel")
+					.executes(context -> BackendCommandSupport.cancelAnalysis(context.getSource())))
 				.then(Commands.argument("question", greedyString())
 					.executes(context -> BackendCommandSupport.routeQuestion(context.getSource(), getString(context, "question")))));
 			BasicCommand.register(dispatcher);

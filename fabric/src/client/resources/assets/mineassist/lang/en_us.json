@@ -39,7 +39,9 @@
   "command.mineassist.engineering.pending": "Python Backend connectivity will be added in the next phase.",
   "command.mineassist.engineering.usage": "Usage: /eng <question>",
   "command.mineassist.request.invalid_question": "Enter a non-blank question of up to 500 characters.",
-  "command.mineassist.request.busy": "Your previous analysis is still running. Wait before asking again.",
+  "command.mineassist.request.busy": "Your previous analysis is still running. Wait or use /ai cancel.",
+  "command.mineassist.request.cancelled": "Stopped waiting for this analysis. You can ask again. This does not guarantee that Backend/model work has stopped.",
+  "command.mineassist.request.not_pending": "There is no pending analysis to cancel.",
   "command.mineassist.backend.analyzing": "Analyzing the current snapshot... (up to 65 seconds)",
   "command.mineassist.response.header": "[MineAssist/%s] Answer (model status: %s)",
   "command.mineassist.response.suggestion": "Check: %s",
@@ -56,5 +58,5 @@
   "hud.mineassist.more": "See chat",
   "command.mineassist.request.routing": "Selecting the context needed for your question...",
   "command.mineassist.request.collection_failed": "Could not collect the current game context. Try again.",
-  "command.mineassist.ai.usage": "Usage: /ai <question> | /ai status | /ai context"
+  "command.mineassist.ai.usage": "Usage: /ai <question> | /ai status | /ai context | /ai cancel"
 }

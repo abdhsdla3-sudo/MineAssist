@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.23.1`
+- 프로젝트 버전: `0.24.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -117,6 +117,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - Phase 20 첫 확장: BARREL(minecraft:barrel)의 실제 27슬롯 인벤토리 수집·검증, 호퍼 push/pull 그래프와 가득 찬 목적지 규칙을 지원. 통 방향을 호퍼 운반 방향으로 혼동하지 않음. 통/나무통/배럴/barrel 질문 분기와 실제 월드 검증 추가. 큰 상자는 계속 보수적으로 제외
 - Phase 20 화로 계열 확장: BLAST_FURNACE/SMOKER 스캔과 실제 BLASTING/SMOKING RecipeManager 조회. optional inputHasCookingRecipe 추가, 기존 일반 화로 inputHasSmeltingRecipe와 schema v3 호환 유지. 불량/상충 관측과 BlockEntity 종류 불일치 거부. INVALID_SMELTING_INPUT 코드는 호환성 유지하며 세 장치의 잘못된 입력에 사용. 장치로의 generic OUTPUT_BLOCKED는 제외하고 장치에서 호퍼로의 추출은 output 슬롯만 사용
 - 대형 구조 제한: 읽는 위치 2197개는 유지하되 가까운 지원 블록 64개만 DTO/인벤토리/제작법 수집. omittedBlockCount/skippedBlockCount를 schema v3 선택 필드로 전달해 답변/LLM prompt에 명시. 시선 대상은 거리 0으로 우선. 아이템 표시 이름은 유니코드 코드포인트 80개, echo/assist 발신 본문은 UTF-8 1MiB 제한. 스캔 범위가 부분적이어도 전체 정상으로 오인하지 않음
+- `/ai cancel`은 PendingAnalysis identity와 현재 HTTP future를 취소. 이전 callback이 새 요청을 해제하거나 표시하지 못하게 함. 미래 attach도 취소 상태를 따르며 접속/서버 종료 때도 전송 취소. 표시된 과거 HUD는 유지, Backend/모델의 원격 작업 중단은 미보장. Java socket 회귀 테스트로 Future 취소가 실제 HTTP 연결에 전파되는지 검증
 
 ## 작업 원칙
 

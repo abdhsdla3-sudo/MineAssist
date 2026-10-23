@@ -17,6 +17,7 @@ import java.util.concurrent.TimeUnit;
 
 public final class BackendClient {
 	public static final String DEFAULT_BASE_URL = "http://127.0.0.1:8765";
+	public static final int MAX_REQUEST_BYTES = 1_048_576;
 	private static final Duration CONNECT_TIMEOUT = Duration.ofSeconds(2);
 	private static final Duration REQUEST_TIMEOUT = Duration.ofSeconds(3);
 	private static final BackendClient INSTANCE = new BackendClient(
@@ -67,6 +68,9 @@ public final class BackendClient {
 		if (baseUri == null) {
 			return invalidEndpoint();
 		}
+		if (!validRequestBody(json)) {
+			return invalidRequestBody();
+		}
 		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/echo"))
 			.timeout(REQUEST_TIMEOUT)
 			.header("Accept", "application/json")
@@ -79,6 +83,9 @@ public final class BackendClient {
 	public CompletableFuture<BackendAssistantDto> assist(String json) {
 		if (baseUri == null) {
 			return invalidEndpoint();
+		}
+		if (!validRequestBody(json)) {
+			return invalidRequestBody();
 		}
 		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/assist"))
 			.timeout(Duration.ofSeconds(65))
@@ -125,6 +132,14 @@ public final class BackendClient {
 					transport.cancel(true);
 				}
 			});
+	}
+
+	private static boolean validRequestBody(String json) {
+		return json != null && json.length() <= MAX_REQUEST_BYTES && json.getBytes(StandardCharsets.UTF_8).length <= MAX_REQUEST_BYTES;
+	}
+
+	private static <T> CompletableFuture<T> invalidRequestBody() {
+		return CompletableFuture.failedFuture(new BackendRequestException("Backend request body must not exceed 1 MiB of UTF-8 data"));
 	}
 
 	private static <T> CompletableFuture<T> invalidEndpoint() {

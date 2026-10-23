@@ -11,6 +11,7 @@ public record StructureScanResult(
 	List<StructureBlockRef> structureBlocks,
 	int scannedBlocks,
 	int skippedBlocks,
+	int omittedBlocks,
 	long elapsedNanos
 ) {
 	public StructureScanResult {
@@ -18,6 +19,6 @@ public record StructureScanResult(
 	}
 
 	public static StructureScanResult miss() {
-		return new StructureScanResult(Optional.empty(), Optional.empty(), List.of(), 0, 0, 0);
+		return new StructureScanResult(Optional.empty(), Optional.empty(), List.of(), 0, 0, 0, 0);
 	}
 }

@@ -102,6 +102,8 @@ def build_prompt(request: ParsedRequest, findings: tuple[Finding, ...], sources:
             "connectionCount": len(graph.edges),
             "connections": [{"source": edge.source, "target": edge.target, "type": edge.edge_type} for edge in graph.edges[:64]],
             "connectionsTruncated": len(graph.edges) > 64,
+            "omittedBlockCount": request.structure.omitted_block_count,
+            "skippedBlockCount": request.structure.skipped_block_count,
         }
     return json.dumps(context, ensure_ascii=False, separators=(",", ":"))
 
@@ -117,6 +119,11 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
     sources = retriever.retrieve(query, request.mode)
     retrieval_finished = perf_counter()
     limitations = ["질문 시점의 스냅샷만 분석합니다."]
+    if request.structure is not None:
+        if request.structure.omitted_block_count:
+            limitations.append(f"큰 구조에서 가까운 대상부터 선택하여 지원 블록 {request.structure.omitted_block_count}개를 제외했습니다. 전체 구조 진단이 아닙니다.")
+        if request.structure.skipped_block_count:
+            limitations.append(f"로드되지 않았거나 월드 경계 밖인 위치 {request.structure.skipped_block_count}개는 스캔하지 않았습니다.")
     if request.mode == "engineering":
         limitations.append("화로·용광로·훈연기는 각 장치의 입력 제작법 존재만 확인합니다. 출력 공간·스캔 범위 밖의 연결·모든 회로는 판정하지 않습니다.")
         if request.structure is not None and any(block.role in COOKING_RECIPE_TYPES and (block.block_entity is None or block.block_entity.input_has_recipe is None) for block in request.structure.blocks):

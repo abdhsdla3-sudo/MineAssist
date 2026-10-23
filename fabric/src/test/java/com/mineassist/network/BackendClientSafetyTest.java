@@ -25,6 +25,14 @@ public final class BackendClientSafetyTest {
 		HttpServer server = HttpServer.create(new InetSocketAddress("127.0.0.1", 0), 0);
 		AtomicInteger behavior = new AtomicInteger();
 		AtomicInteger redirectVisits = new AtomicInteger();
+		AtomicInteger requestVisits = new AtomicInteger();
+		for (String path : new String[]{"/echo", "/assist"}) {
+			server.createContext(path, exchange -> {
+				requestVisits.incrementAndGet();
+				exchange.sendResponseHeaders(204, -1);
+				exchange.close();
+			});
+		}
 		server.createContext("/redirect-target", exchange -> {
 			redirectVisits.incrementAndGet();
 			exchange.sendResponseHeaders(204, -1);
@@ -63,6 +71,13 @@ public final class BackendClientSafetyTest {
 		server.start();
 		try {
 			var client = new BackendClient("http://127.0.0.1:" + server.getAddress().getPort() + "/");
+			for (String body : new String[]{null, "x".repeat(1_048_577), "가".repeat(349_526)}) {
+				assertFails(client.echo(body));
+				assertFails(client.assist(body));
+			}
+			if (requestVisits.get() != 0) {
+				throw new AssertionError("Oversized or null request bodies must not be transmitted");
+			}
 			if (!"test".equals(client.health().get(5, TimeUnit.SECONDS).version())) {
 				throw new AssertionError("Valid local health response was lost");
 			}

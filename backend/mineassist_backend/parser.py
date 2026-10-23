@@ -112,6 +112,8 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
             _parse_block(block, f"{path}.structureBlocks[{index}]", schema_version)
             for index, block in enumerate(_list(value, "structureBlocks", path))
         ),
+        omitted_block_count=_omission_count(value, "omittedBlockCount", path),
+        skipped_block_count=_omission_count(value, "skippedBlockCount", path),
     )
     if len({block.position for block in structure.blocks}) != len(structure.blocks):
         raise RequestValidationError(f"{path}: duplicate block position")
@@ -141,6 +143,13 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
         if block.role == "HOPPER" and block.properties.get("facing") == "up":
             raise RequestValidationError(f"{path}: hopper cannot face up")
     return structure
+
+
+def _omission_count(value: dict[str, Any], key: str, path: str) -> int:
+    count = 0 if key not in value else _integer(value, key, path)
+    if not 0 <= count <= 2197:
+        raise RequestValidationError(f"{path}.{key}: invalid omission count")
+    return count
 
 
 def _parse_block(value: dict[str, Any], path: str, schema_version: int) -> BlockSnapshot:

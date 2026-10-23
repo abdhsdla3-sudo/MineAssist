@@ -50,7 +50,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.23.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.23.1.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -143,6 +143,8 @@ gradlew.bat -PclientGameTests -PofflineGameTests :fabric:runClientGameTest --no-
 ```
 
 ## 성능 확인
+
+구조 위치는 최대 2197개를 확인하되 인벤토리·제작법 수집은 시선 대상에서 가까운 지원 블록 64개로 제한합니다. 같은 거리에서는 좌표 순서로 선택합니다. schema v3의 선택적 `omittedBlockCount`, `skippedBlockCount`로 제외된 지원 블록과 읽지 않은 위치를 Backend에 전달하고 답변의 한계에 표시합니다. 이전 스냅샷의 누락 필드는 0으로 읽습니다. 아이템 표시 이름은 유니코드 코드포인트 80개로 제한하되 실제 ID·수량·슬롯 정보는 유지합니다. Fabric의 echo/assist 요청도 UTF-8 기준 1MiB 초과 시 전송 전에 거부합니다. 이 제한은 모든 환경에서 일정한 FPS를 보장하는 성능 수치는 아닙니다.
 
 개발 실행이나 실제 월드 테스트에 `-PdebugMetrics`를 추가하면 숫자만 포함한 시간 측정 결과를 로그와 채팅에 표시합니다. 배포 클라이언트에서는 Java 실행 옵션 `-Dmineassist.debug=true`로 활성화할 수 있습니다. 기본값은 숨김입니다.
 개발용 Context 요약·스캔 목록·JSON 크기도 이 옵션에서만 표시합니다. 기본 채팅은 답변과 최대 3개 제안, 문제 위치, 짧은 출처 제목과 제한에 집중합니다. 출처 제목은 알려진 Minecraft HTTPS 문서만 클릭 가능하며 주소나 명령을 자동 실행하지 않습니다. HUD와 채팅의 모드/모델 라벨은 게임 언어 설정에 맞춰 표시합니다.

@@ -1,6 +1,7 @@
 package com.mineassist.context;
 
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
 import java.util.Optional;
 import net.minecraft.core.BlockPos;
@@ -17,6 +18,7 @@ import net.minecraft.world.phys.Vec3;
 public final class WorldStructureScanner {
 	public static final double LOOK_DISTANCE = 8.0D;
 	public static final int SCAN_RADIUS = 6;
+	public static final int MAX_STRUCTURE_BLOCKS = 64;
 
 	private WorldStructureScanner() {
 	}
@@ -45,11 +47,11 @@ public final class WorldStructureScanner {
 		return new StructureScanResult(
 			Optional.of(targetPosition),
 			Optional.of(targetState),
-			nearby.blocks(), nearby.scanned(), nearby.skipped(), System.nanoTime() - started
+			nearby.blocks(), nearby.scanned(), nearby.skipped(), nearby.omitted(), System.nanoTime() - started
 		);
 	}
 
-	private record NearbyScan(List<StructureBlockRef> blocks, int scanned, int skipped) {
+	private record NearbyScan(List<StructureBlockRef> blocks, int scanned, int skipped, int omitted) {
 	}
 
 	private static NearbyScan scanAround(ServerLevel level, BlockPos center) {
@@ -76,7 +78,12 @@ public final class WorldStructureScanner {
 			}
 		}
 
-		return new NearbyScan(results, scanned, skipped);
+		results.sort(Comparator.comparingDouble((StructureBlockRef block) -> block.position().distSqr(center))
+			.thenComparingInt(block -> block.position().getX())
+			.thenComparingInt(block -> block.position().getY())
+			.thenComparingInt(block -> block.position().getZ()));
+		int omitted = Math.max(0, results.size() - MAX_STRUCTURE_BLOCKS);
+		return new NearbyScan(List.copyOf(results.subList(0, Math.min(results.size(), MAX_STRUCTURE_BLOCKS))), scanned, skipped, omitted);
 	}
 
 	private static StructureBlockType classify(BlockState state) {

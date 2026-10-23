@@ -5,6 +5,10 @@ import com.mineassist.client.highlight.ProblemHighlight;
 import com.mineassist.context.PlayerContextCollector;
 import com.mineassist.context.StructureContextCollector;
 import com.mineassist.context.WorldStructureScanner;
+import com.mineassist.context.ItemStackDtoMapper;
+import com.mineassist.dto.AiRequestDto;
+import com.mineassist.network.BackendClient;
+import com.mineassist.serialization.MineAssistJson;
 import com.mineassist.network.AssistantDisplayPayload;
 import java.lang.reflect.Field;
 import java.util.List;
@@ -12,6 +16,9 @@ import net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest;
 import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
 import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContext;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.network.chat.Component;
+import java.nio.charset.StandardCharsets;
 import net.minecraft.client.GuiMessage;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.components.ChatComponent;
@@ -248,6 +255,38 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				&& current().targets().contains(smoker) && current().answer().contains("등록된 가열 제작법이 없습니다")
 				&& !current().answer().contains("연료가 없고"), 600);
 			context.takeScreenshot("mineassist-cooking-invalid-input");
+			var previousLargeResponse = context.computeOnClient(client -> current());
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				var largeStack = new ItemStack(Items.COBBLESTONE, 64);
+				largeStack.set(DataComponents.CUSTOM_NAME, Component.literal("💎".repeat(1000)));
+				for (BlockPos position : BlockPos.betweenClosed(-6, 7, -3, 6, 7, 9)) {
+					level.setBlock(position, Blocks.BARREL.defaultBlockState(), 3);
+					Container barrel = (Container) level.getBlockEntity(position);
+					for (int slot = 0; slot < barrel.getContainerSize(); slot++) {
+						barrel.setItem(slot, largeStack.copy());
+					}
+				}
+				var player = server.getPlayerList().getPlayers().getFirst();
+				var scan = WorldStructureScanner.scan(player);
+				if (scan.structureBlocks().size() != WorldStructureScanner.MAX_STRUCTURE_BLOCKS || scan.omittedBlocks() < 100
+					|| !scan.structureBlocks().getFirst().position().equals(hopper)) {
+					throw new AssertionError("Dense scans must be bounded and retain the target as the closest block");
+				}
+				var structure = StructureContextCollector.collect(level, scan);
+				var barrel = structure.structureBlocks().stream().filter(block -> block.position().y() == 7).findFirst().orElseThrow();
+				if (!barrel.blockEntity().inventory().occupiedSlots().getFirst().item().displayName().equals("💎".repeat(ItemStackDtoMapper.MAX_DISPLAY_NAME_CHARACTERS))) {
+					throw new AssertionError("Long Unicode item names must be bounded without splitting surrogate pairs");
+				}
+				String json = MineAssistJson.serialize(AiRequestDto.engineering("대형 창고 점검", PlayerContextCollector.collect(player), structure));
+				if (json.getBytes(StandardCharsets.UTF_8).length > BackendClient.MAX_REQUEST_BYTES) {
+					throw new AssertionError("Bounded dense snapshots must fit the Backend UTF-8 body limit");
+				}
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 대형 창고 점검");
+			});
+			context.waitFor(client -> current() != null && current() != previousLargeResponse
+				&& chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("전체 구조 진단이 아닙니다")), 600);
+			context.takeScreenshot("mineassist-bounded-dense-structure");
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 차원 전환 중 분석 결과 확인");

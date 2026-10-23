@@ -41,11 +41,13 @@ public final class MineAssistJsonTest {
 			new BlockStateDto("minecraft:hopper", Map.of("enabled", "true", "facing", "down")),
 			null
 		);
-		StructureContextDto structure = new StructureContextDto(target, List.of(target));
+		StructureContextDto structure = new StructureContextDto(target, List.of(target), 12, 3);
 		String json = MineAssistJson.serialize(AiRequestDto.engineering("호퍼 상태 확인", player, structure));
 		JsonObject root = JsonParser.parseString(json).getAsJsonObject();
 
 		require(root.get("schemaVersion").getAsInt() == 3, "schemaVersion");
+		require(root.getAsJsonObject("structure").get("omittedBlockCount").getAsInt() == 12, "omittedBlockCount");
+		require(root.getAsJsonObject("structure").get("skippedBlockCount").getAsInt() == 3, "skippedBlockCount");
 		require(root.getAsJsonObject("player").getAsJsonObject("supplies").get("torchCount").getAsInt() == 16, "supplies");
 		require(root.getAsJsonObject("player")
 			.getAsJsonObject("mainHand")

@@ -93,6 +93,8 @@ class PlayerSnapshot:
 class StructureSnapshot:
     target: BlockSnapshot
     blocks: tuple[BlockSnapshot, ...]
+    omitted_block_count: int = 0
+    skipped_block_count: int = 0
 
 
 @dataclass(frozen=True)
@@ -117,6 +119,8 @@ class ParsedRequest:
                 "blockCount": len(self.structure.blocks),
                 "roleCounts": role_counts,
                 "occupiedContainerSlots": occupied_slots,
+                "omittedBlockCount": self.structure.omitted_block_count,
+                "skippedBlockCount": self.structure.skipped_block_count,
             }
 
         return {

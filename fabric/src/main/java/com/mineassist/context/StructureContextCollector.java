@@ -38,7 +38,7 @@ public final class StructureContextCollector {
 			.map(block -> toDto(level, block.type().name(), block.position(), block.state()))
 			.toList();
 
-		return new StructureContextDto(target, structureBlocks);
+		return new StructureContextDto(target, structureBlocks, scanResult.omittedBlocks(), scanResult.skippedBlocks());
 	}
 
 	private static StructureBlockDto toDto(

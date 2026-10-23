@@ -140,7 +140,10 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         if request.structure.skipped_block_count:
             limitations.append(f"로드되지 않았거나 월드 경계 밖인 위치 {request.structure.skipped_block_count}개는 스캔하지 않았습니다.")
     if request.mode == "engineering":
-        limitations.append("화로·용광로·훈연기는 각 장치의 입력 제작법 존재만 확인합니다. 출력 공간·스캔 범위 밖의 연결·모든 회로는 판정하지 않습니다.")
+        engineering_limitation = "화로·용광로·훈연기는 각 장치의 입력 제작법 존재만 확인합니다. 출력 공간·스캔 범위 밖의 연결·모든 회로는 판정하지 않습니다."
+        if request.structure is not None and any(block.role in {"DROPPER", "DISPENSER"} for block in request.structure.blocks):
+            engineering_limitation += " 공급기·발사기는 호퍼와의 인벤토리 연결만 분석하며 발사 동작·신호 펄스 이력은 판정하지 않습니다."
+        limitations.append(engineering_limitation)
         if request.structure is not None and any(block.role in COOKING_RECIPE_TYPES and (block.block_entity is None or block.block_entity.input_has_recipe is None) for block in request.structure.blocks):
             limitations.append("일부 화로에는 제작법 관측 정보가 없는 이전 스냅샷이므로 입력 유효성을 추측하지 않습니다.")
     if not sources:

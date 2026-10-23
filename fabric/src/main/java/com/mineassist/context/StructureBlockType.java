@@ -5,6 +5,8 @@ public enum StructureBlockType {
 	CHEST,
 	BARREL,
 	SHULKER_BOX,
+	DROPPER,
+	DISPENSER,
 	FURNACE,
 	BLAST_FURNACE,
 	SMOKER

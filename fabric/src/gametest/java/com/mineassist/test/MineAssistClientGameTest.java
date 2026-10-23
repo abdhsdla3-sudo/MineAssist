@@ -234,6 +234,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			context.waitTicks(20);
 			context.takeScreenshot("mineassist-barrel-output-blocked");
 			ShulkerContainerGameTest.run(context, singleplayer, hopper, destination, MineAssistClientGameTest::current);
+			DispensingContainerGameTest.run(context, singleplayer, hopper, destination, MineAssistClientGameTest::current);
 
 			BlockPos upper = new BlockPos(3, 5, 3);
 			BlockPos lower = upper.below();

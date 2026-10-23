@@ -90,6 +90,7 @@ public final class EngineeringCommand {
 			long furnaceCount = count(structureContext, "FURNACE") + count(structureContext, "BLAST_FURNACE") + count(structureContext, "SMOKER");
 			long barrelCount = count(structureContext, "BARREL");
 			long shulkerCount = count(structureContext, "SHULKER_BOX");
+			long dispensingCount = count(structureContext, "DROPPER") + count(structureContext, "DISPENSER");
 			source.sendSuccess(() -> Component.translatable(
 				"command.mineassist.engineering.scan_summary",
 				hopperCount,
@@ -97,6 +98,7 @@ public final class EngineeringCommand {
 				furnaceCount,
 				barrelCount,
 				shulkerCount,
+				dispensingCount,
 				WorldStructureScanner.SCAN_RADIUS
 			), false);
 			long containerCount = structureContext.structureBlocks().stream()

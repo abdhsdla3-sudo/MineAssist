@@ -101,6 +101,12 @@ public final class WorldStructureScanner {
 		if (state.is(Blocks.BARREL)) {
 			return StructureBlockType.BARREL;
 		}
+		if (state.is(Blocks.DROPPER)) {
+			return StructureBlockType.DROPPER;
+		}
+		if (state.is(Blocks.DISPENSER)) {
+			return StructureBlockType.DISPENSER;
+		}
 		if (state.getBlock() instanceof ShulkerBoxBlock
 			&& BuiltInRegistries.BLOCK.getKey(state.getBlock()).getNamespace().equals("minecraft")) {
 			return StructureBlockType.SHULKER_BOX;

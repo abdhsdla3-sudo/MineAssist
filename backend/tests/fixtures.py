@@ -110,6 +110,20 @@ def shulker_flow_request(*, block_id: str = "minecraft:shulker_box", above: bool
     return request
 
 
+def dispensing_flow_request(role: str = "DROPPER", *, above: bool = False, full: bool = True) -> dict:
+    request = barrel_flow_request(above=above, full=full)
+    request["question"] = "공급기 발사기에 아이템이 안 들어가"
+    block = request["structure"]["structureBlocks"][1]
+    block["role"] = role
+    block["state"] = {"blockId": f"minecraft:{role.lower()}", "properties": {"facing": "up", "triggered": "false"}}
+    block["blockEntity"]["type"] = f"minecraft:{role.lower()}"
+    block["blockEntity"]["inventory"] = {"size": 9, "occupiedSlots": [
+        {"slot": slot, "section": "container", "item": item(count=64 if full else 1)}
+        for slot in range(9 if full else 1)
+    ]}
+    return request
+
+
 def automatic_smelter_request() -> dict:
     def block(role: str, block_id: str, y: int, facing: str | None = None) -> dict:
         properties = {} if facing is None else {"enabled": "true", "facing": facing}

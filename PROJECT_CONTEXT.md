@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.27.0`
+- 프로젝트 버전: `0.28.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -126,6 +126,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - Python 모델 통신의 socket timeout 재시작 문제 재현 후 공통 DeadlineHTTPHandler로 보강. 연결 시점의 monotonic 마감 시간을 매 원시 읽기/전체 쓰기에 적용, 채팅·상태·임베딩이 공유하며 타이머 스레드/새 dependency 없음. 느린 헤더·본문·chunked 및 정상 chunked 검사, BadStatusLine 등 HTTPException은 provider 실패로 변환. OS DNS/스케줄링 지연과 원격 모델 실행 중단까지 보장하지 않음
 - Phase 20 셜커 상자 확장: 기본색+16색 vanilla ShulkerBoxBlock을 SHULKER_BOX로 분류, shared minecraft:shulker_box Entity/27개 container 슬롯 검증. 호퍼 push/pull·full 목적지 규칙 재사용. 활성 hopper push의 셜커 상자 아이템은 SHULKER_NESTING_REJECTED warning/rejectedSlots로 별도 표시, 일반 아이템까지 운반 불가로 단정하지 않음. 한국어/영어 분기·공식 지식 추가. 휴대한 아이템 내부·덮개 충돌·비교기/자동 설치파괴 회로는 미분석
 - 회귀 테스트 후반 Nether 이동 직후 종료에서 Fabric Client GameTest NetworkSynchronizer의 10초 대기 오류 1회 관측, 같은 코드 재실행은 통과. 동기화 검사를 끄지 않고 차원 초기화 검증 뒤 종료 전 20tick을 진행해 후속 패킷 처리 여유를 줌. 실제 런처에서 재현된 충돌로 단정하지 않으며 간헐성 추가 확인 필요
+- Phase 20 공급기·발사기 확장: DROPPER/DISPENSER vanilla 블록과 각 BlockEntity의 실제 9개 container 슬롯을 수집/검증. 호퍼 push/pull과 full 목적지 규칙 재사용. 장치 facing/triggered에서 자체 운반 edge나 발사 성공을 추정하지 않음. 신호 펄스 이력·아이템별 발사/설치/사용은 미지원이며 기존 engineering limitation에 합쳐 응답의 8개 제한 유지. 한국어/영어 질문 분기·공식 지식 추가
 
 ## 작업 원칙
 

@@ -123,6 +123,8 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
         "CHEST": {"minecraft:chest", "minecraft:trapped_chest"},
         "BARREL": {"minecraft:barrel"},
         "SHULKER_BOX": SHULKER_BOX_IDS,
+        "DROPPER": {"minecraft:dropper"},
+        "DISPENSER": {"minecraft:dispenser"},
         "FURNACE": {"minecraft:furnace"},
         "BLAST_FURNACE": {"minecraft:blast_furnace"},
         "SMOKER": {"minecraft:smoker"},
@@ -137,7 +139,7 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
             raise RequestValidationError(f"{path}: block entity type does not match block role")
         inventory = None if block.block_entity is None else block.block_entity.inventory
         if inventory is not None:
-            expected_size = 3 if block.role in COOKING_RECIPE_TYPES else {"HOPPER": 5, "CHEST": 27, "BARREL": 27, "SHULKER_BOX": 27}[block.role]
+            expected_size = 3 if block.role in COOKING_RECIPE_TYPES else {"HOPPER": 5, "CHEST": 27, "BARREL": 27, "SHULKER_BOX": 27, "DROPPER": 9, "DISPENSER": 9}[block.role]
             if inventory.size != expected_size:
                 raise RequestValidationError(f"{path}: inventory size does not match block role")
             for slot in inventory.occupied_slots:

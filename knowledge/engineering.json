@@ -1,5 +1,29 @@
 [
   {
+    "id": "engineering_dropper_storage",
+    "title": "공급기의 저장 공간과 호퍼 연결",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "dropper_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week--dropper",
+    "verified_on": "2026-10-24",
+    "text": "공급기는 9슬롯에 아이템을 보관한다. 활성화되면 아이템을 내보내고 앞에 인벤토리가 있으면 넣을 수 있지만, 인벤토리 스냅샷 하나만으로 실제 활성화나 펄스 이력을 알 수는 없다. 현재 분석은 호퍼와의 연결과 목적지 공간을 확인하며 공급기 자체의 동작 경로는 확정하지 않는다.",
+    "keywords": ["공급기", "드로퍼", "dropper", "minecraft:dropper"]
+  },
+  {
+    "id": "engineering_dispenser_storage",
+    "title": "발사기의 저장 공간과 아이템별 동작",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "dispenser_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week-dispenser",
+    "verified_on": "2026-10-24",
+    "text": "발사기는 아이템에 따라 발사·설치·사용 동작이 달라진다. 현재 월드에서 실제 9슬롯을 읽어 호퍼의 공급과 추출 경로를 확인한다. 발사 방향을 호퍼 운반 방향으로 해석하지 않으며 회로의 펄스 이력이나 아이템별 발사 성공은 이 스냅샷으로 판정하지 않는다.",
+    "keywords": ["발사기", "디스펜서", "dispenser", "minecraft:dispenser"]
+  },
+  {
     "id": "engineering_shulker_storage",
     "title": "셜커 상자와 호퍼 운반",
     "edition": "java",

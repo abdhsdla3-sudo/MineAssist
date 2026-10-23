@@ -67,6 +67,25 @@ def engineering_request() -> dict:
     }
 
 
+def barrel_flow_request(*, above: bool = False, full: bool = True) -> dict:
+    request = engineering_request()
+    hopper = request["structure"]["structureBlocks"][0]
+    hopper["blockEntity"]["inventory"]["occupiedSlots"] = [
+        {"slot": 0, "section": "container", "item": item()}
+    ]
+    barrel = {
+        "role": "BARREL",
+        "position": {**hopper["position"], "y": hopper["position"]["y"] + (1 if above else -1)},
+        "state": {"blockId": "minecraft:barrel", "properties": {"facing": "up", "open": "false"}},
+        "blockEntity": {"type": "minecraft:barrel", "inventory": {"size": 27, "occupiedSlots": [
+            {"slot": slot, "section": "container", "item": item(count=64 if full else 1)}
+            for slot in range(27 if full else 1)
+        ]}},
+    }
+    request["structure"]["structureBlocks"].append(barrel)
+    return request
+
+
 def automatic_smelter_request() -> dict:
     def block(role: str, block_id: str, y: int, facing: str | None = None) -> dict:
         properties = {} if facing is None else {"enabled": "true", "facing": facing}

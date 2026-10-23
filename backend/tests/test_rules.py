@@ -5,10 +5,34 @@ from copy import deepcopy
 
 from mineassist_backend.parser import parse_request
 from mineassist_backend.rules import analyze_request
-from tests.fixtures import automatic_smelter_request, engineering_request, item
+from tests.fixtures import automatic_smelter_request, barrel_flow_request, engineering_request, item
 
 
 class RuleEngineTest(unittest.TestCase):
+    def test_full_barrel_blocks_active_hopper_push(self) -> None:
+        raw = barrel_flow_request()
+        findings = analyze_request(parse_request(raw)).findings
+        self.assertEqual(["OUTPUT_BLOCKED"], [finding.code for finding in findings])
+        self.assertEqual("HOPPER_PUSH", findings[0].evidence["edgeType"])
+        self.assertEqual(63, findings[0].targets[0].y)
+
+    def test_barrel_partial_inventory_or_disabled_hopper_is_not_blocked(self) -> None:
+        for full, enabled in ((False, "true"), (True, "false")):
+            with self.subTest(full=full, enabled=enabled):
+                raw = barrel_flow_request(full=full)
+                raw["structure"]["structureBlocks"][0]["state"]["properties"]["enabled"] = enabled
+                self.assertNotIn("OUTPUT_BLOCKED", self._codes(analyze_request(parse_request(raw))))
+
+    def test_hopper_can_pull_barrel_output_into_full_hopper(self) -> None:
+        raw = barrel_flow_request(above=True)
+        raw["structure"]["structureBlocks"][0]["blockEntity"]["inventory"]["occupiedSlots"] = [
+            {"slot": index, "section": "container", "item": item(count=64)} for index in range(5)
+        ]
+        findings = analyze_request(parse_request(raw)).findings
+        self.assertEqual(["OUTPUT_BLOCKED"], [finding.code for finding in findings])
+        self.assertEqual("HOPPER_PULL", findings[0].evidence["edgeType"])
+        self.assertEqual(64, findings[0].targets[0].y)
+
     def test_invalid_smelting_input_is_not_reported_as_missing_fuel(self) -> None:
         request = automatic_smelter_request()
         furnace = request["structure"]["structureBlocks"][2]

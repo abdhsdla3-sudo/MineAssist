@@ -7,7 +7,7 @@ from mineassist_backend.llm import DisabledProvider
 from mineassist_backend.parser import parse_request
 from mineassist_backend.rag import KnowledgeRetriever, load_documents
 from mineassist_backend.response import build_prompt, generate_response
-from tests.fixtures import engineering_request
+from tests.fixtures import barrel_flow_request, engineering_request
 
 
 class FakeProvider:
@@ -19,6 +19,12 @@ class FakeProvider:
 class ResponseTest(unittest.TestCase):
     def setUp(self) -> None:
         self.retriever = KnowledgeRetriever(load_documents())
+
+    def test_barrel_full_answer_keeps_rule_coordinate(self) -> None:
+        response = generate_response(parse_request(barrel_flow_request()), self.retriever, DisabledProvider())
+        self.assertEqual("output_blocked", response.cause)
+        self.assertIn("가득 찼습니다", response.answer)
+        self.assertEqual(63, response.targets[0].y)
 
     def request(self, locked: bool = False):
         request = engineering_request()

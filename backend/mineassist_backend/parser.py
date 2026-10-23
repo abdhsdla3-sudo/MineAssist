@@ -117,6 +117,7 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
     supported = {
         "HOPPER": {"minecraft:hopper"},
         "CHEST": {"minecraft:chest", "minecraft:trapped_chest"},
+        "BARREL": {"minecraft:barrel"},
         "FURNACE": {"minecraft:furnace"},
     }
     for block in structure.blocks:
@@ -124,7 +125,7 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
             raise RequestValidationError(f"{path}: unsupported block role/id combination")
         inventory = None if block.block_entity is None else block.block_entity.inventory
         if inventory is not None:
-            expected_size = {"HOPPER": 5, "CHEST": 27, "FURNACE": 3}[block.role]
+            expected_size = {"HOPPER": 5, "CHEST": 27, "BARREL": 27, "FURNACE": 3}[block.role]
             if inventory.size != expected_size:
                 raise RequestValidationError(f"{path}: inventory size does not match block role")
             for slot in inventory.occupied_slots:

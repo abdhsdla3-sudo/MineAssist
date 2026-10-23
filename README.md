@@ -14,6 +14,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - 개발용 `/basic <질문>`, `/eng <질문>` 명령
 - 위치, 체력, 허기, 주손·보조손, 인벤토리, 방어구 수집
 - 시선 블록 중심 반경 6블록의 Hopper·Chest·Furnace 구조 스캔
+- Phase 20 초기 확장: Barrel(통)의 실제 27슬롯 수집과 호퍼 연결·가득 찬 목적지 진단
 - BlockState 속성, BlockEntity 종류와 컨테이너 인벤토리 DTO 변환
 - Basic/Engineering 요청 스키마 v3 및 UTF-8 JSON 직렬화 (Backend는 v1/v2도 읽음)
 - Python Backend health/echo API와 비동기 localhost 통신
@@ -48,7 +49,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.21.2.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.22.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 

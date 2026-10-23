@@ -24,6 +24,18 @@
     "keywords": ["호퍼", "운반", "이동", "방향", "연결", "자동", "제련기", "공장", "hopper", "transfer", "smelter", "minecraft:hopper"]
   },
   {
+    "id": "engineering_barrel_storage",
+    "title": "통과 호퍼의 아이템 운반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "barrel_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week--barrel",
+    "verified_on": "2026-10-24",
+    "text": "통은 아이템을 보관하는 컨테이너이며 호퍼로 아이템을 넣고 뺄 수 있다. 스냅샷에서 통의 저장 공간과 연결 호퍼의 방향·잠금 상태를 함께 확인한다. 통이 가득 찼다는 판정은 실제 모든 슬롯의 최대 스택 수를 확인한 경우로 제한하며, 한 시점의 상태로 이후 운반 성공을 보장하지 않는다.",
+    "keywords": ["통", "나무통", "배럴", "barrel", "minecraft:barrel", "OUTPUT_BLOCKED"]
+  },
+  {
     "id": "engineering_furnace_fuel",
     "title": "화로의 입력과 연료",
     "edition": "java",

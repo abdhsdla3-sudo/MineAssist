@@ -3,10 +3,27 @@ from __future__ import annotations
 import unittest
 
 from mineassist_backend.parser import RequestValidationError, parse_request
-from tests.fixtures import engineering_request, automatic_smelter_request, player_context, item
+from tests.fixtures import engineering_request, automatic_smelter_request, barrel_flow_request, player_context, item
 
 
 class ParserTest(unittest.TestCase):
+    def test_barrel_inventory_requires_27_container_slots(self) -> None:
+        raw = barrel_flow_request()
+        parsed = parse_request(raw)
+        self.assertEqual("BARREL", parsed.structure.blocks[1].role)
+        self.assertEqual(27, parsed.structure.blocks[1].block_entity.inventory.size)
+        for field, invalid in (("size", 54), ("section", "input"), ("blockId", "minecraft:ender_chest")):
+            with self.subTest(field=field), self.assertRaises(RequestValidationError):
+                raw = barrel_flow_request()
+                barrel = raw["structure"]["structureBlocks"][1]
+                if field == "size":
+                    barrel["blockEntity"]["inventory"]["size"] = invalid
+                elif field == "section":
+                    barrel["blockEntity"]["inventory"]["occupiedSlots"][0]["section"] = invalid
+                else:
+                    barrel["state"]["blockId"] = invalid
+                parse_request(raw)
+
     def test_recipe_observation_requires_boolean_and_furnace(self) -> None:
         for invalid in (1, "true", [], {}):
             raw = automatic_smelter_request()

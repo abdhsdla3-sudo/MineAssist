@@ -192,7 +192,7 @@ class HybridRetrievalTest(unittest.TestCase):
         self.retriever.retrieve("질문 하나", "engineering")
         self.retriever.retrieve("질문 둘", "engineering")
         self.assertEqual(3, len(self.provider.calls))
-        self.assertEqual(6, len(self.provider.calls[0]))
+        self.assertEqual(len(load_documents()), len(self.provider.calls[0]))
         self.assertEqual(1, len(self.provider.calls[-1]))
 
 

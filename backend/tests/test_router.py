@@ -7,6 +7,14 @@ from mineassist_backend.router import route_question
 
 
 class RouterTest(unittest.TestCase):
+    def test_barrel_questions_do_not_confuse_unrelated_korean_words(self) -> None:
+        for question in ("통으로 아이템이 안 들어가", "이 통이 가득 찼어", "나무통 확인", "배럴 확인", "barrel is full"):
+            with self.subTest(question=question):
+                self.assertEqual("engineering", route_question(question).mode)
+        for question in ("통신이 안돼", "통과하는 방법", "보통 뭐부터 해야해", "barreled story", "통 제작법"):
+            with self.subTest(question=question):
+                self.assertEqual("basic", route_question(question).mode)
+
     def test_basic_questions_only_need_player(self) -> None:
         for question in ("나 지금 광질 가도 돼?", "횃불을 어떻게 만들어?", "네더 준비", "정체를 모르는 질문"):
             with self.subTest(question=question):

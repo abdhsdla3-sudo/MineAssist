@@ -152,6 +152,27 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			context.waitFor(client -> current() != null && current().targets().contains(destination) && !current().targets().contains(hopper), 600);
 			context.waitTicks(20);
 			context.takeScreenshot("mineassist-output-blocked");
+			var chestResponse = context.computeOnClient(client -> current());
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				level.setBlock(destination, Blocks.BARREL.defaultBlockState(), 3);
+				Container barrel = (Container) level.getBlockEntity(destination);
+				for (int slot = 0; slot < barrel.getContainerSize(); slot++) {
+					barrel.setItem(slot, new ItemStack(Items.COBBLESTONE, 64));
+				}
+				((Container) level.getBlockEntity(hopper)).setItem(0, new ItemStack(Items.COBBLESTONE));
+				var player = server.getPlayerList().getPlayers().getFirst();
+				var structure = StructureContextCollector.collect(level, WorldStructureScanner.scan(player));
+				var snapshot = structure.structureBlocks().stream().filter(block -> block.role().equals("BARREL")).findFirst().orElseThrow();
+				if (snapshot.blockEntity().inventory().size() != 27 || snapshot.blockEntity().inventory().occupiedSlots().size() != 27) {
+					throw new AssertionError("Actual barrel inventory must contain all 27 occupied slots");
+				}
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 통으로 아이템이 안 들어가");
+			});
+			context.waitFor(client -> current() != null && current() != chestResponse && current().targets().contains(destination)
+				&& current().answer().contains("가득 찼습니다"), 600);
+			context.waitTicks(20);
+			context.takeScreenshot("mineassist-barrel-output-blocked");
 
 			BlockPos upper = new BlockPos(3, 5, 3);
 			BlockPos lower = upper.below();

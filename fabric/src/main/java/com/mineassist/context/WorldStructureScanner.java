@@ -89,6 +89,9 @@ public final class WorldStructureScanner {
 		if (state.is(Blocks.FURNACE)) {
 			return StructureBlockType.FURNACE;
 		}
+		if (state.is(Blocks.BARREL)) {
+			return StructureBlockType.BARREL;
+		}
 		return null;
 	}
 }

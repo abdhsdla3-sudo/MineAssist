@@ -14,6 +14,12 @@ class RetrievalTest(unittest.TestCase):
         self.documents = load_documents()
         self.retriever = KnowledgeRetriever(self.documents)
 
+    def test_barrel_retrieves_versioned_engineering_source(self) -> None:
+        hits = self.retriever.retrieve("통으로 아이템이 안 들어가 barrel", "engineering")
+        self.assertEqual("engineering_barrel_storage", hits[0].document.document_id)
+        self.assertEqual("1.21.10", hits[0].document.minecraft_version)
+        self.assertTrue(hits[0].document.source.endswith("block-week--barrel"))
+
     def test_korean_with_particles(self) -> None:
         hits = self.retriever.retrieve("횃불을 만드는 데 목탄도 돼?", "basic")
         self.assertEqual("basic_torch", hits[0].document.document_id)

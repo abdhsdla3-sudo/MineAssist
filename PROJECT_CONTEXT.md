@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.21.2`
+- 프로젝트 버전: `0.22.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -114,6 +114,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - Phase 19는 스캔 블록 수·관련 블록 수·스킵 수, scan/context/serialization/HTTP/total 시간과 Backend graph/rules/retrieval/LLM 시간을 측정. `-PdebugMetrics`로 개발 표시 활성화. 그래프는 요청 내 재사용
 - 안정성 보강: 불변 snapshot mapping, 인벤토리 슬롯 검증, HTTP 연결 8개/읽기 5초 제한, JSON 깊이·숫자 검증. Hopper push/pull은 각각 보존하며 다른 호퍼가 잠긴 호퍼에서 당길 수 있는 경우를 처리
 - 호환 실행은 `-PcompatModsDir=<경로>`에서 Sodium만 전용 실행 폴더에 준비하며 결과 JAR에는 포함하지 않음
+- Phase 20 첫 확장: BARREL(minecraft:barrel)의 실제 27슬롯 인벤토리 수집·검증, 호퍼 push/pull 그래프와 가득 찬 목적지 규칙을 지원. 통 방향을 호퍼 운반 방향으로 혼동하지 않음. 통/나무통/배럴/barrel 질문 분기와 실제 월드 검증 추가. 큰 상자는 계속 보수적으로 제외
 
 ## 작업 원칙
 

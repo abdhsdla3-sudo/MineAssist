@@ -2,11 +2,13 @@ from __future__ import annotations
 
 import json
 import math
+from http.client import HTTPException
 from typing import Protocol
 from urllib.error import HTTPError, URLError
 from urllib.request import ProxyHandler, Request, build_opener
 
 from .llm import LLMConfig, _RejectRedirect, _canonical_model_name
+from .transport import DeadlineHTTPHandler
 
 MAX_EMBEDDING_BYTES = 1_048_576
 MAX_DIMENSIONS = 4_096
@@ -49,7 +51,7 @@ class OllamaEmbeddingProvider:
         if config.provider != "ollama":
             raise ValueError("Embedding provider requires an explicitly selected local model")
         self.config = config
-        self.opener = build_opener(ProxyHandler({}), _RejectRedirect())
+        self.opener = build_opener(ProxyHandler({}), _RejectRedirect(), DeadlineHTTPHandler())
 
     def embed(self, texts: tuple[str, ...], *, timeout_seconds: float = 2.0) -> tuple[tuple[float, ...], ...]:
         if not 1 <= len(texts) <= 32 or any(not isinstance(text, str) or not text.strip() for text in texts) or sum(len(text) for text in texts) > 32_000:
@@ -65,7 +67,7 @@ class OllamaEmbeddingProvider:
             if len(body) > MAX_EMBEDDING_BYTES:
                 raise EmbeddingUnavailableError("Embedding response is too large")
             result = json.loads(body.decode("utf-8"))
-        except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
+        except (HTTPError, URLError, HTTPException, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
             raise EmbeddingUnavailableError("Local embedding request failed") from error
         vectors = result.get("embeddings") if isinstance(result, dict) else None
         model = result.get("model") if isinstance(result, dict) else None

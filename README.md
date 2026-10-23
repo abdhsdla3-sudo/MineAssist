@@ -51,7 +51,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.26.1.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.26.2.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -101,7 +101,9 @@ set "MINEASSIST_LLM_TIMEOUT=20"
 py -3 -m mineassist_backend
 ```
 
-Ollama URL은 로컬 HTTP 주소만 허용합니다. 추론 timeout은 1~60초입니다. `/ai status`와 `/health`는 설정 여부와 실제 상태를 구분합니다. 기본값은 `disabled`이고, 설정한 경우 `unavailable`(연결/조회 실패), `model_missing`(선택 모델 없음), `model_available`(설치됨), `model_loaded`(메모리 로드됨)으로 표시합니다. 읽기 전용 `/api/tags`, `/api/ps` 조회만 사용하며 다운로드·로드·추론은 하지 않습니다. 설치/메모리 로드 확인은 실제 답변 생성 성공을 보장하지 않습니다. 설치 목록만 조회되고 메모리 조회가 실패한 경우 `loaded=null`로 구분합니다. 상태 조회는 각각 0.75초 socket timeout을 적용합니다.
+Ollama URL은 로컬 HTTP 주소만 허용합니다. 추론 timeout은 1~60초이며 연결 이후 모든 소켓 송수신이 같은 마감 시간을 공유합니다. 응답이 조금씩 도착해도 읽기마다 제한 시간이 다시 시작되지 않습니다. 상태 조회는 `/api/tags`, `/api/ps` 각각 0.75초입니다. OS의 이름 해석/스케줄링 지연이나 이미 시작된 모델 추론 중단까지 보장하는 것은 아닙니다. 타이머 스레드나 새 dependency 없이 표준 HTTP transport를 확장하며 잘못된 HTTP 응답도 provider 실패로 처리합니다.
+
+`/ai status`와 `/health`는 설정 여부와 실제 상태를 구분합니다. 기본값은 `disabled`이고, 설정한 경우 `unavailable`(연결/조회 실패), `model_missing`(선택 모델 없음), `model_available`(설치됨), `model_loaded`(메모리 로드됨)으로 표시합니다. 읽기 전용 `/api/tags`, `/api/ps` 조회만 사용하며 다운로드·로드·추론은 하지 않습니다. 설치/메모리 로드 확인은 실제 답변 생성 성공을 보장하지 않습니다. 설치 목록만 조회되고 메모리 조회가 실패한 경우 `loaded=null`로 구분합니다.
 
 ## 개발 클라이언트 실행
 
@@ -191,4 +193,4 @@ set "MINEASSIST_EMBEDDING_URL=http://127.0.0.1:11434"
 py -3 -X utf8 -m mineassist_backend
 ```
 
-[Ollama `/api/embed`](https://docs.ollama.com/api/embed)의 배열 입력과 `truncate=false`를 사용합니다. 설정했을 때만 시작 시 공개 지식 문서를 임베딩하고 메모리에 보관합니다. 질문 시에는 질문/규칙 코드만 임베딩하며 원시 월드·좌표·인벤토리를 보내지 않습니다. Edition/버전/모드 필터는 유지하고 키워드 점수에 cosine 유사도를 더합니다. 키워드가 없는 문서는 cosine 0.6 이상만 후보로 사용하되 이 초기 임계값은 실제 한국어 모델로 조정/평가되지 않았습니다. 인덱싱 실패는 재시작 전까지 키워드 검색으로, 질문 임베딩 오류는 해당 요청만 키워드 검색으로 대체합니다. 문서 batch socket timeout은 10초, 질문은 2초이며 응답 최대 1MiB/벡터 최대 4096차원입니다. 외부 Vector DB나 새 dependency는 없습니다. `/health.retrieval`은 설정/인덱스 준비 상태를, `/retrieve`의 결과는 해당 요청의 검색 방식을 표시합니다. 설치된 모델도 임베딩 호출 시 메모리에 로드될 수 있으므로 나중에 모델을 선택하기 전에는 이 설정을 활성화하지 않습니다.
+[Ollama `/api/embed`](https://docs.ollama.com/api/embed)의 배열 입력과 `truncate=false`를 사용합니다. 설정했을 때만 시작 시 공개 지식 문서를 임베딩하고 메모리에 보관합니다. 질문 시에는 질문/규칙 코드만 임베딩하며 원시 월드·좌표·인벤토리를 보내지 않습니다. Edition/버전/모드 필터는 유지하고 키워드 점수에 cosine 유사도를 더합니다. 키워드가 없는 문서는 cosine 0.6 이상만 후보로 사용하되 이 초기 임계값은 실제 한국어 모델로 조정/평가되지 않았습니다. 인덱싱 실패는 재시작 전까지 키워드 검색으로, 질문 임베딩 오류는 해당 요청만 키워드 검색으로 대체합니다. 문서 batch 소켓 송수신 마감 시간은 10초, 질문은 2초이며 응답 최대 1MiB/벡터 최대 4096차원입니다. 채팅/상태와 같은 transport를 사용해 조금씩 오는 헤더·본문·chunked 응답도 마감 시간을 연장하지 않습니다. 외부 Vector DB나 새 dependency는 없습니다. `/health.retrieval`은 설정/인덱스 준비 상태를, `/retrieve`의 결과는 해당 요청의 검색 방식을 표시합니다. 설치된 모델도 임베딩 호출 시 메모리에 로드될 수 있으므로 나중에 모델을 선택하기 전에는 이 설정을 활성화하지 않습니다.

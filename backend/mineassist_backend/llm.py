@@ -5,10 +5,13 @@ import json
 import math
 import os
 from dataclasses import dataclass
+from http.client import HTTPException
 from typing import Mapping, Protocol
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
+
+from .transport import DeadlineHTTPHandler
 
 MAX_RESPONSE_BYTES = 262_144
 MAX_PROMPT_CHARACTERS = 32_000
@@ -90,7 +93,7 @@ class OllamaProvider:
     def __init__(self, config: LLMConfig) -> None:
         config.validate()
         self.config = config
-        self.opener = build_opener(ProxyHandler({}), _RejectRedirect())
+        self.opener = build_opener(ProxyHandler({}), _RejectRedirect(), DeadlineHTTPHandler())
 
     def status(self) -> dict[str, object]:
         result: dict[str, object] = {"provider": "ollama", "configured": True, "model": self.config.model, "availability": "unavailable", "loaded": None}
@@ -120,7 +123,7 @@ class OllamaProvider:
             if len(body) > MAX_RESPONSE_BYTES:
                 raise LLMUnavailableError("LLM status response is too large")
             result = json.loads(body.decode("utf-8"))
-        except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
+        except (HTTPError, URLError, HTTPException, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
             raise LLMUnavailableError("Local LLM status check failed") from error
         models = result.get("models") if isinstance(result, dict) else None
         if not isinstance(models, list):
@@ -158,7 +161,7 @@ class OllamaProvider:
             if len(body) > MAX_RESPONSE_BYTES:
                 raise LLMUnavailableError("LLM response is too large")
             result = json.loads(body.decode("utf-8"))
-        except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
+        except (HTTPError, URLError, HTTPException, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
             # Do not expose upstream bodies, model prompts, or context in errors.
             raise LLMUnavailableError("Local LLM request failed") from error
         if not isinstance(result, dict) or result.get("error") or result.get("done") is not True:

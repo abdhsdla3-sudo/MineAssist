@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.26.1`
+- 프로젝트 버전: `0.26.2`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -123,6 +123,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - 선택 모델 실행기 start-ai-backend.cmd 추가: 기존 실행기를 재사용하며 선택한 Qwen3/로컬 주소/60초 timeout을 해당 프로세스에 설정. 기본 실행기는 disabled 유지. context 8192/생성 512토큰/keep_alive 2분, 모델명·role·잘림 검증 실패는 규칙 fallback. -PmodelGameTests는 설치된 실제 모델의 Basic/Engineering 생성과 규칙 좌표 보존을 별도 검사하며 설치·다운로드하지 않음
 - 실제 모델 첫 테스트에서 체력 7/20인데도 준비가 충분하다고 말하는 품질 문제 관측. 생존 prompt에 결정론적 휴대품 점검/경고 추가, 낮은 체력 관측값과 회복 권고는 생성 답변 앞에 고정 유지. 구형 supplies 누락 시에도 실제 낮은 체력 경고 유지. 전체 모델 문장에 대한 의미 검증은 아니며 정확성 보장하지 않음. 고정 문구 포함 UTF-16 4000단위 초과는 원래 규칙 답변 fallback
 - 생성 답변 표시를 확인/AI 설명으로 구분. Basic 관측값·휴대품과 낮은 체력 경고, Engineering 규칙 요약/미확인 한계를 항상 앞에 유지하고 assessment로 모델에 전달. 호퍼 enabled=false를 레드스톤 전원 없음으로 잘못 풀이하지 않도록 지시 보강. 반대 내용을 말하는 모의 모델에서도 확인된 진단·문제 좌표를 덮어쓰지 못하는 회귀 테스트 추가. 모델 설명 자체의 의미 정확성 검증은 아님
+- Python 모델 통신의 socket timeout 재시작 문제 재현 후 공통 DeadlineHTTPHandler로 보강. 연결 시점의 monotonic 마감 시간을 매 원시 읽기/전체 쓰기에 적용, 채팅·상태·임베딩이 공유하며 타이머 스레드/새 dependency 없음. 느린 헤더·본문·chunked 및 정상 chunked 검사, BadStatusLine 등 HTTPException은 provider 실패로 변환. OS DNS/스케줄링 지연과 원격 모델 실행 중단까지 보장하지 않음
 
 ## 작업 원칙
 

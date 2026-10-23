@@ -8,12 +8,30 @@ from time import monotonic
 from urllib.request import HTTPHandler
 
 
-class _DeadlineSocket(socket.socket):
+class DeadlineSocket(socket.socket):
     def __init__(self, *args, deadline: float, **kwargs) -> None:
         super().__init__(*args, **kwargs)
-        self.deadline = deadline
+        self.deadline: float | None = deadline
+
+    @classmethod
+    def wrap(cls, original: socket.socket, *, deadline: float) -> DeadlineSocket:
+        # Transfer ownership; the receiving HTTP worker closes this exact socket.
+        family, kind, protocol = original.family, original.type, original.proto
+        handle = original.detach()
+        try:
+            return cls(family, kind, protocol, fileno=handle, deadline=deadline)
+        except OSError:
+            socket.close(handle)
+            raise
+
+    def clear_deadline(self, *, timeout: float) -> None:
+        # Response writes use an ordinary timeout, not the expired read budget.
+        self.deadline = None
+        self.settimeout(timeout)
 
     def _remaining_timeout(self) -> None:
+        if self.deadline is None:
+            return
         remaining = self.deadline - monotonic()
         if remaining <= 0:
             raise TimeoutError("Local HTTP deadline exceeded")
@@ -38,15 +56,7 @@ class _DeadlineHTTPConnection(HTTPConnection):
 
     def connect(self) -> None:
         super().connect()
-        original = self.sock
-        # Transfer the connected handle; no duplicate connection or timer thread.
-        family, kind, protocol = original.family, original.type, original.proto
-        handle = original.detach()
-        try:
-            self.sock = _DeadlineSocket(family, kind, protocol, fileno=handle, deadline=self.deadline)
-        except OSError:
-            socket.close(handle)
-            raise
+        self.sock = DeadlineSocket.wrap(self.sock, deadline=self.deadline)
         self.sock._remaining_timeout()
 
 

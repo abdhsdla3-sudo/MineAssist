@@ -21,6 +21,7 @@ from .llm import LLMConfig, create_provider
 from .embeddings import OllamaEmbeddingProvider
 from .response import generate_response
 from .router import route_question
+from .transport import DeadlineSocket
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -207,6 +208,9 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
     def _send_json(self, status: HTTPStatus, payload: dict[str, Any]) -> None:
         body = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         try:
+            if isinstance(self.connection, DeadlineSocket):
+                # Request receipt and model processing have different budgets.
+                self.connection.clear_deadline(timeout=REQUEST_READ_TIMEOUT)
             self.send_response(status.value)
             self.send_header("Content-Type", "application/json; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))
@@ -258,9 +262,12 @@ class MineAssistServer(ThreadingHTTPServer):
             finally:
                 self.shutdown_request(request)
             return
+        bounded_request = request
         try:
-            super().process_request(request, client_address)
+            bounded_request = DeadlineSocket.wrap(request, deadline=monotonic() + REQUEST_READ_TIMEOUT)
+            super().process_request(bounded_request, client_address)
         except Exception:
+            bounded_request.close()
             self.connection_slots.release()
             raise
 

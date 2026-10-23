@@ -75,7 +75,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.28.1`
+- 프로젝트 버전: `0.28.2`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
@@ -128,6 +128,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - 회귀 테스트 후반 Nether 이동 직후 종료에서 Fabric Client GameTest NetworkSynchronizer의 10초 대기 오류 1회 관측, 같은 코드 재실행은 통과. 동기화 검사를 끄지 않고 차원 초기화 검증 뒤 종료 전 20tick을 진행해 후속 패킷 처리 여유를 줌. 실제 런처에서 재현된 충돌로 단정하지 않으며 간헐성 추가 확인 필요
 - Phase 20 공급기·발사기 확장: DROPPER/DISPENSER vanilla 블록과 각 BlockEntity의 실제 9개 container 슬롯을 수집/검증. 호퍼 push/pull과 full 목적지 규칙 재사용. 장치 facing/triggered에서 자체 운반 edge나 발사 성공을 추정하지 않음. 신호 펄스 이력·아이템별 발사/설치/사용은 미지원이며 기존 engineering limitation에 합쳐 응답의 8개 제한 유지. 한국어/영어 질문 분기·공식 지식 추가
 - Backend HTTP 경계 보강: loopback bind/Host+실제 포트만 허용, Origin 및 Sec-Fetch-Site none 이외의 웹 API 요청과 preflight 거부. POST는 단일 application/json·Content-Length 요구, 중복 길이/Transfer-Encoding/과대 숫자 거부. 기본 Fabric 클라이언트는 기존 헤더 유지. 로컬 악성 프로세스를 막는 인증이 아니며 서버를 인터넷에 공개하지 않음
+- 수신 deadline 보강: 공통 DeadlineSocket으로 accepted socket 소유권을 작업 스레드에 넘겨 헤더·본문 수신 전체에 5초 적용. slow trickle 재현 테스트는 수정 전 실패/수정 후 통과. 수신 마감과 분석/응답을 분리해 완전 수신 후 늦은 분석 응답도 유지, 응답은 일반 5초 소켓 timeout. 만료 연결의 8개 슬롯 반환·기존 outgoing 채팅/상태/임베딩 deadline 회귀 검증. 타이머 스레드/새 dependency 없음
 
 ## 작업 원칙
 

@@ -6,6 +6,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 
 - Minecraft Java Edition 1.21.10
 - [설치와 첫 실행 안내](GETTING_STARTED.md)
+- [v0.28.3 검증 범위와 남은 한계](VERIFICATION.md)
 - Fabric Loader 0.17.3
 - Fabric API 0.136.0+1.21.10
 - Fabric 기반 프로젝트 구성

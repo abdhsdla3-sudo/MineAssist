@@ -5,6 +5,7 @@ import json
 import threading
 import socket
 import os
+import ipaddress
 from time import monotonic
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -38,6 +39,8 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         self.connection.settimeout(REQUEST_READ_TIMEOUT)
 
     def do_GET(self) -> None:
+        if not self._validate_local_request():
+            return
         if self._path() != "/health":
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
@@ -55,6 +58,8 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         )
 
     def do_POST(self) -> None:
+        if not self._validate_local_request():
+            return
         path = self._path()
         if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist", "/route"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
@@ -128,19 +133,49 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
     def _path(self) -> str:
         return urlsplit(self.path).path
 
+    def do_OPTIONS(self) -> None:
+        self._send_error(HTTPStatus.FORBIDDEN, "browser_request_forbidden", "Browser API access is not supported")
+
+    def _validate_local_request(self) -> bool:
+        hosts = self.headers.get_all("Host", [])
+        try:
+            parsed = urlsplit("http://" + hosts[0]) if len(hosts) == 1 else None
+            valid = (parsed is not None and _is_loopback_host(parsed.hostname or "")
+                     and parsed.username is None and parsed.password is None
+                     and not parsed.path and not parsed.query and not parsed.fragment
+                     and (80 if parsed.port is None else parsed.port) == self.server.server_port)
+        except ValueError:
+            valid = False
+        if not valid:
+            self._send_error(HTTPStatus.FORBIDDEN, "invalid_host", "A local Host with the listening port is required")
+            return False
+        if "Origin" in self.headers or any(value.strip().lower() != "none" for value in self.headers.get_all("Sec-Fetch-Site", [])):
+            self._send_error(HTTPStatus.FORBIDDEN, "browser_request_forbidden", "Browser API access is not supported")
+            return False
+        return True
+
     def _read_json_object(self) -> dict[str, Any] | None:
-        content_length = self.headers.get("Content-Length")
-        if content_length is None:
+        media_types = self.headers.get_all("Content-Type", [])
+        if len(media_types) != 1 or media_types[0].split(";", 1)[0].strip().lower() != "application/json":
+            self._send_error(HTTPStatus.UNSUPPORTED_MEDIA_TYPE, "unsupported_media_type", "Content-Type must be application/json")
+            return None
+        if "Transfer-Encoding" in self.headers:
+            self._send_error(HTTPStatus.BAD_REQUEST, "unsupported_transfer_encoding", "Transfer-Encoding is not supported")
+            return None
+        lengths = self.headers.get_all("Content-Length", [])
+        if not lengths:
             self._send_error(HTTPStatus.LENGTH_REQUIRED, "length_required", "Content-Length is required")
             return None
-
-        try:
-            length = int(content_length)
-        except ValueError:
+        if len(lengths) != 1 or not lengths[0].strip().isascii() or not lengths[0].strip().isdecimal():
             self._send_error(HTTPStatus.BAD_REQUEST, "invalid_length", "Invalid Content-Length")
             return None
-
-        if length < 0 or length > MAX_REQUEST_BYTES:
+        # Compare decimal strings first; hostile huge integers must not reach int().
+        normalized_length = lengths[0].strip().lstrip("0") or "0"
+        if len(normalized_length) > len(str(MAX_REQUEST_BYTES)):
+            self._send_error(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "payload_too_large", "Request body is too large")
+            return None
+        length = int(normalized_length)
+        if length > MAX_REQUEST_BYTES:
             self._send_error(HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "payload_too_large", "Request body is too large")
             return None
 
@@ -185,6 +220,8 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
 class MineAssistServer(ThreadingHTTPServer):
     def __init__(self, host: str, port: int, llm_config: LLMConfig, embedding_config: LLMConfig | None = None) -> None:
+        if not _is_loopback_host(host):
+            raise ValueError("MineAssist Backend must bind to a loopback host")
         # Load once at startup, never read files on every game request.
         self.retriever = KnowledgeRetriever(load_documents(), None if embedding_config is None else OllamaEmbeddingProvider(embedding_config))
         self.llm_config = llm_config
@@ -232,6 +269,15 @@ class MineAssistServer(ThreadingHTTPServer):
             super().process_request_thread(request, client_address)
         finally:
             self.connection_slots.release()
+
+
+def _is_loopback_host(host: str) -> bool:
+    if host.lower() == "localhost":
+        return True
+    try:
+        return ipaddress.ip_address(host).is_loopback
+    except ValueError:
+        return False
 
 
 def _reject_json_constant(value: str) -> None:

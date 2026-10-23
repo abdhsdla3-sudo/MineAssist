@@ -87,7 +87,7 @@ class ServerTest(unittest.TestCase):
     def test_incomplete_body_times_out(self) -> None:
         connection = HTTPConnection("127.0.0.1", self.port, timeout=2)
         with patch("mineassist_backend.server.REQUEST_READ_TIMEOUT", 0.1):
-            connection.request("POST", "/echo", body=b"{", headers={"Content-Length": "10"})
+            connection.request("POST", "/echo", body=b"{", headers={"Content-Length": "10", "Content-Type": "application/json"})
             response = connection.getresponse()
             self.assertEqual(HTTPStatus.REQUEST_TIMEOUT, response.status)
             self.assertEqual("request_timeout", json.loads(response.read())["code"])

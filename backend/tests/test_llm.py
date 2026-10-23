@@ -9,7 +9,7 @@ from mineassist_backend.llm import LLMConfig, LLMUnavailableError, MAX_RESPONSE_
 
 
 class FakeOllamaHandler(BaseHTTPRequestHandler):
-    result: object = {"done": True, "message": {"content": "호퍼 신호를 확인하세요."}}
+    result: object = {"model": "test-model:latest", "done": True, "message": {"role": "assistant", "content": "호퍼 신호를 확인하세요."}}
     status = 200
     received: dict = {}
     installed: object = {"models": [{"name": "test-model:latest"}]}
@@ -52,7 +52,7 @@ class LLMTest(unittest.TestCase):
 
     def setUp(self) -> None:
         FakeOllamaHandler.status = 200
-        FakeOllamaHandler.result = {"done": True, "message": {"content": "호퍼 신호를 확인하세요."}}
+        FakeOllamaHandler.result = {"model": "test-model:latest", "done": True, "message": {"role": "assistant", "content": "호퍼 신호를 확인하세요."}}
         FakeOllamaHandler.installed = {"models": [{"name": "test-model:latest"}]}
         FakeOllamaHandler.loaded = {"models": []}
         FakeOllamaHandler.get_paths = []
@@ -67,6 +67,8 @@ class LLMTest(unittest.TestCase):
         self.assertEqual("호퍼 신호를 확인하세요.", self.provider.generate("근거만 사용", "왜 멈췄어?"))
         self.assertEqual("test-model", FakeOllamaHandler.received["model"])
         self.assertFalse(FakeOllamaHandler.received["stream"])
+        self.assertEqual(8192, FakeOllamaHandler.received["options"]["num_ctx"])
+        self.assertEqual("2m", FakeOllamaHandler.received["keep_alive"])
         self.assertEqual("왜 멈췄어?", FakeOllamaHandler.received["messages"][1]["content"])
 
     def test_status_distinguishes_installed_and_loaded_without_generation(self) -> None:
@@ -111,6 +113,13 @@ class LLMTest(unittest.TestCase):
         FakeOllamaHandler.status = 500
         with self.assertRaises(LLMUnavailableError):
             self.provider.generate("s", "u")
+
+    def test_model_mismatch_wrong_role_and_truncated_answer_are_rejected(self) -> None:
+        for replacement in ({"model": "other-model"}, {"model": None}, {"done_reason": "length"}, {"message": {"role": "user", "content": "text"}}):
+            with self.subTest(replacement=replacement):
+                FakeOllamaHandler.result = {"model": "test-model:latest", "done": True, "message": {"role": "assistant", "content": "답변"}, **replacement}
+                with self.assertRaises(LLMUnavailableError):
+                    self.provider.generate("s", "u")
 
     def test_oversized_body_is_rejected(self) -> None:
         FakeOllamaHandler.result = {"padding": "x" * MAX_RESPONSE_BYTES}

@@ -70,7 +70,7 @@ class ResponseTest(unittest.TestCase):
             def generate(self, system_prompt, user_prompt):
                 return self.answer
 
-        for answer in (None, 1, "", " \n\t§\x00", "x" * 4001):
+        for answer in (None, 1, "", " \n\t§\x00", "x" * 4001, "💎" * 2001):
             with self.subTest(answer=str(answer)[:40]):
                 response = generate_response(self.request(True), self.retriever, InvalidProvider(answer), llm_enabled=True)
                 self.assertEqual("unavailable", response.llm_status)

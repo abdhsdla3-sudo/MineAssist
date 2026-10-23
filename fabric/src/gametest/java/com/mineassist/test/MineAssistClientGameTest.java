@@ -48,6 +48,10 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 		});
 		context.waitFor(client -> reload.isDone(), 600);
 		reload.join();
+		if (Boolean.getBoolean("mineassist.test.model")) {
+			LocalModelGameTest.run(context);
+			return;
+		}
 		if (Boolean.getBoolean("mineassist.test.offline")) {
 			runOfflineTest(context);
 			return;

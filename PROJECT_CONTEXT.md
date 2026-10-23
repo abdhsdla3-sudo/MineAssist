@@ -75,11 +75,11 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 현재 범위
 
-- 프로젝트 버전: `0.25.1`
+- 프로젝트 버전: `0.26.0`
 - 대상 Minecraft: `1.21.10`
 - 검증 환경: Fabric Loader `0.17.3`, Fabric API `0.136.0+1.21.10`, Java `21`
 - Phase 1~11 구현
-- Python Backend는 health/echo/parse/graph/analyze/retrieve API를 구현. 지식 검색은 기본 키워드, 선택적 로컬 임베딩+메모리 내 cosine index. 외부 Vector DB 미사용. LLM/임베딩 연결 계층은 구현했으나 실제 모델 설치/추론/검색 품질은 미검증
+- Python Backend는 health/echo/parse/graph/analyze/retrieve API를 구현. 지식 검색은 기본 키워드, 선택적 로컬 임베딩+메모리 내 cosine index. 외부 Vector DB 미사용. 선택한 로컬 Qwen3의 실제 게임 내 Basic/Engineering 추론을 검증했으나 폭넓은 답변 품질과 실제 임베딩 모델 검색 품질은 미검증
 - `/ai status`는 모드 버전·비동기 Backend 연결·선택한 로컬 Ollama 모델의 설치/메모리 로드 상태를 구분. 읽기 전용 조회이며 설치/추론을 유발하지 않음
 - `/ai context`는 서버 권한 상태에서 위치, 체력, 허기, 손 아이템, 인벤토리와 방어구를 수집해 요약 표시
 - 개발용 `/basic <질문>`, `/eng <질문>`은 요청 모드를 분리하고 Backend `/assist` 결과를 채팅에 표시
@@ -100,7 +100,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `/retrieve`는 한 번 로드한 UTF-8 지식에서 Edition/버전/모드로 필터링하고 키워드 점수로 정렬. 결과 없음은 추측하지 않음
 - Engineering 검색에는 실제 Rule Engine finding code를 추가해 모호한 질문에도 관련 mechanics를 선택
 - 임베딩 모델은 채팅 모델과 별도 명시해야만 활성화. 기본 비활성. 공개 지식을 시작 시 한 번 인덱싱하고 질문/규칙 코드만 임베딩하며 raw 월드/인벤토리를 전송하지 않음. 인덱싱/질문 실패, 불량 벡터/모델 불일치는 키워드 fallback. 초기 cosine threshold 0.6은 실제 모델로 미평가
-- LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. health는 설치/로드를 확인하되 실제 추론 성공은 보장하지 않음. 사용자가 설치와 모델 선택은 나중에 하기로 결정했으므로 다운로드/설치를 실행하지 않음
+- LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. health는 설치/로드를 확인하되 실제 추론 성공은 보장하지 않음. 이후 사용자의 명시적 승인으로 공식 Ollama 0.40.9를 설치했고 사용자가 qwen3:4b-instruct-2507-q4_K_M 다운로드 완료. 모델 위치 D:\AI\OllamaModels, 로컬 전용 OLLAMA_NO_CLOUD=1. 임베딩 모델 설치는 여전히 보류
 - Phase 15 `/assist`는 규칙 분석·검색·선택적 LLM 설명을 구조화. 코드와 좌표는 규칙 결과만 사용, LLM 미설정/오류는 한국어 fallback
 - Phase 16 채팅과 HUD 표시: 응답·제안·문제 좌표 최대 8개·출처·제한을 채팅에 표시. HUD는 최대 3줄/15초, 차원 변경과 접속 종료 시 초기화. 플레이어별 분석 1개, 질문 500자, HTTP 응답 1MiB 제한
 - 개발용 Context 채팅은 디버그 모드에서만 표시. 기본 제안은 3개, 출처는 제목 링크로 합치며 알려진 Minecraft HTTPS 출처만 클릭 가능. 모드와 모델 상태 라벨을 한국어/영어로 현지화
@@ -120,6 +120,8 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `/ai cancel`은 PendingAnalysis identity와 현재 HTTP future를 취소. 이전 callback이 새 요청을 해제하거나 표시하지 못하게 함. 미래 attach도 취소 상태를 따르며 접속/서버 종료 때도 전송 취소. 표시된 과거 HUD는 유지, Backend/모델의 원격 작업 중단은 미보장. Java socket 회귀 테스트로 Future 취소가 실제 HTTP 연결에 전파되는지 검증
 - K 단축키 질문 창 추가: 기존 /ai 경로로 500자 질문 전송, 예시 선택, Backend/모델 상태와 분석 취소. vanilla EditBox/Button 사용, 추가 dependency 없음. 단축키는 조작 설정에서 변경 가능, 게임은 멈추지 않음. 입력 제한·빈 질문·창 크기 변경 보존·실제 전송을 Client GameTest로 검증
 - Windows 연결 과부하 회귀: 거절 시 미수신 헤더로 인한 간헐적 WinError 10053 재현. 새 스레드 없이 최대 8KiB/50ms 헤더만 소진 후 503 전송, 거절 응답 쓰기에도 timeout 적용. 무응답 거절 연결이 다음 요청을 장시간 막지 않는지 반복 검증
+- 선택 모델 실행기 start-ai-backend.cmd 추가: 기존 실행기를 재사용하며 선택한 Qwen3/로컬 주소/60초 timeout을 해당 프로세스에 설정. 기본 실행기는 disabled 유지. context 8192/생성 512토큰/keep_alive 2분, 모델명·role·잘림 검증 실패는 규칙 fallback. -PmodelGameTests는 설치된 실제 모델의 Basic/Engineering 생성과 규칙 좌표 보존을 별도 검사하며 설치·다운로드하지 않음
+- 실제 모델 첫 테스트에서 체력 7/20인데도 준비가 충분하다고 말하는 품질 문제 관측. 생존 prompt에 결정론적 휴대품 점검/경고 추가, 낮은 체력 관측값과 회복 권고는 생성 답변 앞에 고정 유지. 구형 supplies 누락 시에도 실제 낮은 체력 경고 유지. 전체 모델 문장에 대한 의미 검증은 아니며 정확성 보장하지 않음. 고정 문구 포함 UTF-16 4000단위 초과는 원래 규칙 답변 fallback
 
 ## 작업 원칙
 

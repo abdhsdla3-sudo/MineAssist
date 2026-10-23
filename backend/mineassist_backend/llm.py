@@ -20,7 +20,8 @@ class LLMUnavailableError(RuntimeError):
 
 
 def clean_answer(value: object) -> str:
-    if not isinstance(value, str) or len(value) > MAX_ANSWER_CHARACTERS:
+    # Match Minecraft/Java's UTF-16 string limit, including supplementary characters.
+    if not isinstance(value, str) or sum(2 if ord(character) > 0xFFFF else 1 for character in value) > MAX_ANSWER_CHARACTERS:
         raise LLMUnavailableError("LLM returned an invalid answer")
     cleaned = "".join(character for character in value if character != "§" and (character.isprintable() or character == "\n")).strip()
     if not cleaned:
@@ -138,11 +139,12 @@ class OllamaProvider:
         payload = {
             "model": self.config.model,
             "stream": False,
+            "keep_alive": "2m",
             "messages": [
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            "options": {"temperature": 0, "num_predict": 512},
+            "options": {"temperature": 0, "num_predict": 512, "num_ctx": 8192},
         }
         request = Request(
             self.config.base_url.rstrip("/") + "/api/chat",
@@ -161,7 +163,14 @@ class OllamaProvider:
             raise LLMUnavailableError("Local LLM request failed") from error
         if not isinstance(result, dict) or result.get("error") or result.get("done") is not True:
             raise LLMUnavailableError("LLM returned an incomplete response")
+        model = result.get("model")
+        if not isinstance(model, str) or _canonical_model_name(model) != _canonical_model_name(self.config.model):
+            raise LLMUnavailableError("LLM model does not match configuration")
+        if result.get("done_reason") == "length":
+            raise LLMUnavailableError("LLM explanation was truncated")
         message = result.get("message")
+        if not isinstance(message, dict) or message.get("role") != "assistant":
+            raise LLMUnavailableError("LLM returned an invalid message role")
         answer = message.get("content") if isinstance(message, dict) else None
         return clean_answer(answer)
 

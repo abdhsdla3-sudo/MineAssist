@@ -5,15 +5,15 @@ from .models import PlayerSnapshot
 
 def describe_supplies(player: PlayerSnapshot) -> tuple[str, tuple[str, ...], str]:
     supplies = player.supplies
+    suggestions = []
+    if player.health <= player.max_health / 2:
+        suggestions.append("현재 체력이 절반 이하입니다. 이동 전에 회복 가능 여부부터 확인하세요.")
     if supplies is None:
-        return "", ("탐험 전 음식, 도구와 조명 보유 상태를 확인하세요.",), "이전 스냅샷에는 휴대품 속성 정보가 없어 음식·도구 보유 여부를 판정하지 않았습니다."
+        return "", tuple(suggestions) + ("탐험 전 음식, 도구와 조명 보유 상태를 확인하세요.",), "이전 스냅샷에는 휴대품 속성 정보가 없어 음식·도구 보유 여부를 판정하지 않았습니다."
     summary = (
         f" 소모형 음식 {supplies.consumable_food_count}개, 사용 가능한 곡괭이 {supplies.usable_pickaxe_count}개, "
         f"횃불·영혼 횃불 {supplies.torch_count}개를 확인했습니다."
     )
-    suggestions = []
-    if player.health <= player.max_health / 2:
-        suggestions.append("현재 체력이 절반 이하입니다. 이동 전에 회복 가능 여부부터 확인하세요.")
     missing = []
     if supplies.consumable_food_count == 0:
         missing.append("소모형 음식")

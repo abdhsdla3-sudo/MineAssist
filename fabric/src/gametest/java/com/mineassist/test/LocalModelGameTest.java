@@ -1,0 +1,88 @@
+package com.mineassist.test;
+
+import com.mineassist.client.hud.AssistantHud;
+import com.mineassist.network.AssistantDisplayPayload;
+import com.mineassist.network.BackendClient;
+import java.lang.reflect.Field;
+import java.util.List;
+import java.util.concurrent.TimeUnit;
+import net.fabricmc.fabric.api.client.gametest.v1.context.ClientGameTestContext;
+import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContext;
+import net.minecraft.core.BlockPos;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.level.block.Blocks;
+
+/** Opt-in test against an installed local model, never a download or cloud request. */
+public final class LocalModelGameTest {
+	private LocalModelGameTest() {
+	}
+
+	public static void run(ClientGameTestContext context) {
+		try {
+			var health = BackendClient.getInstance().health().get(5, TimeUnit.SECONDS);
+			if (health.llm() == null || !List.of("model_available", "model_loaded").contains(health.llm().availability())) {
+				throw new AssertionError("Start the selected-model Backend and install its local model before opting into this test");
+			}
+		} catch (Exception failure) {
+			throw new AssertionError("Local-model test requires a reachable Backend", failure);
+		}
+		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
+				player.setHealth(7);
+				player.getFoodData().setFoodLevel(13);
+				player.getInventory().setItem(0, new ItemStack(Items.IRON_PICKAXE));
+				player.getInventory().setItem(9, new ItemStack(Items.BREAD, 3));
+				player.getInventory().setItem(10, new ItemStack(Items.TORCH, 16));
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 나 지금 광질 가도 돼?");
+			});
+			context.waitFor(client -> current() != null, 1800);
+			context.runOnClient(client -> {
+				requireGenerated(current(), "basic");
+				if (!current().answer().startsWith("현재 체력 7/20로 절반 이하입니다.")) {
+					throw new AssertionError("The observed low-health warning must precede model wording");
+				}
+			});
+			context.takeScreenshot("mineassist-local-model-basic");
+			var previous = context.computeOnClient(client -> current());
+			BlockPos hopper = new BlockPos(0, 4, 3);
+			singleplayer.getServer().runOnServer(server -> {
+				var level = server.overworld();
+				for (BlockPos position : BlockPos.betweenClosed(-2, 3, -1, 2, 3, 4)) {
+					level.setBlock(position, Blocks.STONE.defaultBlockState(), 3);
+				}
+				level.setBlock(hopper, Blocks.HOPPER.defaultBlockState(), 3);
+				level.setBlock(hopper.west(), Blocks.REDSTONE_BLOCK.defaultBlockState(), 3);
+				server.getCommands().performPrefixedCommand(server.createCommandSourceStack(), "tp @p 0.5 4 0.5 0 22");
+				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 이 호퍼가 왜 안 돌아가?");
+			});
+			context.waitFor(client -> current() != null && current() != previous, 1800);
+			context.runOnClient(client -> {
+				requireGenerated(current(), "engineering");
+				if (!current().targets().equals(List.of(hopper))) {
+					throw new AssertionError("Real model explanations must retain only the rule-grounded target");
+				}
+			});
+			context.takeScreenshot("mineassist-local-model-engineering");
+		}
+		context.waitFor(client -> current() == null);
+	}
+
+	private static void requireGenerated(AssistantDisplayPayload result, String mode) {
+		if (!result.mode().equals(mode) || !result.llmStatus().equals("generated") || result.answer().isBlank()) {
+			throw new AssertionError("Expected an actual local-model explanation, not fallback: " + result.llmStatus());
+		}
+	}
+
+	private static AssistantDisplayPayload current() {
+		try {
+			Field field = AssistantHud.class.getDeclaredField("current");
+			field.setAccessible(true);
+			return (AssistantDisplayPayload) field.get(null);
+		} catch (ReflectiveOperationException error) {
+			throw new AssertionError("HUD state not available", error);
+		}
+	}
+}

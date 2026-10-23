@@ -87,6 +87,15 @@ if (providers.gradleProperty('offlineGameTests').isPresent()) {
 	}
 }
 
+if (providers.gradleProperty('modelGameTests').isPresent()) {
+	if (providers.gradleProperty('offlineGameTests').isPresent()) {
+		throw new GradleException('modelGameTests and offlineGameTests cannot be used together')
+	}
+	loom.runs.configureEach {
+		vmArg '-Dmineassist.test.model=true'
+	}
+}
+
 processResources {
 	inputs.property 'version', project.version
 

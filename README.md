@@ -34,7 +34,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - `/ai <질문>` 통합 명령: 질문을 먼저 분기한 뒤 필요한 플레이어/구조 정보만 수집
 - 스캔·Context·JSON·HTTP·전체 요청 시간과 Backend graph/rules/retrieval/LLM 시간 측정
 - 선택적 로컬 임베딩 연결과 메모리 내 cosine 검색 인덱스, 실패 시 키워드 fallback
-- 외부 Vector DB 미사용, 실제 LLM/임베딩 모델 설치·품질 미검증
+- 외부 Vector DB 미사용, 선택한 로컬 Qwen3 채팅 모델의 게임 내 연결 검증; 임베딩 모델과 폭넓은 답변 품질은 미검증
 
 ## 요구 사항
 
@@ -51,7 +51,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.25.1.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.26.0.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -86,6 +86,12 @@ Backend는 요청 최대 1MiB, 읽기 제한 5초, 동시 HTTP 연결 8개, 동�
 ### Ollama 설정 (설치·모델 선택 후)
 
 현재는 모델이 없어도 규칙 분석과 지식 요약을 사용할 수 있으며 LLM 기본값은 `disabled`입니다. 연결 계층은 공식 Ollama `/api/chat`의 비스트리밍 요청을 사용하며 Backend `/assist`에서 호출합니다. 실제 모델 다운로드나 자동 설치는 하지 않습니다.
+
+선택한 `qwen3:4b-instruct-2507-q4_K_M`이 설치돼 있다면 프로젝트 폴더의 `start-ai-backend.cmd`로 실행할 수 있습니다. 기본 실행기와 동시에 실행하지 마세요. 이 프로필은 로컬 Ollama 주소와 60초 timeout만 해당 CMD 프로세스에 설정합니다. `start-ai-backend.cmd --check`는 설정 검사만 수행합니다. 모델 저장 위치는 Ollama의 `OLLAMA_MODELS` 설정을 따르며 모드 JAR에 모델을 포함하지 않습니다.
+
+생성 요청은 context 8192, 최대 생성 토큰 512, temperature 0을 사용하고 유휴 2분 후 모델을 내리도록 요청합니다. 한국어 3~5문장/600자 이내를 지시하지만 모델 준수는 보장하지 않습니다. 다른 모델명·잘못된 message role·토큰 한도로 잘린 응답은 정상 생성으로 표시하지 않고 규칙 답변으로 대체합니다. 이 설정은 GPU 메모리 사용량이나 게임 FPS를 보장하지 않습니다.
+
+생존 질문에는 실제 휴대품 점검과 낮은 체력 경고도 prompt로 전달합니다. 체력이 절반 이하이면 생성 답변 앞에 관측값/회복 점검 문구를 고정 표시해 모델이 지울 수 없게 합니다. 모델 문장 자체의 모든 사실·모순을 자동 검증하는 장치는 아니므로 AI의 출발 권고를 안전 판정으로 해석하지 마세요. 답변 제한은 게임과 동일한 UTF-16 4000단위이며 고정 문구를 더한 뒤에도 검사합니다.
 
 ```bat
 set "MINEASSIST_LLM_PROVIDER=ollama"
@@ -146,6 +152,12 @@ Backend를 종료한 상태에서 다음 명령으로 실제 연결 실패 테�
 
 ```bat
 gradlew.bat -PclientGameTests -PofflineGameTests :fabric:runClientGameTest --no-daemon --console=plain
+```
+
+실제 모델 테스트는 선택한 채팅 모델이 이미 설치되어 있고 `start-ai-backend.cmd`가 실행 중일 때만 별도로 수행합니다. Basic/Engineering 질문의 `llmStatus=generated`와 규칙이 결정한 호퍼 좌표의 보존을 검사합니다. 다운로드나 유료 API를 호출하지 않지만 로컬 GPU/메모리를 사용합니다. `-PofflineGameTests`와 동시에 사용할 수 없습니다. 일반 테스트를 다시 실행하려면 AI Backend를 종료하고 기본 Backend로 전환하세요.
+
+```bat
+gradlew.bat -PclientGameTests -PmodelGameTests :fabric:runClientGameTest --no-daemon --console=plain
 ```
 
 ## 성능 확인

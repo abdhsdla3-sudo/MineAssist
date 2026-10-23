@@ -38,6 +38,33 @@ class ReadinessTest(unittest.TestCase):
         self.assertTrue(any("체력이 절반 이하" in value for value in response.suggestions))
         self.assertTrue(any("찾지 못" in value for value in response.suggestions))
 
+    def test_low_health_checks_reach_model_and_warning_cannot_be_overwritten(self) -> None:
+        class DriftingProvider:
+            def generate(self, system_prompt, user_prompt):
+                self.context = json.loads(user_prompt)
+                return "광질 준비가 충분합니다."
+
+        self.payload["player"]["health"] = 7
+        provider = DriftingProvider()
+        response = generate_response(parse_request(self.payload), self.retriever, provider, llm_enabled=True)
+        self.assertEqual("generated", response.llm_status)
+        self.assertTrue(response.answer.startswith("현재 체력 7/20로 절반 이하입니다."))
+        checks = provider.context["playerChecks"]
+        self.assertTrue(checks["healthAtMostHalf"])
+        self.assertIn("횃불 16개", checks["suppliesSummary"])
+        self.assertTrue(any("회복" in advice for advice in checks["suggestions"]))
+
+    def test_warning_and_model_text_together_must_fit_the_game_limit(self) -> None:
+        class LongProvider:
+            def generate(self, system_prompt, user_prompt):
+                return "가" * 4000
+
+        self.payload["player"]["health"] = 7
+        response = generate_response(parse_request(self.payload), self.retriever, LongProvider(), llm_enabled=True)
+        self.assertEqual("unavailable", response.llm_status)
+        self.assertIn("체력 7/20", response.answer)
+        self.assertIn("음식 3개", response.answer)
+
     def test_low_durability_flag_is_preserved_in_prompt_and_advice(self) -> None:
         self.payload["player"]["supplies"]["hasLowDurabilityPickaxe"] = True
         request = parse_request(self.payload)
@@ -50,6 +77,12 @@ class ReadinessTest(unittest.TestCase):
         response = self.response()
         self.assertNotIn("음식 0개", response.answer)
         self.assertTrue(any("이전 스냅샷" in value for value in response.limitations))
+
+    def test_legacy_snapshot_still_warns_about_observed_low_health(self) -> None:
+        self.payload["schemaVersion"] = 2
+        del self.payload["player"]["supplies"]
+        self.payload["player"]["health"] = 7
+        self.assertTrue(any("체력이 절반 이하" in value for value in self.response().suggestions))
 
     def test_invalid_supply_contract_is_rejected(self) -> None:
         for replacement in (None, {}, {"consumableFoodCount": -1}, {"torchCount": True}, {"hasLowDurabilityPickaxe": 1}, {"usablePickaxeCount": 0, "hasLowDurabilityPickaxe": True}):

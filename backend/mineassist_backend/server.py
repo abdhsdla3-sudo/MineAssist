@@ -5,6 +5,7 @@ import json
 import threading
 import socket
 import os
+from time import monotonic
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
@@ -25,6 +26,7 @@ DEFAULT_HOST = "127.0.0.1"
 DEFAULT_PORT = 8765
 MAX_REQUEST_BYTES = 1_048_576
 REQUEST_READ_TIMEOUT = 5.0
+REJECTION_READ_TIMEOUT = 0.05
 
 
 class MineAssistRequestHandler(BaseHTTPRequestHandler):
@@ -195,6 +197,24 @@ class MineAssistServer(ThreadingHTTPServer):
         if not self.connection_slots.acquire(blocking=False):
             body = b'{"status":"error","code":"server_busy","message":"Server is busy"}'
             try:
+                # Closing before a fast client finishes its headers can reset the
+                # connection on Windows and discard the 503. Drain only bounded
+                # headers; never wait on a full request body or start a new worker.
+                deadline = monotonic() + REJECTION_READ_TIMEOUT
+                received = bytearray()
+                while len(received) < 8192 and b"\r\n\r\n" not in received:
+                    remaining = deadline - monotonic()
+                    if remaining <= 0:
+                        break
+                    request.settimeout(remaining)
+                    chunk = request.recv(8192 - len(received))
+                    if not chunk:
+                        break
+                    received.extend(chunk)
+            except OSError:
+                pass
+            try:
+                request.settimeout(REJECTION_READ_TIMEOUT)
                 request.sendall(b"HTTP/1.1 503 Service Unavailable\r\nContent-Type: application/json\r\nConnection: close\r\nContent-Length: " + str(len(body)).encode("ascii") + b"\r\n\r\n" + body)
             except OSError:
                 pass

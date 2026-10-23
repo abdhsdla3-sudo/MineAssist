@@ -113,6 +113,16 @@ class ServerTest(unittest.TestCase):
             connection.close()
             self.assertEqual(HTTPStatus.SERVICE_UNAVAILABLE, response.status)
             self.assertEqual("server_busy", payload["code"])
+            idle = socket.create_connection(("127.0.0.1", server.server_port), timeout=2)
+            clients.append(idle)
+            started = time.monotonic()
+            connection = HTTPConnection("127.0.0.1", server.server_port, timeout=2)
+            connection.request("GET", "/health")
+            response = connection.getresponse()
+            response.read()
+            connection.close()
+            self.assertEqual(HTTPStatus.SERVICE_UNAVAILABLE, response.status)
+            self.assertLess(time.monotonic() - started, 1, "A silent rejected peer must not stall later connections")
         finally:
             for client in clients:
                 client.shutdown(socket.SHUT_RDWR)

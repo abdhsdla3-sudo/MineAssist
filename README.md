@@ -51,7 +51,7 @@ cd /d "D:\마인크래프트 모드 파일\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
-빌드 결과는 `fabric\build\libs\mineassist-0.25.0.jar`에 생성됩니다.
+빌드 결과는 `fabric\build\libs\mineassist-0.25.1.jar`에 생성됩니다.
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 
@@ -81,6 +81,7 @@ Fabric의 Backend 주소는 기본 `http://127.0.0.1:8765`이며 Java 옵션 `-D
 Fabric 요청은 본문 수신/파싱을 포함한 전체 완료에도 시간 제한을 적용합니다. health/echo/route는 3초, assist는 65초이며 초과하면 전송을 취소합니다. 헤더만 먼저 도착하고 본문이 지연되는 상황을 독립 모의 서버 테스트로 검증합니다.
 
 Backend는 요청 최대 1MiB, 읽기 제한 5초, 동시 HTTP 연결 8개, 동시 분석 2개로 제한합니다. JSON 깊이·비정상 숫자·중복 인벤토리 슬롯·블록별 슬롯 역할을 검증합니다. 로컬 개발용 서버이며 인터넷에 노출하는 용도로 설계하지 않았습니다.
+연결 초과 시 새 작업 스레드를 만들지 않습니다. Windows에서 즉시 닫기로 503이 유실되는 경우를 줄이기 위해 거절되는 연결의 헤더를 최대 8KiB/50ms만 읽고 응답합니다. 무응답 연결도 다음 연결을 장시간 막지 않도록 검사합니다. 심하게 끊긴 연결에서 HTTP 응답 수신 자체를 보장하는 것은 아닙니다.
 
 ### Ollama 설정 (설치·모델 선택 후)
 

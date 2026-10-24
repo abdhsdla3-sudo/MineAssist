@@ -1,0 +1,5 @@
+MineAssist
+제작자: abdhs3
+프로젝트 라이선스 식별자: All-Rights-Reserved
+비공개 프로젝트의 Backend 배포 묶음입니다.
+이 안내문은 별도의 사용 또는 재배포 허가를 부여하지 않습니다.

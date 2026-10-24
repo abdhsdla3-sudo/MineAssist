@@ -8,6 +8,7 @@ import com.mineassist.network.AssistantDisplayPayload;
 import com.mineassist.network.RequestMetrics;
 import com.mineassist.network.PendingAnalysis;
 import com.mineassist.ui.AssistantText;
+import com.mineassist.build.BuildText;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayConnectionEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -129,6 +130,42 @@ public final class BackendCommandSupport {
 			} catch (CommandSyntaxException | RuntimeException failure) {
 				collectionFailed(source, failure);
 			}
+		}));
+		return Command.SINGLE_SUCCESS;
+	}
+
+	public static int showBuildCatalog(CommandSourceStack source) throws CommandSyntaxException {
+		var player = source.getPlayerOrException();
+		if (!beginRequest(source, "build catalog")) { return 0; }
+		var dimension = player.level().dimension();
+		PendingAnalysis pending = PENDING_PLAYERS.get(player.getUUID());
+		source.sendSuccess(() -> Component.translatable("command.mineassist.build.loading"), false);
+		var future = BackendClient.getInstance().buildCatalog();
+		pending.attach(future);
+		future.whenComplete((catalog, error) -> source.getServer().execute(() -> {
+			if (!PENDING_PLAYERS.remove(player.getUUID(), pending) || source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) { return; }
+			if (!player.level().dimension().equals(dimension)) {
+				source.sendFailure(Component.translatable("command.mineassist.response.stale"));
+				return;
+			}
+			if (error != null || catalog == null) {
+				source.sendFailure(Component.translatable("command.mineassist.build.unavailable"));
+				return;
+			}
+			if (catalog.designs().isEmpty()) {
+				source.sendSuccess(() -> Component.translatable("command.mineassist.build.empty"), false);
+				return;
+			}
+			for (var design : catalog.designs().stream().limit(3).toList()) {
+				source.sendSuccess(() -> Component.translatable("command.mineassist.build.entry", Component.literal(design.title()), design.designId(), design.revision()), false);
+				var materials = Component.empty();
+				for (var material : design.materials()) {
+					if (!materials.getSiblings().isEmpty()) { materials.append(Component.literal(", ")); }
+					materials.append(BuildText.item(material.itemId(), material.count()));
+				}
+				source.sendSuccess(() -> Component.translatable("command.mineassist.build.materials", materials), false);
+			}
+			source.sendSuccess(() -> Component.translatable("command.mineassist.build.preview", Math.min(3, catalog.designs().size()), catalog.designs().size()), false);
 		}));
 		return Command.SINGLE_SUCCESS;
 	}

@@ -48,6 +48,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 		});
 		context.waitFor(client -> reload.isDone(), 600);
 		reload.join();
+		context.waitFor(client -> client.getOverlay() == null, 600);
 		if (Boolean.getBoolean("mineassist.test.model")) {
 			LocalModelGameTest.run(context);
 			return;
@@ -57,6 +58,13 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			return;
 		}
 		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
+			if (Boolean.getBoolean("mineassist.test.managed")) {
+				context.waitFor(client -> com.mineassist.client.MineAssistClient.backendStartup().state()
+					== com.mineassist.network.BackendProcessManager.State.READY_OWNED, 600);
+			}
+			CommandUsabilityGameTest.run(context, singleplayer);
+			BuildPlacementGameTest.run(singleplayer);
+			checkBuildCatalog(context, singleplayer, true);
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				for (String command : List.of("ai cancel", "ai 취소할 질문", "ai cancel", "basic 취소할 직접 질문", "ai cancel", "ai cancel")) {
@@ -89,7 +97,14 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				var mining = screen.children().stream().filter(Button.class::isInstance).map(Button.class::cast)
 					.filter(button -> button.getMessage().getString().equals("광질 준비 질문")).findFirst().orElseThrow();
 				mining.onPress(new KeyEvent(GLFW.GLFW_KEY_ENTER, 0, 0));
-				screen.resize(client, screen.width, screen.height);
+				screen.resize(client, 320, 240);
+				for (var child : screen.children()) {
+					if (child instanceof net.minecraft.client.gui.components.AbstractWidget widget
+						&& (widget.getX() < 0 || widget.getY() < 0 || widget.getX() + widget.getWidth() > 320 || widget.getY() + widget.getHeight() > 240)) {
+						throw new AssertionError("Question window controls must fit the minimum supported GUI size");
+					}
+				}
+				screen.resize(client, client.getWindow().getGuiScaledWidth(), client.getWindow().getGuiScaledHeight());
 				var resizedField = screen.children().stream().filter(EditBox.class::isInstance).map(EditBox.class::cast).findFirst().orElseThrow();
 				if (!resizedField.getValue().equals("나 지금 광질 가도 돼?")) {
 					throw new AssertionError("Window resizing must preserve the selected question");
@@ -357,6 +372,9 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 
 	private static void runOfflineTest(ClientGameTestContext context) {
 		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
+			CommandUsabilityGameTest.run(context, singleplayer);
+			BuildPlacementGameTest.run(singleplayer);
+			checkBuildCatalog(context, singleplayer, false);
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai status");
@@ -365,7 +383,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			context.waitFor(client -> unavailableCount(client) >= 2, 600);
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
-				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 연결 실패 후 재시도");
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai ask help 연결 실패 후 재시도");
 				server.overworld().setBlock(new BlockPos(0, 4, 3), Blocks.STONE.defaultBlockState(), 3);
 			});
 			context.waitFor(client -> unavailableCount(client) >= 3, 600);
@@ -385,6 +403,15 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 
 	private static long unavailableCount(Minecraft client) {
 		return chatMessages(client).stream().filter(message -> message.content().getString().startsWith("AI Backend에 연결할 수 없습니다")).count();
+	}
+
+	private static void checkBuildCatalog(ClientGameTestContext context, TestSingleplayerContext singleplayer, boolean available) {
+		singleplayer.getServer().runOnServer(server -> {
+			var player = server.getPlayerList().getPlayers().getFirst();
+			server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai build list");
+		});
+		context.waitFor(client -> chatMessages(client).stream().anyMatch(message -> message.content().getString().startsWith(
+			available ? "아직 게임 검증을 마친 설계가 없습니다" : "설계 catalog에 연결할 수 없거나")), 600);
 	}
 
 	private static AssistantDisplayPayload current() {
@@ -408,7 +435,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 	}
 
 	@SuppressWarnings("unchecked")
-	private static List<GuiMessage> chatMessages(Minecraft client) {
+	static List<GuiMessage> chatMessages(Minecraft client) {
 		try {
 			Field field = ChatComponent.class.getDeclaredField("allMessages");
 			field.setAccessible(true);

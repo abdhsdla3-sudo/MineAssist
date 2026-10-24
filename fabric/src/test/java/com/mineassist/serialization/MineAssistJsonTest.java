@@ -3,6 +3,7 @@ package com.mineassist.serialization;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.mineassist.dto.AiRequestDto;
+import com.mineassist.dto.BuildCatalogDto;
 import com.mineassist.dto.BlockPositionDto;
 import com.mineassist.dto.BlockStateDto;
 import com.mineassist.dto.EquipmentDto;
@@ -19,6 +20,20 @@ public final class MineAssistJsonTest {
 	}
 
 	public static void main(String[] args) {
+		var catalog = MineAssistJson.deserialize("{\"status\":\"ok\",\"buildSchemaVersion\":1,\"designs\":[]}", BuildCatalogDto.class);
+		require(catalog.designs().isEmpty(), "empty build catalog");
+		var summary = new BuildCatalogDto.Summary("mineassist:fixture", 1, "sha256:" + "0".repeat(64), "검사 전용 예시", "java", List.of("1.21.10"), List.of(new BuildCatalogDto.Material("minecraft:hopper", 3)));
+		String catalogJson = new com.google.gson.Gson().toJson(new BuildCatalogDto("ok", 1, List.of(summary)));
+		var roundtrip = MineAssistJson.deserialize(catalogJson, BuildCatalogDto.class);
+		require(roundtrip.designs().getFirst().materials().getFirst().count() == 3, "build material count");
+		for (String invalid : List.of("{\"status\":\"ok\",\"buildSchemaVersion\":2,\"designs\":[]}",
+			"{\"status\":\"ok\",\"buildSchemaVersion\":1,\"designs\":[null]}",
+			catalogJson.replace("minecraft:hopper", "#minecraft:planks"),
+			catalogJson.replace("1.21.10", "1.21.9"))) {
+			try { MineAssistJson.deserialize(invalid, BuildCatalogDto.class); }
+			catch (RuntimeException expected) { continue; }
+			throw new AssertionError("Invalid build catalog accepted");
+		}
 		ItemStackDto empty = new ItemStackDto("minecraft:air", "Air", 0, 64, 0, 0);
 		PlayerContextDto player = new PlayerContextDto(
 			1.5D,

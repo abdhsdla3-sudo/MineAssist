@@ -5,6 +5,8 @@ import com.mineassist.dto.BackendAssistantDto;
 import com.mineassist.dto.BackendRouteDto;
 import com.google.gson.JsonObject;
 import com.mineassist.dto.BackendHealthDto;
+import com.mineassist.dto.ManagedLeaseDto;
+import com.mineassist.dto.BuildCatalogDto;
 import com.mineassist.serialization.MineAssistJson;
 import java.net.URI;
 import java.net.http.HttpClient;
@@ -52,16 +54,51 @@ public final class BackendClient {
 		return INSTANCE;
 	}
 
-	public CompletableFuture<BackendHealthDto> health() {
+	public URI endpoint() {
+		return baseUri;
+	}
+
+	public CompletableFuture<ManagedLeaseDto> lease(String instanceId, String clientId, String action) {
 		if (baseUri == null) {
 			return invalidEndpoint();
 		}
-		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/health"))
+		JsonObject body = new JsonObject();
+		body.addProperty("instanceId", instanceId);
+		body.addProperty("clientId", clientId);
+		body.addProperty("action", action);
+		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/managed/lease"))
+			.timeout(REQUEST_TIMEOUT)
+			.header("Accept", "application/json")
+			.header("Content-Type", "application/json; charset=utf-8")
+			.POST(HttpRequest.BodyPublishers.ofString(body.toString(), StandardCharsets.UTF_8)).build();
+		return send(request, ManagedLeaseDto.class);
+	}
+
+	public CompletableFuture<BackendHealthDto> health() {
+		return health(true);
+	}
+
+	public CompletableFuture<BackendHealthDto> readiness() {
+		return health(false);
+	}
+
+	private CompletableFuture<BackendHealthDto> health(boolean includeModel) {
+		if (baseUri == null) {
+			return invalidEndpoint();
+		}
+		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve(includeModel ? "/health" : "/health?readiness=1"))
 			.timeout(REQUEST_TIMEOUT)
 			.header("Accept", "application/json")
 			.GET()
 			.build();
 		return send(request, BackendHealthDto.class);
+	}
+
+	public CompletableFuture<BuildCatalogDto> buildCatalog() {
+		if (baseUri == null) { return invalidEndpoint(); }
+		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/build/catalog"))
+			.timeout(REQUEST_TIMEOUT).header("Accept", "application/json").GET().build();
+		return send(request, BuildCatalogDto.class);
 	}
 
 	public CompletableFuture<BackendEchoDto> echo(String json) {

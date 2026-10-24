@@ -6,6 +6,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 
 - Minecraft Java Edition 1.21.10
 - [설치와 첫 실행 안내](GETTING_STARTED.md)
+- [다음 업데이트 구현 상태·검증·남은 범위](docs/next-stage/PROGRESS.md): 명칭/help, Backend ZIP·자동 실행, catalog 미리보기와 건설 검사 기반. 단계별 건설 전체는 아직 미완성입니다.
 - [v0.28.3 검증 범위와 남은 한계](VERIFICATION.md)
 - Fabric Loader 0.17.3
 - Fabric API 0.136.0+1.21.10
@@ -42,7 +43,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 ## 요구 사항
 
 - Java 21
-- Python 3.11 이상(Backend 실행 및 전체 검증 시)
+- Python 3.11 이상(Backend 실행, 배포 manifest를 포함한 빌드 및 검증 시)
 - 인터넷 연결(첫 Gradle 빌드 시 Minecraft/Fabric 의존성 다운로드)
 
 ## 빌드
@@ -134,13 +135,16 @@ gradlew.bat :fabric:runClient --no-daemon --console=plain
 ```text
 /ai status
 /ai context
+/ai context inventory 1
+/ai help
+/ai build list
 /ai 나 지금 광질 가도 돼?
 /ai 이 공장 왜 안 돌아가?
 /basic 나 지금 광질 가도 돼?
 /eng 이 공장 왜 안 돌아가?
 ```
 
-`/ai` 분기는 초기 키워드 규칙입니다. 제작법/조합법/recipe/crafting 질문은 Basic, 호퍼·화로·공장·레드스톤 등 구조 키워드는 Engineering, 나머지는 Basic으로 선택합니다. Basic은 주변 구조를 스캔하지 않습니다. 의도와 다르게 분기되면 `/basic` 또는 `/eng`로 직접 지정하세요. `status`, `context`는 예약된 하위 명령입니다. 모든 Minecraft mechanics를 지원하지 않으며 실제 임베딩 검색 품질과 모델 추론은 아직 미검증입니다.
+`/ai` 분기는 초기 키워드 규칙입니다. 제작법/조합법/recipe/crafting 질문은 Basic, 호퍼·화로·공장·레드스톤 등 구조 키워드는 Engineering, 나머지는 Basic으로 선택합니다. Basic은 주변 구조를 스캔하지 않습니다. 의도와 다르게 분기되면 `/basic` 또는 `/eng`로 직접 지정하세요. `status`, `context`, `cancel`, `help`, `ask`, `build`는 예약된 하위 명령입니다. 이 단어로 시작하는 질문은 `/ai ask <질문>`을 사용하며 K 창은 자동으로 이 경로를 씁니다. 모든 Minecraft mechanics를 지원하지 않으며 임베딩 검색 품질과 모델 문장의 정확성은 보장하지 않습니다.
 
 최적화 모드와 함께 개발 클라이언트를 테스트할 때는 다음처럼 외부 모드 폴더를 지정할 수 있습니다. 현재는 핵심 최적화 모드인 Sodium만 `fabric\run\compat-client\mods`에 테스트용으로 복사하며, MineAssist 결과 JAR에는 포함하지 않습니다.
 

@@ -17,6 +17,12 @@ Fabric Loader 0.17.3와 Fabric API 0.136.0+1.21.10, Java 21에서 검증했습�
 
 ## 2. Backend 실행
 
+개발 폴더 없이 사용하려면 같은 빌드의 `build/distributions/mineassist-backend-0.19.2.zip`을 사용합니다. 안의 `0.19.2` 폴더를 사용 중인 게임 폴더의 `mineassist\backend\` 아래에 직접 압축 해제하세요. ZIP을 mods에 넣지 않습니다. Python 3.11 이상이 필요하며 설치·업데이트·복구는 [Backend 묶음 안내](distribution/README.md)를 참고하세요.
+
+기본 설정에서는 Windows 싱글플레이 진입 시 설치한 묶음을 비동기로 실행합니다. 기존 정상 Backend가 있으면 재사용합니다. K 창에 준비/실패 상태와 재시도 버튼이 있으며 설치나 모델 다운로드는 자동으로 하지 않습니다. 자동 실행의 모델 설정은 기존 환경 변수를 따르며 선택이 없으면 규칙·지식 답변입니다. 수동 AI 서버를 실행해 둔 경우 그대로 재사용합니다.
+
+자동 실행 서버는 모든 게임 창과 분석이 사용을 마친 뒤 유휴 시간 후 종료합니다. 수동 Backend/Ollama는 모드가 종료하지 않습니다. 같은 빌드의 JAR/ZIP을 함께 사용하세요.
+
 프로젝트 폴더에서 `start-backend.cmd`를 실행하고 그 창을 유지합니다. Python 3.11 이상이 필요합니다. CMD에서 사전 확인만 하려면 다음을 실행하세요.
 
 ```bat
@@ -35,6 +41,9 @@ start-backend.cmd --check
 ```text
 /ai status
 /ai context
+/ai context inventory 1
+/ai help
+/ai build list
 /ai 나 지금 광질 가도 돼?
 ```
 

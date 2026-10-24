@@ -22,6 +22,8 @@ from .embeddings import OllamaEmbeddingProvider
 from .response import generate_response
 from .router import route_question
 from .transport import DeadlineSocket
+from .managed import ManagedLifecycle
+from .designs import DesignCatalog, valid_reference
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -42,6 +44,9 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         if not self._validate_local_request():
             return
+        if self._path() == "/build/catalog":
+            self._send_json(HTTPStatus.OK, {"status": "ok", "buildSchemaVersion": 1, "designs": self.server.design_catalog.summaries()})
+            return
         if self._path() != "/health":
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
@@ -53,8 +58,12 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 "service": "mineassist-backend",
                 "version": __version__,
                 "apiVersion": API_VERSION,
-                "llm": self.server.llm_provider.status(),
+                "llm": None if urlsplit(self.path).query == "readiness=1" else self.server.llm_provider.status(),
                 "retrieval": self.server.retriever.status(),
+                "capabilities": ["build.catalog.v1"],
+                "buildSchemaVersions": [1],
+                "catalog": {"available": len(self.server.design_catalog.summaries()), "rejected": self.server.design_catalog.rejected_count},
+                **({"managed": self.server.managed.status()} if self.server.managed else {}),
             },
         )
 
@@ -62,12 +71,37 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         if not self._validate_local_request():
             return
         path = self._path()
-        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist", "/route"}:
+        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist", "/route", "/managed/lease", "/build/resolve"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
         request = self._read_json_object()
         if request is None:
+            return
+
+        if path == "/build/resolve":
+            if set(request) != {"designId", "revision"} or not valid_reference(request["designId"], request["revision"]):
+                self._send_error(HTTPStatus.UNPROCESSABLE_ENTITY, "invalid_design_ref", "Exact design ID and integer revision are required")
+                return
+            design = self.server.design_catalog.resolve(request["designId"], request["revision"])
+            if design is None:
+                self._send_error(HTTPStatus.NOT_FOUND, "design_not_available", "No verified design matches this reference")
+                return
+            self._send_json(HTTPStatus.OK, {"status": "ok", "buildSchemaVersion": 1, "blueprint": design})
+            return
+
+        if path == "/managed/lease":
+            if self.server.managed is None:
+                self._send_error(HTTPStatus.NOT_FOUND, "not_managed", "Manual Backend has no managed lifecycle")
+                return
+            try:
+                if set(request) != {"instanceId", "clientId", "action"} or not all(isinstance(value, str) for value in request.values()):
+                    raise ValueError("Invalid lease request")
+                self.server.managed.lease(request["instanceId"], request["clientId"], request["action"])
+            except (ValueError, AttributeError) as error:
+                self._send_error(HTTPStatus.UNPROCESSABLE_ENTITY, "invalid_lease", str(error))
+                return
+            self._send_json(HTTPStatus.OK, {"status": "ok"})
             return
 
         if path == "/echo":
@@ -96,10 +130,18 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             if not self.server.assistant_slots.acquire(blocking=False):
                 self._send_error(HTTPStatus.TOO_MANY_REQUESTS, "assistant_busy", "Assistant is busy; retry later")
                 return
+            managed_job = False
             try:
+                if self.server.managed is not None:
+                    managed_job = self.server.managed.begin_job()
+                    if not managed_job:
+                        self._send_error(HTTPStatus.SERVICE_UNAVAILABLE, "managed_stopping", "Managed Backend is stopping")
+                        return
                 result = generate_response(parsed, self.server.retriever, self.server.llm_provider, llm_enabled=self.server.llm_config.provider != "disabled")
                 self._send_json(HTTPStatus.OK, {"status": "ok", "response": result.to_dict()})
             finally:
+                if managed_job:
+                    self.server.managed.end_job()
                 self.server.assistant_slots.release()
             return
 
@@ -223,16 +265,23 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
 
 class MineAssistServer(ThreadingHTTPServer):
-    def __init__(self, host: str, port: int, llm_config: LLMConfig, embedding_config: LLMConfig | None = None) -> None:
+    def __init__(self, host: str, port: int, llm_config: LLMConfig, embedding_config: LLMConfig | None = None, managed_instance: str | None = None) -> None:
         if not _is_loopback_host(host):
             raise ValueError("MineAssist Backend must bind to a loopback host")
         # Load once at startup, never read files on every game request.
         self.retriever = KnowledgeRetriever(load_documents(), None if embedding_config is None else OllamaEmbeddingProvider(embedding_config))
+        self.design_catalog = DesignCatalog.load()
         self.llm_config = llm_config
         self.llm_provider = create_provider(llm_config)
         self.assistant_slots = threading.BoundedSemaphore(2)
         self.connection_slots = threading.BoundedSemaphore(8)
+        self.managed = ManagedLifecycle(managed_instance) if managed_instance is not None else None
         super().__init__((host, port), MineAssistRequestHandler)
+
+    def service_actions(self) -> None:
+        if self.managed is not None and self.managed.should_exit():
+            # shutdown must run outside the serve_forever thread.
+            threading.Thread(target=self.shutdown, daemon=True).start()
 
     def process_request(self, request: socket.socket, client_address: tuple[str, int]) -> None:
         if not self.connection_slots.acquire(blocking=False):
@@ -303,19 +352,20 @@ def _check_json_depth(value: Any) -> None:
             pending.extend((child, depth + 1) for child in current)
 
 
-def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None, embedding_config: LLMConfig | None = None) -> MineAssistServer:
-    return MineAssistServer(host, port, LLMConfig.from_environment() if llm_config is None else llm_config, embedding_config)
+def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None, embedding_config: LLMConfig | None = None, managed_instance: str | None = None) -> MineAssistServer:
+    return MineAssistServer(host, port, LLMConfig.from_environment() if llm_config is None else llm_config, embedding_config, managed_instance)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="MineAssist local backend")
     parser.add_argument("--host", default=DEFAULT_HOST)
     parser.add_argument("--port", type=int, default=DEFAULT_PORT)
+    parser.add_argument("--managed-instance")
     args = parser.parse_args()
 
     embedding_model = os.environ.get("MINEASSIST_EMBEDDING_MODEL", "").strip()
     embedding_config = None if not embedding_model else LLMConfig("ollama", embedding_model, os.environ.get("MINEASSIST_EMBEDDING_URL", "http://127.0.0.1:11434"))
-    server = create_server(args.host, args.port, embedding_config=embedding_config)
+    server = create_server(args.host, args.port, embedding_config=embedding_config, managed_instance=args.managed_instance)
     print(f"MineAssist Backend {__version__} listening on http://{args.host}:{server.server_port}", flush=True)
     try:
         server.serve_forever()

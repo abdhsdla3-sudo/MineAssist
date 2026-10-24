@@ -2,6 +2,10 @@
 .idea/
 .vscode/
 build/
+!fabric/src/main/java/com/mineassist/build/
+!fabric/src/main/java/com/mineassist/build/*.java
+!fabric/src/test/java/com/mineassist/build/
+!fabric/src/test/java/com/mineassist/build/*.java
 fabric/build/
 fabric/run/
 out/

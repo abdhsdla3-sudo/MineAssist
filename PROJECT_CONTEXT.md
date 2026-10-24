@@ -133,6 +133,8 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 
 ## 작업 원칙
 
+후속 업데이트(2026-10-24~25)는 [docs/next-stage/PROGRESS.md](docs/next-stage/PROGRESS.md)를 먼저 읽는다. 기존 버전을 유지하며 명칭/help·Backend ZIP/자동 실행·검증 catalog 미리보기·배치/재료 검사 및 session 상태 core를 추가했다. 실제 설계 등록은 0개이며 사용자용 단계별 건설·가동 관측·저장/재개는 아직 미완성이다. 과거 156개/모델 성공 기록과 후속 검증 결과를 혼동하지 않는다.
+
 - 매 작업 전에 현재 구조와 변경 상태를 확인한다.
 - 한 번에 요청된 Phase만 구현한다.
 - 기존 구현 패턴을 우선하고 Mixin은 최소화한다.

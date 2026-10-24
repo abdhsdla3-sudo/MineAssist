@@ -50,6 +50,18 @@ if (providers.gradleProperty('clientGameTests').isPresent()) {
 			enableClientGameTests = true
 		}
 	}
+	if (providers.gradleProperty('managedBackendGameTests').isPresent()) {
+		if (providers.gradleProperty('offlineGameTests').isPresent() || providers.gradleProperty('modelGameTests').isPresent()) {
+			throw new GradleException('managedBackendGameTests requires its own isolated rules-only Backend')
+		}
+		tasks.register('prepareGameTestBackend', Copy) {
+			dependsOn tasks.named('deleteGameTestRunDir'), rootProject.tasks.named('backendDistribution')
+			from { zipTree(rootProject.layout.buildDirectory.file('distributions/mineassist-backend-0.19.2.zip').get().asFile) }
+			into layout.buildDirectory.dir('run/clientGameTest/mineassist/backend')
+		}
+		tasks.named('runClientGameTest') { dependsOn tasks.named('prepareGameTestBackend') }
+		loom.runs.configureEach { vmArg '-Dmineassist.test.managed=true' }
+	}
 	if (compatModsDir) {
 		tasks.register('prepareGameTestCompatMods', Copy) {
 			dependsOn tasks.named('deleteGameTestRunDir')
@@ -104,6 +116,13 @@ processResources {
 	}
 }
 
+processResources {
+	dependsOn rootProject.tasks.named('backendDistribution')
+	from(rootProject.layout.buildDirectory.file('distributions/backend-manifest.json')) {
+		into 'mineassist'
+	}
+}
+
 tasks.withType(JavaCompile).configureEach {
 	options.encoding = 'UTF-8'
 	options.release = 21
@@ -150,6 +169,23 @@ tasks.register('backendSafetyTest', JavaExec) {
 	mainClass = 'com.mineassist.network.BackendClientSafetyTest'
 }
 
+tasks.register('backendProcessManagerTest', JavaExec) {
+	group = 'verification'
+	description = 'Checks trusted Backend bundles, manual reuse, offline and disabled startup.'
+	dependsOn testClasses, rootProject.tasks.named('backendDistribution')
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.BackendProcessManagerTest'
+	args rootProject.layout.buildDirectory.file('distributions/mineassist-backend-0.19.2.zip').get().asFile.absolutePath
+}
+
+tasks.register('buildSessionTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates server-owned session state, stale results and placement/operation separation.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.build.BuildSessionTest'
+}
+
 tasks.register('distributionJarTest', JavaExec) {
 	group = 'verification'
 	description = 'Validates the actual deployable JAR, version predicates, and UTF-8 language resources.'
@@ -172,6 +208,8 @@ tasks.named('test') {
 }
 
 tasks.named('check') {
+	dependsOn tasks.named('buildSessionTest')
+	dependsOn tasks.named('backendProcessManagerTest')
 	dependsOn tasks.named('jsonSerializationTest')
 	dependsOn tasks.named('assistantResponseTest')
 	dependsOn tasks.named('assistantDisplayTest')

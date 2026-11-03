@@ -37,7 +37,7 @@ Python 회귀에는 잘못된/과대한 JSON, 슬롯/관측 검증, 연결·분�
 
 ## 로컬 AI 상태
 
-사용자의 추가 승인 후 공식 Ollama Windows 앱 `0.40.9`를 설치하고, 사용자가 `qwen3:4b-instruct-2507-q4_K_M` 다운로드를 완료했다. 설치 목록과 최신 버전의 실제 게임 생성 테스트를 확인했다. 사용자 환경의 `OLLAMA_MODELS=D:\AI\OllamaModels`, `OLLAMA_NO_CLOUD=1`을 읽어 확인했다. 유료 API나 별도 임베딩 모델을 사용하지 않았다.
+사용자의 추가 승인 후 공식 Ollama Windows 앱 `0.40.9`를 설치하고, 사용자가 `qwen3:4b-instruct-2507-q4_K_M` 다운로드를 완료했다. 설치 목록과 최신 버전의 실제 게임 생성 테스트를 확인했다. 검증 환경에서 `OLLAMA_MODELS`와 `OLLAMA_NO_CLOUD=1` 설정을 확인했다. 유료 API나 별도 임베딩 모델을 사용하지 않았다.
 
 `start-ai-backend.cmd`는 이 모델/로컬 주소/최대 60초 추론 대기를 선택한다. 기본 `start-backend.cmd`는 모델 없이 규칙·지식 답변을 제공한다. 두 Backend를 같은 포트에서 동시에 실행하지 않는다.
 
@@ -54,8 +54,10 @@ Python 회귀에는 잘못된/과대한 JSON, 슬롯/관측 검증, 연결·분�
 
 ## 다시 확인하는 CMD 명령
 
+명령의 `C:\Projects\MineAssist`는 MineAssist를 저장한 실제 경로로 바꾸세요.
+
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist"
+cd /d "C:\Projects\MineAssist"
 set "JAVA_HOME=C:\Program Files\Java\jdk-21"
 verify-project.cmd
 ```

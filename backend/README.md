@@ -4,15 +4,17 @@
 
 ## 테스트
 
+명령의 `C:\Projects\MineAssist`는 MineAssist를 저장한 실제 경로로 바꾸세요.
+
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist\backend"
+cd /d "C:\Projects\MineAssist\backend"
 py -3 -m unittest discover -v
 ```
 
 ## 실행
 
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist\backend"
+cd /d "C:\Projects\MineAssist\backend"
 py -3 -m mineassist_backend
 ```
 

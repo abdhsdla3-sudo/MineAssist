@@ -25,8 +25,10 @@ Fabric Loader 0.17.3와 Fabric API 0.136.0+1.21.10, Java 21에서 검증했습�
 
 프로젝트 폴더에서 `start-backend.cmd`를 실행하고 그 창을 유지합니다. Python 3.11 이상이 필요합니다. CMD에서 사전 확인만 하려면 다음을 실행하세요.
 
+명령의 `C:\Projects\MineAssist`는 MineAssist를 저장한 실제 경로로 바꾸세요.
+
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist"
+cd /d "C:\Projects\MineAssist"
 start-backend.cmd --check
 ```
 

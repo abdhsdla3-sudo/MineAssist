@@ -100,7 +100,7 @@ Fabric은 게임 UI, 명령 등록, authoritative context 수집, DTO·JSON 변�
 - `/retrieve`는 한 번 로드한 UTF-8 지식에서 Edition/버전/모드로 필터링하고 키워드 점수로 정렬. 결과 없음은 추측하지 않음
 - Engineering 검색에는 실제 Rule Engine finding code를 추가해 모호한 질문에도 관련 mechanics를 선택
 - 임베딩 모델은 채팅 모델과 별도 명시해야만 활성화. 기본 비활성. 공개 지식을 시작 시 한 번 인덱싱하고 질문/규칙 코드만 임베딩하며 raw 월드/인벤토리를 전송하지 않음. 인덱싱/질문 실패, 불량 벡터/모델 불일치는 키워드 fallback. 초기 cosine threshold 0.6은 실제 모델로 미평가
-- LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. health는 설치/로드를 확인하되 실제 추론 성공은 보장하지 않음. 이후 사용자의 명시적 승인으로 공식 Ollama 0.40.9를 설치했고 사용자가 qwen3:4b-instruct-2507-q4_K_M 다운로드 완료. 모델 위치 D:\AI\OllamaModels, 로컬 전용 OLLAMA_NO_CLOUD=1. 임베딩 모델 설치는 여전히 보류
+- LLM은 기본 disabled이며 환경 변수로 로컬 Ollama를 설정. 요청 timeout·응답 크기 제한·외부 redirect 차단. health는 설치/로드를 확인하되 실제 추론 성공은 보장하지 않음. 이후 사용자의 명시적 승인으로 공식 Ollama 0.40.9를 설치했고 사용자가 qwen3:4b-instruct-2507-q4_K_M 다운로드 완료. 모델 위치는 OLLAMA_MODELS로 설정, 로컬 전용 OLLAMA_NO_CLOUD=1. 임베딩 모델 설치는 여전히 보류
 - Phase 15 `/assist`는 규칙 분석·검색·선택적 LLM 설명을 구조화. 코드와 좌표는 규칙 결과만 사용, LLM 미설정/오류는 한국어 fallback
 - Phase 16 채팅과 HUD 표시: 응답·제안·문제 좌표 최대 8개·출처·제한을 채팅에 표시. HUD는 최대 3줄/15초, 차원 변경과 접속 종료 시 초기화. 플레이어별 분석 1개, 질문 500자, HTTP 응답 1MiB 제한
 - 개발용 Context 채팅은 디버그 모드에서만 표시. 기본 제안은 3개, 출처는 제목 링크로 합치며 알려진 Minecraft HTTPS 출처만 클릭 가능. 모드와 모델 상태 라벨을 한국어/영어로 현지화

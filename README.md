@@ -50,8 +50,10 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 
 Windows 명령 프롬프트에서 실행합니다.
 
+명령의 `C:\Projects\MineAssist`는 MineAssist를 저장한 실제 경로로 바꾸세요.
+
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist"
+cd /d "C:\Projects\MineAssist"
 gradlew.bat clean check build --no-daemon --console=plain
 ```
 
@@ -83,7 +85,7 @@ Rule Engine은 Backend의 `/analyze` endpoint 및 게임 `/eng`에서 사용합�
 프로젝트 폴더의 `start-backend.cmd`를 실행하면 Python 버전을 확인한 뒤 시작합니다. CMD에서 `start-backend.cmd --check`를 실행하면 Python/채팅 모델 설정만 확인하고 서버나 모델을 실행하지 않습니다. 임베딩 설정 및 실제 모델 가용성은 이 사전 검사에 포함되지 않습니다. 한국어 출력은 UTF-8, CMD 파일 줄바꿈은 CRLF입니다.
 
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist\backend"
+cd /d "C:\Projects\MineAssist\backend"
 py -3 -m unittest discover -v
 py -3 -m mineassist_backend
 ```
@@ -124,7 +126,7 @@ Ollama URL은 로컬 HTTP 주소만 허용합니다. 추론 timeout은 1~60초�
 ## 개발 클라이언트 실행
 
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist"
+cd /d "C:\Projects\MineAssist"
 gradlew.bat :fabric:runClient --no-daemon --console=plain
 ```
 
@@ -146,10 +148,10 @@ gradlew.bat :fabric:runClient --no-daemon --console=plain
 
 `/ai` 분기는 초기 키워드 규칙입니다. 제작법/조합법/recipe/crafting 질문은 Basic, 호퍼·화로·공장·레드스톤 등 구조 키워드는 Engineering, 나머지는 Basic으로 선택합니다. Basic은 주변 구조를 스캔하지 않습니다. 의도와 다르게 분기되면 `/basic` 또는 `/eng`로 직접 지정하세요. `status`, `context`, `cancel`, `help`, `ask`, `build`는 예약된 하위 명령입니다. 이 단어로 시작하는 질문은 `/ai ask <질문>`을 사용하며 K 창은 자동으로 이 경로를 씁니다. 모든 Minecraft mechanics를 지원하지 않으며 임베딩 검색 품질과 모델 문장의 정확성은 보장하지 않습니다.
 
-최적화 모드와 함께 개발 클라이언트를 테스트할 때는 다음처럼 외부 모드 폴더를 지정할 수 있습니다. 현재는 핵심 최적화 모드인 Sodium만 `fabric\run\compat-client\mods`에 테스트용으로 복사하며, MineAssist 결과 JAR에는 포함하지 않습니다.
+최적화 모드와 함께 개발 클라이언트를 테스트할 때는 다음처럼 외부 모드 폴더를 지정할 수 있습니다. 예시의 `C:\Games\Minecraft\mods`는 사용할 모드 폴더 경로로 바꾸세요. 현재는 핵심 최적화 모드인 Sodium만 `fabric\run\compat-client\mods`에 테스트용으로 복사하며, MineAssist 결과 JAR에는 포함하지 않습니다.
 
 ```bat
-set "COMPAT_MODS_DIR=D:\마인크래프트 모드 파일\모드\1.21\1.21.10\1.21\1.21.10"
+set "COMPAT_MODS_DIR=C:\Games\Minecraft\mods"
 gradlew.bat :fabric:runClient "-PcompatModsDir=%COMPAT_MODS_DIR%" --no-daemon --console=plain
 ```
 
@@ -163,7 +165,7 @@ Backend를 기본 `disabled` 설정으로 먼저 실행하고 다른 CMD 창에�
 실제 화로 제작법 조회와 차원 전환 중 HUD/문제 표시 초기화도 검사합니다. `check`에는 실제 배포 JAR의 제작자·버전·라이선스·한국어 UTF-8·번역 키 대칭·지원 버전·테스트/외부 모드 미포함 검사도 포함됩니다.
 
 ```bat
-cd /d "D:\마인크래프트 모드 파일\MineAssist"
+cd /d "C:\Projects\MineAssist"
 gradlew.bat -PclientGameTests :fabric:runClientGameTest --no-daemon --console=plain
 ```
 

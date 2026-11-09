@@ -27,3 +27,15 @@ tasks.register('backendDistribution', Exec) {
 	workingDir layout.projectDirectory
 	commandLine((isWindows ? ['py', '-3'] : ['python3']) + ['-X', 'utf8', 'tools/build_backend_bundle.py'])
 }
+
+tasks.register('windowsInstaller', Exec) {
+	group = 'distribution'
+	description = 'Builds the double-click Windows x64 MineAssist installer.'
+	dependsOn ':fabric:remapJar', 'backendDistribution'
+	workingDir layout.projectDirectory
+	doFirst {
+		if (!isWindows) { throw new GradleException('windowsInstaller requires Windows and .NET Framework 4.x.') }
+		def modJar = project(':fabric').tasks.named('remapJar').get().archiveFile.get().asFile
+		commandLine 'py', '-3', '-X', 'utf8', 'tools/build_windows_installer.py', modJar.absolutePath
+	}
+}

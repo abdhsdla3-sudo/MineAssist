@@ -6,6 +6,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 
 - Minecraft Java Edition 1.21.10
 - [설치와 첫 실행 안내](GETTING_STARTED.md)
+- Windows x64 간편 설치 EXE와 기존 JAR/Backend ZIP 수동 설치를 제공합니다.
 - [다음 업데이트 구현 상태·검증·남은 범위](docs/next-stage/PROGRESS.md): 명칭/help, Backend ZIP·자동 실행, catalog 미리보기와 건설 검사 기반. 단계별 건설 전체는 아직 미완성입니다.
 - [v0.28.3 검증 범위와 남은 한계](VERIFICATION.md)
 - Fabric Loader 0.17.3
@@ -62,6 +63,12 @@ gradlew.bat clean check build --no-daemon --console=plain
 루트 `check`는 `backendTest`(Python unittest)와 `:fabric:check`(Java/배포 JAR 검사)를 모두 실행합니다. Windows는 `py -3`, 그 외에는 `python3`를 사용합니다. Backend 테스트 프로세스에서는 실제 채팅/임베딩 모델을 비활성화하고 모의 로컬 HTTP 서버만 사용합니다. 실제 게임 테스트는 별도의 opt-in 명령이며 기본 `check`에 포함하지 않습니다.
 
 Windows에서는 프로젝트 폴더의 `verify-project.cmd`로 Python/Backend 설정 확인 후 `check build`를 실행할 수 있습니다. 다른 폴더에서 실행해도 프로젝트를 기준으로 처리하며 실패 시 0이 아닌 종료 코드를 반환합니다. 설치·모델 다운로드·실제 게임 실행·Git 전송은 하지 않습니다. Java 21과 Python 3.11 이상은 미리 준비해야 합니다.
+
+Windows용 간편 설치 EXE를 빌드하려면 프로젝트 폴더의 CMD에서 다음을 실행하세요. 빌드에는 .NET Framework 4.x C# 컴파일러가 필요합니다. 명령은 Python.org와 Fabric Maven에서 버전과 SHA-256이 고정된 배포 파일을 받아 `build/distributions`에 EXE를 생성합니다. 설치 검증은 임시 게임 폴더에서 실행합니다.
+
+```bat
+gradlew.bat windowsInstaller --no-daemon --console=plain
+```
 
 `/retrieve`는 검증된 요청에서 질문과 모드에 맞는 지식 문서를 반환합니다. Engineering에서는 실제 Rule Engine 결과 코드도 검색에 사용합니다. 기본값은 키워드 검색이고, 별도 임베딩 모델을 명시한 경우 아래의 선택적 검색을 사용합니다. 지식은 `knowledge/basic.json`, `knowledge/engineering.json`에 UTF-8로 저장되며 공식 Minecraft 문서의 짧은 한국어 요약과 출처를 포함합니다. `minecraft_version`은 프로젝트 적용 대상이고 원문이 해당 버전의 모든 동작을 검증한다는 뜻은 아닙니다.
 

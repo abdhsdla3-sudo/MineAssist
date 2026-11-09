@@ -1,0 +1,90 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.Reflection;
+using System.Text;
+using System.Web.Script.Serialization;
+
+internal static class InstallerTest
+{
+    private static void Main(string[] args)
+    {
+        string root = Path.Combine(args[0], "한글 경로");
+        string minecraft = Path.Combine(root, ".minecraft");
+        string game = Path.Combine(root, "MineAssist");
+        Directory.CreateDirectory(Path.Combine(minecraft, "mods"));
+        Directory.CreateDirectory(Path.Combine(game, "saves"));
+        string existingMod = Path.Combine(minecraft, "mods", "existing.jar");
+        string existingSave = Path.Combine(game, "saves", "existing-world");
+        File.WriteAllText(existingMod, "기존 모드");
+        File.WriteAllText(existingSave, "기존 월드");
+        string profile = Path.Combine(minecraft, "launcher_profiles.json");
+        string storeProfile = Path.Combine(minecraft, "launcher_profiles_microsoft_store.json");
+        const string original = "{\"profiles\":{\"existing\":{\"name\":\"기존 설치\"}},\"settings\":{\"keep\":true}}";
+        File.WriteAllText(profile, original, Encoding.UTF8);
+        File.WriteAllText(storeProfile, original);
+
+        Assert(Install(minecraft, game, () => { }) == "MineAssist 1.21.10", "프로필 표시명");
+        foreach (string path in new[] { profile, storeProfile })
+        {
+            var data = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(File.ReadAllText(path));
+            var profiles = (Dictionary<string, object>)data["profiles"];
+            var added = (Dictionary<string, object>)profiles["mineassist-1.21.10"];
+            var existing = (Dictionary<string, object>)profiles["existing"];
+            var settings = (Dictionary<string, object>)data["settings"];
+            Assert((string)added["gameDir"] == game && (string)existing["name"] == "기존 설치" && (bool)settings["keep"], "런처 설정 보존");
+            Assert(File.Exists(Path.Combine(minecraft, "versions", (string)added["lastVersionId"], added["lastVersionId"] + ".json")), "Fabric 버전 등록");
+        }
+        Assert(File.ReadAllText(existingMod) == "기존 모드" && File.ReadAllText(existingSave) == "기존 월드", "기존 모드와 월드 보존");
+        string installedProfile = File.ReadAllText(profile);
+        string jar = Path.Combine(game, "mods", "MineAssist.jar");
+        File.WriteAllText(jar, "손상 파일");
+        Assert(Install(minecraft, game, () => { }) == "MineAssist 1.21.10", "재설치");
+        Assert(File.ReadAllText(profile) == installedProfile && new FileInfo(jar).Length > 10000, "재설치 시 프로필 유지 및 JAR 복구");
+
+        int attempts = 0;
+        File.WriteAllText(jar, "복구할 내용");
+        File.WriteAllText(storeProfile, original);
+        try
+        {
+            Install(minecraft, game, () => { if (++attempts == 2) { File.WriteAllText(storeProfile, "{}"); } });
+            throw new InvalidOperationException("동시 프로필 변경을 거부해야 합니다.");
+        }
+        catch (IOException)
+        {
+            Assert(File.ReadAllText(jar) == "복구할 내용" && File.ReadAllText(storeProfile) == "{}", "부분 설치 되돌리기");
+        }
+
+        string bundle = Directory.GetDirectories(Path.Combine(game, "mineassist", "backend"))[0];
+        string python = Path.Combine(bundle, "runtime", "python.exe");
+        var start = new ProcessStartInfo(python, "-I -B -X utf8 \"" + Path.Combine(bundle, "bundle.py") + "\" --check")
+        {
+            WorkingDirectory = Path.GetDirectoryName(python), UseShellExecute = false, CreateNoWindow = true,
+            RedirectStandardOutput = true, StandardOutputEncoding = Encoding.UTF8
+        };
+        start.EnvironmentVariables["PATH"] = "";
+        start.EnvironmentVariables["MINEASSIST_LLM_PROVIDER"] = "disabled";
+        start.EnvironmentVariables["MINEASSIST_EMBEDDING_MODEL"] = "";
+        using (var process = Process.Start(start))
+        {
+            string output = process.StandardOutput.ReadToEnd();
+            process.WaitForExit();
+            Assert(process.ExitCode == 0 && output.Contains("설정 확인 완료"), "내장 Python 실행과 한국어 출력");
+        }
+        Console.WriteLine("Installer profile, reinstall, rollback and bundled Python checks passed.");
+    }
+
+    private static string Install(string minecraft, string game, Action check)
+    {
+        using (var payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("MineAssist.Payload"))
+        {
+            return Installer.Install(minecraft, game, payload, check);
+        }
+    }
+
+    private static void Assert(bool condition, string label)
+    {
+        if (!condition) { throw new InvalidOperationException(label); }
+    }
+}

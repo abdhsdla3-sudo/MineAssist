@@ -121,6 +121,9 @@ processResources {
 	from(rootProject.layout.buildDirectory.file('distributions/backend-manifest.json')) {
 		into 'mineassist'
 	}
+	from(rootProject.file('distribution/windows/runtime-sha256.json')) {
+		into 'mineassist'
+	}
 }
 
 tasks.withType(JavaCompile).configureEach {

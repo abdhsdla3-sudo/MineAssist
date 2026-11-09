@@ -2,7 +2,21 @@
 
 현재 검증 대상은 Minecraft Java Edition **1.21.10**입니다. 다른 1.21.x 버전은 아직 지원을 확인하지 않았습니다.
 
-## 1. 게임의 mods 폴더
+## Windows x64 간편 설치
+
+1. 공식 Minecraft Launcher에서 Java Edition 화면을 한 번 연 뒤 Minecraft와 런처를 닫습니다.
+2. `mineassist-0.28.3-windows-x64-setup.exe`를 더블클릭하고 `예`를 누릅니다.
+3. 자동으로 열린 런처에서 `MineAssist 1.21.10`을 선택하고 `플레이`를 누릅니다. 싱글플레이 월드에 들어가 `K`를 누르면 질문 창이 열립니다.
+
+설치기는 Fabric Loader용 런처 프로필, Fabric API, MineAssist, Backend와 전용 Python을 준비합니다. Python 설치나 PATH 설정 없이 규칙·지식 기반 답변과 구조 진단을 사용할 수 있습니다. 처음 플레이할 때는 공식 런처가 Minecraft와 라이브러리를 내려받으므로 인터넷 연결과 Java Edition을 사용할 수 있는 Microsoft 계정이 필요합니다.
+
+MineAssist 게임 폴더는 `%LOCALAPPDATA%\MineAssist\Minecraft`입니다. 기존 런처 설치와 별도로 월드와 모드를 저장합니다. 기존 인스턴스에 MineAssist를 넣으려면 아래 수동 설치를 사용하세요. 설치 파일을 다시 실행하면 같은 프로필의 설치 파일을 확인하고 누락되거나 바뀐 파일을 복구합니다.
+
+생성형 `AI 설명`을 사용하려면 Ollama와 모델을 별도로 준비합니다. 게임을 실행할 때는 이후 공식 런처에서 같은 프로필을 선택하면 됩니다.
+
+## 수동 설치
+
+### 1. 게임의 mods 폴더
 
 게임을 종료한 뒤 사용 중인 런처의 해당 인스턴스 `mods` 폴더에 다음을 직접 넣습니다.
 
@@ -15,7 +29,7 @@ Fabric Loader 0.17.3와 Fabric API 0.136.0+1.21.10, Java 21에서 검증했습�
 
 개발 파일의 검사와 빌드가 필요하면 `verify-project.cmd`를 실행하세요. Python/Backend 설정, Backend 단위 테스트와 모드 검사를 확인하며 실제 게임이나 AI 모델은 시작하지 않습니다. 단위 테스트가 통과해도 모든 실제 모드팩의 호환을 보장하는 것은 아닙니다.
 
-## 2. Backend 실행
+### 2. Backend 실행
 
 개발 폴더 없이 사용하려면 같은 빌드의 `build/distributions/mineassist-backend-0.19.2.zip`을 사용합니다. 안의 `0.19.2` 폴더를 사용 중인 게임 폴더의 `mineassist\backend\` 아래에 직접 압축 해제하세요. ZIP을 mods에 넣지 않습니다. Python 3.11 이상이 필요하며 설치·업데이트·복구는 [Backend 묶음 안내](distribution/README.md)를 참고하세요.
 
@@ -34,7 +48,7 @@ start-backend.cmd --check
 
 기본 실행기는 모델 없이 규칙과 지식 기반 답변을 제공합니다. 설치한 Ollama와 `qwen3:4b-instruct-2507-q4_K_M`을 사용하려면 대신 프로젝트 폴더의 `start-ai-backend.cmd`를 실행하세요. 두 실행기를 동시에 켜지 마세요(같은 포트 8765 사용). AI 실행기는 해당 모델과 로컬 주소, 최대 60초 대기를 설정하며 모델을 자동 설치·다운로드하지 않습니다. 임베딩 검색은 계속 비활성입니다.
 
-## 3. 싱글플레이에서 확인
+## 싱글플레이에서 확인
 
 월드에 들어가 채팅에 입력합니다. 현재 월드 정보 읽기와 답변 표시만 수행하며 블록·인벤토리를 자동 수정하지 않습니다.
 

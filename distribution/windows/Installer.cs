@@ -1,0 +1,264 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.IO.Compression;
+using System.Linq;
+using System.Reflection;
+using System.Text;
+using System.Threading;
+using System.Web.Script.Serialization;
+using System.Windows.Forms;
+
+internal static class Installer
+{
+    private const string Title = "MineAssist 간편 설치";
+    private static readonly UTF8Encoding Utf8 = new UTF8Encoding(false, true);
+    private static readonly string[] ProfileFiles = { "launcher_profiles.json", "launcher_profiles_microsoft_store.json" };
+    private static readonly JavaScriptSerializer Json = new JavaScriptSerializer { MaxJsonLength = 8 * 1024 * 1024 };
+
+    [STAThread]
+    private static int Main()
+    {
+        Application.EnableVisualStyles();
+        string minecraft = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), ".minecraft");
+        string game = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "MineAssist", "Minecraft");
+        using (var mutex = new Mutex(false, @"Local\MineAssistWindowsSetup"))
+        {
+            try
+            {
+                try
+                {
+                    if (!mutex.WaitOne(0)) { throw new IOException("다른 MineAssist 설치 창을 닫은 뒤 다시 실행해 주세요."); }
+                }
+                catch (AbandonedMutexException) { }
+
+                if (!ProfileFiles.Any(name => File.Exists(Path.Combine(minecraft, name))))
+                {
+                    if (MessageBox.Show("공식 Minecraft Launcher에서 로그인하고 Java Edition 화면을 한 번 열어 주세요. 런처를 닫은 다음 이 설치 파일을 다시 실행하면 됩니다.\n\n지금 런처를 열까요?", Title, MessageBoxButtons.YesNo, MessageBoxIcon.Information) == DialogResult.Yes)
+                    {
+                        OpenLauncher();
+                    }
+                    return 0;
+                }
+
+                if (MessageBox.Show("MineAssist와 Fabric, 전용 Python을 별도 게임 폴더에 설치합니다. Minecraft와 런처를 닫은 뒤 ‘예’를 누르면 설치하고 런처를 엽니다.",
+                    Title, MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes) { return 0; }
+
+                using (Stream payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("MineAssist.Payload"))
+                {
+                    string profile = Install(minecraft, game, payload, CheckLauncherClosed);
+                    MessageBox.Show("설치가 완료되었습니다. 런처의 Java Edition 화면에서 ‘" + profile + "’을 선택하고 ‘플레이’를 누르세요.\n\n싱글플레이 월드에서 K를 눌러 MineAssist를 열 수 있습니다.",
+                        Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                }
+                OpenLauncher();
+                return 0;
+            }
+            catch (Exception error)
+            {
+                MessageBox.Show(error.Message, Title, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return 1;
+            }
+        }
+    }
+
+    internal static string Install(string minecraft, string game, Stream payload, Action checkLauncherClosed)
+    {
+        checkLauncherClosed();
+        var changes = new List<FileChange>();
+        bool committed = false;
+        try
+        {
+            using (var archive = new ZipArchive(payload, ZipArchiveMode.Read))
+            {
+                byte[] versionBytes = ReadEntry(archive.GetEntry("version.json"));
+                var version = Json.Deserialize<Dictionary<string, object>>(Utf8.GetString(versionBytes));
+                string versionId = (string)version["id"];
+                string gameVersion = (string)version["inheritsFrom"];
+                string profileId = "mineassist-" + gameVersion;
+                string profileName = "MineAssist " + gameVersion;
+                changes.Add(new FileChange(ChildPath(minecraft, "versions/" + versionId + "/" + versionId + ".json"), versionBytes));
+
+                foreach (var entry in archive.Entries.Where(entry => entry.FullName.StartsWith("game/", StringComparison.Ordinal)))
+                {
+                    changes.Add(new FileChange(ChildPath(game, entry.FullName.Substring(5)), ReadEntry(entry)));
+                }
+
+                int profileCount = 0;
+                foreach (string file in ProfileFiles)
+                {
+                    string path = ChildPath(minecraft, file);
+                    if (!File.Exists(path)) { continue; }
+                    if (new FileInfo(path).Length > Json.MaxJsonLength) { throw new IOException("런처 프로필 파일이 너무 큽니다."); }
+                    byte[] previous = File.ReadAllBytes(path);
+                    var data = Json.Deserialize<Dictionary<string, object>>(Utf8.GetString(previous).TrimStart('\uFEFF'));
+                    object profilesValue;
+                    var profiles = data.TryGetValue("profiles", out profilesValue)
+                        ? (Dictionary<string, object>)profilesValue : new Dictionary<string, object>();
+                    object profileValue;
+                    var profile = profiles.TryGetValue(profileId, out profileValue)
+                        ? (Dictionary<string, object>)profileValue : new Dictionary<string, object>();
+                    if (profile.Count == 0)
+                    {
+                        profile["created"] = DateTime.UtcNow.ToString("o");
+                        profile["lastUsed"] = profile["created"];
+                        profile["icon"] = "Crafting_Table";
+                    }
+                    profile["name"] = profileName;
+                    profile["type"] = "custom";
+                    profile["lastVersionId"] = versionId;
+                    profile["gameDir"] = game;
+                    profiles[profileId] = profile;
+                    data["profiles"] = profiles;
+                    changes.Add(new FileChange(path, Utf8.GetBytes(Json.Serialize(data)), previous));
+                    profileCount++;
+                }
+                if (profileCount == 0) { throw new IOException("공식 런처의 Java Edition 화면을 한 번 연 뒤 닫아 주세요."); }
+
+                foreach (var change in changes) { change.Stage(); }
+                checkLauncherClosed();
+                foreach (var change in changes) { change.Apply(); }
+                committed = true;
+                return profileName;
+            }
+        }
+        catch (Exception installError)
+        {
+            bool rollbackFailed = false;
+            foreach (var change in Enumerable.Reverse(changes))
+            {
+                try { change.RollBack(); }
+                catch (IOException) { rollbackFailed = true; }
+                catch (UnauthorizedAccessException) { rollbackFailed = true; }
+            }
+            string message = rollbackFailed ? "일부 파일을 복구하지 못했습니다. 남은 백업은 .mineassist-*.bak 파일입니다." : "원인을 확인하고 다시 실행해 주세요.";
+            throw new IOException("설치를 완료하지 못했습니다. " + message + "\n\n" + installError.Message, installError);
+        }
+        finally
+        {
+            foreach (var change in changes) { change.Cleanup(committed); }
+        }
+    }
+
+    private static byte[] ReadEntry(ZipArchiveEntry entry)
+    {
+        using (var input = entry.Open())
+        using (var output = new MemoryStream())
+        {
+            input.CopyTo(output);
+            return output.ToArray();
+        }
+    }
+
+    private static string ChildPath(string root, string name)
+    {
+        if (name.Split('/').Any(part => part.Length == 0 || part == "." || part == ".." || part.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0))
+        {
+            throw new IOException("설치 묶음에 잘못된 경로가 있습니다.");
+        }
+        string path = Path.Combine(root, name.Replace('/', Path.DirectorySeparatorChar));
+        CheckPath(path);
+        return path;
+    }
+
+    private static void CheckPath(string path)
+    {
+        for (string current = path; current != null; current = Path.GetDirectoryName(current))
+        {
+            try
+            {
+                if ((File.GetAttributes(current) & FileAttributes.ReparsePoint) != 0)
+                {
+                    throw new IOException("설치 경로에서 링크를 발견했습니다: " + current);
+                }
+            }
+            catch (FileNotFoundException) { }
+            catch (DirectoryNotFoundException) { }
+        }
+    }
+
+    private static void CheckLauncherClosed()
+    {
+        foreach (string name in new[] { "MinecraftLauncher", "Minecraft" })
+        {
+            var processes = Process.GetProcessesByName(name);
+            foreach (var process in processes) { process.Dispose(); }
+            if (processes.Length > 0) { throw new IOException("Minecraft Launcher를 완전히 종료한 뒤 다시 실행해 주세요."); }
+        }
+    }
+
+    private static void OpenLauncher()
+    {
+        foreach (var folder in new[] { Environment.SpecialFolder.ProgramFilesX86, Environment.SpecialFolder.ProgramFiles })
+        {
+            string launcher = Path.Combine(Environment.GetFolderPath(folder), "Minecraft Launcher", "MinecraftLauncher.exe");
+            if (File.Exists(launcher)) { Process.Start(launcher); return; }
+        }
+        Process.Start(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), "explorer.exe"),
+            @"shell:AppsFolder\Microsoft.4297127D64EC6_8wekyb3d8bbwe!Minecraft");
+    }
+
+    private sealed class FileChange
+    {
+        private readonly string target;
+        private readonly string staged;
+        private readonly string backup;
+        private readonly byte[] next;
+        private readonly byte[] previous;
+        private bool pending;
+        private bool applied;
+        private bool replaced;
+
+        internal FileChange(string target, byte[] next, byte[] previous = null)
+        {
+            this.target = target;
+            this.next = next;
+            this.previous = previous;
+            staged = target + ".mineassist-" + Guid.NewGuid().ToString("N");
+            backup = staged + ".bak";
+        }
+
+        internal void Stage()
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(target));
+            if (SameFile(next)) { return; }
+            using (var output = new FileStream(staged, FileMode.CreateNew)) { output.Write(next, 0, next.Length); }
+            pending = true;
+        }
+
+        internal void Apply()
+        {
+            if (!pending) { return; }
+            CheckPath(target);
+            if (previous != null && !SameFile(previous)) { throw new IOException("설치 중 런처 설정이 변경되었습니다. 런처를 닫아 주세요."); }
+            replaced = File.Exists(target);
+            if (replaced) { File.Replace(staged, target, backup); }
+            else { File.Move(staged, target); }
+            applied = true;
+        }
+
+        internal void RollBack()
+        {
+            if (!applied) { return; }
+            if (replaced) { File.Replace(backup, target, null); }
+            else { File.Delete(target); }
+            applied = false;
+        }
+
+        internal void Cleanup(bool committed)
+        {
+            try
+            {
+                File.Delete(staged);
+                if (committed && replaced) { File.Delete(backup); }
+            }
+            catch (IOException) { }
+            catch (UnauthorizedAccessException) { }
+        }
+
+        private bool SameFile(byte[] bytes)
+        {
+            return File.Exists(target) && new FileInfo(target).Length == bytes.Length && File.ReadAllBytes(target).SequenceEqual(bytes);
+        }
+    }
+}

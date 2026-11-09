@@ -5,6 +5,7 @@ import com.google.gson.JsonParser;
 import com.mineassist.dto.BackendHealthDto;
 import com.mineassist.dto.ManagedBackendDto;
 import java.io.IOException;
+import java.io.OutputStream;
 import java.nio.channels.FileChannel;
 import java.nio.channels.FileLock;
 import java.nio.channels.OverlappingFileLockException;
@@ -13,8 +14,11 @@ import java.nio.file.Files;
 import java.nio.file.LinkOption;
 import java.nio.file.Path;
 import java.nio.file.StandardOpenOption;
+import java.security.DigestInputStream;
 import java.security.MessageDigest;
+import java.util.ArrayList;
 import java.util.HexFormat;
+import java.util.List;
 import java.util.Locale;
 import java.util.UUID;
 import java.util.concurrent.Executors;
@@ -116,6 +120,7 @@ public final class BackendProcessManager implements AutoCloseable {
 			if (!bundle.isAbsolute() || bundle.toString().startsWith("\\\\")) { fail("bundle"); return; }
 			if (!Files.isRegularFile(bundle.resolve("manifest.json"))) { fail("missing_bundle"); return; }
 			validateBundle(bundle);
+			Path python = bundledPython(bundle);
 			Path lockDirectory = gameDirectory.resolve("mineassist");
 			Files.createDirectories(lockDirectory);
 			int port = backend.endpoint().getPort() == -1 ? 80 : backend.endpoint().getPort();
@@ -135,10 +140,13 @@ public final class BackendProcessManager implements AutoCloseable {
 					state = State.STARTING;
 					ownedInstance = UUID.randomUUID().toString();
 					String host = backend.endpoint().getHost().replace("[", "").replace("]", "");
+					var command = new ArrayList<>(python == null ? List.of("py", "-3") : List.of(python.toString(), "-I", "-B"));
+					command.addAll(List.of("-X", "utf8", bundle.resolve("bundle.py").toString(),
+						"--host", host, "--port", Integer.toString(port), "--managed-instance", ownedInstance));
 					try {
-					ownedProcess = launcher.start(new ProcessBuilder("py", "-3", "-X", "utf8", bundle.resolve("bundle.py").toString(),
-						"--host", host, "--port", Integer.toString(port), "--managed-instance", ownedInstance)
-						.directory(bundle.toFile()).redirectOutput(ProcessBuilder.Redirect.DISCARD).redirectError(ProcessBuilder.Redirect.DISCARD));
+						ownedProcess = launcher.start(new ProcessBuilder(command)
+							.directory(python == null ? bundle.toFile() : python.getParent().toFile())
+							.redirectOutput(ProcessBuilder.Redirect.DISCARD).redirectError(ProcessBuilder.Redirect.DISCARD));
 					} catch (IOException missingPython) { fail("python"); return; }
 					state = State.WAITING_HEALTH;
 					while (!closed && singleplayer && System.nanoTime() < deadline) {
@@ -155,6 +163,36 @@ public final class BackendProcessManager implements AutoCloseable {
 		} catch (Exception error) {
 			if (!closed) { fail("bundle"); }
 		}
+	}
+
+	static Path bundledPython(Path bundle) throws Exception {
+		Path runtime = bundle.resolve("runtime").toAbsolutePath().normalize();
+		if (Files.notExists(runtime, LinkOption.NOFOLLOW_LINKS)) { return null; }
+		if (!Files.isDirectory(runtime, LinkOption.NOFOLLOW_LINKS) || !runtime.toRealPath().equals(runtime)) {
+			throw new IOException("Invalid bundled Python directory");
+		}
+		JsonObject expected;
+		try (var input = BackendProcessManager.class.getResourceAsStream("/mineassist/runtime-sha256.json")) {
+			if (input == null) { throw new IOException("Missing Python runtime checksums"); }
+			expected = JsonParser.parseString(new String(input.readAllBytes(), StandardCharsets.UTF_8)).getAsJsonObject();
+		}
+		try (var paths = Files.list(runtime)) {
+			if (paths.count() != expected.size()) { throw new IOException("Unexpected Python runtime contents"); }
+		}
+		for (var entry : expected.entrySet()) {
+			Path path = runtime.resolve(entry.getKey());
+			if (!Files.isRegularFile(path, LinkOption.NOFOLLOW_LINKS) || Files.size(path) > 16777216) {
+				throw new IOException("Invalid Python runtime file");
+			}
+			var digest = MessageDigest.getInstance("SHA-256");
+			try (var input = new DigestInputStream(Files.newInputStream(path), digest)) {
+				input.transferTo(OutputStream.nullOutputStream());
+			}
+			if (!HexFormat.of().formatHex(digest.digest()).equals(entry.getValue().getAsString())) {
+				throw new IOException("Python runtime checksum mismatch");
+			}
+		}
+		return runtime.resolve("python.exe");
 	}
 
 	public static void validateBundle(Path bundle) throws Exception {

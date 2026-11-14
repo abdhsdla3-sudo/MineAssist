@@ -113,6 +113,8 @@ public final class BackendProcessManager implements AutoCloseable {
 			}
 			if (config.has("autoStartBackend") && (!config.get("autoStartBackend").isJsonPrimitive() || !config.getAsJsonPrimitive("autoStartBackend").isBoolean())) { throw new IOException("Invalid automatic startup setting"); }
 			if (config.has("backendDirectory") && (!config.get("backendDirectory").isJsonPrimitive() || !config.getAsJsonPrimitive("backendDirectory").isString())) { throw new IOException("Invalid Backend directory setting"); }
+			if (config.has("ollamaModel") && (!config.get("ollamaModel").isJsonPrimitive() || !config.getAsJsonPrimitive("ollamaModel").isString()
+				|| config.get("ollamaModel").getAsString().isBlank() || config.get("ollamaModel").getAsString().length() > 200)) { throw new IOException("Invalid Ollama model setting"); }
 			if (config.has("autoStartBackend") && !config.get("autoStartBackend").getAsBoolean()) { state = State.DISABLED; reason = "disabled"; return; }
 			if (backend.endpoint() == null) { fail("endpoint"); return; }
 			String directory = config.has("backendDirectory") ? config.get("backendDirectory").getAsString() : null;
@@ -144,9 +146,16 @@ public final class BackendProcessManager implements AutoCloseable {
 					command.addAll(List.of("-X", "utf8", bundle.resolve("bundle.py").toString(),
 						"--host", host, "--port", Integer.toString(port), "--managed-instance", ownedInstance));
 					try {
-						ownedProcess = launcher.start(new ProcessBuilder(command)
+						var builder = new ProcessBuilder(command)
 							.directory(python == null ? bundle.toFile() : python.getParent().toFile())
-							.redirectOutput(ProcessBuilder.Redirect.DISCARD).redirectError(ProcessBuilder.Redirect.DISCARD));
+							.redirectOutput(ProcessBuilder.Redirect.DISCARD).redirectError(ProcessBuilder.Redirect.DISCARD);
+						if (config.has("ollamaModel")) {
+							builder.environment().put("MINEASSIST_LLM_PROVIDER", "ollama");
+							builder.environment().put("MINEASSIST_LLM_MODEL", config.get("ollamaModel").getAsString());
+							builder.environment().put("MINEASSIST_LLM_URL", "http://127.0.0.1:11434");
+							builder.environment().put("MINEASSIST_LLM_TIMEOUT", "60");
+						}
+						ownedProcess = launcher.start(builder);
 					} catch (IOException missingPython) { fail("python"); return; }
 					state = State.WAITING_HEALTH;
 					while (!closed && singleplayer && System.nanoTime() < deadline) {

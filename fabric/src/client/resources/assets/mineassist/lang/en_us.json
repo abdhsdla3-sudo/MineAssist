@@ -22,7 +22,7 @@
   "command.mineassist.status.llm.runtime_unknown": "Model installation was confirmed, but memory loading could not be checked.",
   "command.mineassist.status.llm.unknown": "AI model: this Backend does not provide model status information.",
   "command.mineassist.backend.checking": "Checking AI Backend connection...",
-  "command.mineassist.backend.online": "AI Backend: connected (version %s, API %s)",
+  "command.mineassist.backend.online": "Local analysis server: connected (version %s, API %s) — see the next line for generative AI status",
   "command.mineassist.backend.sending": "Sending context to the AI Backend echo endpoint...",
   "command.mineassist.backend.echo_ok": "AI Backend echo: healthy",
   "command.mineassist.backend.unavailable": "AI Backend is unavailable. The game will continue normally.",

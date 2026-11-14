@@ -147,7 +147,7 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         if request.structure is not None and any(block.role in COOKING_RECIPE_TYPES and (block.block_entity is None or block.block_entity.input_has_recipe is None) for block in request.structure.blocks):
             limitations.append("일부 화로에는 제작법 관측 정보가 없는 이전 스냅샷이므로 입력 유효성을 추측하지 않습니다.")
     if not sources:
-        limitations.append("해당 질문에 일치하는 지식 자료를 찾지 못했습니다.")
+        limitations.append("내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.")
     if any(hit.method == "hybrid" for hit in sources):
         limitations.append("임베딩 유사도는 자료의 관련성이나 답변 정확성을 보장하지 않습니다.")
     if len(all_findings) > MAX_FINDINGS:
@@ -172,7 +172,7 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         if sources:
             answer += " " + sources[0].document.text
         else:
-            answer += " 이 질문에 대한 지식이 부족해 구체적인 답변을 확정할 수 없습니다."
+            answer += " 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요."
         cause = "context_summary"
     confirmed_summary = answer if request.mode == "engineering" else f"현재 체력 {request.player.health:g}/{request.player.max_health:g}, 허기 {request.player.hunger}/20입니다."
     if request.mode == "basic" and sources and sources[0].document.mechanic == "survival":
@@ -181,6 +181,8 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         if request.player.health <= request.player.max_health / 2:
             confirmed_summary += " 체력이 절반 이하이므로 이동 전에 회복 가능 여부부터 확인하세요."
     llm_status = "disabled"
+    if not llm_enabled:
+        limitations.append("생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다.")
     llm_started = perf_counter()
     if llm_enabled:
         try:
@@ -192,7 +194,7 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
             limitations.append("AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다.")
         except LLMUnavailableError:
             llm_status = "unavailable"
-            limitations.append("로컬 AI 모델을 사용할 수 없어 규칙과 지식 요약으로 응답했습니다.")
+            limitations.append("AI 모델 답변 생성에 실패해 규칙·지식 답변으로 전환했습니다. AI 연결 설정.cmd에서 모델 설치·실제 생성을 검사하세요. 모델 상태 조회 성공과 답변 생성 성공은 별개입니다.")
     llm_finished = perf_counter()
     targets = tuple(dict.fromkeys(position for finding in findings for position in finding.targets))[:MAX_TARGETS]
     # Prevent chat formatting/control injection from external model output.

@@ -19,7 +19,7 @@ def build_bundle(root: Path, output: Path) -> Path:
     sources.update({path.relative_to(root).as_posix(): path for path in (root / "knowledge").glob("*.json")})
     for directory in ("designs", "sources"):
         sources.update({path.relative_to(root).as_posix(): path for path in (root / directory).glob("*") if path.suffix in {".json", ".md"}})
-    sources.update({name: root / "distribution" / name for name in ("bundle.py", "start-backend.cmd", "README.md", "NOTICE.txt")})
+    sources.update({name: root / "distribution" / name for name in ("bundle.py", "start-backend.cmd", "README.md", "NOTICE.txt", "ai-setup.py", "AI 연결 설정.cmd", "ai-setup.json")})
     sources["start-ai-backend.cmd"] = root / "start-ai-backend.cmd"
     contents = {}
     for name, path in sorted(sources.items()):

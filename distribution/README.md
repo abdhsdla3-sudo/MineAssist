@@ -2,6 +2,8 @@
 
 Windows Python 3.11 이상과 MineAssist 모드 JAR가 별도로 필요합니다. Python·Ollama·모델을 설치하거나 다운로드하지 않습니다. 건설 기능은 catalog 관리 API만 제공하며 게임 내 단계별 건설 명령은 아직 없습니다.
 
+위 조건은 기본 Backend ZIP의 실행 조건입니다. Windows x64 공유 묶음과 간편 설치기는 전용 Python을 포함합니다. 설치 중 AI 설정을 선택하거나 `AI 연결 설정.cmd`를 실행하면 공식 Ollama 앱과 선택 모델도 준비할 수 있습니다. 앱 설치 프로그램은 고정 버전의 SHA-256과 크기를 확인한 뒤 실행하며 실제 모델 답변 검사 후 게임 폴더의 `config\mineassist.json`에 `ollamaModel`을 저장합니다. 게임·Backend를 종료하고 설정한 다음 다시 실행하세요. `AI 연결 설정.cmd --check`는 설치나 생성 없이 상태만 확인합니다.
+
 신뢰하는 프로젝트 배포 경로에서 받은 ZIP만 사용하세요. manifest의 SHA-256은 파일 손상 검사이며 배포자 신원을 인증하지 않습니다. 출처를 모르는 bundle.py나 CMD는 실행하지 마세요.
 
 ## 설치와 실행

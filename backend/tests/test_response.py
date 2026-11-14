@@ -111,6 +111,24 @@ class ResponseTest(unittest.TestCase):
         self.assertIn("안전을 보장하지", result.answer)
         self.assertEqual((), result.targets)
 
+    def test_unmatched_knowledge_does_not_prevent_model_generation(self) -> None:
+        request = engineering_request()
+        request.update(mode="basic", question="찾을 자료 없음 xyzzy", structure=None)
+        provider = FakeProvider()
+        response = generate_response(parse_request(request), self.retriever, provider, llm_enabled=True)
+        self.assertEqual((), response.sources)
+        self.assertEqual("generated", response.llm_status)
+        self.assertIn("AI 설명:", response.answer)
+        self.assertEqual([], provider.prompt["knowledge"])
+
+    def test_new_pc_explains_disabled_model_separately_from_no_knowledge(self) -> None:
+        request = engineering_request()
+        request.update(mode="basic", question="찾을 자료 없음 xyzzy", structure=None)
+        response = generate_response(parse_request(request), self.retriever, DisabledProvider())
+        self.assertIn("내장 자료", response.answer)
+        self.assertTrue(any("생성형 AI는 설정되지" in message for message in response.limitations))
+        self.assertTrue(any("인터넷 연결 상태와는 별개" in message for message in response.limitations))
+
     def test_prompt_does_not_send_raw_world_or_display_names(self) -> None:
         request = self.request(True)
         prompt = build_prompt(request, (), ())

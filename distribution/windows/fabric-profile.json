@@ -68,11 +68,13 @@
     },
     {
       "name": "net.fabricmc:intermediary:1.21.10",
-      "url": "https://maven.fabricmc.net/"
+      "url": "https://maven.fabricmc.net/",
+      "sha256": "d11ecd24a935d06d5d84de6cea0680248f4fdb0af01c6356537f654d30b179d3"
     },
     {
       "name": "net.fabricmc:fabric-loader:0.17.3",
-      "url": "https://maven.fabricmc.net/"
+      "url": "https://maven.fabricmc.net/",
+      "sha256": "b53c81e5d187643d4853b2a567c2eb19d87c8ef935e4f475f7d4b170a0301db7"
     }
   ]
 }

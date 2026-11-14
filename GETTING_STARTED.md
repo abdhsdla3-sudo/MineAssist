@@ -4,15 +4,21 @@
 
 ## Windows x64 간편 설치
 
-1. 공식 Minecraft Launcher에서 Java Edition 화면을 한 번 연 뒤 Minecraft와 런처를 닫습니다.
-2. `mineassist-0.28.3-windows-x64-setup.exe`를 더블클릭하고 `예`를 누릅니다.
-3. 자동으로 열린 런처에서 `MineAssist 1.21.10`을 선택하고 `플레이`를 누릅니다. 싱글플레이 월드에 들어가 `K`를 누르면 질문 창이 열립니다.
+1. Windows 10/11 64비트 PC에서 Java Edition을 사용할 수 있는 Microsoft 계정을 준비합니다. 공식 Minecraft Launcher가 없으면 [Minecraft 다운로드 페이지](https://www.minecraft.net/download)에서 설치합니다.
+2. 런처에 로그인하고 **Minecraft Java Edition** 화면을 한 번 연 뒤 Minecraft와 런처를 닫습니다. Minecraft 1.21.10이나 Fabric을 미리 설치할 필요는 없습니다.
+3. 공유 ZIP을 모두 압축 해제한 뒤 `간편 설치` 폴더의 `mineassist-0.28.3-windows-x64-setup.exe`를 더블클릭하고 버전 안내에서 `예`를 누릅니다.
+4. 생성형 AI를 함께 사용하려면 AI 설정 질문에서도 `예`를 누릅니다. 새 창에서 Enter로 진행하면 Ollama가 없을 때 공식 앱을 설치하고 선택 모델을 준비합니다. 실제 답변 생성 검사가 끝난 뒤 설정을 저장합니다.
+5. 자동으로 열린 런처에서 **MineAssist 1.21.10**을 선택하고 `플레이`를 누릅니다. 싱글플레이 월드에 들어가 `K`를 누르면 질문 창이 열립니다.
 
-설치기는 Fabric Loader용 런처 프로필, Fabric API, MineAssist, Backend와 전용 Python을 준비합니다. Python 설치나 PATH 설정 없이 규칙·지식 기반 답변과 구조 진단을 사용할 수 있습니다. 처음 플레이할 때는 공식 런처가 Minecraft와 라이브러리를 내려받으므로 인터넷 연결과 Java Edition을 사용할 수 있는 Microsoft 계정이 필요합니다.
+설치기는 Fabric Loader **0.17.3**의 실제 라이브러리, **Minecraft Java Edition 1.21.10** 버전 정보, 런처 프로필, Fabric API, MineAssist, Backend와 전용 Python을 준비합니다. Python 설치나 PATH 설정 없이 규칙·지식 기반 답변과 구조 진단을 사용할 수 있습니다. 처음 플레이할 때는 공식 런처가 Minecraft 본체·게임용 Java와 나머지 파일을 내려받으므로 인터넷 연결이 필요합니다. 다른 1.21.x와 Bedrock Edition은 지원 대상에 포함되지 않습니다.
 
 MineAssist 게임 폴더는 `%LOCALAPPDATA%\MineAssist\Minecraft`입니다. 기존 런처 설치와 별도로 월드와 모드를 저장합니다. 기존 인스턴스에 MineAssist를 넣으려면 아래 수동 설치를 사용하세요. 설치 파일을 다시 실행하면 같은 프로필의 설치 파일을 확인하고 누락되거나 바뀐 파일을 복구합니다.
 
-생성형 `AI 설명`을 사용하려면 Ollama와 모델을 별도로 준비합니다. 게임을 실행할 때는 이후 공식 런처에서 같은 프로필을 선택하면 됩니다.
+처음 실행했을 때 설정이 초기화된 것처럼 보이는 것은 새 게임 폴더의 기본 설정을 사용하기 때문입니다. 기존 설정과 월드는 평소 쓰던 런처 프로필에서 사용할 수 있습니다.
+
+AI 설정은 Ollama 앱 설치 파일 약 1.9GB와 미설치 모델 약 2.5GB를 다운로드할 수 있습니다. 설치 공간까지 약 10GB 이상 여유 공간을 권장하며 Windows 10 22H2 이상을 사용합니다. 설치기의 AI 선택을 건너뛴 경우에도 설치한 `mineassist\backend\0.19.2` 폴더의 `AI 연결 설정.cmd`로 나중에 설정할 수 있습니다. `--check`는 자료·모델 상태만 조회하며 다운로드나 답변 생성을 수행하지 않습니다. 게임을 실행할 때는 이후 공식 런처에서 같은 프로필을 선택하면 됩니다.
+
+다른 PC에서도 해당 PC의 Ollama와 모델이 필요합니다. 분석 서버의 연결 성공과 AI 답변 생성 성공을 따로 표시합니다. 내장 자료 검색 결과가 없다는 안내는 질문과 관련된 항목을 못 찾았다는 뜻이며 네트워크 연결 오류를 의미하지 않습니다. 모델이 설정돼 있으면 검색 결과가 없어도 생성을 시도합니다. 단계별 설명은 배포 ZIP에 포함된 [사용 가이드](distribution/사용%20가이드.txt)를 참고하세요.
 
 ## 수동 설치
 

@@ -20,15 +20,19 @@ public final class LocalModelGameTest {
 	}
 
 	public static void run(ClientGameTestContext context) {
-		try {
-			var health = BackendClient.getInstance().health().get(5, TimeUnit.SECONDS);
-			if (health.llm() == null || !List.of("model_available", "model_loaded").contains(health.llm().availability())) {
-				throw new AssertionError("Start the selected-model Backend and install its local model before opting into this test");
-			}
-		} catch (Exception failure) {
-			throw new AssertionError("Local-model test requires a reachable Backend", failure);
-		}
 		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
+			if (Boolean.getBoolean("mineassist.test.managed")) {
+				context.waitFor(client -> com.mineassist.client.MineAssistClient.backendStartup().state()
+					== com.mineassist.network.BackendProcessManager.State.READY_OWNED, 600);
+			}
+			try {
+				var health = BackendClient.getInstance().health().get(5, TimeUnit.SECONDS);
+				if (health.llm() == null || !List.of("model_available", "model_loaded").contains(health.llm().availability())) {
+					throw new AssertionError("Start the selected-model Backend and install its local model before opting into this test");
+				}
+			} catch (Exception failure) {
+				throw new AssertionError("Local-model test requires a reachable Backend", failure);
+			}
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
 				player.setHealth(7);

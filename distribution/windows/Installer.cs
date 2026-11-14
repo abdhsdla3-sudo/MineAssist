@@ -42,13 +42,30 @@ internal static class Installer
                     return 0;
                 }
 
-                if (MessageBox.Show("MineAssist와 Fabric, 전용 Python을 별도 게임 폴더에 설치합니다. Minecraft와 런처를 닫은 뒤 ‘예’를 누르면 설치하고 런처를 엽니다.",
+                if (MessageBox.Show("Minecraft Java Edition 1.21.10 전용입니다. Windows 10/11 64비트에서 사용하세요.\n\nMineAssist, Fabric Loader 0.17.3, Fabric API와 전용 Python을 설치합니다. Fabric이 없는 PC도 사용할 수 있습니다.\n\nMinecraft와 런처를 닫은 뒤 ‘예’를 누르세요.",
                     Title, MessageBoxButtons.YesNo, MessageBoxIcon.Information) != DialogResult.Yes) { return 0; }
 
                 using (Stream payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("MineAssist.Payload"))
                 {
                     string profile = Install(minecraft, game, payload, CheckLauncherClosed);
-                    MessageBox.Show("설치가 완료되었습니다. 런처의 Java Edition 화면에서 ‘" + profile + "’을 선택하고 ‘플레이’를 누르세요.\n\n싱글플레이 월드에서 K를 눌러 MineAssist를 열 수 있습니다.",
+                    if (MessageBox.Show("생성형 AI도 함께 설정할까요?\n\nOllama가 없으면 공식 설치 프로그램을 내려받고, Qwen3 4B 모델을 준비한 뒤 실제 답변 생성을 검사합니다. 앱·모델 다운로드에 수 GB와 설치 공간이 필요하며 PC 성능에 따라 시간이 걸립니다.\n\n‘아니요’를 선택하면 기본 규칙·지식 답변으로 사용할 수 있습니다.", Title,
+                        MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                    {
+                        string backend = Path.Combine(game, "mineassist", "backend", "0.19.2");
+                        var start = new ProcessStartInfo(Path.Combine(backend, "runtime", "python.exe"),
+                            "-I -B -X utf8 \"" + Path.Combine(backend, "ai-setup.py") + "\" --game-directory \"" + game + "\"")
+                        { UseShellExecute = false, WorkingDirectory = backend };
+                        using (var process = Process.Start(start))
+                        {
+                            process.WaitForExit();
+                            if (process.ExitCode != 0)
+                            {
+                                MessageBox.Show("게임용 모드 설치는 완료됐지만 AI 설정은 완료되지 않았습니다. 설치 안내의 ‘AI 연결 설정.cmd’를 다시 실행하세요.", Title,
+                                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            }
+                        }
+                    }
+                    MessageBox.Show("Minecraft Java Edition 1.21.10용 설치가 완료되었습니다. 런처의 Java Edition 화면에서 ‘" + profile + "’을 선택하고 ‘플레이’를 누르세요.\n\n싱글플레이 월드에서 K를 눌러 MineAssist를 열 수 있습니다.\n\n전용 게임 폴더를 사용하므로 평소 쓰던 게임 설정과 월드는 기존 프로필에 있습니다.",
                         Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 OpenLauncher();
@@ -82,6 +99,10 @@ internal static class Installer
                 foreach (var entry in archive.Entries.Where(entry => entry.FullName.StartsWith("game/", StringComparison.Ordinal)))
                 {
                     changes.Add(new FileChange(ChildPath(game, entry.FullName.Substring(5)), ReadEntry(entry)));
+                }
+                foreach (var entry in archive.Entries.Where(entry => entry.FullName.StartsWith("launcher/", StringComparison.Ordinal)))
+                {
+                    changes.Add(new FileChange(ChildPath(minecraft, entry.FullName.Substring(9)), ReadEntry(entry)));
                 }
 
                 int profileCount = 0;

@@ -161,8 +161,15 @@ public final class BackendProcessManagerTest {
 				if (!manager.reason().equals("process")) { throw new AssertionError("Port/process failure must not be treated as ready"); }
 			}
 			var starts = new java.util.concurrent.atomic.AtomicInteger();
+			config.addProperty("ollamaModel", "saved-model:latest");
+			Files.writeString(directory.resolve("config/mineassist.json"), config.toString(), StandardCharsets.UTF_8);
 			var process = new FakeProcess(true);
 			BackendProcessManager.ProcessLauncher launcher = builder -> {
+				if (!"ollama".equals(builder.environment().get("MINEASSIST_LLM_PROVIDER"))
+					|| !"saved-model:latest".equals(builder.environment().get("MINEASSIST_LLM_MODEL"))
+					|| !"http://127.0.0.1:11434".equals(builder.environment().get("MINEASSIST_LLM_URL"))) {
+					throw new AssertionError("Saved AI setup must reach the Backend without user environment variables");
+				}
 				starts.incrementAndGet();
 				instance.set(builder.command().getLast());
 				return process;

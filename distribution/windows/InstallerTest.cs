@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
+using System.IO.Compression;
+using System.Linq;
 using System.Reflection;
 using System.Text;
 using System.Web.Script.Serialization;
@@ -35,6 +37,21 @@ internal static class InstallerTest
             var settings = (Dictionary<string, object>)data["settings"];
             Assert((string)added["gameDir"] == game && (string)existing["name"] == "기존 설치" && (bool)settings["keep"], "런처 설정 보존");
             Assert(File.Exists(Path.Combine(minecraft, "versions", (string)added["lastVersionId"], added["lastVersionId"] + ".json")), "Fabric 버전 등록");
+        }
+        Assert(File.Exists(Path.Combine(minecraft, "libraries", "net", "fabricmc", "fabric-loader", "0.17.3", "fabric-loader-0.17.3.jar")), "Fabric 미설치 PC의 Loader 설치");
+        Assert(File.Exists(Path.Combine(minecraft, "versions", "1.21.10", "1.21.10.json")), "Minecraft 1.21.10 미설치 PC의 버전 등록");
+        using (var payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("MineAssist.Payload"))
+        using (var archive = new ZipArchive(payload, ZipArchiveMode.Read))
+        {
+            foreach (var entry in archive.Entries.Where(entry => entry.FullName.StartsWith("launcher/", StringComparison.Ordinal)))
+            {
+                using (var input = entry.Open())
+                using (var bytes = new MemoryStream())
+                {
+                    input.CopyTo(bytes);
+                    Assert(File.ReadAllBytes(Path.Combine(minecraft, entry.FullName.Substring(9))).SequenceEqual(bytes.ToArray()), "Fabric 라이브러리 설치 내용");
+                }
+            }
         }
         Assert(File.ReadAllText(existingMod) == "기존 모드" && File.ReadAllText(existingSave) == "기존 월드", "기존 모드와 월드 보존");
         string installedProfile = File.ReadAllText(profile);
@@ -71,6 +88,13 @@ internal static class InstallerTest
             string output = process.StandardOutput.ReadToEnd();
             process.WaitForExit();
             Assert(process.ExitCode == 0 && output.Contains("설정 확인 완료"), "내장 Python 실행과 한국어 출력");
+        }
+        start.Arguments = "-I -B -X utf8 \"" + Path.Combine(bundle, "ai-setup.py") + "\" --game-directory \"" + game + "\" --check";
+        using (var process = Process.Start(start))
+        {
+            string output = process.StandardOutput.ReadToEnd();
+            process.WaitForExit();
+            Assert(process.ExitCode == 0 && output.Contains("내장 지식 자료") && !File.Exists(Path.Combine(game, "config", "mineassist.json")), "AI 설치 전용 Python 검사 및 설정 보존");
         }
         Console.WriteLine("Installer profile, reinstall, rollback and bundled Python checks passed.");
     }

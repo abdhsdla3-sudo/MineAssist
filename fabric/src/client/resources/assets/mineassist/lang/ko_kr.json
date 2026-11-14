@@ -22,7 +22,7 @@
   "command.mineassist.status.llm.runtime_unknown": "모델 설치는 확인했으나 메모리 로드 상태는 조회하지 못했습니다.",
   "command.mineassist.status.llm.unknown": "실제 AI 모델: 이 Backend는 모델 상태 정보를 제공하지 않습니다.",
   "command.mineassist.backend.checking": "AI Backend 연결 확인 중...",
-  "command.mineassist.backend.online": "AI Backend: 연결됨 (버전 %s, API %s)",
+  "command.mineassist.backend.online": "로컬 분석 서버: 연결됨 (버전 %s, API %s) — 생성형 AI 상태는 다음 줄에서 확인",
   "command.mineassist.backend.sending": "Context를 AI Backend echo endpoint로 전송 중...",
   "command.mineassist.backend.echo_ok": "AI Backend echo: 정상",
   "command.mineassist.backend.unavailable": "AI Backend에 연결할 수 없습니다. 게임은 계속 정상 실행됩니다.",

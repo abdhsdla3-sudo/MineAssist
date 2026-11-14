@@ -1,5 +1,31 @@
 # 다음 업데이트 구현 진행 기록
 
+## 2026-11-14 초보자용 설치와 로컬 AI 설정
+
+mod 0.28.3 / Backend 0.19.2 / Minecraft Java Edition 1.21.10을 유지한다.
+
+- Windows 설치기에 Fabric Loader 0.17.3의 라이브러리 8개와 공식 Minecraft 1.21.10 버전 메타데이터를 포함했다. 기존 런처 프로필만 있는 빈 임시 설치 경로에서 라이브러리·버전 등록을 확인했다. Minecraft 본체와 게임용 Java는 공식 런처가 내려받는다.
+- 선택적 AI 설정은 공식 Ollama v0.40.16 설치 파일의 고정 크기·SHA-256을 확인하고 실행한다. 미설치 모델을 준비한 뒤 실제 답변 생성 성공 시에만 게임의 `config/mineassist.json`에 `ollamaModel`을 저장한다. CLI 작업과 모드의 통신 대상은 해당 PC의 localhost이다.
+- 기본 Backend 연결과 생성형 AI 상태를 구분하고, 검색 결과 없음과 모델 미설정·생성 실패를 각각 안내한다. 검색 결과가 없어도 활성화된 모델의 생성을 시도하는 회귀 검사를 추가했다.
+- 공유 ZIP은 `windowsInstaller`에서 재생성한다. 한국어 사용 가이드, EXE, 수동 설치용 JAR·Fabric API·Backend·전용 Python을 포함하며 가이드는 UTF-8 BOM/CRLF, ZIP 내부 이름은 UTF-8이다.
+- 사용자가 확인한 ‘기본 설정 초기화’는 별도 게임 폴더의 초기 설정이었다. 설치 안내에 기존 설정·월드는 기존 프로필에 있다는 설명을 추가했다.
+
+검증 결과
+
+- `check build windowsInstaller` 및 관리형 Backend의 실제 클라이언트 게임 테스트 통과. Python 190개, Java·배포 JAR 검사와 C# 경고 오류 처리 컴파일을 포함한다.
+- 한글 임시 경로의 설치·재설치·복구, 새 설치 경로의 Fabric 라이브러리, 시스템 Python 없는 PATH에서 내장 Python과 AI 상태 검사 통과.
+- 설치된 Qwen3 모델로 AI 설정 도우미의 실제 생성·설정 저장을 확인했다. 잘못된 LLM 환경 변수를 넣은 클라이언트에서도 저장된 설정을 읽어 내장 Python Backend를 자동 시작했고, 광질 준비·호퍼·셜커 상자 응답이 모두 `generated`였다.
+- Ollama 미설치 시 앱 설치·모델 pull 흐름, 검사 전용 모드의 무변경, 생성 실패 시 설정 미저장은 모의 테스트로 검사했다. 깨끗한 별도 Windows PC에서 약 1.9GB Ollama 앱의 실제 다운로드·설치부터 공식 런처 첫 플레이까지는 추가 확인이 필요하다.
+- 공유 ZIP CRC, 포함 EXE/JAR 일치, Backend manifest와 Python runtime SHA-256, 한국어·제어 문자·개인 경로 및 게임 설정 미포함 검사를 통과했다.
+
+현재 배포 SHA-256
+
+- 공유 ZIP `f14f40d98dda949b9a703dfdeb93a74b6880d35d239d39726ecbeb9d487c871d`
+- 설치 EXE `509881cf359f4864896e1c6b42143fba01a6d4133257753779444c8df7fd3f3e`
+- 모드 JAR `29e7592c1d487386e13c724a2b5719a463acd04a9ff29a35537cd59d4aebe3fa`
+
+## 이전 개발 기록
+
 2026-10-24~25 구현 기록. 사용자 지시대로 mod 0.28.3 / Backend 0.19.2 / MC Java 1.21.10을 유지한다. 기존 태그와 VERIFICATION.md의 과거 검증/hash는 이번 배포물의 증거로 사용하지 않는다.
 
 ## 구현 상태

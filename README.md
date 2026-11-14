@@ -66,6 +66,8 @@ Windows에서는 프로젝트 폴더의 `verify-project.cmd`로 Python/Backend �
 
 Windows용 간편 설치 EXE를 빌드하려면 프로젝트 폴더의 CMD에서 다음을 실행하세요. 빌드에는 .NET Framework 4.x C# 컴파일러가 필요합니다. 명령은 Python.org와 Fabric Maven에서 버전과 SHA-256이 고정된 배포 파일을 받아 `build/distributions`에 EXE를 생성합니다. 설치 검증은 임시 게임 폴더에서 실행합니다.
 
+같은 명령은 한국어 가이드·EXE·수동 설치용 모드/Backend/전용 Python이 들어 있는 공유 ZIP도 만듭니다. Fabric Loader 라이브러리와 공식 Minecraft 1.21.10 메타데이터를 포함해 새 PC에서 해당 버전을 미리 설치할 필요를 줄였습니다. 설치기의 선택적 AI 설정은 Ollama 앱과 모델을 준비하고 실제 생성 검사 뒤 해당 게임 폴더에 설정을 저장합니다.
+
 ```bat
 gradlew.bat windowsInstaller --no-daemon --console=plain
 ```

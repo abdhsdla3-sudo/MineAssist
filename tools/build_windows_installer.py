@@ -20,14 +20,14 @@ PYTHON_SHA256 = "90905e64a840557d8c1bc4f5b74db3d7ee85e3ffb217611cac1c7813acea415
 FABRIC_API_SHA256 = "00328040d3125e10d417f16f8aea64af7271987e9115544bbb0be32bb3d05797"
 
 
-def verified_download(url: str, digest: str) -> Path:
-    target = INPUTS / url.rsplit("/", 1)[-1]
-    if target.is_file() and hashlib.sha256(target.read_bytes()).hexdigest() == digest:
+def verified_download(url: str, digest: str, algorithm: str = "sha256") -> Path:
+    target = INPUTS / (digest[:12] + "-" + url.rsplit("/", 1)[-1])
+    if target.is_file() and hashlib.new(algorithm, target.read_bytes()).hexdigest() == digest:
         return target
     with urllib.request.urlopen(url, timeout=30) as response:
         data = response.read(24 * 1024 * 1024 + 1)
-    if hashlib.sha256(data).hexdigest() != digest:
-        raise ValueError(f"배포 파일 SHA-256이 일치하지 않습니다: {url}")
+    if hashlib.new(algorithm, data).hexdigest() != digest:
+        raise ValueError(f"배포 파일 체크섬이 일치하지 않습니다: {url}")
     target.write_bytes(data)
     return target
 
@@ -41,6 +41,18 @@ def build_installer(jar: Path) -> Path:
     profile["id"] = "mineassist-" + profile["id"]
 
     INPUTS.mkdir(parents=True, exist_ok=True)
+    libraries = {}
+    for library in profile["libraries"]:
+        group, name, version = library["name"].split(":")
+        relative = f"{group.replace('.', '/')}/{name}/{version}/{name}-{version}.jar"
+        artifact = verified_download(library["url"] + relative, library["sha256"])
+        libraries[relative] = artifact
+        library["downloads"] = {"artifact": {"path": relative, "url": library["url"] + relative,
+            "sha1": hashlib.sha1(artifact.read_bytes()).hexdigest(), "size": artifact.stat().st_size}}
+    minecraft = json.loads((WINDOWS / "minecraft-version.json").read_text(encoding="utf-8"))
+    if minecraft["id"] != props["minecraft_version"]:
+        raise ValueError("Minecraft 배포 정보와 프로젝트 버전이 다릅니다.")
+    vanilla = verified_download(minecraft["url"], minecraft["sha1"], "sha1")
     python_zip = verified_download(PYTHON_URL, PYTHON_SHA256)
     api_version = props["fabric_api_version"]
     api = verified_download(
@@ -73,6 +85,9 @@ def build_installer(jar: Path) -> Path:
                     raise ValueError(f"Python 파일 SHA-256이 일치하지 않습니다: {name}")
                 archive.writestr(f"game/mineassist/backend/{backend_version}/runtime/{name}", data)
             archive.writestr("version.json", json.dumps(profile, separators=(",", ":")))
+            archive.write(vanilla, f"launcher/versions/{minecraft['id']}/{minecraft['id']}.json")
+            for name, library in libraries.items():
+                archive.write(library, "launcher/libraries/" + name)
             archive.write(jar, "game/mods/MineAssist.jar")
             archive.write(api, "game/mods/Fabric-API.jar")
 
@@ -87,6 +102,23 @@ def build_installer(jar: Path) -> Path:
                         str(WINDOWS / "InstallerTest.cs")], check=True)
         subprocess.run([str(verification), folder], check=True, timeout=60)
         executable.replace(target)
+        guide = (ROOT / "distribution" / "사용 가이드.txt").read_text(encoding="utf-8")
+        if "\ufffd" in guide or any(ord(character) < 32 and character not in "\n\t" for character in guide):
+            raise ValueError("공유 가이드의 한국어 인코딩을 확인하세요.")
+        guide_bytes = guide.replace("\n", "\r\n").encode("utf-8-sig")
+        prefix = f"MineAssist-{props['mod_version']}-공유용/"
+        share = OUTPUT / f"MineAssist-{props['mod_version']}-Windows-x64-공유용.zip"
+        with zipfile.ZipFile(share, "w", zipfile.ZIP_DEFLATED) as archive, zipfile.ZipFile(payload) as contents:
+            archive.writestr(prefix + "사용 가이드.txt", guide_bytes)
+            archive.write(target, prefix + "간편 설치/" + target.name)
+            for name in contents.namelist():
+                if name.startswith("game/"):
+                    archive.writestr(prefix + "수동 설치/" + name[5:], contents.read(name))
+        with zipfile.ZipFile(share) as archive:
+            if archive.testzip() is not None or archive.read(prefix + "사용 가이드.txt") != guide_bytes:
+                raise ValueError("공유 ZIP 검사를 통과하지 못했습니다.")
+        (OUTPUT / f"MineAssist-{props['mod_version']}-사용 가이드.txt").write_bytes(guide_bytes)
+        print(share)
     return target
 
 

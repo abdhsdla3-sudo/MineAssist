@@ -16,6 +16,8 @@ from .models import (
     PlayerSupplies,
     Position,
     StructureSnapshot,
+    RedstoneLesson,
+    RedstoneObservation,
 )
 
 SUPPORTED_SCHEMA_VERSIONS = {1, 2, 3}
@@ -51,7 +53,42 @@ def parse_request(payload: dict[str, Any]) -> ParsedRequest:
     if mode == "basic" and structure is not None:
         raise RequestValidationError("request.structure: basic mode must not include a structure")
 
-    return ParsedRequest(schema_version, mode, question, player, structure)
+    redstone = _parse_redstone(payload.get("redstone"), structure)
+    return ParsedRequest(schema_version, mode, question, player, structure, redstone)
+
+
+def _parse_redstone(value: Any, structure: StructureSnapshot | None) -> RedstoneLesson | None:
+    if value is None:
+        return None
+    value = _as_object(value, "redstone")
+    if structure is None or not isinstance(value.get("goal"), str) or value["goal"] not in {"AND", "OR", "NOT"}:
+        raise RequestValidationError("redstone: requires a structure and a supported goal")
+    positions = {}
+    for key in ("inputA", "inputB", "output"):
+        raw = value.get(key)
+        if raw is None and key == "inputB" and value["goal"] == "NOT":
+            positions[key] = None
+            continue
+        raw = _as_object(raw, "redstone." + key)
+        positions[key] = Position(*(_integer(raw, axis, "redstone." + key) for axis in ("x", "y", "z")))
+        expected = "minecraft:redstone_lamp" if key == "output" else "minecraft:lever"
+        if not any(block.position == positions[key] and block.block_id == expected for block in structure.blocks):
+            raise RequestValidationError("redstone: selected input/output must be in the observed structure")
+    if positions["inputA"] == positions["inputB"] or value["goal"] == "NOT" and positions["inputB"] is not None:
+        raise RequestValidationError("redstone: invalid input selection")
+    observations = []
+    for row in _list(value, "observations", "redstone"):
+        row = _as_object(row, "redstone.observation")
+        if any(type(row.get(key)) is not bool for key in ("a", "b", "output")):
+            raise RequestValidationError("redstone: observations must contain Boolean values")
+        if value["goal"] == "NOT" and row["b"]:
+            raise RequestValidationError("redstone: NOT has no input B")
+        observations.append(RedstoneObservation(row["a"], row["b"], row["output"]))
+    if len(observations) > 4 or len({(row.a, row.b) for row in observations}) != len(observations):
+        raise RequestValidationError("redstone: too many or duplicate input combinations")
+    if structure.omitted_block_count or structure.skipped_block_count:
+        raise RequestValidationError("redstone: partial scans cannot validate a lesson")
+    return RedstoneLesson(value["goal"], positions["inputA"], positions["inputB"], positions["output"], tuple(observations))
 
 
 def _parse_player(value: dict[str, Any], path: str, schema_version: int) -> PlayerSnapshot:
@@ -128,10 +165,18 @@ def _parse_structure(value: dict[str, Any], path: str, schema_version: int) -> S
         "FURNACE": {"minecraft:furnace"},
         "BLAST_FURNACE": {"minecraft:blast_furnace"},
         "SMOKER": {"minecraft:smoker"},
+        "LEVER": {"minecraft:lever"},
+        "REDSTONE_WIRE": {"minecraft:redstone_wire"},
+        "REDSTONE_TORCH": {"minecraft:redstone_torch", "minecraft:redstone_wall_torch"},
+        "REPEATER": {"minecraft:repeater"},
+        "COMPARATOR": {"minecraft:comparator"},
+        "REDSTONE_LAMP": {"minecraft:redstone_lamp"},
     }
     for block in structure.blocks:
         if block.block_id not in supported.get(block.role, set()):
             raise RequestValidationError(f"{path}: unsupported block role/id combination")
+        if block.role in {"LEVER", "REDSTONE_WIRE", "REDSTONE_TORCH", "REPEATER", "COMPARATOR", "REDSTONE_LAMP"} and block.block_entity is not None:
+            raise RequestValidationError(f"{path}: redstone block entities are outside this sensor contract")
         expected_entities = {"minecraft:chest", "minecraft:trapped_chest"} if block.role == "CHEST" else {block.block_id}
         if block.role == "SHULKER_BOX":
             expected_entities = {"minecraft:shulker_box"}

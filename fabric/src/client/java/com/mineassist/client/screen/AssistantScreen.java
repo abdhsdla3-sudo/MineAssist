@@ -38,7 +38,7 @@ public final class AssistantScreen extends Screen {
 		question.setValue(draft);
 		addRenderableWidget(Button.builder(Component.translatable("screen.mineassist.mining"), button -> preset("screen.mineassist.preset.mining"))
 			.bounds(left, top + 56, half, 20).build());
-		addRenderableWidget(Button.builder(Component.translatable("screen.mineassist.structure"), button -> preset("screen.mineassist.preset.structure"))
+		addRenderableWidget(Button.builder(Component.translatable("screen.mineassist.structure"), button -> command("ai logic"))
 			.bounds(left + half + 8, top + 56, half, 20).build());
 		send = addRenderableWidget(Button.builder(Component.translatable("screen.mineassist.send"), button -> submit())
 			.bounds(left, top + 84, half, 20).build());

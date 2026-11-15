@@ -23,8 +23,8 @@ def route_question(question: object) -> Route:
     query = unicodedata.normalize("NFKC", question).casefold()
     if any(word in query for word in ("제작법", "조합법", "레시피")) or re.search(r"\b(recipe|crafting)\b", query):
         return Route("basic", "player", "recipe_question")
-    korean = ("호퍼", "화로", "용광로", "훈연기", "제련기", "공장", "레드스톤", "회로", "분류기", "자동화", "나무통", "배럴", "셜커 상자", "셜커상자", "공급기", "발사기", "드로퍼", "디스펜서")
-    english = r"\b(hopper|furnace|smoker|smelter|factory|redstone|circuit|sorter|automation|barrel|shulker[ _-]?box|dropper|dispenser)\b"
+    korean = ("호퍼", "화로", "용광로", "훈연기", "제련기", "공장", "레드스톤", "회로", "분류기", "자동화", "나무통", "배럴", "셜커 상자", "셜커상자", "공급기", "발사기", "드로퍼", "디스펜서", "레버", "논리", "램프", "중계기", "비교기")
+    english = r"\b(hopper|furnace|smoker|smelter|factory|redstone|circuit|sorter|automation|barrel|shulker[ _-]?box|dropper|dispenser|lever|lamp|logic|repeater|comparator|and gate|or gate|not gate)\b"
     barrel = re.search(r"(?:^|\s)통(?:으로|에서|에|이|은|을|의|도|\s|$)", query)
     if any(word in query for word in korean) or re.search(english, query) or barrel:
         return Route("engineering", "player_structure", "engineering_keyword")

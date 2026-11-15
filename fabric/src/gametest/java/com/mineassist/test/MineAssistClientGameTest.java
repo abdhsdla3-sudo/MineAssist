@@ -57,6 +57,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 			runOfflineTest(context);
 			return;
 		}
+		RedstoneLearningGameTest.run(context);
 		try (TestSingleplayerContext singleplayer = context.worldBuilder().create()) {
 			if (Boolean.getBoolean("mineassist.test.managed")) {
 				context.waitFor(client -> com.mineassist.client.MineAssistClient.backendStartup().state()

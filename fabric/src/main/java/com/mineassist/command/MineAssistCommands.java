@@ -26,6 +26,7 @@ public final class MineAssistCommands {
 	}
 
 	public static void register() {
+		RedstoneLessonCommand.initialize();
 		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
 			dispatcher.register(Commands.literal("ai")
 				.executes(context -> {
@@ -58,6 +59,7 @@ public final class MineAssistCommands {
 					.executes(context -> routeQuestion(context.getSource(), getString(context, "question")))));
 			BasicCommand.register(dispatcher);
 			EngineeringCommand.register(dispatcher);
+			RedstoneLessonCommand.register(dispatcher);
 		});
 	}
 
@@ -65,7 +67,7 @@ public final class MineAssistCommands {
 		throws CommandSyntaxException {
 		// Brigadier may fall back to the greedy argument when a literal has invalid children.
 		String first = question.split("\\s+", 2)[0];
-		if (List.of("help", "context", "status", "cancel", "ask", "build").contains(first)) {
+		if (List.of("help", "context", "status", "cancel", "ask", "build", "logic").contains(first)) {
 			source.sendFailure(Component.translatable("command.mineassist.ai.usage"));
 			return 0;
 		}
@@ -79,7 +81,7 @@ public final class MineAssistCommands {
 				source.sendSuccess(() -> Component.translatable("command.mineassist.help.dev." + key), false);
 			}
 		} else {
-			for (String key : List.of("question", "status", "context", "cancel", "developer")) {
+			for (String key : List.of("question", "status", "context", "cancel", "logic", "developer")) {
 				source.sendSuccess(() -> Component.translatable("command.mineassist.help." + key), false);
 			}
 			source.sendSuccess(() -> Component.translatable("command.mineassist.help.window", Component.keybind("key.mineassist.open")), false);

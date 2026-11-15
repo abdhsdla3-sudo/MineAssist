@@ -89,6 +89,12 @@ public final class WorldStructureScanner {
 	}
 
 	private static StructureBlockType classify(BlockState state) {
+		if (state.is(Blocks.LEVER)) { return StructureBlockType.LEVER; }
+		if (state.is(Blocks.REDSTONE_WIRE)) { return StructureBlockType.REDSTONE_WIRE; }
+		if (state.is(Blocks.REDSTONE_TORCH) || state.is(Blocks.REDSTONE_WALL_TORCH)) { return StructureBlockType.REDSTONE_TORCH; }
+		if (state.is(Blocks.REPEATER)) { return StructureBlockType.REPEATER; }
+		if (state.is(Blocks.COMPARATOR)) { return StructureBlockType.COMPARATOR; }
+		if (state.is(Blocks.REDSTONE_LAMP)) { return StructureBlockType.REDSTONE_LAMP; }
 		if (state.is(Blocks.HOPPER)) {
 			return StructureBlockType.HOPPER;
 		}
@@ -118,5 +124,20 @@ public final class WorldStructureScanner {
 			return StructureBlockType.SMOKER;
 		}
 		return null;
+	}
+
+	public static BlockPos lookedAt(ServerPlayer player) {
+		Vec3 eye = player.getEyePosition();
+		var hit = player.level().clip(new ClipContext(eye, eye.add(player.getViewVector(1.0F).scale(LOOK_DISTANCE)),
+			ClipContext.Block.OUTLINE, ClipContext.Fluid.NONE, player));
+		if (hit.getType() != HitResult.Type.BLOCK) { throw new IllegalArgumentException("바라보는 블록이 없습니다. 8블록 이내의 대상을 바라보세요."); }
+		return hit.getBlockPos().immutable();
+	}
+
+	public static StructureScanResult scanAt(ServerLevel level, BlockPos center) {
+		long started = System.nanoTime();
+		NearbyScan nearby = scanAround(level, center);
+		return new StructureScanResult(Optional.of(center), Optional.of(level.getBlockState(center)),
+			nearby.blocks(), nearby.scanned(), nearby.skipped(), nearby.omitted(), System.nanoTime() - started);
 	}
 }

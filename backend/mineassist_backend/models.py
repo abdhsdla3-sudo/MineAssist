@@ -104,12 +104,29 @@ class StructureSnapshot:
 
 
 @dataclass(frozen=True)
+class RedstoneObservation:
+    a: bool
+    b: bool
+    output: bool
+
+
+@dataclass(frozen=True)
+class RedstoneLesson:
+    goal: str
+    input_a: Position
+    input_b: Position | None
+    output: Position
+    observations: tuple[RedstoneObservation, ...]
+
+
+@dataclass(frozen=True)
 class ParsedRequest:
     schema_version: int
     mode: str
     question: str
     player: PlayerSnapshot
     structure: StructureSnapshot | None
+    redstone: RedstoneLesson | None = None
 
     def summary(self) -> dict:
         structure_summary = None

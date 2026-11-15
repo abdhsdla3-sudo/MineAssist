@@ -1,6 +1,22 @@
 from __future__ import annotations
 
 
+def redstone_request(goal: str = "OR", outputs: tuple[bool, ...] = (False, False, False, True)) -> dict:
+    blocks = []
+    for role, block_id, position, properties in (
+        ("LEVER", "minecraft:lever", (0, 4, 0), {"powered": "false", "facing": "north", "face": "floor"}),
+        ("LEVER", "minecraft:lever", (2, 4, 0), {"powered": "false", "facing": "north", "face": "floor"}),
+        ("REDSTONE_LAMP", "minecraft:redstone_lamp", (1, 4, 2), {"lit": "false"}),
+    ):
+        blocks.append({"role": role, "position": dict(zip(("x", "y", "z"), position)),
+                       "state": {"blockId": block_id, "properties": properties}, "blockEntity": None})
+    combinations = [(False, False), (True, False)] if goal == "NOT" else [(False, False), (False, True), (True, False), (True, True)]
+    return {"schemaVersion": 2, "mode": "engineering", "question": f"레드스톤 목표 {goal}인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+            "player": player_context(), "structure": {"target": {**blocks[-1], "role": "TARGET"}, "structureBlocks": blocks},
+            "redstone": {"goal": goal, "inputA": blocks[0]["position"], "inputB": None if goal == "NOT" else blocks[1]["position"],
+                         "output": blocks[-1]["position"], "observations": [dict(a=a, b=b, output=output) for (a, b), output in zip(combinations, outputs)]}}
+
+
 def empty_item() -> dict:
     return {
         "id": "minecraft:air",

@@ -72,6 +72,7 @@ public final class StructureContextCollector {
 	}
 
 	private static BlockEntityDto toBlockEntityDto(ServerLevel level, BlockEntity blockEntity) {
+		if (blockEntity instanceof net.minecraft.world.level.block.entity.ComparatorBlockEntity) { return null; }
 		if (blockEntity == null) {
 			return null;
 		}

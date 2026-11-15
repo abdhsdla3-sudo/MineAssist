@@ -4,13 +4,12 @@
   "screen.mineassist.title": "MineAssist · Ask about this moment",
   "screen.mineassist.question": "Ask a question (up to 500 characters)",
   "screen.mineassist.mining": "Mining preparation",
-  "screen.mineassist.structure": "Looked-at structure",
+  "screen.mineassist.structure": "Redstone lesson",
   "screen.mineassist.preset.mining": "Am I ready to go mining?",
-  "screen.mineassist.preset.structure": "Why is this hopper and furnace setup not working?",
   "screen.mineassist.send": "Ask",
   "screen.mineassist.status": "Backend/model status",
   "screen.mineassist.cancel": "Cancel pending analysis",
-  "screen.mineassist.note": "Sending a question reads the needed current game context. The game does not pause. Rules and knowledge are used when no model is configured.",
+  "screen.mineassist.note": "Survival preparation and redstone learning. Use /ai logic to compare goals and observed outputs. Rules and knowledge work without a model.",
   "command.mineassist.status.header": "[MineAssist] Mod status: healthy",
   "command.mineassist.status.mod_version": "Mod version: %s",
   "command.mineassist.status.minecraft_version": "Minecraft: %s",
@@ -121,5 +120,6 @@
   "command.mineassist.help.dev.basic": "/basic <question> — Request basic guidance using player context only",
   "command.mineassist.help.dev.engineering": "/eng <question> — Diagnose the looked-at structure within bounded scan limits",
   "command.mineassist.help.dev.metrics": "Enable timing logs at startup with -Dmineassist.debug=true. Development Gradle: -PdebugMetrics",
-  "command.mineassist.ai.usage": "Usage: /ai <question> | /ai ask <question> | /ai help [dev] | /ai status | /ai context [inventory [page]] | /ai cancel"
+  "command.mineassist.ai.usage": "Usage: /ai <question> | /ai ask <question> | /ai help [dev] | /ai status | /ai context [inventory [page]] | /ai cancel",
+  "command.mineassist.help.logic": "/ai logic — NOT/AND/OR goals, input/output observations and repair retests"
 }

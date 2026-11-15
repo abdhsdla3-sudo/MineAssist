@@ -2,6 +2,8 @@
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
 
+서바이벌 초보자에게 현재 준비 상태를 안내하고, 레드스톤 학습자에게 명시한 NOT·AND·OR 목표와 실측 입출력의 차이를 설명하는 방향으로 확장했습니다. `/ai logic`에서 입력과 출력 지정 → 측정 → 진리표 비교 → 수정 후 재검사를 진행합니다. [발표 준비 정보와 실험 자료](docs/presentation/README.md)에 LLM의 역할, 가중치 학습과 프롬프트 조정의 구분, 시연 절차와 한계를 정리했습니다.
+
 현재 구현 범위는 Phase 1~11, Phase 12~13의 지식 검색(키워드/선택적 로컬 임베딩), Phase 14~17의 Ollama 연결·구조화 응답·채팅/HUD·문제 위치 표시, Phase 18~19의 질문 분기·성능 측정, Phase 20의 통·용광로·훈연기 초기 확장입니다.
 
 - Minecraft Java Edition 1.21.10

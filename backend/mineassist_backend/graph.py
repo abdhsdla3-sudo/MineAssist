@@ -11,6 +11,7 @@ FACING_OFFSETS = {
     "west": (-1, 0, 0),
     "east": (1, 0, 0),
 }
+CONTAINER_ROLES = {"HOPPER", "CHEST", "BARREL", "SHULKER_BOX", "DROPPER", "DISPENSER", "FURNACE", "BLAST_FURNACE", "SMOKER"}
 
 
 @dataclass(frozen=True)
@@ -75,7 +76,7 @@ def build_structure_graph(structure: StructureSnapshot) -> StructureGraph:
         if offset is None:
             continue
         destination = blocks_by_position.get(_offset(block.position, offset))
-        if destination is not None:
+        if destination is not None and destination.role in CONTAINER_ROLES:
             _add_edge(edges, connected_pairs, block, destination, "HOPPER_PUSH")
 
     # A hopper pulls inventory from the block directly above it.
@@ -83,7 +84,7 @@ def build_structure_graph(structure: StructureSnapshot) -> StructureGraph:
         if block.role != "HOPPER":
             continue
         source = blocks_by_position.get(_offset(block.position, (0, 1, 0)))
-        if source is not None:
+        if source is not None and source.role in CONTAINER_ROLES:
             _add_edge(edges, connected_pairs, source, block, "HOPPER_PULL")
 
     edges.sort(key=lambda edge: (edge.source, edge.target, edge.edge_type))

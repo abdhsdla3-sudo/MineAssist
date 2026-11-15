@@ -5,12 +5,13 @@ public record AiRequestDto(
 	String mode,
 	String question,
 	PlayerContextDto player,
-	StructureContextDto structure
+	StructureContextDto structure,
+	RedstoneLessonDto redstone
 ) {
 	public static final int CURRENT_SCHEMA_VERSION = 3;
 
 	public static AiRequestDto basic(String question, PlayerContextDto player) {
-		return new AiRequestDto(CURRENT_SCHEMA_VERSION, "basic", question, player, null);
+		return new AiRequestDto(CURRENT_SCHEMA_VERSION, "basic", question, player, null, null);
 	}
 
 	public static AiRequestDto engineering(
@@ -18,6 +19,10 @@ public record AiRequestDto(
 		PlayerContextDto player,
 		StructureContextDto structure
 	) {
-		return new AiRequestDto(CURRENT_SCHEMA_VERSION, "engineering", question, player, structure);
+		return new AiRequestDto(CURRENT_SCHEMA_VERSION, "engineering", question, player, structure, null);
+	}
+
+	public static AiRequestDto redstone(String question, PlayerContextDto player, StructureContextDto structure, RedstoneLessonDto lesson) {
+		return new AiRequestDto(CURRENT_SCHEMA_VERSION, "engineering", question, player, structure, lesson);
 	}
 }

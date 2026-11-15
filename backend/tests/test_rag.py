@@ -61,7 +61,7 @@ class RetrievalTest(unittest.TestCase):
         self.assertTrue(hits[0].document.source.startswith("https://www.minecraft.net/"))
 
     def test_engineering_does_not_use_basic_documents(self) -> None:
-        self.assertEqual((), self.retriever.retrieve("횃불", "engineering"))
+        self.assertEqual((), self.retriever.retrieve("작업대", "engineering"))
         self.assertEqual("furnace_fuel", self.retriever.retrieve("화로에 연료가 없어", "engineering")[0].document.mechanic)
 
     def test_loader_rejects_unsafe_or_oversized_metadata(self) -> None:

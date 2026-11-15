@@ -137,6 +137,12 @@ class OllamaProvider:
         return names
 
     def generate(self, system_prompt: str, user_prompt: str) -> str:
+        return self._generate(system_prompt, user_prompt)
+
+    def generate_structured(self, system_prompt: str, user_prompt: str, schema: dict, *, timeout_seconds: float | None = None) -> str:
+        return self._generate(system_prompt, user_prompt, schema, timeout_seconds)
+
+    def _generate(self, system_prompt: str, user_prompt: str, schema: dict | None = None, timeout_seconds: float | None = None) -> str:
         if len(system_prompt) + len(user_prompt) > MAX_PROMPT_CHARACTERS:
             raise LLMUnavailableError("LLM prompt is too large")
         payload = {
@@ -147,8 +153,13 @@ class OllamaProvider:
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            "options": {"temperature": 0, "num_predict": 512, "num_ctx": 8192},
+            "options": {"temperature": 0, "num_predict": 512 if schema is None else 1024, "num_ctx": 8192},
         }
+        if schema is not None:
+            payload["format"] = schema
+        if self.config.model in {"qwen3:8b", "qwen3:8b-q4_K_M"}:
+            # Keep the output budget for the user-visible plan and JSON fields.
+            payload["think"] = False
         request = Request(
             self.config.base_url.rstrip("/") + "/api/chat",
             json.dumps(payload, ensure_ascii=False).encode("utf-8"),
@@ -156,7 +167,10 @@ class OllamaProvider:
             method="POST",
         )
         try:
-            with self.opener.open(request, timeout=self.config.timeout_seconds) as response:
+            timeout = self.config.timeout_seconds if timeout_seconds is None else min(self.config.timeout_seconds, timeout_seconds)
+            if not math.isfinite(timeout) or timeout <= 0:
+                raise LLMUnavailableError("LLM deadline exhausted")
+            with self.opener.open(request, timeout=timeout) as response:
                 body = response.read(MAX_RESPONSE_BYTES + 1)
             if len(body) > MAX_RESPONSE_BYTES:
                 raise LLMUnavailableError("LLM response is too large")

@@ -11,7 +11,8 @@ from .models import COOKING_RECIPE_TYPES, ParsedRequest, Position
 from .rag import KnowledgeRetriever, RetrievalHit, retrieval_query
 from .rules import Finding, analyze_request
 from .readiness import describe_supplies
-from .redstone import REDSTONE_ROLES, assess_redstone, component_context, explanation_is_grounded
+from .redstone import REDSTONE_ROLES, assess_redstone, component_context
+from .reasoning import ReasoningValidationError, generate_reasoning
 
 MAX_FINDINGS = 32
 MAX_TARGETS = 64
@@ -73,6 +74,7 @@ class AssistantResponse:
     llm_status: str
     limitations: tuple[str, ...]
     timings: dict[str, float]
+    reasoning: dict | None = None
 
     def to_dict(self) -> dict:
         return {
@@ -87,6 +89,7 @@ class AssistantResponse:
             "llmStatus": self.llm_status,
             "limitations": list(self.limitations),
             "timings": self.timings,
+            **({"reasoning": self.reasoning} if self.reasoning is not None else {}),
         }
 
 
@@ -163,7 +166,7 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
     query = retrieval_query(request.question, tuple(dict.fromkeys(finding.code for finding in findings)))
     if request.redstone is not None:
         query += " 레드스톤 논리 " + request.redstone.goal
-    sources = retriever.retrieve(query, request.mode)
+    sources = retriever.retrieve(query, request.mode, mechanic_prefix="redstone_") if request.redstone is not None else retriever.retrieve(query, request.mode)
     retrieval_finished = perf_counter()
     limitations = ["질문 시점의 스냅샷만 분석합니다."]
     if request.structure is not None:
@@ -232,21 +235,26 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
     if not llm_enabled:
         limitations.append("생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다.")
     llm_started = perf_counter()
-    grounding_failed = False
+    reasoning = None
     if llm_enabled:
         try:
-            assessment = {"summary": confirmed_summary, "suggestions": suggestions, "limitations": limitations}
-            generated_answer = clean_answer(provider.generate(system_prompt_for(request), build_prompt(request, findings, sources, graph, assessment=assessment)))
-            if request.redstone is not None and not explanation_is_grounded(generated_answer, request):
-                grounding_failed = True
-                raise LLMUnavailableError("Redstone explanation failed grounding checks")
+            assessment = {"summary": confirmed_summary, "limitations": limitations}
+            if request.redstone is None:
+                assessment["suggestions"] = suggestions
+            prompt = build_prompt(request, findings, sources, graph, assessment=assessment)
+            if request.redstone is not None:
+                generated_answer, reasoning = generate_reasoning(provider, request, prompt)
+            else:
+                generated_answer = clean_answer(provider.generate(system_prompt_for(request), prompt))
             # The model may explain, but cannot overwrite the observed diagnosis.
             answer = clean_answer(f"확인: {confirmed_summary}\nAI 설명: {generated_answer}")
             llm_status = "generated"
             limitations.append("AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다.")
-        except LLMUnavailableError:
+        except LLMUnavailableError as error:
+            grounding_failed = isinstance(error, ReasoningValidationError)
+            reasoning = None
             llm_status = "unavailable"
-            limitations.append("AI 설명이 관측하지 않은 부품의 수정을 제안해 근거 검사를 통과하지 못했습니다. 관측 결과와 규칙 안내를 표시합니다." if grounding_failed else "AI 모델 답변 생성에 실패해 규칙·지식 답변으로 전환했습니다. AI 연결 설정.cmd에서 모델 설치·실제 생성을 검사하세요. 모델 상태 조회 성공과 답변 생성 성공은 별개입니다.")
+            limitations.append("AI 가설의 형식·관측 근거 검사를 통과하지 못했습니다. 관측 결과와 규칙 안내를 표시합니다." if grounding_failed else "AI 모델 답변 생성에 실패해 규칙·지식 답변으로 전환했습니다. AI 연결 설정.cmd에서 모델 설치·실제 생성을 검사하세요. 모델 상태 조회 성공과 답변 생성 성공은 별개입니다.")
     llm_finished = perf_counter()
     targets = tuple(dict.fromkeys(position for finding in findings for position in finding.targets))[:MAX_TARGETS]
     if logic is not None:
@@ -260,4 +268,4 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         "llmMs": (llm_finished - llm_started) * 1000 if llm_enabled else 0.0,
         "backendTotalMs": (perf_counter() - started) * 1000,
     }
-    return AssistantResponse(request.mode, cause, answer, targets, suggestions, findings, sources, llm_status, tuple(limitations), timings)
+    return AssistantResponse(request.mode, cause, answer, targets, suggestions, findings, sources, llm_status, tuple(limitations), timings, reasoning)

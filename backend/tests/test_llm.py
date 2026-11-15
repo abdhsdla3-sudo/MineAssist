@@ -71,6 +71,12 @@ class LLMTest(unittest.TestCase):
         self.assertEqual("2m", FakeOllamaHandler.received["keep_alive"])
         self.assertEqual("왜 멈췄어?", FakeOllamaHandler.received["messages"][1]["content"])
 
+    def test_structured_generation_passes_schema_and_bounded_token_budget(self) -> None:
+        schema = {"type": "object", "properties": {"goal": {"type": "string"}}, "required": ["goal"]}
+        self.provider.generate_structured("JSON으로 답하세요", "원하는 동작", schema)
+        self.assertEqual(schema, FakeOllamaHandler.received["format"])
+        self.assertEqual(1024, FakeOllamaHandler.received["options"]["num_predict"])
+
     def test_status_distinguishes_installed_and_loaded_without_generation(self) -> None:
         self.assertEqual("model_available", self.provider.status()["availability"])
         self.assertEqual(["/api/tags", "/api/ps"], FakeOllamaHandler.get_paths)

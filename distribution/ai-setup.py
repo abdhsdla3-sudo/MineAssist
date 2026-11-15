@@ -70,7 +70,7 @@ def save_model(game: Path, model: str) -> None:
         temporary_path.unlink(missing_ok=True)
 
 
-def setup(game: Path, *, check_only: bool) -> None:
+def setup(game: Path, *, check_only: bool, model: str | None = None) -> None:
     root = Path(__file__).resolve().parent
     sys.path.insert(0, str(root))
     from bundle import validate_bundle
@@ -80,7 +80,15 @@ def setup(game: Path, *, check_only: bool) -> None:
     from mineassist_backend.rag import load_documents
 
     settings = json.loads((root / "ai-setup.json").read_text(encoding="utf-8"))
-    model = settings["model"]
+    if model is None:
+        config_path = game / "config" / "mineassist.json"
+        saved_model = None
+        if config_path.is_file():
+            if config_path.stat().st_size > 16_384:
+                raise ValueError("MineAssist 설정 파일이 너무 큽니다.")
+            config = json.loads(config_path.read_text(encoding="utf-8-sig"))
+            saved_model = config.get("ollamaModel") if isinstance(config, dict) else None
+        model = saved_model if saved_model in ("qwen3:4b-instruct-2507-q4_K_M", "qwen3:8b-q4_K_M") else settings["model"]
     provider = OllamaProvider(LLMConfig("ollama", model, timeout_seconds=60))
     print("MineAssist 로컬 AI 설정 · Minecraft Java Edition 1.21.10", flush=True)
     print(f"내장 지식 자료 {len(load_documents())}개 확인 완료.", flush=True)
@@ -91,7 +99,7 @@ def setup(game: Path, *, check_only: bool) -> None:
         return
 
     print("게임과 MineAssist Backend를 종료한 상태에서 진행하세요.")
-    print("Ollama가 없으면 공식 앱을 설치합니다. 선택 모델이 없으면 약 2.5GB를 다운로드합니다.")
+    print("Ollama가 없으면 공식 앱을 설치합니다. 선택 모델이 없으면 4B 약 2.5GB, 8B 약 5.2GB를 다운로드합니다.")
     print("앱 설치 공간과 다운로드 파일을 포함해 약 10GB 이상의 여유 공간을 권장합니다.")
     if input("AI 설치와 실제 답변 테스트를 진행하려면 Enter, 취소하려면 N을 입력하세요. ").strip().lower() == "n":
         return
@@ -141,11 +149,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="MineAssist AI 간편 설정")
     parser.add_argument("--game-directory", required=True, type=Path)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--model", choices=("qwen3:4b-instruct-2507-q4_K_M", "qwen3:8b-q4_K_M"))
     args = parser.parse_args()
     try:
         if not args.game_directory.is_dir():
             raise ValueError("설치한 게임 폴더를 찾지 못했습니다.")
-        setup(args.game_directory.resolve(), check_only=args.check)
+        setup(args.game_directory.resolve(), check_only=args.check, model=args.model)
         return 0
     except (OSError, ValueError, ImportError, subprocess.SubprocessError) as error:
         print(f"AI 설정을 완료하지 못했습니다. {error}", file=sys.stderr)

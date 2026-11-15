@@ -192,6 +192,28 @@ public final class BackendCommandSupport {
 		return Command.SINGLE_SUCCESS;
 	}
 
+	public static int inferLogicGoal(CommandSourceStack source, String question) throws CommandSyntaxException {
+		var player = source.getPlayerOrException();
+		if (!beginRequest(source, question)) { return 0; }
+		var dimension = player.level().dimension();
+		PendingAnalysis pending = PENDING_PLAYERS.get(player.getUUID());
+		source.sendSuccess(() -> Component.literal("[MineAssist] LLM이 원하는 동작을 해석 중입니다. /ai cancel로 대기를 취소할 수 있습니다."), false);
+		var future = BackendClient.getInstance().logicIntent(question);
+		pending.attach(future);
+		future.whenComplete((result, error) -> source.getServer().execute(() -> {
+			if (!PENDING_PLAYERS.remove(player.getUUID(), pending) || source.getServer().getPlayerList().getPlayer(player.getUUID()) != player) { return; }
+			if (!player.level().dimension().equals(dimension)) { source.sendFailure(Component.translatable("command.mineassist.response.stale")); return; }
+			if (error != null || result == null) { source.sendFailure(Component.translatable("command.mineassist.backend.unavailable")); return; }
+			source.sendSuccess(() -> Component.literal("[AI 목표 해석 · " + result.llmStatus() + "] " + result.interpretation()), false);
+			if (!result.clarifyingQuestion().isBlank()) { source.sendSuccess(() -> Component.literal(result.clarifyingQuestion()), false); }
+			if (!result.goal().equals("UNKNOWN")) {
+				source.sendSuccess(() -> Component.literal("원하는 동작이 맞으면 클릭 [" + result.goal() + " 목표로 시작]").withStyle(style -> style
+					.withColor(net.minecraft.ChatFormatting.AQUA).withClickEvent(new net.minecraft.network.chat.ClickEvent.RunCommand("/ai logic " + result.goal().toLowerCase(Locale.ROOT)))), false);
+			}
+		}));
+		return Command.SINGLE_SUCCESS;
+	}
+
 	public static int collectionFailed(CommandSourceStack source, Exception failure) {
 		cancelRequest(source);
 		MineAssist.LOGGER.debug("MineAssist context collection failed", failure);

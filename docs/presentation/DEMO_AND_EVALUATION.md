@@ -2,7 +2,7 @@
 
 ## 시연 환경
 
-Minecraft Java Edition 1.21.10 / Fabric Loader 0.17.3 / MineAssist 0.28.3 / Backend 0.19.2. Windows x64, 로컬 Ollama와 qwen3:4b-instruct-2507-q4_K_M을 사용한다.
+Minecraft Java Edition 1.21.10 / Fabric Loader 0.17.3 / MineAssist 0.28.3 / Backend 0.19.2. Windows x64, 로컬 Ollama를 사용한다. 초기 모델은 `qwen3:4b-instruct-2507-q4_K_M`, 개발 PC에 추가한 비교·시연 모델은 `qwen3:8b-q4_K_M`이다. 실제 설정 모델을 `/ai status`로 확인한다.
 
 게임에서 `/ai status`로 분석 서버와 실제 모델 상태를 확인한다. 답변의 모델 상태가 실제 AI 설명인지 확인한다. 모델 설치·메모리 로드 상태와 실제 생성 성공은 구분한다.
 
@@ -18,12 +18,12 @@ Minecraft Java Edition 1.21.10 / Fabric Loader 0.17.3 / MineAssist 0.28.3 / Back
 
 첫 시연은 의도는 NOT인데 입력이 출력에 그대로 전달되는 작은 회로로 한다. 레버 A 하나와 램프 하나를 지정한다. 시연 월드에서 레버·램프에 직접 접근할 수 있고 회로 전체가 출력 중심 반경 6블록 안에 있도록 준비한다.
 
-1. `/ai logic not`으로 목표를 확인한다.
+1. `/ai logic goal 입력을 켜면 램프가 꺼지게 하고 싶어`로 LLM의 목표 해석을 확인하고 제안된 NOT 목표를 클릭한다. 직접 선택은 `/ai logic not`이다.
 2. 입력 레버를 바라보고 `/ai logic a`를 실행한다.
 3. 출력 램프를 바라보고 `/ai logic output`을 실행한다.
 4. A를 끄고 신호가 안정된 뒤 `/ai logic sample`을 실행한다. 측정 완료를 기다린다.
 5. A를 켜고 같은 절차를 반복한다.
-6. `/ai logic explain`으로 NOT 목표와 실제 출력 차이, 원리와 수정 후보를 확인한다.
+6. `/ai logic explain`으로 코드가 계산한 출력 차이와 LLM이 생성한 가설·대안·근거·확인 실험·예측 출력을 나누어 확인한다. 출력 검사에서 거부되면 관측 안내만 표시된다.
 7. 반전이 일어나도록 횃불과 연결을 직접 수정한다.
 8. `/ai logic explain`으로 이전 관측이 초기화됐는지 확인한다.
 9. A=0과 A=1을 다시 sample로 기록하고 explain으로 검사한 조합의 목표 일치를 확인한다.
@@ -53,6 +53,8 @@ CMD에서 프로젝트 폴더를 연 뒤 실행한다.
 ```bat
 py -3 -X utf8 tools\evaluate_learning.py --llm --output build\presentation-evaluation
 ```
+
+모델별 비교는 `--model qwen3:8b-q4_K_M`처럼 명시한다. 최신 동일 소스 비교와 초기 4B 오류는 [모델 변경 기록](MODEL_CHANGE.md)을 따른다. 초기 문장형 설명과 이후 구조화된 가설 출력은 형식과 검증도 달라졌으므로 모델 크기만의 효과로 비교하지 않는다.
 
 실제 모델이 설치되고 Ollama가 실행 중이어야 한다. `--llm` 없이 실행하면 규칙 구성만 기록한다. 출력은 `results.json`과 `human-review.csv`이다. CSV는 UTF-8 BOM으로 저장하므로 Excel에서 한국어를 확인할 수 있다.
 

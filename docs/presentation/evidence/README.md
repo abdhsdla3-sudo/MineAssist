@@ -10,7 +10,7 @@
 - `human-review.csv`는 마지막 실행의 답변과 사람 평가용 빈 칸이다. 줄 끝 공백은 정리했으며 원문은 JSON에서 확인한다. 채점 완료 자료로 사용하지 않는다.
 - `redstone-not-mismatch.png`, `redstone-not-repaired.png`는 실제 게임의 규칙·지식 모드에서 촬영한 NOT 목표 불일치와 수정 후 재측정 화면이다. 이미지에 실제 AI 생성의 증거라는 설명을 붙이지 않는다.
 
-## 마지막 탐색 실행에서 측정한 값
+## 초기 4B 프롬프트 실험의 마지막 실행
 
 | 구성 | 사례 수 | 표시된 실제 모델 설명 | 평균 소요 시간(초) |
 | --- | --- | --- | --- |
@@ -35,3 +35,16 @@ Context를 제공한 8개 응답 중 3개는 관측하지 않은 부품의 수�
 “실제 게임 상태와 진리표를 LLM의 입력에 결합하고, 관측과 다른 부품 수정 제안 일부를 검사해 대체 응답으로 전환했다. 네 사례의 탐색 실험으로 실패 유형을 확인했으며, 답변 품질에 대한 일반화된 정확도 평가는 후속 과제다.”
 
 소프트웨어 테스트 수와 위 소규모 탐색 실험의 답변 품질은 서로 다른 증거이다. 최종 테스트 통과 여부는 프로젝트 진행 기록을 따른다.
+
+## 구조화 가설과 모델 확대 실험
+
+- `4b-structured-failure.json`, `4b-revised-prompt-failure.json`: 초기 구조화 가설과 한 번 재생성했을 때의 원본 오류.
+- `4b-reasoning-experiment.json`, `8b-reasoning-experiment.json`: 설계 개선 중의 탐색 결과. 최종 소스 결과와 구분한다.
+- `final-4b-comparison.json`, `final-8b-comparison.json`: 소스·사례 해시가 같은 최종 비교 원본. 입력 A/B와 예측 출력을 Boolean으로 분리한 형식이다.
+- `final-4b-human-review.csv`, `final-8b-human-review.csv`: 해당 실행의 사람 평가용 빈 표. UTF-8 BOM이며 미채점이다.
+- `model-identities.json`: 설치된 비교 모델의 식별 정보.
+- `8b-native-not-mismatch.png`, `8b-native-not-repaired.png`, `8b-native-goal-interpretation.png`: 8B를 연결한 실제 게임 테스트 화면. 긴 가설 전문은 화면에 모두 보이지 않으므로 `8b-native-generated-output.json`에 개인 경로 없이 채팅 원문을 별도로 보관한다.
+
+최종 Context+RAG 설명 표시 수는 4B 3/4, 8B 2/4였다. 이는 정확도가 아니며, 이 결과로 8B의 우위를 주장하지 않는다. 통과한 설명에도 부품 추정과 실험 설계 오류가 남았다. 상세 실패와 발표 문장은 [모델 변경 기록](../MODEL_CHANGE.md)에 정리했다.
+
+8B 실제 게임 테스트는 자연어 OR 목표 해석, NOT 관측과 가설 표시, 수동 회로 수정 후 재측정, 기존 생존·컨테이너 질의를 확인하고 통과했다. 그러나 생성문에 기본 게임에 없는 ‘램프 자체 고장’ 원인이 포함됐다. 테스트 통과는 호출·표시·재측정의 연결을 입증하며 가설의 정답을 입증하지 않는다.

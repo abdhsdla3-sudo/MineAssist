@@ -3,6 +3,7 @@ package com.mineassist.network;
 import com.mineassist.dto.BackendEchoDto;
 import com.mineassist.dto.BackendAssistantDto;
 import com.mineassist.dto.BackendRouteDto;
+import com.mineassist.dto.LogicIntentDto;
 import com.google.gson.JsonObject;
 import com.mineassist.dto.BackendHealthDto;
 import com.mineassist.dto.ManagedLeaseDto;
@@ -146,6 +147,18 @@ public final class BackendClient {
 			.POST(HttpRequest.BodyPublishers.ofString(payload.toString(), StandardCharsets.UTF_8))
 			.build();
 		return send(request, BackendRouteDto.class);
+	}
+
+	public CompletableFuture<LogicIntentDto> logicIntent(String question) {
+		if (baseUri == null) { return invalidEndpoint(); }
+		if (question == null || question.isBlank() || question.length() > 500) { return invalidRequestBody(); }
+		JsonObject body = new JsonObject();
+		body.addProperty("question", question);
+		HttpRequest request = HttpRequest.newBuilder(baseUri.resolve("/logic/intent"))
+			.timeout(Duration.ofSeconds(65)).header("Accept", "application/json")
+			.header("Content-Type", "application/json; charset=utf-8")
+			.POST(HttpRequest.BodyPublishers.ofString(body.toString(), StandardCharsets.UTF_8)).build();
+		return send(request, LogicIntentDto.class);
 	}
 
 	private <T> CompletableFuture<T> send(HttpRequest request, Class<T> responseType) {

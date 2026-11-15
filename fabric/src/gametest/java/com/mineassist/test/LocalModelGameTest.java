@@ -35,6 +35,13 @@ public final class LocalModelGameTest {
 			}
 			singleplayer.getServer().runOnServer(server -> {
 				var player = server.getPlayerList().getPlayers().getFirst();
+				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai logic goal 두 레버 중 하나 이상이 켜지면 램프가 켜지고 둘 다 꺼지면 꺼지게 하고 싶어");
+			});
+			context.waitFor(client -> MineAssistClientGameTest.chatMessages(client).stream()
+				.anyMatch(message -> message.content().getString().contains("[OR 목표로 시작]")), 1800);
+			context.takeScreenshot("mineassist-llm-goal-interpretation");
+			singleplayer.getServer().runOnServer(server -> {
+				var player = server.getPlayerList().getPlayers().getFirst();
 				player.setHealth(7);
 				player.getFoodData().setFoodLevel(13);
 				player.getInventory().setItem(0, new ItemStack(Items.IRON_PICKAXE));

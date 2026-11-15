@@ -11,6 +11,14 @@ public final class AssistantResponseTest {
 	}
 
 	public static void main(String[] args) {
+		String intent = "{\"status\":\"ok\",\"goal\":\"OR\",\"interpretation\":\"하나 이상 켜지면 출력이 켜지는 목표\",\"clarifyingQuestion\":\"\",\"llmStatus\":\"generated\"}";
+		if (!MineAssistJson.deserialize(intent, com.mineassist.dto.LogicIntentDto.class).goal().equals("OR")) { throw new AssertionError("Model goal missing"); }
+		for (String invalid : new String[]{intent.replace("\"OR\"", "\"XOR\""), intent.replace("generated", "disabled")}) {
+			boolean rejected = false;
+			try { MineAssistJson.deserialize(invalid, com.mineassist.dto.LogicIntentDto.class); }
+			catch (RuntimeException expected) { rejected = true; }
+			if (!rejected) { throw new AssertionError("Invalid model goal accepted"); }
+		}
 		var link = AssistantText.source(new KnowledgeSourceDto("hopper", "호퍼", "https://www.minecraft.net/en-us/article/hopper"));
 		if (!link.getString().equals("호퍼") || !(link.getStyle().getClickEvent() instanceof ClickEvent.OpenUrl)) {
 			throw new AssertionError("Primary reference title/link missing");

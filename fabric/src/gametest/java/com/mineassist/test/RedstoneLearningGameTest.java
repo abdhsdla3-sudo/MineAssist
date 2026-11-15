@@ -41,6 +41,9 @@ final class RedstoneLearningGameTest {
 			sample(context, singleplayer, true);
 			command(singleplayer, "ai logic explain");
 			context.waitFor(client -> MineAssistClientGameTest.chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("목표와 출력이 다른 조합 2개")), 1800);
+			if (Boolean.getBoolean("mineassist.test.reasoning")) {
+				context.waitFor(client -> MineAssistClientGameTest.chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("가설 1 (미검증)")), 1800);
+			}
 			context.takeScreenshot("mineassist-redstone-not-mismatch");
 			singleplayer.getServer().runOnServer(server -> server.overworld().setBlock(new BlockPos(1, 4, 0),
 				Blocks.REDSTONE_WALL_TORCH.defaultBlockState().setValue(BlockStateProperties.HORIZONTAL_FACING, Direction.EAST), 3));

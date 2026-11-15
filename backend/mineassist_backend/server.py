@@ -24,6 +24,7 @@ from .router import route_question
 from .transport import DeadlineSocket
 from .managed import ManagedLifecycle
 from .designs import DesignCatalog, valid_reference
+from .intent import infer_goal
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -71,12 +72,22 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         if not self._validate_local_request():
             return
         path = self._path()
-        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist", "/route", "/managed/lease", "/build/resolve"}:
+        if path not in {"/echo", "/parse", "/graph", "/analyze", "/retrieve", "/assist", "/route", "/managed/lease", "/build/resolve", "/logic/intent"}:
             self._send_error(HTTPStatus.NOT_FOUND, "not_found", "Endpoint not found")
             return
 
         request = self._read_json_object()
         if request is None:
+            return
+
+        if path == "/logic/intent":
+            try:
+                route_question(request.get("question"))  # Reuse the established question bounds.
+            except RequestValidationError as error:
+                self._send_error(HTTPStatus.UNPROCESSABLE_ENTITY, "invalid_request", str(error))
+                return
+            self._assistant_job(lambda: infer_goal(request["question"], self.server.llm_provider,
+                                                  enabled=self.server.llm_config.provider != "disabled"))
             return
 
         if path == "/build/resolve":
@@ -127,28 +138,16 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             return
 
         if path == "/assist":
-            if not self.server.assistant_slots.acquire(blocking=False):
-                self._send_error(HTTPStatus.TOO_MANY_REQUESTS, "assistant_busy", "Assistant is busy; retry later")
-                return
-            managed_job = False
-            try:
-                if self.server.managed is not None:
-                    managed_job = self.server.managed.begin_job()
-                    if not managed_job:
-                        self._send_error(HTTPStatus.SERVICE_UNAVAILABLE, "managed_stopping", "Managed Backend is stopping")
-                        return
-                result = generate_response(parsed, self.server.retriever, self.server.llm_provider, llm_enabled=self.server.llm_config.provider != "disabled")
-                self._send_json(HTTPStatus.OK, {"status": "ok", "response": result.to_dict()})
-            finally:
-                if managed_job:
-                    self.server.managed.end_job()
-                self.server.assistant_slots.release()
+            self._assistant_job(lambda: {"status": "ok", "response": generate_response(parsed, self.server.retriever,
+                self.server.llm_provider, llm_enabled=self.server.llm_config.provider != "disabled").to_dict()})
             return
 
         if path == "/retrieve":
             findings = analyze_request(parsed).findings if parsed.mode == "engineering" else ()
             query = retrieval_query(parsed.question, tuple(finding.code for finding in findings))
-            hits = self.server.retriever.retrieve(query, parsed.mode)
+            if parsed.redstone is not None:
+                query += " 레드스톤 논리 " + parsed.redstone.goal
+            hits = self.server.retriever.retrieve(query, parsed.mode, mechanic_prefix="redstone_") if parsed.redstone is not None else self.server.retriever.retrieve(query, parsed.mode)
             self._send_json(HTTPStatus.OK, {"status": "ok", "retrieval": {"method": hits[0].method if hits else "none", "documents": [hit.to_dict() for hit in hits]}})
             return
 
@@ -168,6 +167,23 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
             return
         graph = build_structure_graph(parsed.structure)
         self._send_json(HTTPStatus.OK, {"status": "ok", "graph": graph.summary()})
+
+    def _assistant_job(self, operation) -> None:
+        if not self.server.assistant_slots.acquire(blocking=False):
+            self._send_error(HTTPStatus.TOO_MANY_REQUESTS, "assistant_busy", "Assistant is busy; retry later")
+            return
+        managed_job = False
+        try:
+            if self.server.managed is not None:
+                managed_job = self.server.managed.begin_job()
+                if not managed_job:
+                    self._send_error(HTTPStatus.SERVICE_UNAVAILABLE, "managed_stopping", "Managed Backend is stopping")
+                    return
+            self._send_json(HTTPStatus.OK, operation())
+        finally:
+            if managed_job:
+                self.server.managed.end_job()
+            self.server.assistant_slots.release()
 
     def log_message(self, format: str, *args: Any) -> None:
         # Avoid logging request bodies or player context. Keep only standard metadata.

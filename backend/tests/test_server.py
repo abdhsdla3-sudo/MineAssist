@@ -71,6 +71,14 @@ class ServerTest(unittest.TestCase):
         self.assertEqual(HTTPStatus.OK, status)
         self.assertEqual(request, payload["request"])
 
+    def test_logic_intent_requires_valid_question_and_reports_disabled_model(self) -> None:
+        status, payload = self.request("POST", "/logic/intent", json.dumps({"question": "하나만 켜도 켜지게"}).encode("utf-8"))
+        self.assertEqual(HTTPStatus.OK, status)
+        self.assertEqual("UNKNOWN", payload["goal"])
+        self.assertEqual("disabled", payload["llmStatus"])
+        status, _ = self.request("POST", "/logic/intent", b'{"question": ""}')
+        self.assertEqual(HTTPStatus.UNPROCESSABLE_ENTITY, status)
+
     def test_invalid_json(self) -> None:
         status, payload = self.request("POST", "/echo", b"{")
         self.assertEqual(HTTPStatus.BAD_REQUEST, status)

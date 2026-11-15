@@ -115,11 +115,12 @@ class KnowledgeRetriever:
     def status(self) -> dict:
         return {"configured": self.embedding_provider is not None, "indexReady": bool(self.vectors), "method": "hybrid" if self.vectors else "lexical"}
 
-    def retrieve(self, question: str, category: str, *, edition: str = "java", minecraft_version: str = "1.21.10", limit: int = 3) -> tuple[RetrievalHit, ...]:
+    def retrieve(self, question: str, category: str, *, edition: str = "java", minecraft_version: str = "1.21.10", limit: int = 3, mechanic_prefix: str | None = None) -> tuple[RetrievalHit, ...]:
         if not 1 <= limit <= 10:
             raise ValueError("Retrieval limit must be between 1 and 10")
         query = _normalize(question)
-        candidates = tuple(document for document in self.documents if (document.edition, document.minecraft_version, document.category) == (edition, minecraft_version, category))
+        candidates = tuple(document for document in self.documents if (document.edition, document.minecraft_version, document.category) == (edition, minecraft_version, category)
+                           and (mechanic_prefix is None or document.mechanic.startswith(mechanic_prefix)))
         query_vector = None
         if candidates and self.vectors and self.embedding_provider is not None:
             try:

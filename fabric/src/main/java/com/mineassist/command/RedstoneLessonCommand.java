@@ -89,6 +89,9 @@ public final class RedstoneLessonCommand {
 
 	public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
 		var command = Commands.literal("logic").executes(context -> help(context.getSource()));
+		command.then(Commands.literal("goal").then(Commands.argument("description", com.mojang.brigadier.arguments.StringArgumentType.greedyString())
+			.executes(context -> BackendCommandSupport.inferLogicGoal(context.getSource(),
+				com.mojang.brigadier.arguments.StringArgumentType.getString(context, "description")))));
 		for (String goal : List.of("and", "or", "not")) {
 			command.then(Commands.literal(goal).executes(context -> {
 				var player = context.getSource().getPlayerOrException();
@@ -105,6 +108,7 @@ public final class RedstoneLessonCommand {
 	}
 
 	private static int help(CommandSourceStack source) {
+		source.sendSuccess(() -> Component.literal("자연어 목표 해석 /ai logic goal 두 레버 중 하나만 켜도 램프가 켜지게 하고 싶어. AI 해석을 확인한 뒤 목표를 선택하세요."), false);
 		source.sendSuccess(() -> Component.literal("[레드스톤 학습] /ai logic and|or|not → 레버 지정 a/b → 램프 지정 output → 각 입력 조합에서 sample → explain. 배선을 고치면 다시 모든 조합을 측정하세요. 블록은 직접 조작합니다."), false);
 		var goals = Component.literal("원하는 동작 선택 ");
 		for (String goal : List.of("not", "and", "or")) {

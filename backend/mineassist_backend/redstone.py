@@ -51,8 +51,11 @@ def assess_redstone(request: ParsedRequest) -> dict | None:
 def component_context(request: ParsedRequest) -> list[dict]:
     if request.structure is None:
         return []
-    return [{"blockId": block.block_id, "position": {"x": block.position.x, "y": block.position.y, "z": block.position.z},
-             "properties": dict(block.properties)} for block in request.structure.blocks if block.role in REDSTONE_ROLES]
+    names = {"LEVER": "레버", "REDSTONE_WIRE": "레드스톤 가루", "REDSTONE_TORCH": "레드스톤 횃불",
+             "REPEATER": "중계기", "COMPARATOR": "비교기", "REDSTONE_LAMP": "레드스톤 램프"}
+    blocks = [block for block in request.structure.blocks if block.role in REDSTONE_ROLES]
+    return [{"componentIndex": index, "kind": names[block.role], "blockId": block.block_id, "position": {"x": block.position.x, "y": block.position.y, "z": block.position.z},
+             "properties": dict(block.properties)} for index, block in enumerate(blocks)]
 
 
 def explanation_is_grounded(answer: str, request: ParsedRequest) -> bool:

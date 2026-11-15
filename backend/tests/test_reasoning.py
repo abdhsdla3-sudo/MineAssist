@@ -1,0 +1,88 @@
+from __future__ import annotations
+
+from copy import deepcopy
+import json
+import unittest
+
+from mineassist_backend.intent import infer_goal
+from mineassist_backend.parser import parse_request
+from mineassist_backend.rag import KnowledgeRetriever, load_documents
+from mineassist_backend.reasoning import ReasoningValidationError, validate_reasoning
+from mineassist_backend.response import generate_response
+from tests.fixtures import redstone_request
+
+
+def plan() -> dict:
+    return {"explanation": "두 입력 중 하나만 켰을 때 기대한 출력이 나오지 않았습니다.",
+            "hypotheses": [{"cause": "두 입력의 신호가 함께 필요한 경로로 연결됐을 가능성이 있습니다.",
+                            "evidenceRows": [1, 2], "components": [0, 1, 2],
+                            "alternative": "다른 외부 입력이나 보이지 않는 반전 단계가 영향을 줄 수도 있습니다.",
+                            "test": {"action": "다른 조건을 유지하고 A만 켠 상태에서 램프까지의 경로를 따라 신호를 확인하세요.",
+                                     "a": True, "b": False, "predictedOutput": False}}],
+            "nextQuestion": "레버와 램프 사이 배선은 두 갈래인가요, 하나의 경로를 공유하나요?"}
+
+
+class ReasoningTest(unittest.TestCase):
+    def test_model_plan_renders_hypothesis_evidence_and_test_without_replacing_measurements(self) -> None:
+        class Provider:
+            def generate_structured(self, system, user, schema, **kwargs):
+                return json.dumps(plan(), ensure_ascii=False)
+        request = parse_request(redstone_request())
+        response = generate_response(request, KnowledgeRetriever(load_documents()), Provider(), llm_enabled=True)
+        self.assertEqual("generated", response.llm_status)
+        self.assertIn("가설 1 (미검증)", response.answer)
+        self.assertIn("관측 근거: A=0 B=1 예상=1 관측=0", response.answer)
+        self.assertIn("확인 실험: A=1 B=0", response.answer)
+        self.assertEqual((request.redstone.output,), response.targets)
+        self.assertEqual({**plan(), "generationAttempts": 1}, response.to_dict()["reasoning"])
+
+    def test_invalid_evidence_and_experiment_schema_are_rejected(self) -> None:
+        mutations = [lambda value: value["hypotheses"][0].update(evidenceRows=[99]),
+                     lambda value: value["hypotheses"][0].update(evidenceRows=[0]),
+                     lambda value: value["hypotheses"][0].update(components=[99]),
+                     lambda value: value["hypotheses"][0].update(evidenceRows=[True]),
+                     lambda value: value["hypotheses"][0]["test"].update(a=1),
+                     lambda value: value.update(hypotheses=[]),
+                     lambda value: value.update(unexpected="field")]
+        for mutate in mutations:
+            value = deepcopy(plan())
+            mutate(value)
+            with self.subTest(value=value), self.assertRaises(ReasoningValidationError):
+                validate_reasoning(json.dumps(value), parse_request(redstone_request()))
+
+    def test_match_does_not_allow_invented_fault_hypotheses(self) -> None:
+        request = parse_request(redstone_request(outputs=(False, True, True, True)))
+        with self.assertRaises(ReasoningValidationError):
+            validate_reasoning(json.dumps(plan()), request)
+
+    def test_failed_plan_gets_one_model_revision_with_remaining_deadline(self) -> None:
+        from unittest.mock import patch
+        class Provider:
+            def __init__(self):
+                self.timeouts = []
+            def generate_structured(self, system, user, schema, **kwargs):
+                self.timeouts.append(kwargs["timeout_seconds"])
+                invalid = plan()
+                invalid["hypotheses"][0]["components"] = [99]
+                return json.dumps(invalid if len(self.timeouts) == 1 else plan())
+        provider = Provider()
+        with patch("mineassist_backend.reasoning.monotonic", side_effect=[0, 0, 10]):
+            response = generate_response(parse_request(redstone_request()), KnowledgeRetriever(load_documents()), provider, llm_enabled=True)
+        self.assertEqual("generated", response.llm_status)
+        self.assertEqual([60, 50], provider.timeouts)
+        self.assertEqual(2, response.reasoning["generationAttempts"])
+
+    def test_intent_comes_from_model_and_requires_a_question_when_ambiguous(self) -> None:
+        class Provider:
+            def generate_structured(self, system, user, schema):
+                return json.dumps({"goal": "OR", "interpretation": "하나 이상 켜지면 켜지는 동작으로 이해했습니다.", "clarifyingQuestion": ""})
+        self.assertEqual("OR", infer_goal("자연어 목표", Provider(), enabled=True)["goal"])
+        self.assertEqual("UNKNOWN", infer_goal("자연어 목표", Provider(), enabled=False)["goal"])
+
+    def test_invalid_model_intent_never_becomes_an_automatic_goal(self) -> None:
+        class Provider:
+            def generate(self, system, user):
+                return json.dumps({"goal": "XOR", "interpretation": "임의 목표", "clarifyingQuestion": ""})
+        response = infer_goal("하나만 켜질 때", Provider(), enabled=True)
+        self.assertEqual("UNKNOWN", response["goal"])
+        self.assertEqual("unavailable", response["llmStatus"])

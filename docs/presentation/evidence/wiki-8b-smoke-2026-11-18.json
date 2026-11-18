@@ -1,0 +1,136 @@
+[
+  {
+    "question": "네더에서 물 양동이가 안 놓이는데 왜 그래?",
+    "dimension": "minecraft:the_nether",
+    "response": {
+      "responseVersion": 1,
+      "mode": "basic",
+      "cause": "context_summary",
+      "answer": "확인: 현재 체력 20/20, 허기 20/20입니다.\nAI 설명: 네더에서는 물 양동이로 물을 놓을 수 없습니다. 일반 물 블록을 설치해야 하며, 물 양동이는 오버월드에서만 사용됩니다. 네더 탐험 전에는 조명, 음식, 이동용 블록 등을 준비해야 하며, 현재 상태는 체력과 허기 모두 만족스럽습니다. 다음은 조명과 이동용 블록 점검을 권장합니다.",
+      "targets": [],
+      "suggestions": [],
+      "findings": [],
+      "sources": [
+        {
+          "id": "wiki_nether_water",
+          "title": "네더의 물과 용암 대비",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "nether_water",
+          "source": "https://minecraft.wiki/w/Water",
+          "verifiedOn": "2026-11-18",
+          "text": "네더에서는 일반적으로 물 양동이로 물 원천을 놓을 수 없다. 오버월드처럼 물을 부어 추락이나 화재를 해결할 수 있다고 안내하지 않는다. 가마솥에 담긴 물 등 예외와 일반 물 블록 설치를 구분한다. 플레이어가 실제로 불타는지나 화염 저항 효과가 있는지는 별도 관측이 필요하다.",
+          "score": 2.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3903405
+        },
+        {
+          "id": "wiki_nether_preparation",
+          "title": "네더 탐험 준비",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "nether_preparation",
+          "source": "https://ko.minecraft.wiki/w/%EB%84%A4%EB%8D%94",
+          "verifiedOn": "2026-11-18",
+          "text": "네더에 들어가기 전 음식, 조명, 이동용 블록, 장비와 귀환 방법을 준비한다. 포털 위치를 기록하고 낙하·용암·적대적 몹 위험을 고려한다. 실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않는다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 107594
+        }
+      ],
+      "llmStatus": "generated",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "timings": {
+        "graphMs": 0.000200001522898674,
+        "rulesMs": 0.0024000000848900527,
+        "retrievalMs": 1.5788000000611646,
+        "llmMs": 8572.29659999939,
+        "backendTotalMs": 8573.917100000472
+      }
+    }
+  },
+  {
+    "question": "엔드에서 침대로 자도 돼?",
+    "dimension": "minecraft:the_end",
+    "response": {
+      "responseVersion": 1,
+      "mode": "basic",
+      "cause": "context_summary",
+      "answer": "확인: 현재 체력 20/20, 허기 20/20입니다.\nAI 설명: 엔드에서 침대로 자는 것은 폭발 위험이 있어 권장되지 않습니다. 현재 체력과 허기 상태는 모두 최대치이지만, 안전을 위해 침대 사용을 피하고, 리스폰 지점 설정도 주의해야 합니다. 다음에는 음식, 장비, 이동 수단을 점검하세요.",
+      "targets": [],
+      "suggestions": [],
+      "findings": [],
+      "sources": [
+        {
+          "id": "wiki_end_bed",
+          "title": "엔드에서 침대와 정박기 사용",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "end_bed",
+          "source": "https://minecraft.wiki/w/The_End",
+          "verifiedOn": "2026-11-18",
+          "text": "엔드에서 플레이어가 침대로 잠을 자거나 리스폰 정박기로 리스폰 지점을 설정하려 하면 폭발이 발생할 수 있다. 엔드의 리스폰 지점을 이 장치로 설정할 수 있다고 안내하지 않는다. 폭발을 전투에 이용하는 기법은 초보자에게 일반적인 안전 행동으로 권하지 않는다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3900469
+        },
+        {
+          "id": "wiki_end_preparation",
+          "title": "엔드 탐험 준비",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "end_preparation",
+          "source": "https://ko.minecraft.wiki/w/%EC%97%94%EB%93%9C",
+          "verifiedOn": "2026-11-18",
+          "text": "엔드는 오버월드와 다른 차원이며 공허 낙하 위험이 있다. 음식, 장비, 이동용 블록과 전투·귀환 계획을 준비한다. 차원에 들어갔다는 사실만으로 엔더 드래곤의 생존 여부나 귀환 차원문의 현재 활성 상태를 알 수 없다. 실제 관측 없이 이미 처치했거나 안전하게 귀환할 수 있다고 단정하지 않는다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 107740
+        },
+        {
+          "id": "wiki_nether_bed",
+          "title": "네더에서 침대 사용",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "nether_bed",
+          "source": "https://minecraft.wiki/w/Bed",
+          "verifiedOn": "2026-11-18",
+          "text": "네더에서 플레이어가 침대로 잠을 자려 하면 폭발한다. 네더의 리스폰 지점을 침대로 설정할 수 없다. 현재 장소가 네더인지 실제 차원 정보를 확인한다. 침대가 존재한다는 관측만으로 사용하거나 폭발했다고 단정하지 않는다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3903414
+        }
+      ],
+      "llmStatus": "generated",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "timings": {
+        "graphMs": 0.0002999986463692039,
+        "rulesMs": 0.00270000055024866,
+        "retrievalMs": 0.1630000006116461,
+        "llmMs": 1732.5132999994821,
+        "backendTotalMs": 1732.7098999994632
+      }
+    }
+  }
+]

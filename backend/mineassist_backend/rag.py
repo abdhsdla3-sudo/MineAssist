@@ -29,6 +29,9 @@ class KnowledgeDocument:
     verified_on: str
     text: str
     keywords: tuple[str, ...]
+    license: str | None = None
+    attribution: str | None = None
+    revision: int | None = None
 
 
 @dataclass(frozen=True)
@@ -50,6 +53,8 @@ class RetrievalHit:
             "text": self.document.text,
             "score": self.score,
             "retrievalMethod": self.method,
+            **({"license": self.document.license, "attribution": self.document.attribution,
+                "revision": self.document.revision} if self.document.license is not None else {}),
         }
 
 
@@ -83,7 +88,13 @@ def load_documents(directory: Path = KNOWLEDGE_DIRECTORY) -> tuple[KnowledgeDocu
             if row["id"] in identifiers:
                 raise ValueError(f"Duplicate knowledge id: {row['id']}")
             identifiers.add(row["id"])
-            documents.append(KnowledgeDocument(*(row[field] for field in fields), tuple(keywords)))
+            citation = (row.get("license"), row.get("attribution"), row.get("revision"))
+            if any(value is not None for value in citation):
+                if (citation[0] != "CC BY-NC-SA 3.0" or not isinstance(citation[1], str)
+                        or not citation[1].strip() or len(citation[1]) > 200 or not citation[1].isprintable()
+                        or type(citation[2]) is not int or citation[2] <= 0):
+                    raise ValueError(f"Invalid knowledge attribution: {path.name}")
+            documents.append(KnowledgeDocument(*(row[field] for field in fields), tuple(keywords), *citation))
     if not documents:
         raise ValueError("Knowledge corpus is empty")
     return tuple(documents)

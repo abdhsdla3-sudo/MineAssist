@@ -1,0 +1,134 @@
+[
+  {
+    "id": "wiki_redstone_wire_path",
+    "title": "레드스톤 가루의 연결과 신호 감소",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_wire_path",
+    "source": "https://minecraft.wiki/w/Redstone_Dust",
+    "verified_on": "2026-11-18",
+    "text": "레드스톤 가루는 연결된 경로를 통해 전원 신호를 전달하며 경로를 따라 신호 세기가 감소한다. 최대 세기 15의 신호도 가루만으로 무한한 거리에 전달되지 않는다. 램프가 켜지지 않으면 끊긴 연결, 높이 차이, 신호 세기와 전원 공급 경로를 관측한다. 관측하지 않은 배선이 있다고 가정하거나 한 스냅샷으로 단선 위치를 확정하지 않는다.",
+    "keywords": [
+      "단선",
+      "배선 끊",
+      "신호 세기",
+      "신호 거리",
+      "가루 연결",
+      "redstone wire",
+      "끊어",
+      "끊긴",
+      "가루"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3883008
+  },
+  {
+    "id": "wiki_redstone_repeater_direction",
+    "title": "중계기의 입력과 출력 방향",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_repeater_direction",
+    "source": "https://minecraft.wiki/w/Redstone_Repeater",
+    "verified_on": "2026-11-18",
+    "text": "중계기는 뒤에서 받은 신호를 앞으로 전달하는 방향성 부품이다. 사용자가 원하는 신호 경로와 중계기의 실제 방향이 반대인지 비교한다. 신호는 단순히 가까이 있다는 이유만으로 입력되지 않으므로 전원·배선·뒤쪽 입력을 확인한다. 중계기를 관측하지 않았다면 기존 중계기를 뒤집으라고 지시하지 않는다.",
+    "keywords": [
+      "중계기 방향",
+      "중계기 반대",
+      "중계기가",
+      "역방향",
+      "repeater direction",
+      "중계기",
+      "repeater"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3889176
+  },
+  {
+    "id": "wiki_redstone_repeater_lock",
+    "title": "중계기의 잠금 상태",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_repeater_lock",
+    "source": "https://minecraft.wiki/w/Redstone_Repeater",
+    "verified_on": "2026-11-18",
+    "text": "중계기는 옆면을 향한 전원이 켜진 중계기나 비교기에 의해 현재 출력 상태로 잠길 수 있다. 잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지될 수 있다. 실제 locked 상태와 측면 부품·전원을 확인하고, 잠금을 해제한 뒤 입력별 출력을 다시 관측한다. 측면 부품을 관측하지 않았다면 존재를 단정하지 않는다.",
+    "keywords": [
+      "중계기 잠금",
+      "중계기 고정",
+      "locked",
+      "repeater lock",
+      "중계기",
+      "잠금"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3889176
+  },
+  {
+    "id": "wiki_redstone_torch_inversion",
+    "title": "횃불 반전과 부착 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_torch_inversion",
+    "source": "https://minecraft.wiki/w/Redstone_Torch",
+    "verified_on": "2026-11-18",
+    "text": "레드스톤 횃불은 부착된 블록에 전원이 공급되면 꺼지는 성질을 이용해 NOT 반전을 구성할 수 있다. 목표가 NOT인데 입력과 출력이 같으면 현재 관측에 반전 동작이 없다는 근거이지 횃불 고장의 증거가 아니다. 실제 횃불의 존재, 부착 블록의 전원과 출력 경로를 구분해 확인한다. 횃불을 새로 제안할 때는 추가 후보라고 명시한다.",
+    "keywords": [
+      "반전 안",
+      "입력과 출력이 같",
+      "횃불 부착",
+      "횃불 반전",
+      "torch inversion"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3892943
+  },
+  {
+    "id": "wiki_redstone_comparator",
+    "title": "비교기의 방향과 작동 모드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_comparator",
+    "source": "https://minecraft.wiki/w/Redstone_Comparator",
+    "verified_on": "2026-11-18",
+    "text": "비교기는 뒤쪽과 측면의 신호 세기 및 비교·감산 모드에 따라 앞쪽 출력을 결정한다. 비교 모드와 감산 모드는 같지 않다. 출력이 예상과 다르면 실제 모드, 방향, 뒤쪽과 양 측면 입력을 확인한다. 현재 수집 범위는 모든 컨테이너 내부 값이나 배선 연결을 완전히 복원하지 않으므로 부족한 입력은 추가 확인한다.",
+    "keywords": [
+      "비교기",
+      "감산",
+      "비교 모드",
+      "comparator"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3889790
+  },
+  {
+    "id": "wiki_redstone_lamp",
+    "title": "램프가 켜지는 조건과 관측 한계",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_lamp",
+    "source": "https://minecraft.wiki/w/Redstone_Lamp",
+    "verified_on": "2026-11-18",
+    "text": "레드스톤 램프는 유효한 레드스톤 전원을 받으면 빛을 낸다. 기본 게임의 일반적인 고장 진단에서 램프 자체가 마모되어 고장 났다고 설명하지 않는다. 램프가 꺼져 있다면 실제 공급 전원·주변 블록과 배선 경로·입력 조건을 확인한다. 관측한 꺼짐 상태만으로 특정 배선이나 부품의 결함 위치를 확정하지 않는다.",
+    "keywords": [
+      "램프 고장",
+      "램프가 안",
+      "램프 안",
+      "조명 안",
+      "lamp"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3844060
+  }
+]

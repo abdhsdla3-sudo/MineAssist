@@ -23,7 +23,8 @@ class FakeEmbeddingHandler(BaseHTTPRequestHandler):
     def do_POST(self) -> None:
         type(self).path_received = self.path
         type(self).received = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
-        body = json.dumps(type(self).result).encode("utf-8")
+        result = type(self).result
+        body = json.dumps(result(type(self).received) if callable(result) else result).encode("utf-8")
         self.send_response(type(self).status)
         if type(self).status == 302:
             self.send_header("Location", "http://example.com")
@@ -103,7 +104,7 @@ class EmbeddingTest(unittest.TestCase):
         self.assertAlmostEqual(1.0, math.fsum(value * value for value in vector))
 
     def test_backend_http_pipeline_with_explicit_fake_embedding_model(self) -> None:
-        FakeEmbeddingHandler.result = {"model": "test-embed", "embeddings": [[1, 0]] * len(load_documents())}
+        FakeEmbeddingHandler.result = lambda payload: {"model": "test-embed", "embeddings": [[1, 0]] * len(payload["input"])}
         server = create_server(port=0, llm_config=LLMConfig(), embedding_config=self.provider.config)
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
@@ -189,10 +190,12 @@ class HybridRetrievalTest(unittest.TestCase):
         self.assertEqual((), self.retriever.retrieve("키워드 없는 질문", "basic"))
 
     def test_documents_are_embedded_once_not_for_each_question(self) -> None:
+        index_calls = len(self.provider.calls)
         self.retriever.retrieve("질문 하나", "engineering")
         self.retriever.retrieve("질문 둘", "engineering")
-        self.assertEqual(3, len(self.provider.calls))
-        self.assertEqual(len(load_documents()), len(self.provider.calls[0]))
+        self.assertEqual(index_calls + 2, len(self.provider.calls))
+        self.assertEqual(len(load_documents()), sum(len(batch) for batch in self.provider.calls[:index_calls]))
+        self.assertTrue(all(len(batch) <= 16 for batch in self.provider.calls[:index_calls]))
         self.assertEqual(1, len(self.provider.calls[-1]))
 
 

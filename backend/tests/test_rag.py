@@ -10,6 +10,27 @@ from mineassist_backend.rag import KnowledgeRetriever, load_documents, retrieval
 
 
 class RetrievalTest(unittest.TestCase):
+    def test_wiki_survival_and_redstone_knowledge_has_attributed_sources(self) -> None:
+        for question, category, expected in (("지옥에서 물 양동이가 안 놓여", "basic", "wiki_nether_water"),
+                                              ("엔드에서 침대로 자도 돼?", "basic", "wiki_end_bed"),
+                                              ("엔드 차원문에 엔더의 눈을 넣어야 해?", "basic", "wiki_end_portal"),
+                                              ("중계기 방향이 반대야", "engineering", "wiki_redstone_repeater_direction"),
+                                              ("리스폰 정박기 충전", "basic", "wiki_nether_anchor")):
+            with self.subTest(question=question):
+                hit = self.retriever.retrieve(question, category)[0]
+                self.assertEqual(expected, hit.document.document_id)
+                self.assertEqual("CC BY-NC-SA 3.0", hit.to_dict()["license"])
+                self.assertGreater(hit.to_dict()["revision"], 0)
+                self.assertIn("minecraft.wiki", hit.document.source)
+
+    def test_wiki_attribution_rejects_incomplete_or_invalid_metadata(self) -> None:
+        row = json.loads((Path(__file__).resolve().parents[2] / "knowledge/wiki_basic.json").read_text(encoding="utf-8"))[0]
+        for patch in ({"license": "unknown"}, {"revision": True}, {"attribution": ""}, {"revision": -1}):
+            with self.subTest(patch=patch), TemporaryDirectory() as directory:
+                (Path(directory) / "wiki.json").write_text(json.dumps([{**row, **patch}]), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    load_documents(Path(directory))
+
     def setUp(self) -> None:
         self.documents = load_documents()
         self.retriever = KnowledgeRetriever(self.documents)

@@ -61,6 +61,11 @@ def component_context(request: ParsedRequest) -> list[dict]:
 def explanation_is_grounded(answer: str, request: ParsedRequest) -> bool:
     """Reject obvious repairs of nonexistent parts, not a general factuality proof."""
     observed = {block.role for block in request.structure.blocks}
+    # A real recurring error: vanilla lamps do not have an intrinsic wear/failure state.
+    for match in re.finditer(r"(?:램프(?:\s*자체)?(?:가|의)?\s*(?:고장|마모|불량)|lamp\s+(?:itself\s+)?(?:is\s+)?(?:broken|faulty|worn))", answer.casefold()):
+        following = answer[match.end():match.end() + 24]
+        if not any(negation in following for negation in ("아니", "않", "없", "단정하지")):
+            return False
     names = {"REPEATER": ("중계기", "repeater"), "COMPARATOR": ("비교기", "comparator"),
              "REDSTONE_TORCH": ("횃불", "torch")}
     for sentence in re.split(r"[.。\n]", answer.casefold()):

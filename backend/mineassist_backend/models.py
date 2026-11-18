@@ -111,12 +111,21 @@ class RedstoneObservation:
 
 
 @dataclass(frozen=True)
+class RedstoneProbe:
+    position: Position
+    block_id: str
+    conductor: bool
+    neighbor_signal: int
+
+
+@dataclass(frozen=True)
 class RedstoneLesson:
     goal: str
     input_a: Position
     input_b: Position | None
     output: Position
     observations: tuple[RedstoneObservation, ...]
+    probes: tuple[RedstoneProbe, ...] = ()
 
 
 @dataclass(frozen=True)

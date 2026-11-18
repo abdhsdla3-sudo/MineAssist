@@ -20,10 +20,15 @@ public final class AssistantResponseTest {
 			if (!rejected) { throw new AssertionError("Invalid model goal accepted"); }
 		}
 		var link = AssistantText.source(new KnowledgeSourceDto("hopper", "호퍼", "https://www.minecraft.net/en-us/article/hopper"));
+		for (String source : new String[]{"https://minecraft.wiki/w/Nether", "https://ko.minecraft.wiki/w/네더", "https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic"}) {
+			if (!(AssistantText.source(new KnowledgeSourceDto("wiki", "자료", source)).getStyle().getClickEvent() instanceof ClickEvent.OpenUrl)) {
+				throw new AssertionError("Known knowledge source must be clickable");
+			}
+		}
 		if (!link.getString().equals("호퍼") || !(link.getStyle().getClickEvent() instanceof ClickEvent.OpenUrl)) {
 			throw new AssertionError("Primary reference title/link missing");
 		}
-		for (String unsafe : new String[]{"https:relative", "file:///C:/secret", "javascript:alert(1)", "https://example.com", "https://user@www.minecraft.net", "https://www.minecraft.net:1234", "invalid URI"}) {
+		for (String unsafe : new String[]{"https:relative", "file:///C:/secret", "javascript:alert(1)", "https://example.com", "https://user@www.minecraft.net", "https://www.minecraft.net:1234", "https://minecraft.wiki.evil.test", "https://ko.minecraft.wiki@evil.test", "invalid URI"}) {
 			if (AssistantText.source(new KnowledgeSourceDto("test", "읽기 전용 제목", unsafe)).getStyle().getClickEvent() != null) {
 				throw new AssertionError("Unsafe reference was made clickable");
 			}

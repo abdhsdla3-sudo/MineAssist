@@ -1,0 +1,36 @@
+{
+  "scope": "Development failures, not a blind test or isolated ablation. Prompt, examples, retrieval and validators changed together.",
+  "initialNativeOutputs": [
+    {
+      "case": "repeater-repaired-answer",
+      "answer": "확인: 목표 OR, 입력 조합 4/4개를 관측했습니다. 검사한 모든 입력 조합에서 목표 출력과 일치합니다. 관측한 진리표는 OR 조건과 일치합니다.\nAI 설명: 레드스톤 OR 목표를 달성한 것으로 보입니다. 모든 입력 조합에서 예상 출력과 일치하며, 관측된 진리표는 OR 조건과 일치합니다. 그러나 레드스톤 가루와 중계기의 연결, 램프의 전달 경로를 다시 점검해야 합니다. 추가 후보로는 램프의 전달 경로가 잘못 연결되었거나, 중계기의 방향이 잘못 설정되었을 수 있습니다.\n추가 확인: 레드스톤 가루와 중계기의 연결, 램프의 전달 경로를 다시 점검해 주세요."
+    },
+    {
+      "case": "repeater-reversed-answer",
+      "answer": "확인: 목표 OR, 입력 조합 4/4개를 관측했습니다. 목표와 출력이 다른 조합 3개를 확인했습니다. A=0, B=1에서 예상 1, 실제 0입니다. A=1, B=0에서 예상 1, 실제 0입니다. A=1, B=1에서 예상 1, 실제 0입니다.\nAI 설명: OR 논리에 따라 입력 중 하나 이상이 ON이면 출력이 ON이어야 합니다. 그러나 관측 결과 A=0, B=1, A=1, B=0, A=1, B=1 모두 출력이 OFF입니다. 이는 OR 논리와 일치하지 않으므로 회로의 특정 부분에 문제가 있을 수 있습니다. 중계기, 램프, 가루의 연결 상태를 점검해야 합니다.\n가설 1 (미검증): 중계기의 방향 또는 지연 설정이 잘못되어 신호 전달이 실패\n관측 근거: A=0 B=1 예상=1 관측=0, A=1 B=0 예상=1 관측=0, A=1 B=1 예상=1 관측=0\n관련 관측 부품: minecraft:repeater (4, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (3, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (2, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (2, 4, 0)\n다른 가능성: 레드스톤 가루의 연결이 잘못되어 신호 전달이 실패\n확인 실험: A=1 B=1 · 중계기 방향을 서쪽으로 변경하고 신호 전달 확인\n실험 후 예측 출력 (미검증): 1\n가설 2 (미검증): 레드스톤 램프가 고장났거나 신호 전달 경로가 차단\n관측 근거: A=0 B=1 예상=1 관측=0, A=1 B=0 예상=1 관측=0, A=1 B=1 예상=1 관측=0\n관련 관측 부품: minecraft:redstone_lamp (5, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 0)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 2)\n관련 관측 부품: minecraft:lever (0, 5, 0)\n다른 가능성: 레버의 상태가 잘못되어 입력 신호가 전달되지 않음\n확인 실험: A=0 B=1 · 레버를 OFF로 변경하고 신호 전달 확인\n실험 후 예측 출력 (미검증): 1\n추가 확인: 중계기 방향을 서쪽으로 변경하고, A=1, B=1 조합에서 출력이 ON이 되는지 확인해 주세요."
+    },
+    {
+      "case": "wire-missing-answer",
+      "answer": "확인: 목표 OR, 입력 조합 4/4개를 관측했습니다. 목표와 출력이 다른 조합 3개를 확인했습니다. A=0, B=1에서 예상 1, 실제 0입니다. A=1, B=0에서 예상 1, 실제 0입니다. A=1, B=1에서 예상 1, 실제 0입니다.\nAI 설명: OR 논리에 따라 입력 중 하나 이상이 ON이면 출력이 ON이어야 합니다. 그러나 관측 결과 A=0, B=1, A=1, B=0, A=1, B=1 모두 출력이 OFF입니다. 이는 OR 논리와 일치하지 않으므로 회로의 특정 부분에 문제가 있을 수 있습니다. 중계기, 램프, 가루의 연결 상태를 점검해야 합니다.\n가설 1 (미검증): 중계기의 방향 또는 지연 설정이 잘못되어 신호 전달이 실패\n관측 근거: A=0 B=1 예상=1 관측=0, A=1 B=0 예상=1 관측=0, A=1 B=1 예상=1 관측=0\n관련 관측 부품: minecraft:repeater (4, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (2, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 0)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 2)\n다른 가능성: 레드스톤 가루의 연결이 불완전하여 신호 전달이 실패\n확인 실험: A=1 B=1 · 중계기 방향을 동쪽으로 변경하고, 신호 전달 경로를 확인\n실험 후 예측 출력 (미검증): 1\n가설 2 (미검증): 레드스톤 램프가 고장났거나, 램프에 연결된 가루의 신호 세기 부족\n관측 근거: A=0 B=1 예상=1 관측=0, A=1 B=0 예상=1 관측=0, A=1 B=1 예상=1 관측=0\n관련 관측 부품: minecraft:redstone_lamp (5, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 0)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 2)\n관련 관측 부품: minecraft:lever (0, 5, 0)\n다른 가능성: 레버의 신호가 램프에 전달되지 않음\n확인 실험: A=1 B=1 · 레버를 OFF로 변경하고, 램프에 직접 신호를 전달해 보세요\n실험 후 예측 출력 (미검증): 1\n추가 확인: 중계기 방향을 변경하고, 램프에 직접 신호를 전달해 보세요. 출력이 변경되면 연결 문제일 수 있습니다."
+    },
+    {
+      "case": "wire-repaired-answer",
+      "answer": "확인: 목표 OR, 입력 조합 4/4개를 관측했습니다. 검사한 모든 입력 조합에서 목표 출력과 일치합니다. 관측한 진리표는 OR 조건과 일치합니다.\nAI 설명: 레드스톤 OR 목표를 달성한 것으로 보입니다. 모든 입력 조합에서 예상 출력과 일치하며, 관측된 진리표는 OR 조건과 일치합니다. 그러나 레드스톤 가루와 중계기의 연결, 램프의 전달 경로를 다시 점검해야 합니다. 추가 후보로는 램프의 전달 경로가 잘못 연결되었거나, 중계기의 방향이 잘못 설정되었을 수 있습니다.\n추가 확인: 레드스톤 가루와 중계기의 연결, 램프의 전달 경로를 다시 점검해 주세요."
+    }
+  ],
+  "rejectedWireReplay": [
+    {
+      "raw": "{\n  \"explanation\": \"OR 목표에 실패한 입력 조합 3개에서 출력이 0이었습니다. 입력 인접 칸 3,4,1은 공기이며, 중계기와 램프 사이의 연결이 끊겼을 가능성이 있습니다. 중계기의 입력 방향이 잘못되었거나, 신호 세기 감소로 인해 램프가 켜지지 않았을 수 있습니다.\",\n  \"hypotheses\": [\n    {\n      \"cause\": \"중계기의 입력 방향이 잘못되어 신호가 전달되지 않았을 가능성\",\n      \"evidenceRows\": [1, 2, 3],\n      \"components\": [1, 2, 0],\n      \"alternative\": \"중계기의 입력 방향이 올바르다면, 신호 세기 감소로 인해 램프가 켜지지 않았을 가능성\",\n      \"test\": {\n        \"action\": \"중계기의 방향을 뒤집고, 같은 입력 조합에서 램프의 상태를 관측하세요.\",\n        \"a\": true,\n        \"b\": true,\n        \"predictedOutput\": true\n      }\n    }\n  ],\n  \"nextQuestion\": \"중계기 방향을 뒤집고 입력 조합 A=1, B=1에서 램프가 켜지나요?\"\n}",
+      "validationError": "The cited repeater OUTPUT already points directly at the selected lamp; do not propose reversing it. Inspect its observed input cell/path instead"
+    },
+    {
+      "raw": "{\n  \"explanation\": \"OR 목표에 실패한 입력 조합 3개에서 출력이 0이었습니다. 입력 인접 칸 3,4,1은 공기이며, 중계기와 램프 사이의 연결이 끊겼을 가능성이 있습니다. 중계기의 입력 방향이 잘못되었거나, 신호 세기 감소로 인해 램프가 켜지지 않았을 수 있습니다.\",\n  \"hypotheses\": [\n    {\n      \"cause\": \"중계기의 입력 방향이 잘못되어 신호가 전달되지 않았을 가능성\",\n      \"evidenceRows\": [1, 2, 3],\n      \"components\": [1, 2, 0],\n      \"alternative\": \"중계기의 입력 방향이 올바르다면, 신호 세기 감소로 인해 램프가 켜지지 않았을 가능성\",\n      \"test\": {\n        \"action\": \"중계기의 방향을 뒤집고, 같은 입력 조합에서 램프의 상태를 관측하세요.\",\n        \"a\": true,\n        \"b\": true,\n        \"predictedOutput\": true\n      }\n    }\n  ],\n  \"nextQuestion\": \"중계기 방향을 뒤집고 입력 조합 A=1, B=1에서 램프가 켜지나요?\"\n}",
+      "validationError": "The cited repeater OUTPUT already points directly at the selected lamp; do not propose reversing it. Inspect its observed input cell/path instead"
+    }
+  ],
+  "regressionFailure": {
+    "case": "NOT buffer mismatch",
+    "symptom": "Model explanation rejected; expected generated hypothesis absent",
+    "testResult": "failed; later focused template retested successfully"
+  }
+}

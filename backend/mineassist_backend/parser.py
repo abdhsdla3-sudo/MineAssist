@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import math
+import re
 from typing import Any
 
 from .models import (
@@ -18,6 +19,7 @@ from .models import (
     StructureSnapshot,
     RedstoneLesson,
     RedstoneObservation,
+    RedstoneProbe,
 )
 
 SUPPORTED_SCHEMA_VERSIONS = {1, 2, 3}
@@ -88,7 +90,28 @@ def _parse_redstone(value: Any, structure: StructureSnapshot | None) -> Redstone
         raise RequestValidationError("redstone: too many or duplicate input combinations")
     if structure.omitted_block_count or structure.skipped_block_count:
         raise RequestValidationError("redstone: partial scans cannot validate a lesson")
-    return RedstoneLesson(value["goal"], positions["inputA"], positions["inputB"], positions["output"], tuple(observations))
+    probes = []
+    raw_probes = value.get("probes", [])
+    if not isinstance(raw_probes, list) or len(raw_probes) > 448:
+        raise RequestValidationError("redstone: too many probe cells")
+    for raw in raw_probes:
+        raw = _as_object(raw, "redstone.probe")
+        p = _as_object(raw.get("position"), "redstone.probe.position")
+        position = Position(*(_integer(p, axis, "redstone.probe.position") for axis in ("x", "y", "z")))
+        block_id = raw.get("blockId")
+        if (not isinstance(block_id, str) or len(block_id) > 150
+                or not re.fullmatch(r"[a-z0-9_.-]+:[a-z0-9_./-]+", block_id)
+                or type(raw.get("conductor")) is not bool or type(raw.get("neighborSignal")) is not int
+                or not 0 <= raw["neighborSignal"] <= 15
+                or any(abs(getattr(position, axis) - getattr(positions["output"], axis)) > 6 for axis in ("x", "y", "z"))):
+            raise RequestValidationError("redstone: invalid probe observation")
+        observed = next((block for block in structure.blocks if block.position == position), None)
+        if observed is not None and observed.block_id != block_id:
+            raise RequestValidationError("redstone: conflicting probe and component")
+        probes.append(RedstoneProbe(position, block_id, raw["conductor"], raw["neighborSignal"]))
+    if len({probe.position for probe in probes}) != len(probes):
+        raise RequestValidationError("redstone: duplicate probe positions")
+    return RedstoneLesson(value["goal"], positions["inputA"], positions["inputB"], positions["output"], tuple(observations), tuple(probes))
 
 
 def _parse_player(value: dict[str, Any], path: str, schema_version: int) -> PlayerSnapshot:

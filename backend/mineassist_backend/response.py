@@ -13,6 +13,7 @@ from .rules import Finding, analyze_request
 from .readiness import describe_supplies
 from .redstone import REDSTONE_ROLES, assess_redstone, component_context
 from .reasoning import ReasoningValidationError, generate_reasoning
+from .redstone_evidence import local_evidence, retrieval_hints, observation_notes
 
 MAX_FINDINGS = 32
 MAX_TARGETS = 64
@@ -132,6 +133,7 @@ def build_prompt(request: ParsedRequest, findings: tuple[Finding, ...], sources:
     if components:
         context["redstoneComponents"] = components
         context["redstoneAssessment"] = assess_redstone(request)
+        context["redstoneEvidence"] = local_evidence(request)
     if request.mode == "basic" and sources and sources[0].document.mechanic == "survival":
         summary, suggestions, limitation = describe_supplies(request.player)
         context["playerChecks"] = {
@@ -144,6 +146,7 @@ def build_prompt(request: ParsedRequest, findings: tuple[Finding, ...], sources:
     if request.structure is not None:
         graph = build_structure_graph(request.structure) if graph is None else graph
         context["structure"] = {
+            "connectionScope": "Hopper inventory transport only; zero edges do NOT mean no redstone connection.",
             "targetBlockId": request.structure.target.block_id,
             "scannedContainerCount": sum(block.role not in REDSTONE_ROLES for block in request.structure.blocks),
             "scannedSupportedBlockCount": len(graph.nodes),
@@ -165,7 +168,7 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
     findings = all_findings[:MAX_FINDINGS]
     query = retrieval_query(request.question, tuple(dict.fromkeys(finding.code for finding in findings)))
     if request.redstone is not None:
-        query += " 레드스톤 논리 " + request.redstone.goal
+        query += " 레드스톤 논리 " + request.redstone.goal + " " + retrieval_hints(request)
     sources = retriever.retrieve(query, request.mode, mechanic_prefix="redstone_") if request.redstone is not None else retriever.retrieve(query, request.mode)
     retrieval_finished = perf_counter()
     limitations = ["질문 시점의 스냅샷만 분석합니다."]
@@ -226,6 +229,11 @@ def generate_response(request: ParsedRequest, retriever: KnowledgeRetriever, pro
         answer = "레드스톤 부품의 현재 상태를 읽었습니다. 원하는 동작과 입력별 출력 관측이 있어야 오작동을 비교할 수 있습니다."
         suggestions = ("/ai logic and 또는 or 또는 not으로 목표를 선택한 뒤 레버 A/B와 출력 램프를 지정하세요. 각 입력 조합을 sample로 기록하고 explain으로 분석하세요.",)
     confirmed_summary = answer if request.mode == "engineering" else f"현재 체력 {request.player.health:g}/{request.player.max_health:g}, 허기 {request.player.hunger}/20입니다."
+    if logic is not None and logic["mismatchCount"]:
+        notes = observation_notes(request)
+        if notes:
+            confirmed_summary += " 인접 관측: " + notes
+            answer = confirmed_summary
     if request.mode == "basic" and sources and sources[0].document.mechanic == "survival":
         summary, _, _ = describe_supplies(request.player)
         confirmed_summary += summary

@@ -23,9 +23,9 @@ public final class AssistantText {
 		var title = Component.literal(source.title());
 		try {
 			URI uri = URI.create(source.source());
-			// Only known primary-source sites become clickable; never executable links.
+			// Only known documentation sites become clickable; never executable links.
 			if ("https".equals(uri.getScheme()) && uri.getUserInfo() == null && uri.getHost() != null
-				&& Set.of("minecraft.net", "www.minecraft.net").contains(uri.getHost())
+				&& Set.of("minecraft.net", "www.minecraft.net", "education.minecraft.net", "minecraft.wiki", "ko.minecraft.wiki").contains(uri.getHost())
 				&& (uri.getPort() == -1 || uri.getPort() == 443)) {
 				title.withStyle(style -> style.withColor(ChatFormatting.AQUA).withUnderlined(true)
 					.withClickEvent(new ClickEvent.OpenUrl(uri)));

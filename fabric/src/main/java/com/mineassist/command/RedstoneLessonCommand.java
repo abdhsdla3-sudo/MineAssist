@@ -213,7 +213,8 @@ public final class RedstoneLessonCommand {
 		var scan = WorldStructureScanner.scanAt(lesson.player.level(), lesson.output);
 		if (scan.omittedBlocks() > 0 || scan.skippedBlocks() > 0) { throw new IllegalArgumentException("회로가 너무 크거나 일부 영역이 제외됐습니다. 출력 주변의 지원 부품을 64개 이하로 줄이세요."); }
 		var structure = StructureContextCollector.collect(lesson.player.level(), scan);
-		var dto = new RedstoneLessonDto(lesson.goal, position(lesson.a), position(lesson.b), position(lesson.output), List.copyOf(lesson.observations.values()));
+		var probes = com.mineassist.context.RedstoneProbeCollector.collect(lesson.player.level(), scan.structureBlocks(), lesson.output);
+		var dto = new RedstoneLessonDto(lesson.goal, position(lesson.a), position(lesson.b), position(lesson.output), List.copyOf(lesson.observations.values()), probes);
 		String question = "레드스톤 목표 " + lesson.goal + ". 관측한 진리표와 현재 부품을 근거로 동작 원리, 목표와 다른 이유, 수정 후보와 재검증 방법을 초보자에게 설명해 줘.";
 		if (!BackendCommandSupport.beginRequest(source, question)) { return 0; }
 		var request = AiRequestDto.redstone(question, PlayerContextCollector.collect(lesson.player), structure, dto);

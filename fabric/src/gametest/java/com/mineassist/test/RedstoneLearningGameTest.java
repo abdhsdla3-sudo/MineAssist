@@ -41,8 +41,13 @@ final class RedstoneLearningGameTest {
 			sample(context, singleplayer, true);
 			command(singleplayer, "ai logic explain");
 			context.waitFor(client -> MineAssistClientGameTest.chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("목표와 출력이 다른 조합 2개")), 1800);
+			context.takeScreenshot("mineassist-redstone-not-measurement");
 			if (Boolean.getBoolean("mineassist.test.reasoning")) {
-				context.waitFor(client -> MineAssistClientGameTest.chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("가설 1 (미검증)")), 1800);
+				context.runOnClient(client -> {
+					if (MineAssistClientGameTest.chatMessages(client).stream().noneMatch(message -> message.content().getString().contains("가설 1 (미검증)"))) {
+						throw new AssertionError("NOT mismatch response arrived without a generated hypothesis; screenshot preserved");
+					}
+				});
 			}
 			context.takeScreenshot("mineassist-redstone-not-mismatch");
 			singleplayer.getServer().runOnServer(server -> server.overworld().setBlock(new BlockPos(1, 4, 0),

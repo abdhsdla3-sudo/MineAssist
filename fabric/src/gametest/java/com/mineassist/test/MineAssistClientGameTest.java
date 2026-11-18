@@ -50,6 +50,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 		reload.join();
 		context.waitFor(client -> client.getOverlay() == null, 600);
 		if (Boolean.getBoolean("mineassist.test.model")) {
+			if (Boolean.getBoolean("mineassist.test.faults")) { RedstoneLearningGameTest.run(context); RedstoneFaultGameTest.run(context); return; }
 			if (Boolean.getBoolean("mineassist.test.reasoning")) { RedstoneLearningGameTest.run(context); }
 			LocalModelGameTest.run(context);
 			return;

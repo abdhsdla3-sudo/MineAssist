@@ -62,7 +62,7 @@
   "label.mineassist.mode.engineering": "구조",
   "label.mineassist.model.disabled": "규칙·지식",
   "label.mineassist.model.generated": "AI 설명",
-  "label.mineassist.model.unavailable": "AI 연결 불가·대체 답변",
+  "label.mineassist.model.unavailable": "AI 설명 미표시·관측 안내",
   "command.mineassist.response.limitation": "참고: %s",
   "command.mineassist.response.stale": "분석 중 차원이 바뀌어 이전 결과를 표시하지 않았습니다. 다시 질문하세요.",
   "hud.mineassist.header": "MineAssist · %s · %s",

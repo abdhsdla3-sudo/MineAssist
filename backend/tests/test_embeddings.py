@@ -194,7 +194,7 @@ class HybridRetrievalTest(unittest.TestCase):
         self.retriever.retrieve("질문 하나", "engineering")
         self.retriever.retrieve("질문 둘", "engineering")
         self.assertEqual(index_calls + 2, len(self.provider.calls))
-        self.assertEqual(len(load_documents()), sum(len(batch) for batch in self.provider.calls[:index_calls]))
+        self.assertEqual(len(self.retriever.semantic_documents), sum(len(batch) for batch in self.provider.calls[:index_calls]))
         self.assertTrue(all(len(batch) <= 16 for batch in self.provider.calls[:index_calls]))
         self.assertEqual(1, len(self.provider.calls[-1]))
 

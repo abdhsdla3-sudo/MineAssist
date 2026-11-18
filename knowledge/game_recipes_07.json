@@ -1,0 +1,1926 @@
+[
+  {
+    "id": "game_recipe_light_gray_bed",
+    "title": "회백색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_bed. 유형: 패턴 제작. 결과: 회백색 침대 (minecraft:light_gray_bed) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / XXX. 기호별 재료: #=회백색 양털 3개; X=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 침대",
+      "Light Gray Bed",
+      "minecraft:light_gray_bed",
+      "light gray bed",
+      "bed",
+      "침대"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_bundle",
+    "title": "회백색 꾸러미",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_bundle. 유형: 아이템 변환 제작. 결과: 회백색 꾸러미 (minecraft:light_gray_bundle) 1개. 입력: 태그 #minecraft:bundles (꾸러미 또는 검은색 꾸러미 또는 파란색 꾸러미 또는 갈색 꾸러미 또는 청록색 꾸러미 또는 회색 꾸러미 또는 초록색 꾸러미 또는 하늘색 꾸러미 외 9종); 추가 재료: 회백색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 꾸러미",
+      "Light Gray Bundle",
+      "minecraft:light_gray_bundle",
+      "light gray bundle"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_bundle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_candle",
+    "title": "회백색 초",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_candle. 유형: 순서 없는 제작. 결과: 회백색 초 (minecraft:light_gray_candle) 1개. 재료(배치 순서 무관): 초 1개; 회백색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 초",
+      "Light Gray Candle",
+      "minecraft:light_gray_candle",
+      "light gray candle"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_candle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_carpet",
+    "title": "회백색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_carpet. 유형: 패턴 제작. 결과: 회백색 양탄자 (minecraft:light_gray_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=회백색 양털 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 양탄자",
+      "Light Gray Carpet",
+      "minecraft:light_gray_carpet",
+      "light gray carpet"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_concrete_powder",
+    "title": "회백색 콘크리트 가루",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_concrete_powder. 유형: 순서 없는 제작. 결과: 회백색 콘크리트 가루 (minecraft:light_gray_concrete_powder) 8개. 재료(배치 순서 무관): 회백색 염료 1개; 모래 4개; 자갈 4개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 콘크리트 가루",
+      "Light Gray Concrete Powder",
+      "minecraft:light_gray_concrete_powder",
+      "light gray concrete powder",
+      "concrete powder",
+      "콘크리트 가루"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_concrete_powder.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_dye_from_azure_bluet",
+    "title": "회백색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_dye_from_azure_bluet. 유형: 순서 없는 제작. 결과: 회백색 염료 (minecraft:light_gray_dye) 1개. 재료(배치 순서 무관): 선애기별꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 염료",
+      "Light Gray Dye",
+      "minecraft:light_gray_dye",
+      "light gray dye from azure bluet"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_dye_from_azure_bluet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_dye_from_black_white_dye",
+    "title": "회백색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_dye_from_black_white_dye. 유형: 순서 없는 제작. 결과: 회백색 염료 (minecraft:light_gray_dye) 3개. 재료(배치 순서 무관): 검은색 염료 1개; 하얀색 염료 2개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 염료",
+      "Light Gray Dye",
+      "minecraft:light_gray_dye",
+      "light gray dye from black white dye"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_dye_from_black_white_dye.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_dye_from_gray_white_dye",
+    "title": "회백색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_dye_from_gray_white_dye. 유형: 순서 없는 제작. 결과: 회백색 염료 (minecraft:light_gray_dye) 2개. 재료(배치 순서 무관): 회색 염료 1개; 하얀색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 염료",
+      "Light Gray Dye",
+      "minecraft:light_gray_dye",
+      "light gray dye from gray white dye"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_dye_from_gray_white_dye.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_dye_from_oxeye_daisy",
+    "title": "회백색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_dye_from_oxeye_daisy. 유형: 순서 없는 제작. 결과: 회백색 염료 (minecraft:light_gray_dye) 1개. 재료(배치 순서 무관): 데이지 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 염료",
+      "Light Gray Dye",
+      "minecraft:light_gray_dye",
+      "light gray dye from oxeye daisy"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_dye_from_oxeye_daisy.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_dye_from_white_tulip",
+    "title": "회백색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_dye_from_white_tulip. 유형: 순서 없는 제작. 결과: 회백색 염료 (minecraft:light_gray_dye) 1개. 재료(배치 순서 무관): 하얀색 튤립 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 염료",
+      "Light Gray Dye",
+      "minecraft:light_gray_dye",
+      "light gray dye from white tulip"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_dye_from_white_tulip.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_glazed_terracotta",
+    "title": "회백색 유광 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_glazed_terracotta. 유형: 화로. 결과: 회백색 유광 테라코타 (minecraft:light_gray_glazed_terracotta) 1개. 입력 재료: 회백색 테라코타. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 유광 테라코타",
+      "Light Gray Glazed Terracotta",
+      "minecraft:light_gray_glazed_terracotta",
+      "light gray glazed terracotta"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_glazed_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_harness",
+    "title": "회백색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_harness. 유형: 패턴 제작. 결과: 회백색 하네스 (minecraft:light_gray_harness) 1개. 패턴(위에서 아래, ·는 빈 칸): LLL / G#G. 기호별 재료: L=가죽 3개; G=유리 2개; #=회백색 양털 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 하네스",
+      "Light Gray Harness",
+      "minecraft:light_gray_harness",
+      "light gray harness"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_shulker_box",
+    "title": "회백색 셜커 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_shulker_box. 유형: 아이템 변환 제작. 결과: 회백색 셜커 상자 (minecraft:light_gray_shulker_box) 1개. 입력: 태그 #minecraft:shulker_boxes (셜커 상자 또는 검은색 셜커 상자 또는 파란색 셜커 상자 또는 갈색 셜커 상자 또는 청록색 셜커 상자 또는 회색 셜커 상자 또는 초록색 셜커 상자 또는 하늘색 셜커 상자 외 9종); 추가 재료: 회백색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 셜커 상자",
+      "Light Gray Shulker Box",
+      "minecraft:light_gray_shulker_box",
+      "light gray shulker box"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_shulker_box.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_stained_glass",
+    "title": "회백색 색유리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_stained_glass. 유형: 패턴 제작. 결과: 회백색 색유리 (minecraft:light_gray_stained_glass) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=유리 8개; X=회백색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 색유리",
+      "Light Gray Stained Glass",
+      "minecraft:light_gray_stained_glass",
+      "light gray stained glass",
+      "stained glass",
+      "색유리"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_stained_glass.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_stained_glass_pane",
+    "title": "회백색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_stained_glass_pane. 유형: 패턴 제작. 결과: 회백색 색유리 판 (minecraft:light_gray_stained_glass_pane) 16개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=회백색 색유리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 색유리 판",
+      "Light Gray Stained Glass Pane",
+      "minecraft:light_gray_stained_glass_pane",
+      "light gray stained glass pane"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_stained_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_stained_glass_pane_from_glass_pane",
+    "title": "회백색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_stained_glass_pane_from_glass_pane. 유형: 패턴 제작. 결과: 회백색 색유리 판 (minecraft:light_gray_stained_glass_pane) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #$# / ###. 기호별 재료: #=유리판 8개; $=회백색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 색유리 판",
+      "Light Gray Stained Glass Pane",
+      "minecraft:light_gray_stained_glass_pane",
+      "light gray stained glass pane from glass pane"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_stained_glass_pane_from_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_gray_terracotta",
+    "title": "회백색 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_gray_terracotta. 유형: 패턴 제작. 결과: 회백색 테라코타 (minecraft:light_gray_terracotta) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=테라코타 8개; X=회백색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 테라코타",
+      "Light Gray Terracotta",
+      "minecraft:light_gray_terracotta",
+      "light gray terracotta"
+    ],
+    "resource": "data/minecraft/recipe/light_gray_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_light_weighted_pressure_plate",
+    "title": "경형 무게 압력판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 light_weighted_pressure_plate. 유형: 패턴 제작. 결과: 경형 무게 압력판 (minecraft:light_weighted_pressure_plate) 1개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=금 주괴 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "경형 무게 압력판",
+      "Light Weighted Pressure Plate",
+      "minecraft:light_weighted_pressure_plate",
+      "light weighted pressure plate"
+    ],
+    "resource": "data/minecraft/recipe/light_weighted_pressure_plate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lightning_rod",
+    "title": "피뢰침",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lightning_rod. 유형: 패턴 제작. 결과: 피뢰침 (minecraft:lightning_rod) 1개. 패턴(위에서 아래, ·는 빈 칸): # / # / #. 기호별 재료: #=구리 주괴 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "피뢰침",
+      "Lightning Rod",
+      "minecraft:lightning_rod",
+      "lightning rod"
+    ],
+    "resource": "data/minecraft/recipe/lightning_rod.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_banner",
+    "title": "연두색 현수막",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_banner. 유형: 패턴 제작. 결과: 연두색 현수막 (minecraft:lime_banner) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·|·. 기호별 재료: #=연두색 양털 6개; |=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 현수막",
+      "Lime Banner",
+      "minecraft:lime_banner",
+      "lime banner"
+    ],
+    "resource": "data/minecraft/recipe/lime_banner.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_bed",
+    "title": "연두색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_bed. 유형: 패턴 제작. 결과: 연두색 침대 (minecraft:lime_bed) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / XXX. 기호별 재료: #=연두색 양털 3개; X=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 침대",
+      "Lime Bed",
+      "minecraft:lime_bed",
+      "lime bed",
+      "bed",
+      "침대"
+    ],
+    "resource": "data/minecraft/recipe/lime_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_bundle",
+    "title": "연두색 꾸러미",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_bundle. 유형: 아이템 변환 제작. 결과: 연두색 꾸러미 (minecraft:lime_bundle) 1개. 입력: 태그 #minecraft:bundles (꾸러미 또는 검은색 꾸러미 또는 파란색 꾸러미 또는 갈색 꾸러미 또는 청록색 꾸러미 또는 회색 꾸러미 또는 초록색 꾸러미 또는 하늘색 꾸러미 외 9종); 추가 재료: 연두색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 꾸러미",
+      "Lime Bundle",
+      "minecraft:lime_bundle",
+      "lime bundle"
+    ],
+    "resource": "data/minecraft/recipe/lime_bundle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_candle",
+    "title": "연두색 초",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_candle. 유형: 순서 없는 제작. 결과: 연두색 초 (minecraft:lime_candle) 1개. 재료(배치 순서 무관): 초 1개; 연두색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 초",
+      "Lime Candle",
+      "minecraft:lime_candle",
+      "lime candle"
+    ],
+    "resource": "data/minecraft/recipe/lime_candle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_carpet",
+    "title": "연두색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_carpet. 유형: 패턴 제작. 결과: 연두색 양탄자 (minecraft:lime_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=연두색 양털 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 양탄자",
+      "Lime Carpet",
+      "minecraft:lime_carpet",
+      "lime carpet"
+    ],
+    "resource": "data/minecraft/recipe/lime_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_concrete_powder",
+    "title": "연두색 콘크리트 가루",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_concrete_powder. 유형: 순서 없는 제작. 결과: 연두색 콘크리트 가루 (minecraft:lime_concrete_powder) 8개. 재료(배치 순서 무관): 연두색 염료 1개; 모래 4개; 자갈 4개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 콘크리트 가루",
+      "Lime Concrete Powder",
+      "minecraft:lime_concrete_powder",
+      "lime concrete powder",
+      "concrete powder",
+      "콘크리트 가루"
+    ],
+    "resource": "data/minecraft/recipe/lime_concrete_powder.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_dye",
+    "title": "연두색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_dye. 유형: 순서 없는 제작. 결과: 연두색 염료 (minecraft:lime_dye) 2개. 재료(배치 순서 무관): 초록색 염료 1개; 하얀색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 염료",
+      "Lime Dye",
+      "minecraft:lime_dye",
+      "lime dye"
+    ],
+    "resource": "data/minecraft/recipe/lime_dye.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_dye_from_smelting",
+    "title": "연두색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_dye_from_smelting. 유형: 화로. 결과: 연두색 염료 (minecraft:lime_dye) 1개. 입력 재료: 불우렁쉥이. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 염료",
+      "Lime Dye",
+      "minecraft:lime_dye",
+      "lime dye from smelting"
+    ],
+    "resource": "data/minecraft/recipe/lime_dye_from_smelting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_glazed_terracotta",
+    "title": "연두색 유광 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_glazed_terracotta. 유형: 화로. 결과: 연두색 유광 테라코타 (minecraft:lime_glazed_terracotta) 1개. 입력 재료: 연두색 테라코타. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 유광 테라코타",
+      "Lime Glazed Terracotta",
+      "minecraft:lime_glazed_terracotta",
+      "lime glazed terracotta"
+    ],
+    "resource": "data/minecraft/recipe/lime_glazed_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_harness",
+    "title": "연두색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_harness. 유형: 패턴 제작. 결과: 연두색 하네스 (minecraft:lime_harness) 1개. 패턴(위에서 아래, ·는 빈 칸): LLL / G#G. 기호별 재료: L=가죽 3개; G=유리 2개; #=연두색 양털 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 하네스",
+      "Lime Harness",
+      "minecraft:lime_harness",
+      "lime harness"
+    ],
+    "resource": "data/minecraft/recipe/lime_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_shulker_box",
+    "title": "연두색 셜커 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_shulker_box. 유형: 아이템 변환 제작. 결과: 연두색 셜커 상자 (minecraft:lime_shulker_box) 1개. 입력: 태그 #minecraft:shulker_boxes (셜커 상자 또는 검은색 셜커 상자 또는 파란색 셜커 상자 또는 갈색 셜커 상자 또는 청록색 셜커 상자 또는 회색 셜커 상자 또는 초록색 셜커 상자 또는 하늘색 셜커 상자 외 9종); 추가 재료: 연두색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 셜커 상자",
+      "Lime Shulker Box",
+      "minecraft:lime_shulker_box",
+      "lime shulker box"
+    ],
+    "resource": "data/minecraft/recipe/lime_shulker_box.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_stained_glass",
+    "title": "연두색 색유리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_stained_glass. 유형: 패턴 제작. 결과: 연두색 색유리 (minecraft:lime_stained_glass) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=유리 8개; X=연두색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 색유리",
+      "Lime Stained Glass",
+      "minecraft:lime_stained_glass",
+      "lime stained glass",
+      "stained glass",
+      "색유리"
+    ],
+    "resource": "data/minecraft/recipe/lime_stained_glass.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_stained_glass_pane",
+    "title": "연두색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_stained_glass_pane. 유형: 패턴 제작. 결과: 연두색 색유리 판 (minecraft:lime_stained_glass_pane) 16개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=연두색 색유리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 색유리 판",
+      "Lime Stained Glass Pane",
+      "minecraft:lime_stained_glass_pane",
+      "lime stained glass pane"
+    ],
+    "resource": "data/minecraft/recipe/lime_stained_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_stained_glass_pane_from_glass_pane",
+    "title": "연두색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_stained_glass_pane_from_glass_pane. 유형: 패턴 제작. 결과: 연두색 색유리 판 (minecraft:lime_stained_glass_pane) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #$# / ###. 기호별 재료: #=유리판 8개; $=연두색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 색유리 판",
+      "Lime Stained Glass Pane",
+      "minecraft:lime_stained_glass_pane",
+      "lime stained glass pane from glass pane"
+    ],
+    "resource": "data/minecraft/recipe/lime_stained_glass_pane_from_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lime_terracotta",
+    "title": "연두색 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lime_terracotta. 유형: 패턴 제작. 결과: 연두색 테라코타 (minecraft:lime_terracotta) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=테라코타 8개; X=연두색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 테라코타",
+      "Lime Terracotta",
+      "minecraft:lime_terracotta",
+      "lime terracotta"
+    ],
+    "resource": "data/minecraft/recipe/lime_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_lodestone",
+    "title": "자석석",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 lodestone. 유형: 패턴 제작. 결과: 자석석 (minecraft:lodestone) 1개. 패턴(위에서 아래, ·는 빈 칸): SSS / S#S / SSS. 기호별 재료: S=조각된 석재 벽돌 8개; #=철 주괴 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자석석",
+      "Lodestone",
+      "minecraft:lodestone",
+      "lodestone"
+    ],
+    "resource": "data/minecraft/recipe/lodestone.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_loom",
+    "title": "베틀",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 loom. 유형: 패턴 제작. 결과: 베틀 (minecraft:loom) 1개. 패턴(위에서 아래, ·는 빈 칸): @@ / ##. 기호별 재료: @=실 2개; #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "베틀",
+      "Loom",
+      "minecraft:loom",
+      "loom"
+    ],
+    "resource": "data/minecraft/recipe/loom.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mace",
+    "title": "철퇴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mace. 유형: 패턴 제작. 결과: 철퇴 (minecraft:mace) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#· / ·I·. 기호별 재료: #=무거운 코어 1개; I=브리즈 막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "철퇴",
+      "Mace",
+      "minecraft:mace",
+      "mace"
+    ],
+    "resource": "data/minecraft/recipe/mace.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_banner",
+    "title": "자홍색 현수막",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_banner. 유형: 패턴 제작. 결과: 자홍색 현수막 (minecraft:magenta_banner) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·|·. 기호별 재료: #=자홍색 양털 6개; |=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 현수막",
+      "Magenta Banner",
+      "minecraft:magenta_banner",
+      "magenta banner"
+    ],
+    "resource": "data/minecraft/recipe/magenta_banner.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_bed",
+    "title": "자홍색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_bed. 유형: 패턴 제작. 결과: 자홍색 침대 (minecraft:magenta_bed) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / XXX. 기호별 재료: #=자홍색 양털 3개; X=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 침대",
+      "Magenta Bed",
+      "minecraft:magenta_bed",
+      "magenta bed",
+      "bed",
+      "침대"
+    ],
+    "resource": "data/minecraft/recipe/magenta_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_bundle",
+    "title": "자홍색 꾸러미",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_bundle. 유형: 아이템 변환 제작. 결과: 자홍색 꾸러미 (minecraft:magenta_bundle) 1개. 입력: 태그 #minecraft:bundles (꾸러미 또는 검은색 꾸러미 또는 파란색 꾸러미 또는 갈색 꾸러미 또는 청록색 꾸러미 또는 회색 꾸러미 또는 초록색 꾸러미 또는 하늘색 꾸러미 외 9종); 추가 재료: 자홍색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 꾸러미",
+      "Magenta Bundle",
+      "minecraft:magenta_bundle",
+      "magenta bundle"
+    ],
+    "resource": "data/minecraft/recipe/magenta_bundle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_candle",
+    "title": "자홍색 초",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_candle. 유형: 순서 없는 제작. 결과: 자홍색 초 (minecraft:magenta_candle) 1개. 재료(배치 순서 무관): 초 1개; 자홍색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 초",
+      "Magenta Candle",
+      "minecraft:magenta_candle",
+      "magenta candle"
+    ],
+    "resource": "data/minecraft/recipe/magenta_candle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_carpet",
+    "title": "자홍색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_carpet. 유형: 패턴 제작. 결과: 자홍색 양탄자 (minecraft:magenta_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=자홍색 양털 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 양탄자",
+      "Magenta Carpet",
+      "minecraft:magenta_carpet",
+      "magenta carpet"
+    ],
+    "resource": "data/minecraft/recipe/magenta_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_concrete_powder",
+    "title": "자홍색 콘크리트 가루",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_concrete_powder. 유형: 순서 없는 제작. 결과: 자홍색 콘크리트 가루 (minecraft:magenta_concrete_powder) 8개. 재료(배치 순서 무관): 자홍색 염료 1개; 모래 4개; 자갈 4개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 콘크리트 가루",
+      "Magenta Concrete Powder",
+      "minecraft:magenta_concrete_powder",
+      "magenta concrete powder",
+      "concrete powder",
+      "콘크리트 가루"
+    ],
+    "resource": "data/minecraft/recipe/magenta_concrete_powder.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_dye_from_allium",
+    "title": "자홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_dye_from_allium. 유형: 순서 없는 제작. 결과: 자홍색 염료 (minecraft:magenta_dye) 1개. 재료(배치 순서 무관): 알리움 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 염료",
+      "Magenta Dye",
+      "minecraft:magenta_dye",
+      "magenta dye from allium"
+    ],
+    "resource": "data/minecraft/recipe/magenta_dye_from_allium.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_dye_from_blue_red_pink",
+    "title": "자홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_dye_from_blue_red_pink. 유형: 순서 없는 제작. 결과: 자홍색 염료 (minecraft:magenta_dye) 3개. 재료(배치 순서 무관): 파란색 염료 1개; 빨간색 염료 1개; 분홍색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 염료",
+      "Magenta Dye",
+      "minecraft:magenta_dye",
+      "magenta dye from blue red pink"
+    ],
+    "resource": "data/minecraft/recipe/magenta_dye_from_blue_red_pink.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_dye_from_blue_red_white_dye",
+    "title": "자홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_dye_from_blue_red_white_dye. 유형: 순서 없는 제작. 결과: 자홍색 염료 (minecraft:magenta_dye) 4개. 재료(배치 순서 무관): 파란색 염료 1개; 빨간색 염료 2개; 하얀색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 염료",
+      "Magenta Dye",
+      "minecraft:magenta_dye",
+      "magenta dye from blue red white dye"
+    ],
+    "resource": "data/minecraft/recipe/magenta_dye_from_blue_red_white_dye.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_dye_from_lilac",
+    "title": "자홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_dye_from_lilac. 유형: 순서 없는 제작. 결과: 자홍색 염료 (minecraft:magenta_dye) 2개. 재료(배치 순서 무관): 라일락 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 염료",
+      "Magenta Dye",
+      "minecraft:magenta_dye",
+      "magenta dye from lilac"
+    ],
+    "resource": "data/minecraft/recipe/magenta_dye_from_lilac.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_dye_from_purple_and_pink",
+    "title": "자홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_dye_from_purple_and_pink. 유형: 순서 없는 제작. 결과: 자홍색 염료 (minecraft:magenta_dye) 2개. 재료(배치 순서 무관): 보라색 염료 1개; 분홍색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 염료",
+      "Magenta Dye",
+      "minecraft:magenta_dye",
+      "magenta dye from purple and pink"
+    ],
+    "resource": "data/minecraft/recipe/magenta_dye_from_purple_and_pink.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_glazed_terracotta",
+    "title": "자홍색 유광 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_glazed_terracotta. 유형: 화로. 결과: 자홍색 유광 테라코타 (minecraft:magenta_glazed_terracotta) 1개. 입력 재료: 자홍색 테라코타. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 유광 테라코타",
+      "Magenta Glazed Terracotta",
+      "minecraft:magenta_glazed_terracotta",
+      "magenta glazed terracotta"
+    ],
+    "resource": "data/minecraft/recipe/magenta_glazed_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_harness",
+    "title": "자홍색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_harness. 유형: 패턴 제작. 결과: 자홍색 하네스 (minecraft:magenta_harness) 1개. 패턴(위에서 아래, ·는 빈 칸): LLL / G#G. 기호별 재료: L=가죽 3개; G=유리 2개; #=자홍색 양털 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 하네스",
+      "Magenta Harness",
+      "minecraft:magenta_harness",
+      "magenta harness"
+    ],
+    "resource": "data/minecraft/recipe/magenta_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_shulker_box",
+    "title": "자홍색 셜커 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_shulker_box. 유형: 아이템 변환 제작. 결과: 자홍색 셜커 상자 (minecraft:magenta_shulker_box) 1개. 입력: 태그 #minecraft:shulker_boxes (셜커 상자 또는 검은색 셜커 상자 또는 파란색 셜커 상자 또는 갈색 셜커 상자 또는 청록색 셜커 상자 또는 회색 셜커 상자 또는 초록색 셜커 상자 또는 하늘색 셜커 상자 외 9종); 추가 재료: 자홍색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 셜커 상자",
+      "Magenta Shulker Box",
+      "minecraft:magenta_shulker_box",
+      "magenta shulker box"
+    ],
+    "resource": "data/minecraft/recipe/magenta_shulker_box.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_stained_glass",
+    "title": "자홍색 색유리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_stained_glass. 유형: 패턴 제작. 결과: 자홍색 색유리 (minecraft:magenta_stained_glass) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=유리 8개; X=자홍색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 색유리",
+      "Magenta Stained Glass",
+      "minecraft:magenta_stained_glass",
+      "magenta stained glass",
+      "stained glass",
+      "색유리"
+    ],
+    "resource": "data/minecraft/recipe/magenta_stained_glass.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_stained_glass_pane",
+    "title": "자홍색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_stained_glass_pane. 유형: 패턴 제작. 결과: 자홍색 색유리 판 (minecraft:magenta_stained_glass_pane) 16개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=자홍색 색유리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 색유리 판",
+      "Magenta Stained Glass Pane",
+      "minecraft:magenta_stained_glass_pane",
+      "magenta stained glass pane"
+    ],
+    "resource": "data/minecraft/recipe/magenta_stained_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_stained_glass_pane_from_glass_pane",
+    "title": "자홍색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_stained_glass_pane_from_glass_pane. 유형: 패턴 제작. 결과: 자홍색 색유리 판 (minecraft:magenta_stained_glass_pane) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #$# / ###. 기호별 재료: #=유리판 8개; $=자홍색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 색유리 판",
+      "Magenta Stained Glass Pane",
+      "minecraft:magenta_stained_glass_pane",
+      "magenta stained glass pane from glass pane"
+    ],
+    "resource": "data/minecraft/recipe/magenta_stained_glass_pane_from_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magenta_terracotta",
+    "title": "자홍색 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magenta_terracotta. 유형: 패턴 제작. 결과: 자홍색 테라코타 (minecraft:magenta_terracotta) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=테라코타 8개; X=자홍색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 테라코타",
+      "Magenta Terracotta",
+      "minecraft:magenta_terracotta",
+      "magenta terracotta"
+    ],
+    "resource": "data/minecraft/recipe/magenta_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magma_block",
+    "title": "마그마 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magma_block. 유형: 패턴 제작. 결과: 마그마 블록 (minecraft:magma_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=마그마 크림 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "마그마 블록",
+      "Magma Block",
+      "minecraft:magma_block",
+      "magma block"
+    ],
+    "resource": "data/minecraft/recipe/magma_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_magma_cream",
+    "title": "마그마 크림",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 magma_cream. 유형: 순서 없는 제작. 결과: 마그마 크림 (minecraft:magma_cream) 1개. 재료(배치 순서 무관): 블레이즈 가루 1개; 슬라임볼 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "마그마 크림",
+      "Magma Cream",
+      "minecraft:magma_cream",
+      "magma cream"
+    ],
+    "resource": "data/minecraft/recipe/magma_cream.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_boat",
+    "title": "맹그로브나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_boat. 유형: 패턴 제작. 결과: 맹그로브나무 보트 (minecraft:mangrove_boat) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / ###. 기호별 재료: #=맹그로브나무 판자 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 보트",
+      "Mangrove Boat",
+      "minecraft:mangrove_boat",
+      "mangrove boat",
+      "boat",
+      "보트"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_button",
+    "title": "맹그로브나무 버튼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_button. 유형: 순서 없는 제작. 결과: 맹그로브나무 버튼 (minecraft:mangrove_button) 1개. 재료(배치 순서 무관): 맹그로브나무 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 버튼",
+      "Mangrove Button",
+      "minecraft:mangrove_button",
+      "mangrove button"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_button.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_chest_boat",
+    "title": "상자가 실린 맹그로브나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 맹그로브나무 보트 (minecraft:mangrove_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 맹그로브나무 보트 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "상자가 실린 맹그로브나무 보트",
+      "Mangrove Boat with Chest",
+      "minecraft:mangrove_chest_boat",
+      "mangrove chest boat",
+      "chest boat",
+      "상자가 실린 보트"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_chest_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_door",
+    "title": "맹그로브나무 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_door. 유형: 패턴 제작. 결과: 맹그로브나무 문 (minecraft:mangrove_door) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ## / ##. 기호별 재료: #=맹그로브나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 문",
+      "Mangrove Door",
+      "minecraft:mangrove_door",
+      "mangrove door"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_door.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_fence",
+    "title": "맹그로브나무 울타리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_fence. 유형: 패턴 제작. 결과: 맹그로브나무 울타리 (minecraft:mangrove_fence) 3개. 패턴(위에서 아래, ·는 빈 칸): W#W / W#W. 기호별 재료: W=맹그로브나무 판자 4개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 울타리",
+      "Mangrove Fence",
+      "minecraft:mangrove_fence",
+      "mangrove fence"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_fence.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_fence_gate",
+    "title": "맹그로브나무 울타리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_fence_gate. 유형: 패턴 제작. 결과: 맹그로브나무 울타리 문 (minecraft:mangrove_fence_gate) 1개. 패턴(위에서 아래, ·는 빈 칸): #W# / #W#. 기호별 재료: #=막대기 4개; W=맹그로브나무 판자 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 울타리 문",
+      "Mangrove Fence Gate",
+      "minecraft:mangrove_fence_gate",
+      "mangrove fence gate"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_fence_gate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_hanging_sign",
+    "title": "맹그로브나무 매다는 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_hanging_sign. 유형: 패턴 제작. 결과: 맹그로브나무 매다는 표지판 (minecraft:mangrove_hanging_sign) 6개. 패턴(위에서 아래, ·는 빈 칸): X·X / ### / ###. 기호별 재료: X=철 사슬 2개; #=껍질 벗긴 맹그로브나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 매다는 표지판",
+      "Mangrove Hanging Sign",
+      "minecraft:mangrove_hanging_sign",
+      "mangrove hanging sign"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_hanging_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_planks",
+    "title": "맹그로브나무 판자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_planks. 유형: 순서 없는 제작. 결과: 맹그로브나무 판자 (minecraft:mangrove_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:mangrove_logs (맹그로브나무 원목 또는 맹그로브나무 또는 껍질 벗긴 맹그로브나무 원목 또는 껍질 벗긴 맹그로브나무) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 판자",
+      "Mangrove Planks",
+      "minecraft:mangrove_planks",
+      "mangrove planks",
+      "planks",
+      "판자"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_planks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_pressure_plate",
+    "title": "맹그로브나무 압력판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_pressure_plate. 유형: 패턴 제작. 결과: 맹그로브나무 압력판 (minecraft:mangrove_pressure_plate) 1개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=맹그로브나무 판자 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 압력판",
+      "Mangrove Pressure Plate",
+      "minecraft:mangrove_pressure_plate",
+      "mangrove pressure plate"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_pressure_plate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_shelf",
+    "title": "맹그로브나무 선반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_shelf. 유형: 패턴 제작. 결과: 맹그로브나무 선반 (minecraft:mangrove_shelf) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ··· / ###. 기호별 재료: #=껍질 벗긴 맹그로브나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 선반",
+      "Mangrove Shelf",
+      "minecraft:mangrove_shelf",
+      "mangrove shelf"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_shelf.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_sign",
+    "title": "맹그로브나무 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_sign. 유형: 패턴 제작. 결과: 맹그로브나무 표지판 (minecraft:mangrove_sign) 3개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·X·. 기호별 재료: #=맹그로브나무 판자 6개; X=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 표지판",
+      "Mangrove Sign",
+      "minecraft:mangrove_sign",
+      "mangrove sign"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_slab",
+    "title": "맹그로브나무 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_slab. 유형: 패턴 제작. 결과: 맹그로브나무 반 블록 (minecraft:mangrove_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=맹그로브나무 판자 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 반 블록",
+      "Mangrove Slab",
+      "minecraft:mangrove_slab",
+      "mangrove slab"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_stairs",
+    "title": "맹그로브나무 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_stairs. 유형: 패턴 제작. 결과: 맹그로브나무 계단 (minecraft:mangrove_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=맹그로브나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 계단",
+      "Mangrove Stairs",
+      "minecraft:mangrove_stairs",
+      "mangrove stairs"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_trapdoor",
+    "title": "맹그로브나무 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_trapdoor. 유형: 패턴 제작. 결과: 맹그로브나무 다락문 (minecraft:mangrove_trapdoor) 2개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=맹그로브나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무 다락문",
+      "Mangrove Trapdoor",
+      "minecraft:mangrove_trapdoor",
+      "mangrove trapdoor"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_trapdoor.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mangrove_wood",
+    "title": "맹그로브나무",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mangrove_wood. 유형: 패턴 제작. 결과: 맹그로브나무 (minecraft:mangrove_wood) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=맹그로브나무 원목 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "맹그로브나무",
+      "Mangrove Wood",
+      "minecraft:mangrove_wood",
+      "mangrove wood"
+    ],
+    "resource": "data/minecraft/recipe/mangrove_wood.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_map",
+    "title": "빈 지도",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 map. 유형: 패턴 제작. 결과: 빈 지도 (minecraft:map) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=종이 8개; X=나침반 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "빈 지도",
+      "Empty Map",
+      "minecraft:map",
+      "map"
+    ],
+    "resource": "data/minecraft/recipe/map.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_map_cloning",
+    "title": "동적 제작법: map cloning",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_special_mapcloning",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 map_cloning. 유형: crafting_special_mapcloning. 이 항목은 특수·동적 제작법입니다. 정적 리소스만으로 최종 결과·수량·모든 조건을 확정하지 않으며 실제 게임의 제작 판정이 필요합니다.",
+    "keywords": [
+      "map_cloning",
+      "map cloning",
+      "crafting_special_mapcloning",
+      "지도 복제"
+    ],
+    "resource": "data/minecraft/recipe/map_cloning.json",
+    "result_kind": "dynamic_notice"
+  },
+  {
+    "id": "game_recipe_map_extending",
+    "title": "동적 제작법: map extending",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_special_mapextending",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 map_extending. 유형: crafting_special_mapextending. 이 항목은 특수·동적 제작법입니다. 정적 리소스만으로 최종 결과·수량·모든 조건을 확정하지 않으며 실제 게임의 제작 판정이 필요합니다.",
+    "keywords": [
+      "map_extending",
+      "map extending",
+      "crafting_special_mapextending",
+      "지도 확장"
+    ],
+    "resource": "data/minecraft/recipe/map_extending.json",
+    "result_kind": "dynamic_notice"
+  },
+  {
+    "id": "game_recipe_melon",
+    "title": "수박",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 melon. 유형: 순서 없는 제작. 결과: 수박 (minecraft:melon) 1개. 재료(배치 순서 무관): 수박 조각 9개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "수박",
+      "Melon",
+      "minecraft:melon",
+      "melon"
+    ],
+    "resource": "data/minecraft/recipe/melon.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_melon_seeds",
+    "title": "수박씨",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 melon_seeds. 유형: 순서 없는 제작. 결과: 수박씨 (minecraft:melon_seeds) 1개. 재료(배치 순서 무관): 수박 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "수박씨",
+      "Melon Seeds",
+      "minecraft:melon_seeds",
+      "melon seeds"
+    ],
+    "resource": "data/minecraft/recipe/melon_seeds.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_minecart",
+    "title": "광산 수레",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 minecart. 유형: 패턴 제작. 결과: 광산 수레 (minecraft:minecart) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / ###. 기호별 재료: #=철 주괴 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "광산 수레",
+      "Minecart",
+      "minecraft:minecart",
+      "minecart"
+    ],
+    "resource": "data/minecraft/recipe/minecart.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mojang_banner_pattern",
+    "title": "현수막 무늬",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mojang_banner_pattern. 유형: 순서 없는 제작. 결과: 현수막 무늬 (minecraft:mojang_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 마법이 부여된 황금 사과 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "현수막 무늬",
+      "Banner Pattern",
+      "minecraft:mojang_banner_pattern",
+      "mojang banner pattern"
+    ],
+    "resource": "data/minecraft/recipe/mojang_banner_pattern.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_moss_carpet",
+    "title": "이끼 바닥",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 moss_carpet. 유형: 패턴 제작. 결과: 이끼 바닥 (minecraft:moss_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=이끼 블록 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 바닥",
+      "Moss Carpet",
+      "minecraft:moss_carpet",
+      "moss carpet"
+    ],
+    "resource": "data/minecraft/recipe/moss_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_from_moss_block",
+    "title": "이끼 낀 조약돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_from_moss_block. 유형: 순서 없는 제작. 결과: 이끼 낀 조약돌 (minecraft:mossy_cobblestone) 1개. 재료(배치 순서 무관): 조약돌 1개; 이끼 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌",
+      "Mossy Cobblestone",
+      "minecraft:mossy_cobblestone",
+      "mossy cobblestone from moss block"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_from_moss_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_from_vine",
+    "title": "이끼 낀 조약돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_from_vine. 유형: 순서 없는 제작. 결과: 이끼 낀 조약돌 (minecraft:mossy_cobblestone) 1개. 재료(배치 순서 무관): 조약돌 1개; 덩굴 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌",
+      "Mossy Cobblestone",
+      "minecraft:mossy_cobblestone",
+      "mossy cobblestone from vine"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_from_vine.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_slab",
+    "title": "이끼 낀 조약돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_slab. 유형: 패턴 제작. 결과: 이끼 낀 조약돌 반 블록 (minecraft:mossy_cobblestone_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=이끼 낀 조약돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌 반 블록",
+      "Mossy Cobblestone Slab",
+      "minecraft:mossy_cobblestone_slab",
+      "mossy cobblestone slab"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_slab_from_mossy_cobblestone_stonecutting",
+    "title": "이끼 낀 조약돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_slab_from_mossy_cobblestone_stonecutting. 유형: 석재 절단기. 결과: 이끼 낀 조약돌 반 블록 (minecraft:mossy_cobblestone_slab) 2개. 입력 재료: 이끼 낀 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌 반 블록",
+      "Mossy Cobblestone Slab",
+      "minecraft:mossy_cobblestone_slab",
+      "mossy cobblestone slab from mossy cobblestone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_slab_from_mossy_cobblestone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_stairs",
+    "title": "이끼 낀 조약돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_stairs. 유형: 패턴 제작. 결과: 이끼 낀 조약돌 계단 (minecraft:mossy_cobblestone_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=이끼 낀 조약돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌 계단",
+      "Mossy Cobblestone Stairs",
+      "minecraft:mossy_cobblestone_stairs",
+      "mossy cobblestone stairs"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_stairs_from_mossy_cobblestone_stonecutting",
+    "title": "이끼 낀 조약돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_stairs_from_mossy_cobblestone_stonecutting. 유형: 석재 절단기. 결과: 이끼 낀 조약돌 계단 (minecraft:mossy_cobblestone_stairs) 1개. 입력 재료: 이끼 낀 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌 계단",
+      "Mossy Cobblestone Stairs",
+      "minecraft:mossy_cobblestone_stairs",
+      "mossy cobblestone stairs from mossy cobblestone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_stairs_from_mossy_cobblestone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_wall",
+    "title": "이끼 낀 조약돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_wall. 유형: 패턴 제작. 결과: 이끼 낀 조약돌 담장 (minecraft:mossy_cobblestone_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=이끼 낀 조약돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌 담장",
+      "Mossy Cobblestone Wall",
+      "minecraft:mossy_cobblestone_wall",
+      "mossy cobblestone wall"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_cobblestone_wall_from_mossy_cobblestone_stonecutting",
+    "title": "이끼 낀 조약돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_cobblestone_wall_from_mossy_cobblestone_stonecutting. 유형: 석재 절단기. 결과: 이끼 낀 조약돌 담장 (minecraft:mossy_cobblestone_wall) 1개. 입력 재료: 이끼 낀 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 조약돌 담장",
+      "Mossy Cobblestone Wall",
+      "minecraft:mossy_cobblestone_wall",
+      "mossy cobblestone wall from mossy cobblestone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mossy_cobblestone_wall_from_mossy_cobblestone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_brick_slab",
+    "title": "이끼 낀 석재 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_brick_slab. 유형: 패턴 제작. 결과: 이끼 낀 석재 벽돌 반 블록 (minecraft:mossy_stone_brick_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=이끼 낀 석재 벽돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌 반 블록",
+      "Mossy Stone Brick Slab",
+      "minecraft:mossy_stone_brick_slab",
+      "mossy stone brick slab"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_brick_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_brick_slab_from_mossy_stone_brick_stonecutting",
+    "title": "이끼 낀 석재 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_brick_slab_from_mossy_stone_brick_stonecutting. 유형: 석재 절단기. 결과: 이끼 낀 석재 벽돌 반 블록 (minecraft:mossy_stone_brick_slab) 2개. 입력 재료: 이끼 낀 석재 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌 반 블록",
+      "Mossy Stone Brick Slab",
+      "minecraft:mossy_stone_brick_slab",
+      "mossy stone brick slab from mossy stone brick stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_brick_slab_from_mossy_stone_brick_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_brick_stairs",
+    "title": "이끼 낀 석재 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_brick_stairs. 유형: 패턴 제작. 결과: 이끼 낀 석재 벽돌 계단 (minecraft:mossy_stone_brick_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=이끼 낀 석재 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌 계단",
+      "Mossy Stone Brick Stairs",
+      "minecraft:mossy_stone_brick_stairs",
+      "mossy stone brick stairs"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_brick_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_brick_stairs_from_mossy_stone_brick_stonecutting",
+    "title": "이끼 낀 석재 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_brick_stairs_from_mossy_stone_brick_stonecutting. 유형: 석재 절단기. 결과: 이끼 낀 석재 벽돌 계단 (minecraft:mossy_stone_brick_stairs) 1개. 입력 재료: 이끼 낀 석재 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌 계단",
+      "Mossy Stone Brick Stairs",
+      "minecraft:mossy_stone_brick_stairs",
+      "mossy stone brick stairs from mossy stone brick stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_brick_stairs_from_mossy_stone_brick_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_brick_wall",
+    "title": "이끼 낀 석재 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_brick_wall. 유형: 패턴 제작. 결과: 이끼 낀 석재 벽돌 담장 (minecraft:mossy_stone_brick_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=이끼 낀 석재 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌 담장",
+      "Mossy Stone Brick Wall",
+      "minecraft:mossy_stone_brick_wall",
+      "mossy stone brick wall"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_brick_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_brick_wall_from_mossy_stone_brick_stonecutting",
+    "title": "이끼 낀 석재 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_brick_wall_from_mossy_stone_brick_stonecutting. 유형: 석재 절단기. 결과: 이끼 낀 석재 벽돌 담장 (minecraft:mossy_stone_brick_wall) 1개. 입력 재료: 이끼 낀 석재 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌 담장",
+      "Mossy Stone Brick Wall",
+      "minecraft:mossy_stone_brick_wall",
+      "mossy stone brick wall from mossy stone brick stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_brick_wall_from_mossy_stone_brick_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_bricks_from_moss_block",
+    "title": "이끼 낀 석재 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_bricks_from_moss_block. 유형: 순서 없는 제작. 결과: 이끼 낀 석재 벽돌 (minecraft:mossy_stone_bricks) 1개. 재료(배치 순서 무관): 석재 벽돌 1개; 이끼 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌",
+      "Mossy Stone Bricks",
+      "minecraft:mossy_stone_bricks",
+      "mossy stone bricks from moss block"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_bricks_from_moss_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mossy_stone_bricks_from_vine",
+    "title": "이끼 낀 석재 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mossy_stone_bricks_from_vine. 유형: 순서 없는 제작. 결과: 이끼 낀 석재 벽돌 (minecraft:mossy_stone_bricks) 1개. 재료(배치 순서 무관): 석재 벽돌 1개; 덩굴 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "이끼 낀 석재 벽돌",
+      "Mossy Stone Bricks",
+      "minecraft:mossy_stone_bricks",
+      "mossy stone bricks from vine"
+    ],
+    "resource": "data/minecraft/recipe/mossy_stone_bricks_from_vine.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mud_brick_slab",
+    "title": "진흙 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mud_brick_slab. 유형: 패턴 제작. 결과: 진흙 벽돌 반 블록 (minecraft:mud_brick_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=진흙 벽돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙 벽돌 반 블록",
+      "Mud Brick Slab",
+      "minecraft:mud_brick_slab",
+      "mud brick slab"
+    ],
+    "resource": "data/minecraft/recipe/mud_brick_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mud_brick_slab_from_mud_bricks_stonecutting",
+    "title": "진흙 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mud_brick_slab_from_mud_bricks_stonecutting. 유형: 석재 절단기. 결과: 진흙 벽돌 반 블록 (minecraft:mud_brick_slab) 2개. 입력 재료: 진흙 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙 벽돌 반 블록",
+      "Mud Brick Slab",
+      "minecraft:mud_brick_slab",
+      "mud brick slab from mud bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mud_brick_slab_from_mud_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mud_brick_stairs",
+    "title": "진흙 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mud_brick_stairs. 유형: 패턴 제작. 결과: 진흙 벽돌 계단 (minecraft:mud_brick_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=진흙 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙 벽돌 계단",
+      "Mud Brick Stairs",
+      "minecraft:mud_brick_stairs",
+      "mud brick stairs"
+    ],
+    "resource": "data/minecraft/recipe/mud_brick_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mud_brick_stairs_from_mud_bricks_stonecutting",
+    "title": "진흙 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mud_brick_stairs_from_mud_bricks_stonecutting. 유형: 석재 절단기. 결과: 진흙 벽돌 계단 (minecraft:mud_brick_stairs) 1개. 입력 재료: 진흙 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙 벽돌 계단",
+      "Mud Brick Stairs",
+      "minecraft:mud_brick_stairs",
+      "mud brick stairs from mud bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mud_brick_stairs_from_mud_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  }
+]

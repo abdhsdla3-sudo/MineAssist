@@ -1,0 +1,418 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "note": "Synthetic empty-inventory contexts; output success is not a correctness score.",
+  "cases": [
+    {
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "호퍼 제작법과 필요한 재료를 알려줘",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다.\nAI 설명: 호퍼는 철 주괴 5개와 상자 1개를 사용해 3×3 작업대에서 제작합니다. 철 주괴는 철 광석을 고로에 넣고 뉴트로늄으로 연마한 후 얻을 수 있으며, 상자는 상자 아이템을 직접 사용해야 합니다. 현재 체력과 허기 상태가 완전한 상태이므로, 필요한 재료를 확보한 후 제작을 시작하세요.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_recipe_hopper",
+            "title": "호퍼",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "recipe_crafting_shaped",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-19",
+            "text": "Minecraft Java 1.21.10 원본 제작법 hopper. 유형: 패턴 제작. 결과: 호퍼 (minecraft:hopper) 1개. 패턴(위에서 아래, ·는 빈 칸): I·I / ICI / ·I·. 기호별 재료: I=철 주괴 5개; C=상자 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/recipe/hopper.json"
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000100000761449337,
+          "rulesMs": 0.0027999994927085936,
+          "retrievalMs": 127.96530000196071,
+          "llmMs": 15805.594099998416,
+          "backendTotalMs": 15933.604200003174
+        }
+      }
+    },
+    {
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "겉날개는 어디서 얻고 어떻게 사용해?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다.\nAI 설명: 겉날개는 엔드 함선에서 얻을 수 있으며, 가슴 장비 칸에 착용한 후 공중에서 점프해 활공합니다. 활공 중에는 폭죽 로켓을 사용해 더 멀리 날 수 있습니다. 하지만 활공은 자동으로 안전하게 이루어지지 않으므로 고도와 방향을 주의 깊게 관찰해야 합니다. 현재 체력과 허기 상태가 모두 최대이므로 준비는 충분합니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "wiki_elytra_use",
+            "title": "겉날개 활공과 내구도",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "elytra_use",
+            "source": "https://minecraft.wiki/w/Elytra",
+            "verifiedOn": "2026-11-18",
+            "text": "겉날개는 가슴 장비 칸에 착용하고 공중에서 점프 동작으로 펼쳐 활공한다. 엔드 함선에서 얻을 수 있으며 폭죽 로켓은 활공 중 추진에 사용할 수 있다. 고도·방향·장애물과 내구도를 확인하고 추락과 충돌에 대비한다. 착용만 하면 자동으로 안전하게 비행하는 장비는 아니다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3894782
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.00039999940781854093,
+          "rulesMs": 0.004400000761961564,
+          "retrievalMs": 2.2090999991633,
+          "llmMs": 3072.234799998114,
+          "backendTotalMs": 3074.4871999995667
+        }
+      }
+    },
+    {
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "구리 곡괭이 만드는 법을 알려줘",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다.\nAI 설명: 구리 곡괭이는 태그 `#minecraft:copper_tool_materials` 재료 3개와 막대기 2개를 3×3 작업대에 다음과 같이 배치해 제작합니다:  \n```\nXXX\n·#·\n·#·\n```  \n태그 재료는 구리, 구리 조각, 구리 플레이트 등이 포함될 수 있습니다.  \n현재 체력과 허기 상태가 모두 최대이므로, 즉시 제작에 집중할 수 있습니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_recipe_copper_pickaxe",
+            "title": "구리 곡괭이",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "recipe_crafting_shaped",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-19",
+            "text": "Minecraft Java 1.21.10 원본 제작법 copper_pickaxe. 유형: 패턴 제작. 결과: 구리 곡괭이 (minecraft:copper_pickaxe) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / ·#· / ·#·. 기호별 재료: X=태그 #minecraft:copper_tool_materials 3개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/recipe/copper_pickaxe.json"
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.00019999788491986692,
+          "rulesMs": 0.0022000021999701858,
+          "retrievalMs": 145.34869999988587,
+          "llmMs": 4636.829499999294,
+          "backendTotalMs": 4782.223300000624
+        }
+      }
+    },
+    {
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "네더라이트 창 제작법을 알려줘",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다.\nAI 설명: 네더라이트 창은 네더라이트를 사용해 제작할 수 있습니다. 네더라이트를 1개 넣고, 1개의 블랙스톤을 함께 사용하면 네더라이트 창이 만들어집니다. 현재 상태에서는 필요한 자원이 없으므로, 먼저 음식이나 도구를 준비해 주세요.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000200001522898674,
+          "rulesMs": 0.0027999994927085936,
+          "retrievalMs": 137.19730000229902,
+          "llmMs": 2697.4951999982295,
+          "backendTotalMs": 2834.7275000014633
+        }
+      }
+    }
+  ]
+}

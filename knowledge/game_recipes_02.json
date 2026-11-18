@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "game_recipe_clock",
+    "title": "시계",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 clock. 유형: 패턴 제작. 결과: 시계 (minecraft:clock) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#· / #X# / ·#·. 기호별 재료: #=금 주괴 4개; X=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "시계",
+      "Clock",
+      "minecraft:clock",
+      "clock"
+    ],
+    "resource": "data/minecraft/recipe/clock.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coal",
+    "title": "석탄",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coal. 유형: 순서 없는 제작. 결과: 석탄 (minecraft:coal) 9개. 재료(배치 순서 무관): 석탄 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "석탄",
+      "Coal",
+      "minecraft:coal",
+      "coal"
+    ],
+    "resource": "data/minecraft/recipe/coal.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coal_block",
+    "title": "석탄 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coal_block. 유형: 패턴 제작. 결과: 석탄 블록 (minecraft:coal_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ###. 기호별 재료: #=석탄 9개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "석탄 블록",
+      "Block of Coal",
+      "minecraft:coal_block",
+      "coal block"
+    ],
+    "resource": "data/minecraft/recipe/coal_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coal_from_blasting_coal_ore",
+    "title": "석탄",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coal_from_blasting_coal_ore. 유형: 용광로. 결과: 석탄 (minecraft:coal) 1개. 입력 재료: 석탄 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "석탄",
+      "Coal",
+      "minecraft:coal",
+      "coal from blasting coal ore"
+    ],
+    "resource": "data/minecraft/recipe/coal_from_blasting_coal_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coal_from_blasting_deepslate_coal_ore",
+    "title": "석탄",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coal_from_blasting_deepslate_coal_ore. 유형: 용광로. 결과: 석탄 (minecraft:coal) 1개. 입력 재료: 심층암 석탄 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "석탄",
+      "Coal",
+      "minecraft:coal",
+      "coal from blasting deepslate coal ore"
+    ],
+    "resource": "data/minecraft/recipe/coal_from_blasting_deepslate_coal_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coal_from_smelting_coal_ore",
+    "title": "석탄",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coal_from_smelting_coal_ore. 유형: 화로. 결과: 석탄 (minecraft:coal) 1개. 입력 재료: 석탄 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "석탄",
+      "Coal",
+      "minecraft:coal",
+      "coal from smelting coal ore"
+    ],
+    "resource": "data/minecraft/recipe/coal_from_smelting_coal_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coal_from_smelting_deepslate_coal_ore",
+    "title": "석탄",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coal_from_smelting_deepslate_coal_ore. 유형: 화로. 결과: 석탄 (minecraft:coal) 1개. 입력 재료: 심층암 석탄 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "석탄",
+      "Coal",
+      "minecraft:coal",
+      "coal from smelting deepslate coal ore"
+    ],
+    "resource": "data/minecraft/recipe/coal_from_smelting_deepslate_coal_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coarse_dirt",
+    "title": "거친 흙",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coarse_dirt. 유형: 패턴 제작. 결과: 거친 흙 (minecraft:coarse_dirt) 4개. 패턴(위에서 아래, ·는 빈 칸): DG / GD. 기호별 재료: D=흙 2개; G=자갈 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "거친 흙",
+      "Coarse Dirt",
+      "minecraft:coarse_dirt",
+      "coarse dirt"
+    ],
+    "resource": "data/minecraft/recipe/coarse_dirt.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coast_armor_trim_smithing_template",
+    "title": "대장장이 형판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coast_armor_trim_smithing_template. 유형: 패턴 제작. 결과: 대장장이 형판 (minecraft:coast_armor_trim_smithing_template) 2개. 패턴(위에서 아래, ·는 빈 칸): #S# / #C# / ###. 기호별 재료: #=다이아몬드 7개; S=대장장이 형판 1개; C=조약돌 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "대장장이 형판",
+      "Smithing Template",
+      "minecraft:coast_armor_trim_smithing_template",
+      "coast armor trim smithing template"
+    ],
+    "resource": "data/minecraft/recipe/coast_armor_trim_smithing_template.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_coast_armor_trim_smithing_template_smithing_trim",
+    "title": "동적 제작법: coast armor trim smithing template smithing trim",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_trim",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coast_armor_trim_smithing_template_smithing_trim. 유형: 갑옷 장식. 이 항목은 특수·동적 제작법입니다. 정적 리소스만으로 최종 결과·수량·모든 조건을 확정하지 않으며 실제 게임의 제작 판정이 필요합니다. 장식 템플릿: 대장장이 형판; 기본 아이템: 태그 #minecraft:trimmable_armor (가죽 장화 또는 구리 부츠 또는 사슬 부츠 또는 금 부츠 또는 철 부츠 또는 다이아몬드 부츠 또는 네더라이트 부츠 또는 가죽 바지 외 21종); 재료: 태그 #minecraft:trim_materials (자수정 조각 또는 구리 주괴 또는 다이아몬드 또는 에메랄드 또는 금 주괴 또는 철 주괴 또는 청금석 또는 네더라이트 주괴 외 3종).",
+    "keywords": [
+      "coast_armor_trim_smithing_template_smithing_trim",
+      "coast armor trim smithing template smithing trim",
+      "smithing_trim",
+      "갑옷 장식",
+      "대장장이 형판"
+    ],
+    "resource": "data/minecraft/recipe/coast_armor_trim_smithing_template_smithing_trim.json",
+    "result_kind": "dynamic_notice"
+  },
+  {
+    "id": "game_recipe_cobbled_deepslate_slab",
+    "title": "심층암 조약돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobbled_deepslate_slab. 유형: 패턴 제작. 결과: 심층암 조약돌 반 블록 (minecraft:cobbled_deepslate_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=심층암 조약돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 조약돌 반 블록",
+      "Cobbled Deepslate Slab",
+      "minecraft:cobbled_deepslate_slab",
+      "cobbled deepslate slab"
+    ],
+    "resource": "data/minecraft/recipe/cobbled_deepslate_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobbled_deepslate_slab_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 조약돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobbled_deepslate_slab_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 조약돌 반 블록 (minecraft:cobbled_deepslate_slab) 2개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 조약돌 반 블록",
+      "Cobbled Deepslate Slab",
+      "minecraft:cobbled_deepslate_slab",
+      "cobbled deepslate slab from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cobbled_deepslate_slab_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobbled_deepslate_stairs",
+    "title": "심층암 조약돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobbled_deepslate_stairs. 유형: 패턴 제작. 결과: 심층암 조약돌 계단 (minecraft:cobbled_deepslate_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=심층암 조약돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 조약돌 계단",
+      "Cobbled Deepslate Stairs",
+      "minecraft:cobbled_deepslate_stairs",
+      "cobbled deepslate stairs"
+    ],
+    "resource": "data/minecraft/recipe/cobbled_deepslate_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobbled_deepslate_stairs_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 조약돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobbled_deepslate_stairs_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 조약돌 계단 (minecraft:cobbled_deepslate_stairs) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 조약돌 계단",
+      "Cobbled Deepslate Stairs",
+      "minecraft:cobbled_deepslate_stairs",
+      "cobbled deepslate stairs from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cobbled_deepslate_stairs_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobbled_deepslate_wall",
+    "title": "심층암 조약돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobbled_deepslate_wall. 유형: 패턴 제작. 결과: 심층암 조약돌 담장 (minecraft:cobbled_deepslate_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=심층암 조약돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 조약돌 담장",
+      "Cobbled Deepslate Wall",
+      "minecraft:cobbled_deepslate_wall",
+      "cobbled deepslate wall"
+    ],
+    "resource": "data/minecraft/recipe/cobbled_deepslate_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 조약돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 조약돌 담장 (minecraft:cobbled_deepslate_wall) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 조약돌 담장",
+      "Cobbled Deepslate Wall",
+      "minecraft:cobbled_deepslate_wall",
+      "cobbled deepslate wall from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cobbled_deepslate_wall_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobblestone_slab",
+    "title": "조약돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobblestone_slab. 유형: 패턴 제작. 결과: 조약돌 반 블록 (minecraft:cobblestone_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=조약돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "조약돌 반 블록",
+      "Cobblestone Slab",
+      "minecraft:cobblestone_slab",
+      "cobblestone slab"
+    ],
+    "resource": "data/minecraft/recipe/cobblestone_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobblestone_slab_from_cobblestone_stonecutting",
+    "title": "조약돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobblestone_slab_from_cobblestone_stonecutting. 유형: 석재 절단기. 결과: 조약돌 반 블록 (minecraft:cobblestone_slab) 2개. 입력 재료: 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "조약돌 반 블록",
+      "Cobblestone Slab",
+      "minecraft:cobblestone_slab",
+      "cobblestone slab from cobblestone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cobblestone_slab_from_cobblestone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobblestone_stairs",
+    "title": "조약돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobblestone_stairs. 유형: 패턴 제작. 결과: 조약돌 계단 (minecraft:cobblestone_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=조약돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "조약돌 계단",
+      "Cobblestone Stairs",
+      "minecraft:cobblestone_stairs",
+      "cobblestone stairs"
+    ],
+    "resource": "data/minecraft/recipe/cobblestone_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobblestone_stairs_from_cobblestone_stonecutting",
+    "title": "조약돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobblestone_stairs_from_cobblestone_stonecutting. 유형: 석재 절단기. 결과: 조약돌 계단 (minecraft:cobblestone_stairs) 1개. 입력 재료: 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "조약돌 계단",
+      "Cobblestone Stairs",
+      "minecraft:cobblestone_stairs",
+      "cobblestone stairs from cobblestone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cobblestone_stairs_from_cobblestone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobblestone_wall",
+    "title": "조약돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobblestone_wall. 유형: 패턴 제작. 결과: 조약돌 담장 (minecraft:cobblestone_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=조약돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "조약돌 담장",
+      "Cobblestone Wall",
+      "minecraft:cobblestone_wall",
+      "cobblestone wall"
+    ],
+    "resource": "data/minecraft/recipe/cobblestone_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cobblestone_wall_from_cobblestone_stonecutting",
+    "title": "조약돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cobblestone_wall_from_cobblestone_stonecutting. 유형: 석재 절단기. 결과: 조약돌 담장 (minecraft:cobblestone_wall) 1개. 입력 재료: 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "조약돌 담장",
+      "Cobblestone Wall",
+      "minecraft:cobblestone_wall",
+      "cobblestone wall from cobblestone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cobblestone_wall_from_cobblestone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_comparator",
+    "title": "레드스톤 비교기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 comparator. 유형: 패턴 제작. 결과: 레드스톤 비교기 (minecraft:comparator) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#· / #X# / III. 기호별 재료: #=레드스톤 횃불 3개; X=네더 석영 1개; I=돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "레드스톤 비교기",
+      "Redstone Comparator",
+      "minecraft:comparator",
+      "comparator",
+      "비교기"
+    ],
+    "resource": "data/minecraft/recipe/comparator.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_compass",
+    "title": "나침반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 compass. 유형: 패턴 제작. 결과: 나침반 (minecraft:compass) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#· / #X# / ·#·. 기호별 재료: #=철 주괴 4개; X=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "나침반",
+      "Compass",
+      "minecraft:compass",
+      "compass"
+    ],
+    "resource": "data/minecraft/recipe/compass.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_composter",
+    "title": "퇴비통",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 composter. 유형: 패턴 제작. 결과: 퇴비통 (minecraft:composter) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / #·# / ###. 기호별 재료: #=태그 #minecraft:wooden_slabs (참나무 반 블록 또는 가문비나무 반 블록 또는 자작나무 반 블록 또는 정글나무 반 블록 또는 아카시아나무 반 블록 또는 짙은 참나무 반 블록 또는 창백한 참나무 반 블록 또는 진홍빛 반 블록 외 4종) 7개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "퇴비통",
+      "Composter",
+      "minecraft:composter",
+      "composter"
+    ],
+    "resource": "data/minecraft/recipe/composter.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_conduit",
+    "title": "전달체",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 conduit. 유형: 패턴 제작. 결과: 전달체 (minecraft:conduit) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=앵무조개 껍데기 8개; X=바다의 심장 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "전달체",
+      "Conduit",
+      "minecraft:conduit",
+      "conduit"
+    ],
+    "resource": "data/minecraft/recipe/conduit.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_beef",
+    "title": "스테이크",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_beef. 유형: 화로. 결과: 스테이크 (minecraft:cooked_beef) 1개. 입력 재료: 익히지 않은 소고기. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "스테이크",
+      "Steak",
+      "minecraft:cooked_beef",
+      "cooked beef"
+    ],
+    "resource": "data/minecraft/recipe/cooked_beef.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_beef_from_campfire_cooking",
+    "title": "스테이크",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_beef_from_campfire_cooking. 유형: 모닥불. 결과: 스테이크 (minecraft:cooked_beef) 1개. 입력 재료: 익히지 않은 소고기. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "스테이크",
+      "Steak",
+      "minecraft:cooked_beef",
+      "cooked beef from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_beef_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_beef_from_smoking",
+    "title": "스테이크",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_beef_from_smoking. 유형: 훈연기. 결과: 스테이크 (minecraft:cooked_beef) 1개. 입력 재료: 익히지 않은 소고기. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "스테이크",
+      "Steak",
+      "minecraft:cooked_beef",
+      "cooked beef from smoking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_beef_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_chicken",
+    "title": "익힌 닭고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_chicken. 유형: 화로. 결과: 익힌 닭고기 (minecraft:cooked_chicken) 1개. 입력 재료: 익히지 않은 닭고기. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 닭고기",
+      "Cooked Chicken",
+      "minecraft:cooked_chicken",
+      "cooked chicken"
+    ],
+    "resource": "data/minecraft/recipe/cooked_chicken.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_chicken_from_campfire_cooking",
+    "title": "익힌 닭고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_chicken_from_campfire_cooking. 유형: 모닥불. 결과: 익힌 닭고기 (minecraft:cooked_chicken) 1개. 입력 재료: 익히지 않은 닭고기. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 닭고기",
+      "Cooked Chicken",
+      "minecraft:cooked_chicken",
+      "cooked chicken from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_chicken_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_chicken_from_smoking",
+    "title": "익힌 닭고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_chicken_from_smoking. 유형: 훈연기. 결과: 익힌 닭고기 (minecraft:cooked_chicken) 1개. 입력 재료: 익히지 않은 닭고기. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 닭고기",
+      "Cooked Chicken",
+      "minecraft:cooked_chicken",
+      "cooked chicken from smoking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_chicken_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_cod",
+    "title": "익힌 대구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_cod. 유형: 화로. 결과: 익힌 대구 (minecraft:cooked_cod) 1개. 입력 재료: 익히지 않은 대구. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 대구",
+      "Cooked Cod",
+      "minecraft:cooked_cod",
+      "cooked cod"
+    ],
+    "resource": "data/minecraft/recipe/cooked_cod.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_cod_from_campfire_cooking",
+    "title": "익힌 대구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_cod_from_campfire_cooking. 유형: 모닥불. 결과: 익힌 대구 (minecraft:cooked_cod) 1개. 입력 재료: 익히지 않은 대구. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 대구",
+      "Cooked Cod",
+      "minecraft:cooked_cod",
+      "cooked cod from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_cod_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_cod_from_smoking",
+    "title": "익힌 대구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_cod_from_smoking. 유형: 훈연기. 결과: 익힌 대구 (minecraft:cooked_cod) 1개. 입력 재료: 익히지 않은 대구. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 대구",
+      "Cooked Cod",
+      "minecraft:cooked_cod",
+      "cooked cod from smoking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_cod_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_mutton",
+    "title": "익힌 양고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_mutton. 유형: 화로. 결과: 익힌 양고기 (minecraft:cooked_mutton) 1개. 입력 재료: 익히지 않은 양고기. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 양고기",
+      "Cooked Mutton",
+      "minecraft:cooked_mutton",
+      "cooked mutton"
+    ],
+    "resource": "data/minecraft/recipe/cooked_mutton.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_mutton_from_campfire_cooking",
+    "title": "익힌 양고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_mutton_from_campfire_cooking. 유형: 모닥불. 결과: 익힌 양고기 (minecraft:cooked_mutton) 1개. 입력 재료: 익히지 않은 양고기. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 양고기",
+      "Cooked Mutton",
+      "minecraft:cooked_mutton",
+      "cooked mutton from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_mutton_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_mutton_from_smoking",
+    "title": "익힌 양고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_mutton_from_smoking. 유형: 훈연기. 결과: 익힌 양고기 (minecraft:cooked_mutton) 1개. 입력 재료: 익히지 않은 양고기. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 양고기",
+      "Cooked Mutton",
+      "minecraft:cooked_mutton",
+      "cooked mutton from smoking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_mutton_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_porkchop",
+    "title": "익힌 돼지고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_porkchop. 유형: 화로. 결과: 익힌 돼지고기 (minecraft:cooked_porkchop) 1개. 입력 재료: 익히지 않은 돼지고기. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 돼지고기",
+      "Cooked Porkchop",
+      "minecraft:cooked_porkchop",
+      "cooked porkchop"
+    ],
+    "resource": "data/minecraft/recipe/cooked_porkchop.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_porkchop_from_campfire_cooking",
+    "title": "익힌 돼지고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_porkchop_from_campfire_cooking. 유형: 모닥불. 결과: 익힌 돼지고기 (minecraft:cooked_porkchop) 1개. 입력 재료: 익히지 않은 돼지고기. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 돼지고기",
+      "Cooked Porkchop",
+      "minecraft:cooked_porkchop",
+      "cooked porkchop from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_porkchop_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_porkchop_from_smoking",
+    "title": "익힌 돼지고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_porkchop_from_smoking. 유형: 훈연기. 결과: 익힌 돼지고기 (minecraft:cooked_porkchop) 1개. 입력 재료: 익히지 않은 돼지고기. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 돼지고기",
+      "Cooked Porkchop",
+      "minecraft:cooked_porkchop",
+      "cooked porkchop from smoking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_porkchop_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_rabbit",
+    "title": "익힌 토끼고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_rabbit. 유형: 화로. 결과: 익힌 토끼고기 (minecraft:cooked_rabbit) 1개. 입력 재료: 익히지 않은 토끼고기. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 토끼고기",
+      "Cooked Rabbit",
+      "minecraft:cooked_rabbit",
+      "cooked rabbit"
+    ],
+    "resource": "data/minecraft/recipe/cooked_rabbit.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_rabbit_from_campfire_cooking",
+    "title": "익힌 토끼고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_rabbit_from_campfire_cooking. 유형: 모닥불. 결과: 익힌 토끼고기 (minecraft:cooked_rabbit) 1개. 입력 재료: 익히지 않은 토끼고기. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 토끼고기",
+      "Cooked Rabbit",
+      "minecraft:cooked_rabbit",
+      "cooked rabbit from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_rabbit_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_rabbit_from_smoking",
+    "title": "익힌 토끼고기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_rabbit_from_smoking. 유형: 훈연기. 결과: 익힌 토끼고기 (minecraft:cooked_rabbit) 1개. 입력 재료: 익히지 않은 토끼고기. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 토끼고기",
+      "Cooked Rabbit",
+      "minecraft:cooked_rabbit",
+      "cooked rabbit from smoking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_rabbit_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_salmon",
+    "title": "익힌 연어",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_salmon. 유형: 화로. 결과: 익힌 연어 (minecraft:cooked_salmon) 1개. 입력 재료: 익히지 않은 연어. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 연어",
+      "Cooked Salmon",
+      "minecraft:cooked_salmon",
+      "cooked salmon"
+    ],
+    "resource": "data/minecraft/recipe/cooked_salmon.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_salmon_from_campfire_cooking",
+    "title": "익힌 연어",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_salmon_from_campfire_cooking. 유형: 모닥불. 결과: 익힌 연어 (minecraft:cooked_salmon) 1개. 입력 재료: 익히지 않은 연어. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 연어",
+      "Cooked Salmon",
+      "minecraft:cooked_salmon",
+      "cooked salmon from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_salmon_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cooked_salmon_from_smoking",
+    "title": "익힌 연어",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cooked_salmon_from_smoking. 유형: 훈연기. 결과: 익힌 연어 (minecraft:cooked_salmon) 1개. 입력 재료: 익히지 않은 연어. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "익힌 연어",
+      "Cooked Salmon",
+      "minecraft:cooked_salmon",
+      "cooked salmon from smoking"
+    ],
+    "resource": "data/minecraft/recipe/cooked_salmon_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cookie",
+    "title": "쿠키",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cookie. 유형: 패턴 제작. 결과: 쿠키 (minecraft:cookie) 8개. 패턴(위에서 아래, ·는 빈 칸): #X#. 기호별 재료: #=밀 2개; X=코코아 콩 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "쿠키",
+      "Cookie",
+      "minecraft:cookie",
+      "cookie"
+    ],
+    "resource": "data/minecraft/recipe/cookie.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_axe",
+    "title": "구리 도끼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_axe. 유형: 패턴 제작. 결과: 구리 도끼 (minecraft:copper_axe) 1개. 패턴(위에서 아래, ·는 빈 칸): XX / X# / ·#. 기호별 재료: X=태그 #minecraft:copper_tool_materials (구리 주괴) 3개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 도끼",
+      "Copper Axe",
+      "minecraft:copper_axe",
+      "copper axe"
+    ],
+    "resource": "data/minecraft/recipe/copper_axe.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_bars",
+    "title": "구리 창살",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_bars. 유형: 패턴 제작. 결과: 구리 창살 (minecraft:copper_bars) 16개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=구리 주괴 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 창살",
+      "Copper Bars",
+      "minecraft:copper_bars",
+      "copper bars"
+    ],
+    "resource": "data/minecraft/recipe/copper_bars.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_block",
+    "title": "구리 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_block. 유형: 패턴 제작. 결과: 구리 블록 (minecraft:copper_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ###. 기호별 재료: #=구리 주괴 9개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 블록",
+      "Block of Copper",
+      "minecraft:copper_block",
+      "copper block"
+    ],
+    "resource": "data/minecraft/recipe/copper_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_boots",
+    "title": "구리 부츠",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_boots. 유형: 패턴 제작. 결과: 구리 부츠 (minecraft:copper_boots) 1개. 패턴(위에서 아래, ·는 빈 칸): X·X / X·X. 기호별 재료: X=구리 주괴 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 부츠",
+      "Copper Boots",
+      "minecraft:copper_boots",
+      "copper boots"
+    ],
+    "resource": "data/minecraft/recipe/copper_boots.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_bulb",
+    "title": "구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_bulb. 유형: 패턴 제작. 결과: 구리 전구 (minecraft:copper_bulb) 4개. 패턴(위에서 아래, ·는 빈 칸): ·C· / CBC / ·R·. 기호별 재료: C=구리 블록 3개; B=블레이즈 막대기 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 전구",
+      "Copper Bulb",
+      "minecraft:copper_bulb",
+      "copper bulb"
+    ],
+    "resource": "data/minecraft/recipe/copper_bulb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_chain",
+    "title": "구리 사슬",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_chain. 유형: 패턴 제작. 결과: 구리 사슬 (minecraft:copper_chain) 1개. 패턴(위에서 아래, ·는 빈 칸): N / I / N. 기호별 재료: N=구리 조각 2개; I=구리 주괴 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 사슬",
+      "Copper Chain",
+      "minecraft:copper_chain",
+      "copper chain"
+    ],
+    "resource": "data/minecraft/recipe/copper_chain.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_chest",
+    "title": "구리 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_chest. 유형: 패턴 제작. 결과: 구리 상자 (minecraft:copper_chest) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=구리 주괴 8개; X=상자 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 상자",
+      "Copper Chest",
+      "minecraft:copper_chest",
+      "copper chest"
+    ],
+    "resource": "data/minecraft/recipe/copper_chest.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_chestplate",
+    "title": "구리 흉갑",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_chestplate. 유형: 패턴 제작. 결과: 구리 흉갑 (minecraft:copper_chestplate) 1개. 패턴(위에서 아래, ·는 빈 칸): X·X / XXX / XXX. 기호별 재료: X=구리 주괴 8개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 흉갑",
+      "Copper Chestplate",
+      "minecraft:copper_chestplate",
+      "copper chestplate"
+    ],
+    "resource": "data/minecraft/recipe/copper_chestplate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_door",
+    "title": "구리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_door. 유형: 패턴 제작. 결과: 구리 문 (minecraft:copper_door) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ## / ##. 기호별 재료: #=구리 주괴 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 문",
+      "Copper Door",
+      "minecraft:copper_door",
+      "copper door"
+    ],
+    "resource": "data/minecraft/recipe/copper_door.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_grate",
+    "title": "구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_grate. 유형: 패턴 제작. 결과: 구리 격자 (minecraft:copper_grate) 4개. 패턴(위에서 아래, ·는 빈 칸): ·M· / M·M / ·M·. 기호별 재료: M=구리 블록 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 격자",
+      "Copper Grate",
+      "minecraft:copper_grate",
+      "copper grate"
+    ],
+    "resource": "data/minecraft/recipe/copper_grate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_grate_from_copper_block_stonecutting",
+    "title": "구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_grate_from_copper_block_stonecutting. 유형: 석재 절단기. 결과: 구리 격자 (minecraft:copper_grate) 4개. 입력 재료: 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 격자",
+      "Copper Grate",
+      "minecraft:copper_grate",
+      "copper grate from copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/copper_grate_from_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_helmet",
+    "title": "구리 투구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_helmet. 유형: 패턴 제작. 결과: 구리 투구 (minecraft:copper_helmet) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / X·X. 기호별 재료: X=구리 주괴 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 투구",
+      "Copper Helmet",
+      "minecraft:copper_helmet",
+      "copper helmet"
+    ],
+    "resource": "data/minecraft/recipe/copper_helmet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_hoe",
+    "title": "구리 괭이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_hoe. 유형: 패턴 제작. 결과: 구리 괭이 (minecraft:copper_hoe) 1개. 패턴(위에서 아래, ·는 빈 칸): XX / ·# / ·#. 기호별 재료: X=태그 #minecraft:copper_tool_materials (구리 주괴) 2개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 괭이",
+      "Copper Hoe",
+      "minecraft:copper_hoe",
+      "copper hoe"
+    ],
+    "resource": "data/minecraft/recipe/copper_hoe.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot. 유형: 순서 없는 제작. 결과: 구리 주괴 (minecraft:copper_ingot) 9개. 재료(배치 순서 무관): 구리 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_blasting_copper_ore",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_blasting_copper_ore. 유형: 용광로. 결과: 구리 주괴 (minecraft:copper_ingot) 1개. 입력 재료: 구리 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from blasting copper ore"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_blasting_copper_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_blasting_deepslate_copper_ore",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_blasting_deepslate_copper_ore. 유형: 용광로. 결과: 구리 주괴 (minecraft:copper_ingot) 1개. 입력 재료: 심층암 구리 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from blasting deepslate copper ore"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_blasting_deepslate_copper_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_blasting_raw_copper",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_blasting_raw_copper. 유형: 용광로. 결과: 구리 주괴 (minecraft:copper_ingot) 1개. 입력 재료: 구리 원석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from blasting raw copper"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_blasting_raw_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_nuggets",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_nuggets. 유형: 패턴 제작. 결과: 구리 주괴 (minecraft:copper_ingot) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ###. 기호별 재료: #=구리 조각 9개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from nuggets"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_nuggets.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_smelting_copper_ore",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_smelting_copper_ore. 유형: 화로. 결과: 구리 주괴 (minecraft:copper_ingot) 1개. 입력 재료: 구리 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from smelting copper ore"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_smelting_copper_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_smelting_deepslate_copper_ore",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_smelting_deepslate_copper_ore. 유형: 화로. 결과: 구리 주괴 (minecraft:copper_ingot) 1개. 입력 재료: 심층암 구리 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from smelting deepslate copper ore"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_smelting_deepslate_copper_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_smelting_raw_copper",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_smelting_raw_copper. 유형: 화로. 결과: 구리 주괴 (minecraft:copper_ingot) 1개. 입력 재료: 구리 원석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from smelting raw copper"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_smelting_raw_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_ingot_from_waxed_copper_block",
+    "title": "구리 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_waxed_copper_block. 유형: 순서 없는 제작. 결과: 구리 주괴 (minecraft:copper_ingot) 9개. 재료(배치 순서 무관): 밀랍칠한 구리 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 주괴",
+      "Copper Ingot",
+      "minecraft:copper_ingot",
+      "copper ingot from waxed copper block"
+    ],
+    "resource": "data/minecraft/recipe/copper_ingot_from_waxed_copper_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_lantern",
+    "title": "구리 랜턴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_lantern. 유형: 패턴 제작. 결과: 구리 랜턴 (minecraft:copper_lantern) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / X#X / XXX. 기호별 재료: X=구리 조각 8개; #=구리 횃불 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 랜턴",
+      "Copper Lantern",
+      "minecraft:copper_lantern",
+      "copper lantern"
+    ],
+    "resource": "data/minecraft/recipe/copper_lantern.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_leggings",
+    "title": "구리 레깅스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_leggings. 유형: 패턴 제작. 결과: 구리 레깅스 (minecraft:copper_leggings) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / X·X / X·X. 기호별 재료: X=구리 주괴 7개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 레깅스",
+      "Copper Leggings",
+      "minecraft:copper_leggings",
+      "copper leggings"
+    ],
+    "resource": "data/minecraft/recipe/copper_leggings.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_nugget",
+    "title": "구리 조각",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_nugget. 유형: 순서 없는 제작. 결과: 구리 조각 (minecraft:copper_nugget) 9개. 재료(배치 순서 무관): 구리 주괴 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 조각",
+      "Copper Nugget",
+      "minecraft:copper_nugget",
+      "copper nugget"
+    ],
+    "resource": "data/minecraft/recipe/copper_nugget.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_nugget_from_blasting",
+    "title": "구리 조각",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_nugget_from_blasting. 유형: 용광로. 결과: 구리 조각 (minecraft:copper_nugget) 1개. 입력 재료: 구리 곡괭이 또는 구리 삽 또는 구리 도끼 또는 구리 괭이 또는 구리 검 또는 구리 투구 또는 구리 흉갑 또는 구리 레깅스 또는 구리 부츠 또는 구리 말 갑옷. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 조각",
+      "Copper Nugget",
+      "minecraft:copper_nugget",
+      "copper nugget from blasting"
+    ],
+    "resource": "data/minecraft/recipe/copper_nugget_from_blasting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_nugget_from_smelting",
+    "title": "구리 조각",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_nugget_from_smelting. 유형: 화로. 결과: 구리 조각 (minecraft:copper_nugget) 1개. 입력 재료: 구리 곡괭이 또는 구리 삽 또는 구리 도끼 또는 구리 괭이 또는 구리 검 또는 구리 투구 또는 구리 흉갑 또는 구리 레깅스 또는 구리 부츠 또는 구리 말 갑옷. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 조각",
+      "Copper Nugget",
+      "minecraft:copper_nugget",
+      "copper nugget from smelting"
+    ],
+    "resource": "data/minecraft/recipe/copper_nugget_from_smelting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_pickaxe",
+    "title": "구리 곡괭이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_pickaxe. 유형: 패턴 제작. 결과: 구리 곡괭이 (minecraft:copper_pickaxe) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / ·#· / ·#·. 기호별 재료: X=태그 #minecraft:copper_tool_materials (구리 주괴) 3개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 곡괭이",
+      "Copper Pickaxe",
+      "minecraft:copper_pickaxe",
+      "copper pickaxe"
+    ],
+    "resource": "data/minecraft/recipe/copper_pickaxe.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_shovel",
+    "title": "구리 삽",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_shovel. 유형: 패턴 제작. 결과: 구리 삽 (minecraft:copper_shovel) 1개. 패턴(위에서 아래, ·는 빈 칸): X / # / #. 기호별 재료: X=태그 #minecraft:copper_tool_materials (구리 주괴) 1개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 삽",
+      "Copper Shovel",
+      "minecraft:copper_shovel",
+      "copper shovel"
+    ],
+    "resource": "data/minecraft/recipe/copper_shovel.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_sword",
+    "title": "구리 검",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_sword. 유형: 패턴 제작. 결과: 구리 검 (minecraft:copper_sword) 1개. 패턴(위에서 아래, ·는 빈 칸): X / X / #. 기호별 재료: X=태그 #minecraft:copper_tool_materials (구리 주괴) 2개; #=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 검",
+      "Copper Sword",
+      "minecraft:copper_sword",
+      "copper sword"
+    ],
+    "resource": "data/minecraft/recipe/copper_sword.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_torch",
+    "title": "구리 횃불",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_torch. 유형: 패턴 제작. 결과: 구리 횃불 (minecraft:copper_torch) 4개. 패턴(위에서 아래, ·는 빈 칸): C / X / #. 기호별 재료: C=구리 조각 1개; X=석탄 또는 숯 1개; #=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 횃불",
+      "Copper Torch",
+      "minecraft:copper_torch",
+      "copper torch"
+    ],
+    "resource": "data/minecraft/recipe/copper_torch.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_copper_trapdoor",
+    "title": "구리 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_trapdoor. 유형: 패턴 제작. 결과: 구리 다락문 (minecraft:copper_trapdoor) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=구리 주괴 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "구리 다락문",
+      "Copper Trapdoor",
+      "minecraft:copper_trapdoor",
+      "copper trapdoor"
+    ],
+    "resource": "data/minecraft/recipe/copper_trapdoor.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cracked_deepslate_bricks",
+    "title": "금 간 심층암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cracked_deepslate_bricks. 유형: 화로. 결과: 금 간 심층암 벽돌 (minecraft:cracked_deepslate_bricks) 1개. 입력 재료: 심층암 벽돌. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "금 간 심층암 벽돌",
+      "Cracked Deepslate Bricks",
+      "minecraft:cracked_deepslate_bricks",
+      "cracked deepslate bricks"
+    ],
+    "resource": "data/minecraft/recipe/cracked_deepslate_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cracked_deepslate_tiles",
+    "title": "금 간 심층암 타일",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cracked_deepslate_tiles. 유형: 화로. 결과: 금 간 심층암 타일 (minecraft:cracked_deepslate_tiles) 1개. 입력 재료: 심층암 타일. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "금 간 심층암 타일",
+      "Cracked Deepslate Tiles",
+      "minecraft:cracked_deepslate_tiles",
+      "cracked deepslate tiles"
+    ],
+    "resource": "data/minecraft/recipe/cracked_deepslate_tiles.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cracked_nether_bricks",
+    "title": "금 간 네더 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cracked_nether_bricks. 유형: 화로. 결과: 금 간 네더 벽돌 (minecraft:cracked_nether_bricks) 1개. 입력 재료: 네더 벽돌. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "금 간 네더 벽돌",
+      "Cracked Nether Bricks",
+      "minecraft:cracked_nether_bricks",
+      "cracked nether bricks"
+    ],
+    "resource": "data/minecraft/recipe/cracked_nether_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cracked_polished_blackstone_bricks",
+    "title": "금 간 윤나는 흑암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cracked_polished_blackstone_bricks. 유형: 화로. 결과: 금 간 윤나는 흑암 벽돌 (minecraft:cracked_polished_blackstone_bricks) 1개. 입력 재료: 윤나는 흑암 벽돌. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "금 간 윤나는 흑암 벽돌",
+      "Cracked Polished Blackstone Bricks",
+      "minecraft:cracked_polished_blackstone_bricks",
+      "cracked polished blackstone bricks"
+    ],
+    "resource": "data/minecraft/recipe/cracked_polished_blackstone_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cracked_stone_bricks",
+    "title": "금 간 석재 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cracked_stone_bricks. 유형: 화로. 결과: 금 간 석재 벽돌 (minecraft:cracked_stone_bricks) 1개. 입력 재료: 석재 벽돌. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "금 간 석재 벽돌",
+      "Cracked Stone Bricks",
+      "minecraft:cracked_stone_bricks",
+      "cracked stone bricks"
+    ],
+    "resource": "data/minecraft/recipe/cracked_stone_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crafter",
+    "title": "제작기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crafter. 유형: 패턴 제작. 결과: 제작기 (minecraft:crafter) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #C# / RDR. 기호별 재료: #=철 주괴 5개; C=제작대 1개; R=레드스톤 가루 2개; D=공급기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "제작기",
+      "Crafter",
+      "minecraft:crafter",
+      "crafter"
+    ],
+    "resource": "data/minecraft/recipe/crafter.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crafting_table",
+    "title": "제작대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crafting_table. 유형: 패턴 제작. 결과: 제작대 (minecraft:crafting_table) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "제작대",
+      "Crafting Table",
+      "minecraft:crafting_table",
+      "crafting table",
+      "작업대"
+    ],
+    "resource": "data/minecraft/recipe/crafting_table.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_creaking_heart",
+    "title": "크리킹 심장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 creaking_heart. 유형: 패턴 제작. 결과: 크리킹 심장 (minecraft:creaking_heart) 1개. 패턴(위에서 아래, ·는 빈 칸): ·L· / ·R· / ·L·. 기호별 재료: L=창백한 참나무 원목 2개; R=수지 블록 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "크리킹 심장",
+      "Creaking Heart",
+      "minecraft:creaking_heart",
+      "creaking heart"
+    ],
+    "resource": "data/minecraft/recipe/creaking_heart.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_creeper_banner_pattern",
+    "title": "현수막 무늬",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 creeper_banner_pattern. 유형: 순서 없는 제작. 결과: 현수막 무늬 (minecraft:creeper_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 크리퍼 머리 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "현수막 무늬",
+      "Banner Pattern",
+      "minecraft:creeper_banner_pattern",
+      "creeper banner pattern"
+    ],
+    "resource": "data/minecraft/recipe/creeper_banner_pattern.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_button",
+    "title": "진홍빛 버튼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_button. 유형: 순서 없는 제작. 결과: 진홍빛 버튼 (minecraft:crimson_button) 1개. 재료(배치 순서 무관): 진홍빛 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 버튼",
+      "Crimson Button",
+      "minecraft:crimson_button",
+      "crimson button"
+    ],
+    "resource": "data/minecraft/recipe/crimson_button.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_door",
+    "title": "진홍빛 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_door. 유형: 패턴 제작. 결과: 진홍빛 문 (minecraft:crimson_door) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ## / ##. 기호별 재료: #=진홍빛 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 문",
+      "Crimson Door",
+      "minecraft:crimson_door",
+      "crimson door"
+    ],
+    "resource": "data/minecraft/recipe/crimson_door.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_fence",
+    "title": "진홍빛 울타리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_fence. 유형: 패턴 제작. 결과: 진홍빛 울타리 (minecraft:crimson_fence) 3개. 패턴(위에서 아래, ·는 빈 칸): W#W / W#W. 기호별 재료: W=진홍빛 판자 4개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 울타리",
+      "Crimson Fence",
+      "minecraft:crimson_fence",
+      "crimson fence"
+    ],
+    "resource": "data/minecraft/recipe/crimson_fence.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_fence_gate",
+    "title": "진홍빛 울타리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_fence_gate. 유형: 패턴 제작. 결과: 진홍빛 울타리 문 (minecraft:crimson_fence_gate) 1개. 패턴(위에서 아래, ·는 빈 칸): #W# / #W#. 기호별 재료: #=막대기 4개; W=진홍빛 판자 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 울타리 문",
+      "Crimson Fence Gate",
+      "minecraft:crimson_fence_gate",
+      "crimson fence gate"
+    ],
+    "resource": "data/minecraft/recipe/crimson_fence_gate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_hanging_sign",
+    "title": "진홍빛 매다는 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_hanging_sign. 유형: 패턴 제작. 결과: 진홍빛 매다는 표지판 (minecraft:crimson_hanging_sign) 6개. 패턴(위에서 아래, ·는 빈 칸): X·X / ### / ###. 기호별 재료: X=철 사슬 2개; #=껍질 벗긴 진홍빛 자루 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 매다는 표지판",
+      "Crimson Hanging Sign",
+      "minecraft:crimson_hanging_sign",
+      "crimson hanging sign"
+    ],
+    "resource": "data/minecraft/recipe/crimson_hanging_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_hyphae",
+    "title": "진홍빛 균사",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_hyphae. 유형: 패턴 제작. 결과: 진홍빛 균사 (minecraft:crimson_hyphae) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=진홍빛 자루 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 균사",
+      "Crimson Hyphae",
+      "minecraft:crimson_hyphae",
+      "crimson hyphae"
+    ],
+    "resource": "data/minecraft/recipe/crimson_hyphae.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_planks",
+    "title": "진홍빛 판자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_planks. 유형: 순서 없는 제작. 결과: 진홍빛 판자 (minecraft:crimson_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:crimson_stems (진홍빛 자루 또는 껍질 벗긴 진홍빛 자루 또는 진홍빛 균사 또는 껍질 벗긴 진홍빛 균사) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 판자",
+      "Crimson Planks",
+      "minecraft:crimson_planks",
+      "crimson planks",
+      "planks",
+      "판자"
+    ],
+    "resource": "data/minecraft/recipe/crimson_planks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_pressure_plate",
+    "title": "진홍빛 압력판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_pressure_plate. 유형: 패턴 제작. 결과: 진홍빛 압력판 (minecraft:crimson_pressure_plate) 1개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=진홍빛 판자 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 압력판",
+      "Crimson Pressure Plate",
+      "minecraft:crimson_pressure_plate",
+      "crimson pressure plate"
+    ],
+    "resource": "data/minecraft/recipe/crimson_pressure_plate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_shelf",
+    "title": "진홍빛 선반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_shelf. 유형: 패턴 제작. 결과: 진홍빛 선반 (minecraft:crimson_shelf) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ··· / ###. 기호별 재료: #=껍질 벗긴 진홍빛 자루 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 선반",
+      "Crimson Shelf",
+      "minecraft:crimson_shelf",
+      "crimson shelf"
+    ],
+    "resource": "data/minecraft/recipe/crimson_shelf.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_sign",
+    "title": "진홍빛 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_sign. 유형: 패턴 제작. 결과: 진홍빛 표지판 (minecraft:crimson_sign) 3개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·X·. 기호별 재료: #=진홍빛 판자 6개; X=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 표지판",
+      "Crimson Sign",
+      "minecraft:crimson_sign",
+      "crimson sign"
+    ],
+    "resource": "data/minecraft/recipe/crimson_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_slab",
+    "title": "진홍빛 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_slab. 유형: 패턴 제작. 결과: 진홍빛 반 블록 (minecraft:crimson_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=진홍빛 판자 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 반 블록",
+      "Crimson Slab",
+      "minecraft:crimson_slab",
+      "crimson slab"
+    ],
+    "resource": "data/minecraft/recipe/crimson_slab.json",
+    "result_kind": "fixed"
+  }
+]

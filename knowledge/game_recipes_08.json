@@ -1,0 +1,1920 @@
+[
+  {
+    "id": "game_recipe_mud_brick_wall",
+    "title": "진흙 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mud_brick_wall. 유형: 패턴 제작. 결과: 진흙 벽돌 담장 (minecraft:mud_brick_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=진흙 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙 벽돌 담장",
+      "Mud Brick Wall",
+      "minecraft:mud_brick_wall",
+      "mud brick wall"
+    ],
+    "resource": "data/minecraft/recipe/mud_brick_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mud_brick_wall_from_mud_bricks_stonecutting",
+    "title": "진흙 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mud_brick_wall_from_mud_bricks_stonecutting. 유형: 석재 절단기. 결과: 진흙 벽돌 담장 (minecraft:mud_brick_wall) 1개. 입력 재료: 진흙 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙 벽돌 담장",
+      "Mud Brick Wall",
+      "minecraft:mud_brick_wall",
+      "mud brick wall from mud bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/mud_brick_wall_from_mud_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mud_bricks",
+    "title": "진흙 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mud_bricks. 유형: 패턴 제작. 결과: 진흙 벽돌 (minecraft:mud_bricks) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=단단한 진흙 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙 벽돌",
+      "Mud Bricks",
+      "minecraft:mud_bricks",
+      "mud bricks"
+    ],
+    "resource": "data/minecraft/recipe/mud_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_muddy_mangrove_roots",
+    "title": "진흙에 묻힌 맹그로브나무 뿌리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 muddy_mangrove_roots. 유형: 순서 없는 제작. 결과: 진흙에 묻힌 맹그로브나무 뿌리 (minecraft:muddy_mangrove_roots) 1개. 재료(배치 순서 무관): 진흙 1개; 맹그로브나무 뿌리 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진흙에 묻힌 맹그로브나무 뿌리",
+      "Muddy Mangrove Roots",
+      "minecraft:muddy_mangrove_roots",
+      "muddy mangrove roots"
+    ],
+    "resource": "data/minecraft/recipe/muddy_mangrove_roots.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_mushroom_stew",
+    "title": "버섯 스튜",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mushroom_stew. 유형: 순서 없는 제작. 결과: 버섯 스튜 (minecraft:mushroom_stew) 1개. 재료(배치 순서 무관): 갈색 버섯 1개; 빨간색 버섯 1개; 그릇 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "버섯 스튜",
+      "Mushroom Stew",
+      "minecraft:mushroom_stew",
+      "mushroom stew"
+    ],
+    "resource": "data/minecraft/recipe/mushroom_stew.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_music_disc_5",
+    "title": "음반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 music_disc_5. 유형: 순서 없는 제작. 결과: 음반 (minecraft:music_disc_5) 1개. 재료(배치 순서 무관): 음반 파편 9개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "음반",
+      "Music Disc",
+      "minecraft:music_disc_5",
+      "music disc 5"
+    ],
+    "resource": "data/minecraft/recipe/music_disc_5.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick",
+    "title": "네더 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick. 유형: 화로. 결과: 네더 벽돌 (minecraft:nether_brick) 1개. 입력 재료: 네더랙. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌",
+      "Nether Brick",
+      "minecraft:nether_brick",
+      "nether brick"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick_fence",
+    "title": "네더 벽돌 울타리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick_fence. 유형: 패턴 제작. 결과: 네더 벽돌 울타리 (minecraft:nether_brick_fence) 6개. 패턴(위에서 아래, ·는 빈 칸): W#W / W#W. 기호별 재료: W=네더 벽돌 4개; #=네더 벽돌 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌 울타리",
+      "Nether Brick Fence",
+      "minecraft:nether_brick_fence",
+      "nether brick fence"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick_fence.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick_slab",
+    "title": "네더 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick_slab. 유형: 패턴 제작. 결과: 네더 벽돌 반 블록 (minecraft:nether_brick_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=네더 벽돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌 반 블록",
+      "Nether Brick Slab",
+      "minecraft:nether_brick_slab",
+      "nether brick slab"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick_slab_from_nether_bricks_stonecutting",
+    "title": "네더 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick_slab_from_nether_bricks_stonecutting. 유형: 석재 절단기. 결과: 네더 벽돌 반 블록 (minecraft:nether_brick_slab) 2개. 입력 재료: 네더 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌 반 블록",
+      "Nether Brick Slab",
+      "minecraft:nether_brick_slab",
+      "nether brick slab from nether bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick_slab_from_nether_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick_stairs",
+    "title": "네더 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick_stairs. 유형: 패턴 제작. 결과: 네더 벽돌 계단 (minecraft:nether_brick_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=네더 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌 계단",
+      "Nether Brick Stairs",
+      "minecraft:nether_brick_stairs",
+      "nether brick stairs"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick_stairs_from_nether_bricks_stonecutting",
+    "title": "네더 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick_stairs_from_nether_bricks_stonecutting. 유형: 석재 절단기. 결과: 네더 벽돌 계단 (minecraft:nether_brick_stairs) 1개. 입력 재료: 네더 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌 계단",
+      "Nether Brick Stairs",
+      "minecraft:nether_brick_stairs",
+      "nether brick stairs from nether bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick_stairs_from_nether_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick_wall",
+    "title": "네더 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick_wall. 유형: 패턴 제작. 결과: 네더 벽돌 담장 (minecraft:nether_brick_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=네더 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌 담장",
+      "Nether Brick Wall",
+      "minecraft:nether_brick_wall",
+      "nether brick wall"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_brick_wall_from_nether_bricks_stonecutting",
+    "title": "네더 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_brick_wall_from_nether_bricks_stonecutting. 유형: 석재 절단기. 결과: 네더 벽돌 담장 (minecraft:nether_brick_wall) 1개. 입력 재료: 네더 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌 담장",
+      "Nether Brick Wall",
+      "minecraft:nether_brick_wall",
+      "nether brick wall from nether bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/nether_brick_wall_from_nether_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_bricks",
+    "title": "네더 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_bricks. 유형: 패턴 제작. 결과: 네더 벽돌 (minecraft:nether_bricks) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=네더 벽돌 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 벽돌",
+      "Nether Bricks",
+      "minecraft:nether_bricks",
+      "nether bricks"
+    ],
+    "resource": "data/minecraft/recipe/nether_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_nether_wart_block",
+    "title": "네더 사마귀 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 nether_wart_block. 유형: 순서 없는 제작. 결과: 네더 사마귀 블록 (minecraft:nether_wart_block) 1개. 재료(배치 순서 무관): 네더 사마귀 9개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더 사마귀 블록",
+      "Nether Wart Block",
+      "minecraft:nether_wart_block",
+      "nether wart block"
+    ],
+    "resource": "data/minecraft/recipe/nether_wart_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_axe_smithing",
+    "title": "네더라이트 도끼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_axe_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 도끼 (minecraft:netherite_axe) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 도끼; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 도끼",
+      "Netherite Axe",
+      "minecraft:netherite_axe",
+      "netherite axe smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_axe_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_block",
+    "title": "네더라이트 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_block. 유형: 패턴 제작. 결과: 네더라이트 블록 (minecraft:netherite_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ###. 기호별 재료: #=네더라이트 주괴 9개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 블록",
+      "Block of Netherite",
+      "minecraft:netherite_block",
+      "netherite block"
+    ],
+    "resource": "data/minecraft/recipe/netherite_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_boots_smithing",
+    "title": "네더라이트 부츠",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_boots_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 부츠 (minecraft:netherite_boots) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 부츠; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 부츠",
+      "Netherite Boots",
+      "minecraft:netherite_boots",
+      "netherite boots smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_boots_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_chestplate_smithing",
+    "title": "네더라이트 흉갑",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_chestplate_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 흉갑 (minecraft:netherite_chestplate) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 흉갑; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 흉갑",
+      "Netherite Chestplate",
+      "minecraft:netherite_chestplate",
+      "netherite chestplate smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_chestplate_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_helmet_smithing",
+    "title": "네더라이트 투구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_helmet_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 투구 (minecraft:netherite_helmet) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 투구; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 투구",
+      "Netherite Helmet",
+      "minecraft:netherite_helmet",
+      "netherite helmet smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_helmet_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_hoe_smithing",
+    "title": "네더라이트 괭이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_hoe_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 괭이 (minecraft:netherite_hoe) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 괭이; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 괭이",
+      "Netherite Hoe",
+      "minecraft:netherite_hoe",
+      "netherite hoe smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_hoe_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_ingot",
+    "title": "네더라이트 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_ingot. 유형: 순서 없는 제작. 결과: 네더라이트 주괴 (minecraft:netherite_ingot) 1개. 재료(배치 순서 무관): 네더라이트 파편 4개; 금 주괴 4개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 주괴",
+      "Netherite Ingot",
+      "minecraft:netherite_ingot",
+      "netherite ingot"
+    ],
+    "resource": "data/minecraft/recipe/netherite_ingot.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_ingot_from_netherite_block",
+    "title": "네더라이트 주괴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_ingot_from_netherite_block. 유형: 순서 없는 제작. 결과: 네더라이트 주괴 (minecraft:netherite_ingot) 9개. 재료(배치 순서 무관): 네더라이트 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 주괴",
+      "Netherite Ingot",
+      "minecraft:netherite_ingot",
+      "netherite ingot from netherite block"
+    ],
+    "resource": "data/minecraft/recipe/netherite_ingot_from_netherite_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_leggings_smithing",
+    "title": "네더라이트 레깅스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_leggings_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 레깅스 (minecraft:netherite_leggings) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 레깅스; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 레깅스",
+      "Netherite Leggings",
+      "minecraft:netherite_leggings",
+      "netherite leggings smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_leggings_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_pickaxe_smithing",
+    "title": "네더라이트 곡괭이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_pickaxe_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 곡괭이 (minecraft:netherite_pickaxe) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 곡괭이; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 곡괭이",
+      "Netherite Pickaxe",
+      "minecraft:netherite_pickaxe",
+      "netherite pickaxe smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_pickaxe_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_scrap",
+    "title": "네더라이트 파편",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_scrap. 유형: 화로. 결과: 네더라이트 파편 (minecraft:netherite_scrap) 1개. 입력 재료: 고대 잔해. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 파편",
+      "Netherite Scrap",
+      "minecraft:netherite_scrap",
+      "netherite scrap"
+    ],
+    "resource": "data/minecraft/recipe/netherite_scrap.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_scrap_from_blasting",
+    "title": "네더라이트 파편",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_scrap_from_blasting. 유형: 용광로. 결과: 네더라이트 파편 (minecraft:netherite_scrap) 1개. 입력 재료: 고대 잔해. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 파편",
+      "Netherite Scrap",
+      "minecraft:netherite_scrap",
+      "netherite scrap from blasting"
+    ],
+    "resource": "data/minecraft/recipe/netherite_scrap_from_blasting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_shovel_smithing",
+    "title": "네더라이트 삽",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_shovel_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 삽 (minecraft:netherite_shovel) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 삽; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 삽",
+      "Netherite Shovel",
+      "minecraft:netherite_shovel",
+      "netherite shovel smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_shovel_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_sword_smithing",
+    "title": "네더라이트 검",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_transform",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_sword_smithing. 유형: 대장장이 작업대 업그레이드. 결과: 네더라이트 검 (minecraft:netherite_sword) 1개. 템플릿: 대장장이 형판; 기본 아이템: 다이아몬드 검; 추가 재료: 태그 #minecraft:netherite_tool_materials (네더라이트 주괴). 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "네더라이트 검",
+      "Netherite Sword",
+      "minecraft:netherite_sword",
+      "netherite sword smithing"
+    ],
+    "resource": "data/minecraft/recipe/netherite_sword_smithing.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_netherite_upgrade_smithing_template",
+    "title": "대장장이 형판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_upgrade_smithing_template. 유형: 패턴 제작. 결과: 대장장이 형판 (minecraft:netherite_upgrade_smithing_template) 2개. 패턴(위에서 아래, ·는 빈 칸): #S# / #C# / ###. 기호별 재료: #=다이아몬드 7개; S=대장장이 형판 1개; C=네더랙 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "대장장이 형판",
+      "Smithing Template",
+      "minecraft:netherite_upgrade_smithing_template",
+      "netherite upgrade smithing template"
+    ],
+    "resource": "data/minecraft/recipe/netherite_upgrade_smithing_template.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_note_block",
+    "title": "소리 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 note_block. 유형: 패턴 제작. 결과: 소리 블록 (minecraft:note_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 8개; X=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "소리 블록",
+      "Note Block",
+      "minecraft:note_block",
+      "note block"
+    ],
+    "resource": "data/minecraft/recipe/note_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_boat",
+    "title": "참나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_boat. 유형: 패턴 제작. 결과: 참나무 보트 (minecraft:oak_boat) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / ###. 기호별 재료: #=참나무 판자 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 보트",
+      "Oak Boat",
+      "minecraft:oak_boat",
+      "oak boat",
+      "boat",
+      "보트"
+    ],
+    "resource": "data/minecraft/recipe/oak_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_button",
+    "title": "참나무 버튼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_button. 유형: 순서 없는 제작. 결과: 참나무 버튼 (minecraft:oak_button) 1개. 재료(배치 순서 무관): 참나무 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 버튼",
+      "Oak Button",
+      "minecraft:oak_button",
+      "oak button"
+    ],
+    "resource": "data/minecraft/recipe/oak_button.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_chest_boat",
+    "title": "상자가 실린 참나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 참나무 보트 (minecraft:oak_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 참나무 보트 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "상자가 실린 참나무 보트",
+      "Oak Boat with Chest",
+      "minecraft:oak_chest_boat",
+      "oak chest boat",
+      "chest boat",
+      "상자가 실린 보트"
+    ],
+    "resource": "data/minecraft/recipe/oak_chest_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_door",
+    "title": "참나무 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_door. 유형: 패턴 제작. 결과: 참나무 문 (minecraft:oak_door) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ## / ##. 기호별 재료: #=참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 문",
+      "Oak Door",
+      "minecraft:oak_door",
+      "oak door"
+    ],
+    "resource": "data/minecraft/recipe/oak_door.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_fence",
+    "title": "참나무 울타리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_fence. 유형: 패턴 제작. 결과: 참나무 울타리 (minecraft:oak_fence) 3개. 패턴(위에서 아래, ·는 빈 칸): W#W / W#W. 기호별 재료: W=참나무 판자 4개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 울타리",
+      "Oak Fence",
+      "minecraft:oak_fence",
+      "oak fence"
+    ],
+    "resource": "data/minecraft/recipe/oak_fence.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_fence_gate",
+    "title": "참나무 울타리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_fence_gate. 유형: 패턴 제작. 결과: 참나무 울타리 문 (minecraft:oak_fence_gate) 1개. 패턴(위에서 아래, ·는 빈 칸): #W# / #W#. 기호별 재료: #=막대기 4개; W=참나무 판자 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 울타리 문",
+      "Oak Fence Gate",
+      "minecraft:oak_fence_gate",
+      "oak fence gate"
+    ],
+    "resource": "data/minecraft/recipe/oak_fence_gate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_hanging_sign",
+    "title": "참나무 매다는 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_hanging_sign. 유형: 패턴 제작. 결과: 참나무 매다는 표지판 (minecraft:oak_hanging_sign) 6개. 패턴(위에서 아래, ·는 빈 칸): X·X / ### / ###. 기호별 재료: X=철 사슬 2개; #=껍질 벗긴 참나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 매다는 표지판",
+      "Oak Hanging Sign",
+      "minecraft:oak_hanging_sign",
+      "oak hanging sign"
+    ],
+    "resource": "data/minecraft/recipe/oak_hanging_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_planks",
+    "title": "참나무 판자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_planks. 유형: 순서 없는 제작. 결과: 참나무 판자 (minecraft:oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:oak_logs (참나무 원목 또는 참나무 또는 껍질 벗긴 참나무 원목 또는 껍질 벗긴 참나무) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 판자",
+      "Oak Planks",
+      "minecraft:oak_planks",
+      "oak planks",
+      "planks",
+      "판자"
+    ],
+    "resource": "data/minecraft/recipe/oak_planks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_pressure_plate",
+    "title": "참나무 압력판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_pressure_plate. 유형: 패턴 제작. 결과: 참나무 압력판 (minecraft:oak_pressure_plate) 1개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=참나무 판자 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 압력판",
+      "Oak Pressure Plate",
+      "minecraft:oak_pressure_plate",
+      "oak pressure plate"
+    ],
+    "resource": "data/minecraft/recipe/oak_pressure_plate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_shelf",
+    "title": "참나무 선반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_shelf. 유형: 패턴 제작. 결과: 참나무 선반 (minecraft:oak_shelf) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ··· / ###. 기호별 재료: #=껍질 벗긴 참나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 선반",
+      "Oak Shelf",
+      "minecraft:oak_shelf",
+      "oak shelf"
+    ],
+    "resource": "data/minecraft/recipe/oak_shelf.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_sign",
+    "title": "참나무 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_sign. 유형: 패턴 제작. 결과: 참나무 표지판 (minecraft:oak_sign) 3개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·X·. 기호별 재료: #=참나무 판자 6개; X=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 표지판",
+      "Oak Sign",
+      "minecraft:oak_sign",
+      "oak sign"
+    ],
+    "resource": "data/minecraft/recipe/oak_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_slab",
+    "title": "참나무 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_slab. 유형: 패턴 제작. 결과: 참나무 반 블록 (minecraft:oak_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=참나무 판자 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 반 블록",
+      "Oak Slab",
+      "minecraft:oak_slab",
+      "oak slab"
+    ],
+    "resource": "data/minecraft/recipe/oak_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_stairs",
+    "title": "참나무 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_stairs. 유형: 패턴 제작. 결과: 참나무 계단 (minecraft:oak_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 계단",
+      "Oak Stairs",
+      "minecraft:oak_stairs",
+      "oak stairs"
+    ],
+    "resource": "data/minecraft/recipe/oak_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_trapdoor",
+    "title": "참나무 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_trapdoor. 유형: 패턴 제작. 결과: 참나무 다락문 (minecraft:oak_trapdoor) 2개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무 다락문",
+      "Oak Trapdoor",
+      "minecraft:oak_trapdoor",
+      "oak trapdoor"
+    ],
+    "resource": "data/minecraft/recipe/oak_trapdoor.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oak_wood",
+    "title": "참나무",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_wood. 유형: 패턴 제작. 결과: 참나무 (minecraft:oak_wood) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=참나무 원목 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "참나무",
+      "Oak Wood",
+      "minecraft:oak_wood",
+      "oak wood"
+    ],
+    "resource": "data/minecraft/recipe/oak_wood.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_observer",
+    "title": "관측기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 observer. 유형: 패턴 제작. 결과: 관측기 (minecraft:observer) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / RRQ / ###. 기호별 재료: #=조약돌 6개; R=레드스톤 가루 2개; Q=네더 석영 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "관측기",
+      "Observer",
+      "minecraft:observer",
+      "observer"
+    ],
+    "resource": "data/minecraft/recipe/observer.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_banner",
+    "title": "주황색 현수막",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_banner. 유형: 패턴 제작. 결과: 주황색 현수막 (minecraft:orange_banner) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·|·. 기호별 재료: #=주황색 양털 6개; |=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 현수막",
+      "Orange Banner",
+      "minecraft:orange_banner",
+      "orange banner"
+    ],
+    "resource": "data/minecraft/recipe/orange_banner.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_bed",
+    "title": "주황색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_bed. 유형: 패턴 제작. 결과: 주황색 침대 (minecraft:orange_bed) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / XXX. 기호별 재료: #=주황색 양털 3개; X=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 침대",
+      "Orange Bed",
+      "minecraft:orange_bed",
+      "orange bed",
+      "bed",
+      "침대"
+    ],
+    "resource": "data/minecraft/recipe/orange_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_bundle",
+    "title": "주황색 꾸러미",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_bundle. 유형: 아이템 변환 제작. 결과: 주황색 꾸러미 (minecraft:orange_bundle) 1개. 입력: 태그 #minecraft:bundles (꾸러미 또는 검은색 꾸러미 또는 파란색 꾸러미 또는 갈색 꾸러미 또는 청록색 꾸러미 또는 회색 꾸러미 또는 초록색 꾸러미 또는 하늘색 꾸러미 외 9종); 추가 재료: 주황색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 꾸러미",
+      "Orange Bundle",
+      "minecraft:orange_bundle",
+      "orange bundle"
+    ],
+    "resource": "data/minecraft/recipe/orange_bundle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_candle",
+    "title": "주황색 초",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_candle. 유형: 순서 없는 제작. 결과: 주황색 초 (minecraft:orange_candle) 1개. 재료(배치 순서 무관): 초 1개; 주황색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 초",
+      "Orange Candle",
+      "minecraft:orange_candle",
+      "orange candle"
+    ],
+    "resource": "data/minecraft/recipe/orange_candle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_carpet",
+    "title": "주황색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_carpet. 유형: 패턴 제작. 결과: 주황색 양탄자 (minecraft:orange_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=주황색 양털 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 양탄자",
+      "Orange Carpet",
+      "minecraft:orange_carpet",
+      "orange carpet"
+    ],
+    "resource": "data/minecraft/recipe/orange_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_concrete_powder",
+    "title": "주황색 콘크리트 가루",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_concrete_powder. 유형: 순서 없는 제작. 결과: 주황색 콘크리트 가루 (minecraft:orange_concrete_powder) 8개. 재료(배치 순서 무관): 주황색 염료 1개; 모래 4개; 자갈 4개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 콘크리트 가루",
+      "Orange Concrete Powder",
+      "minecraft:orange_concrete_powder",
+      "orange concrete powder",
+      "concrete powder",
+      "콘크리트 가루"
+    ],
+    "resource": "data/minecraft/recipe/orange_concrete_powder.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_dye_from_open_eyeblossom",
+    "title": "주황색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_open_eyeblossom. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 뜬 눈망울꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 염료",
+      "Orange Dye",
+      "minecraft:orange_dye",
+      "orange dye from open eyeblossom"
+    ],
+    "resource": "data/minecraft/recipe/orange_dye_from_open_eyeblossom.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_dye_from_orange_tulip",
+    "title": "주황색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_orange_tulip. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 주황색 튤립 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 염료",
+      "Orange Dye",
+      "minecraft:orange_dye",
+      "orange dye from orange tulip"
+    ],
+    "resource": "data/minecraft/recipe/orange_dye_from_orange_tulip.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_dye_from_red_yellow",
+    "title": "주황색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_red_yellow. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 2개. 재료(배치 순서 무관): 빨간색 염료 1개; 노란색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 염료",
+      "Orange Dye",
+      "minecraft:orange_dye",
+      "orange dye from red yellow"
+    ],
+    "resource": "data/minecraft/recipe/orange_dye_from_red_yellow.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_dye_from_torchflower",
+    "title": "주황색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_torchflower. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 횃불꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 염료",
+      "Orange Dye",
+      "minecraft:orange_dye",
+      "orange dye from torchflower"
+    ],
+    "resource": "data/minecraft/recipe/orange_dye_from_torchflower.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_glazed_terracotta",
+    "title": "주황색 유광 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_glazed_terracotta. 유형: 화로. 결과: 주황색 유광 테라코타 (minecraft:orange_glazed_terracotta) 1개. 입력 재료: 주황색 테라코타. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 유광 테라코타",
+      "Orange Glazed Terracotta",
+      "minecraft:orange_glazed_terracotta",
+      "orange glazed terracotta"
+    ],
+    "resource": "data/minecraft/recipe/orange_glazed_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_harness",
+    "title": "주황색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_harness. 유형: 패턴 제작. 결과: 주황색 하네스 (minecraft:orange_harness) 1개. 패턴(위에서 아래, ·는 빈 칸): LLL / G#G. 기호별 재료: L=가죽 3개; G=유리 2개; #=주황색 양털 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 하네스",
+      "Orange Harness",
+      "minecraft:orange_harness",
+      "orange harness"
+    ],
+    "resource": "data/minecraft/recipe/orange_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_shulker_box",
+    "title": "주황색 셜커 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_shulker_box. 유형: 아이템 변환 제작. 결과: 주황색 셜커 상자 (minecraft:orange_shulker_box) 1개. 입력: 태그 #minecraft:shulker_boxes (셜커 상자 또는 검은색 셜커 상자 또는 파란색 셜커 상자 또는 갈색 셜커 상자 또는 청록색 셜커 상자 또는 회색 셜커 상자 또는 초록색 셜커 상자 또는 하늘색 셜커 상자 외 9종); 추가 재료: 주황색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 셜커 상자",
+      "Orange Shulker Box",
+      "minecraft:orange_shulker_box",
+      "orange shulker box"
+    ],
+    "resource": "data/minecraft/recipe/orange_shulker_box.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_stained_glass",
+    "title": "주황색 색유리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_stained_glass. 유형: 패턴 제작. 결과: 주황색 색유리 (minecraft:orange_stained_glass) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=유리 8개; X=주황색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 색유리",
+      "Orange Stained Glass",
+      "minecraft:orange_stained_glass",
+      "orange stained glass",
+      "stained glass",
+      "색유리"
+    ],
+    "resource": "data/minecraft/recipe/orange_stained_glass.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_stained_glass_pane",
+    "title": "주황색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_stained_glass_pane. 유형: 패턴 제작. 결과: 주황색 색유리 판 (minecraft:orange_stained_glass_pane) 16개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=주황색 색유리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 색유리 판",
+      "Orange Stained Glass Pane",
+      "minecraft:orange_stained_glass_pane",
+      "orange stained glass pane"
+    ],
+    "resource": "data/minecraft/recipe/orange_stained_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_stained_glass_pane_from_glass_pane",
+    "title": "주황색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_stained_glass_pane_from_glass_pane. 유형: 패턴 제작. 결과: 주황색 색유리 판 (minecraft:orange_stained_glass_pane) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #$# / ###. 기호별 재료: #=유리판 8개; $=주황색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 색유리 판",
+      "Orange Stained Glass Pane",
+      "minecraft:orange_stained_glass_pane",
+      "orange stained glass pane from glass pane"
+    ],
+    "resource": "data/minecraft/recipe/orange_stained_glass_pane_from_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_orange_terracotta",
+    "title": "주황색 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_terracotta. 유형: 패턴 제작. 결과: 주황색 테라코타 (minecraft:orange_terracotta) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=테라코타 8개; X=주황색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 테라코타",
+      "Orange Terracotta",
+      "minecraft:orange_terracotta",
+      "orange terracotta"
+    ],
+    "resource": "data/minecraft/recipe/orange_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_chiseled_copper",
+    "title": "산화된 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_chiseled_copper. 유형: 패턴 제작. 결과: 산화된 조각된 구리 (minecraft:oxidized_chiseled_copper) 1개. 패턴(위에서 아래, ·는 빈 칸): # / #. 기호별 재료: #=산화된 깎인 구리 반 블록 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 조각된 구리",
+      "Oxidized Chiseled Copper",
+      "minecraft:oxidized_chiseled_copper",
+      "oxidized chiseled copper"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_chiseled_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_chiseled_copper_from_oxidized_copper_stonecutting",
+    "title": "산화된 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_chiseled_copper_from_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 조각된 구리 (minecraft:oxidized_chiseled_copper) 4개. 입력 재료: 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 조각된 구리",
+      "Oxidized Chiseled Copper",
+      "minecraft:oxidized_chiseled_copper",
+      "oxidized chiseled copper from oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_chiseled_copper_from_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_chiseled_copper_from_oxidized_cut_copper_stonecutting",
+    "title": "산화된 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_chiseled_copper_from_oxidized_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 조각된 구리 (minecraft:oxidized_chiseled_copper) 1개. 입력 재료: 산화된 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 조각된 구리",
+      "Oxidized Chiseled Copper",
+      "minecraft:oxidized_chiseled_copper",
+      "oxidized chiseled copper from oxidized cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_chiseled_copper_from_oxidized_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_copper_bulb",
+    "title": "산화된 구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_copper_bulb. 유형: 패턴 제작. 결과: 산화된 구리 전구 (minecraft:oxidized_copper_bulb) 4개. 패턴(위에서 아래, ·는 빈 칸): ·C· / CBC / ·R·. 기호별 재료: C=산화된 구리 3개; B=블레이즈 막대기 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 구리 전구",
+      "Oxidized Copper Bulb",
+      "minecraft:oxidized_copper_bulb",
+      "oxidized copper bulb"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_copper_bulb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_copper_grate",
+    "title": "산화된 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_copper_grate. 유형: 패턴 제작. 결과: 산화된 구리 격자 (minecraft:oxidized_copper_grate) 4개. 패턴(위에서 아래, ·는 빈 칸): ·M· / M·M / ·M·. 기호별 재료: M=산화된 구리 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 구리 격자",
+      "Oxidized Copper Grate",
+      "minecraft:oxidized_copper_grate",
+      "oxidized copper grate"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_copper_grate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_copper_grate_from_oxidized_copper_stonecutting",
+    "title": "산화된 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_copper_grate_from_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 구리 격자 (minecraft:oxidized_copper_grate) 4개. 입력 재료: 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 구리 격자",
+      "Oxidized Copper Grate",
+      "minecraft:oxidized_copper_grate",
+      "oxidized copper grate from oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_copper_grate_from_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper",
+    "title": "산화된 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper. 유형: 패턴 제작. 결과: 산화된 깎인 구리 (minecraft:oxidized_cut_copper) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=산화된 구리 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리",
+      "Oxidized Cut Copper",
+      "minecraft:oxidized_cut_copper",
+      "oxidized cut copper"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper_from_oxidized_copper_stonecutting",
+    "title": "산화된 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper_from_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 깎인 구리 (minecraft:oxidized_cut_copper) 4개. 입력 재료: 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리",
+      "Oxidized Cut Copper",
+      "minecraft:oxidized_cut_copper",
+      "oxidized cut copper from oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper_from_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper_slab",
+    "title": "산화된 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper_slab. 유형: 패턴 제작. 결과: 산화된 깎인 구리 반 블록 (minecraft:oxidized_cut_copper_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=산화된 깎인 구리 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리 반 블록",
+      "Oxidized Cut Copper Slab",
+      "minecraft:oxidized_cut_copper_slab",
+      "oxidized cut copper slab"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper_slab_from_oxidized_copper_stonecutting",
+    "title": "산화된 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper_slab_from_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 깎인 구리 반 블록 (minecraft:oxidized_cut_copper_slab) 8개. 입력 재료: 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리 반 블록",
+      "Oxidized Cut Copper Slab",
+      "minecraft:oxidized_cut_copper_slab",
+      "oxidized cut copper slab from oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper_slab_from_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper_slab_from_oxidized_cut_copper_stonecutting",
+    "title": "산화된 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper_slab_from_oxidized_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 깎인 구리 반 블록 (minecraft:oxidized_cut_copper_slab) 2개. 입력 재료: 산화된 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리 반 블록",
+      "Oxidized Cut Copper Slab",
+      "minecraft:oxidized_cut_copper_slab",
+      "oxidized cut copper slab from oxidized cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper_slab_from_oxidized_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper_stairs",
+    "title": "산화된 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper_stairs. 유형: 패턴 제작. 결과: 산화된 깎인 구리 계단 (minecraft:oxidized_cut_copper_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=산화된 깎인 구리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리 계단",
+      "Oxidized Cut Copper Stairs",
+      "minecraft:oxidized_cut_copper_stairs",
+      "oxidized cut copper stairs"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper_stairs_from_oxidized_copper_stonecutting",
+    "title": "산화된 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper_stairs_from_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 깎인 구리 계단 (minecraft:oxidized_cut_copper_stairs) 4개. 입력 재료: 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리 계단",
+      "Oxidized Cut Copper Stairs",
+      "minecraft:oxidized_cut_copper_stairs",
+      "oxidized cut copper stairs from oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper_stairs_from_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_oxidized_cut_copper_stairs_from_oxidized_cut_copper_stonecutting",
+    "title": "산화된 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oxidized_cut_copper_stairs_from_oxidized_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 산화된 깎인 구리 계단 (minecraft:oxidized_cut_copper_stairs) 1개. 입력 재료: 산화된 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "산화된 깎인 구리 계단",
+      "Oxidized Cut Copper Stairs",
+      "minecraft:oxidized_cut_copper_stairs",
+      "oxidized cut copper stairs from oxidized cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/oxidized_cut_copper_stairs_from_oxidized_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_packed_ice",
+    "title": "꽁꽁 언 얼음",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 packed_ice. 유형: 순서 없는 제작. 결과: 꽁꽁 언 얼음 (minecraft:packed_ice) 1개. 재료(배치 순서 무관): 얼음 9개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "꽁꽁 언 얼음",
+      "Packed Ice",
+      "minecraft:packed_ice",
+      "packed ice"
+    ],
+    "resource": "data/minecraft/recipe/packed_ice.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_packed_mud",
+    "title": "단단한 진흙",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 packed_mud. 유형: 순서 없는 제작. 결과: 단단한 진흙 (minecraft:packed_mud) 1개. 재료(배치 순서 무관): 진흙 1개; 밀 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "단단한 진흙",
+      "Packed Mud",
+      "minecraft:packed_mud",
+      "packed mud"
+    ],
+    "resource": "data/minecraft/recipe/packed_mud.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_painting",
+    "title": "그림",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 painting. 유형: 패턴 제작. 결과: 그림 (minecraft:painting) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=막대기 8개; X=태그 #minecraft:wool (하얀색 양털 또는 주황색 양털 또는 자홍색 양털 또는 하늘색 양털 또는 노란색 양털 또는 연두색 양털 또는 분홍색 양털 또는 회색 양털 외 8종) 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "그림",
+      "Painting",
+      "minecraft:painting",
+      "painting"
+    ],
+    "resource": "data/minecraft/recipe/painting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_moss_carpet",
+    "title": "창백한 이끼 바닥",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_moss_carpet. 유형: 패턴 제작. 결과: 창백한 이끼 바닥 (minecraft:pale_moss_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=창백한 이끼 블록 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 이끼 바닥",
+      "Pale Moss Carpet",
+      "minecraft:pale_moss_carpet",
+      "pale moss carpet"
+    ],
+    "resource": "data/minecraft/recipe/pale_moss_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_boat",
+    "title": "창백한 참나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_boat. 유형: 패턴 제작. 결과: 창백한 참나무 보트 (minecraft:pale_oak_boat) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / ###. 기호별 재료: #=창백한 참나무 판자 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 보트",
+      "Pale Oak Boat",
+      "minecraft:pale_oak_boat",
+      "pale oak boat",
+      "boat",
+      "보트"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_button",
+    "title": "창백한 참나무 버튼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_button. 유형: 순서 없는 제작. 결과: 창백한 참나무 버튼 (minecraft:pale_oak_button) 1개. 재료(배치 순서 무관): 창백한 참나무 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 버튼",
+      "Pale Oak Button",
+      "minecraft:pale_oak_button",
+      "pale oak button"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_button.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_chest_boat",
+    "title": "상자가 실린 창백한 참나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 창백한 참나무 보트 (minecraft:pale_oak_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 창백한 참나무 보트 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "상자가 실린 창백한 참나무 보트",
+      "Pale Oak Boat with Chest",
+      "minecraft:pale_oak_chest_boat",
+      "pale oak chest boat",
+      "chest boat",
+      "상자가 실린 보트"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_chest_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_door",
+    "title": "창백한 참나무 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_door. 유형: 패턴 제작. 결과: 창백한 참나무 문 (minecraft:pale_oak_door) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ## / ##. 기호별 재료: #=창백한 참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 문",
+      "Pale Oak Door",
+      "minecraft:pale_oak_door",
+      "pale oak door"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_door.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_fence",
+    "title": "창백한 참나무 울타리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_fence. 유형: 패턴 제작. 결과: 창백한 참나무 울타리 (minecraft:pale_oak_fence) 3개. 패턴(위에서 아래, ·는 빈 칸): W#W / W#W. 기호별 재료: W=창백한 참나무 판자 4개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 울타리",
+      "Pale Oak Fence",
+      "minecraft:pale_oak_fence",
+      "pale oak fence"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_fence.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_fence_gate",
+    "title": "창백한 참나무 울타리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_fence_gate. 유형: 패턴 제작. 결과: 창백한 참나무 울타리 문 (minecraft:pale_oak_fence_gate) 1개. 패턴(위에서 아래, ·는 빈 칸): #W# / #W#. 기호별 재료: #=막대기 4개; W=창백한 참나무 판자 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 울타리 문",
+      "Pale Oak Fence Gate",
+      "minecraft:pale_oak_fence_gate",
+      "pale oak fence gate"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_fence_gate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_hanging_sign",
+    "title": "창백한 참나무 매다는 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_hanging_sign. 유형: 패턴 제작. 결과: 창백한 참나무 매다는 표지판 (minecraft:pale_oak_hanging_sign) 6개. 패턴(위에서 아래, ·는 빈 칸): X·X / ### / ###. 기호별 재료: X=철 사슬 2개; #=껍질 벗긴 창백한 참나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 매다는 표지판",
+      "Pale Oak Hanging Sign",
+      "minecraft:pale_oak_hanging_sign",
+      "pale oak hanging sign"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_hanging_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_planks",
+    "title": "창백한 참나무 판자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_planks. 유형: 순서 없는 제작. 결과: 창백한 참나무 판자 (minecraft:pale_oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:pale_oak_logs (창백한 참나무 원목 또는 창백한 참나무 또는 껍질 벗긴 창백한 참나무 원목 또는 껍질 벗긴 창백한 참나무) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 판자",
+      "Pale Oak Planks",
+      "minecraft:pale_oak_planks",
+      "pale oak planks",
+      "planks",
+      "판자"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_planks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_pressure_plate",
+    "title": "창백한 참나무 압력판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_pressure_plate. 유형: 패턴 제작. 결과: 창백한 참나무 압력판 (minecraft:pale_oak_pressure_plate) 1개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=창백한 참나무 판자 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 압력판",
+      "Pale Oak Pressure Plate",
+      "minecraft:pale_oak_pressure_plate",
+      "pale oak pressure plate"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_pressure_plate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_shelf",
+    "title": "창백한 참나무 선반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_shelf. 유형: 패턴 제작. 결과: 창백한 참나무 선반 (minecraft:pale_oak_shelf) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ··· / ###. 기호별 재료: #=껍질 벗긴 창백한 참나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 선반",
+      "Pale Oak Shelf",
+      "minecraft:pale_oak_shelf",
+      "pale oak shelf"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_shelf.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_sign",
+    "title": "창백한 참나무 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_sign. 유형: 패턴 제작. 결과: 창백한 참나무 표지판 (minecraft:pale_oak_sign) 3개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·X·. 기호별 재료: #=창백한 참나무 판자 6개; X=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 표지판",
+      "Pale Oak Sign",
+      "minecraft:pale_oak_sign",
+      "pale oak sign"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_slab",
+    "title": "창백한 참나무 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_slab. 유형: 패턴 제작. 결과: 창백한 참나무 반 블록 (minecraft:pale_oak_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=창백한 참나무 판자 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 반 블록",
+      "Pale Oak Slab",
+      "minecraft:pale_oak_slab",
+      "pale oak slab"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_stairs",
+    "title": "창백한 참나무 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_stairs. 유형: 패턴 제작. 결과: 창백한 참나무 계단 (minecraft:pale_oak_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=창백한 참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 계단",
+      "Pale Oak Stairs",
+      "minecraft:pale_oak_stairs",
+      "pale oak stairs"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_trapdoor",
+    "title": "창백한 참나무 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_trapdoor. 유형: 패턴 제작. 결과: 창백한 참나무 다락문 (minecraft:pale_oak_trapdoor) 2개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=창백한 참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무 다락문",
+      "Pale Oak Trapdoor",
+      "minecraft:pale_oak_trapdoor",
+      "pale oak trapdoor"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_trapdoor.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pale_oak_wood",
+    "title": "창백한 참나무",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_wood. 유형: 패턴 제작. 결과: 창백한 참나무 (minecraft:pale_oak_wood) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=창백한 참나무 원목 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "창백한 참나무",
+      "Pale Oak Wood",
+      "minecraft:pale_oak_wood",
+      "pale oak wood"
+    ],
+    "resource": "data/minecraft/recipe/pale_oak_wood.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_paper",
+    "title": "종이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 paper. 유형: 패턴 제작. 결과: 종이 (minecraft:paper) 3개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=사탕수수 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "종이",
+      "Paper",
+      "minecraft:paper",
+      "paper"
+    ],
+    "resource": "data/minecraft/recipe/paper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_banner",
+    "title": "분홍색 현수막",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_banner. 유형: 패턴 제작. 결과: 분홍색 현수막 (minecraft:pink_banner) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·|·. 기호별 재료: #=분홍색 양털 6개; |=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 현수막",
+      "Pink Banner",
+      "minecraft:pink_banner",
+      "pink banner"
+    ],
+    "resource": "data/minecraft/recipe/pink_banner.json",
+    "result_kind": "fixed"
+  }
+]

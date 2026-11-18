@@ -73,7 +73,9 @@ def excluded(node: Node) -> bool:
 def text_content(node: Node) -> str:
     if excluded(node):
         return ""
-    return "".join(child if isinstance(child, str) else text_content(child) for child in node.children)
+    if node.tag == "br":
+        return " "
+    return "".join(child if isinstance(child, str) else (" " if child.tag in {"td", "th", "li"} else "") + text_content(child) for child in node.children)
 
 
 def nodes(node: Node):
@@ -87,7 +89,9 @@ def extract(html: str) -> dict:
     parser = ArticleParser()
     parser.feed(html)
     elements = list(nodes(parser.root))
-    main = next((n for n in elements if "mw-parser-output" in n.attrs.get("class", "").split()), None)
+    content = next((n for n in elements if n.attrs.get("id") == "mw-content-text"), parser.root)
+    candidates = [n for n in nodes(content) if "mw-parser-output" in n.attrs.get("class", "").split()]
+    main = max(candidates, key=lambda node: len(text_content(node)), default=None)
     if main is None:
         raise ValueError("Article body missing; do not ingest a challenge or error page")
     title = next((text_content(n).strip() for n in elements if n.attrs.get("id") == "firstHeading"), "")
@@ -108,7 +112,7 @@ def extract(html: str) -> dict:
             heading = re.sub(r"\s+", " ", text_content(node)).strip()
         elif node.tag in {"p", "li", "tr"}:
             text = re.sub(r"\s+", " ", text_content(node)).strip()
-            if len(text) >= 20:
+            if len(text) >= (3 if node.tag == "tr" else 20):
                 sections.append({"heading": heading, "text": text})
             return
         for child in node.children:
@@ -169,25 +173,34 @@ def download(url: str) -> bytes:
     return data
 
 
-def collect(output: Path, delay: float = 1.5) -> dict:
+def collect(output: Path, delay: float = 1.5, topics=None) -> dict:
     output.mkdir(parents=True, exist_ok=True)
     manifest = {"collected_on": datetime.now(timezone.utc).date().isoformat(), "purpose": "Noncommercial MineAssist RAG research; no model weight training",
                 "version_review": "Unreviewed latest wiki text; NOT asserted valid for Java 1.21.10",
                 "pages": [], "failures": []}
     robots = {lang: download(host + "/robots.txt").decode("utf-8") for lang, host in HOSTS.items()}
-    for en, ko in TOPICS:
+    for en, ko in (TOPICS if topics is None else topics):
         for language, topic in (("en", en), ("ko", ko)):
             path = "/w/" + quote(topic, safe="/:_")
             url = HOSTS[language] + path
             stem = language + "-" + en.replace("/", "_").replace(":", "_")
+            cached = False
             try:
                 if not allowed(robots[language], path):
                     raise ValueError("Disallowed by robots policy")
                 cache = output / (stem + ".html")
-                raw = cache.read_bytes() if cache.exists() else download(url)
+                cached = cache.exists()
+                raw = cache.read_bytes() if cached else download(url)
+                fetched_at = datetime.fromtimestamp(cache.stat().st_mtime, timezone.utc).isoformat() if cached else datetime.now(timezone.utc).isoformat()
+                previous = output / (stem + ".json")
+                if cached and previous.exists():
+                    old = json.loads(previous.read_text(encoding="utf-8"))
+                    if old.get("html_sha256") == hashlib.sha256(raw).hexdigest():
+                        fetched_at = old.get("fetched_at", fetched_at)
+                if not cached:
+                    cache.write_bytes(raw)
                 article = extract(raw.decode("utf-8"))
-                cache.write_bytes(raw)
-                article.update(language=language, fetched_at=datetime.now(timezone.utc).isoformat(),
+                article.update(language=language, fetched_at=fetched_at,
                                html_sha256=hashlib.sha256(raw).hexdigest(), requested_url=url)
                 (output / (stem + ".json")).write_text(json.dumps(article, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 manifest["pages"].append({k: v for k, v in article.items() if k != "sections"} | {
@@ -198,13 +211,20 @@ def collect(output: Path, delay: float = 1.5) -> dict:
                 manifest["failures"].append({"source": url, "error": str(error)})
                 print(language, topic, "FAILED", type(error).__name__, flush=True)
             (output / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            time.sleep(delay)
+            if not cached:
+                time.sleep(delay)
     return manifest
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=Path("build/wiki-import/pages"))
+    parser.add_argument("--topics", type=Path, help="JSON list of explicit [English title, Korean title] pairs")
     args = parser.parse_args()
-    result = collect(args.output)
+    topics = None if args.topics is None else json.loads(args.topics.read_text(encoding="utf-8"))
+    if topics is not None and (not isinstance(topics, list) or not 1 <= len(topics) <= 500
+            or any(not isinstance(pair, list) or len(pair) != 2 or any(not isinstance(title, str)
+                       or not title or len(title) > 200 or "?" in title or "#" in title for title in pair) for pair in topics)):
+        parser.error("topics must be 1..500 explicit article-title pairs")
+    result = collect(args.output, topics=topics)
     print("Collected", len(result["pages"]), "articles; failures", len(result["failures"]))

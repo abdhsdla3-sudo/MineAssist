@@ -188,7 +188,8 @@ class ServerTest(unittest.TestCase):
         status, payload = self.request("POST", "/retrieve", json.dumps(request, ensure_ascii=False).encode("utf-8"))
         self.assertEqual(HTTPStatus.OK, status)
         self.assertEqual("lexical", payload["retrieval"]["method"])
-        self.assertEqual("basic_torch", payload["retrieval"]["documents"][0]["id"])
+        self.assertEqual("game_recipe_torch", payload["retrieval"]["documents"][0]["id"])
+        self.assertEqual("data/minecraft/recipe/torch.json", payload["retrieval"]["documents"][0]["resource"])
 
     def test_retrieve_engineering_uses_actual_findings(self) -> None:
         request = engineering_request()

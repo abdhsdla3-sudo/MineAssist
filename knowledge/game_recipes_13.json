@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "game_recipe_waxed_copper_grate_from_waxed_copper_block_stonecutting",
+    "title": "밀랍칠한 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_grate_from_waxed_copper_block_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 구리 격자 (minecraft:waxed_copper_grate) 4개. 입력 재료: 밀랍칠한 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 구리 격자",
+      "Waxed Copper Grate",
+      "minecraft:waxed_copper_grate",
+      "waxed copper grate from waxed copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_copper_grate_from_waxed_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_copper_lantern_from_honeycomb",
+    "title": "밀랍칠한 구리 랜턴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 랜턴 (minecraft:waxed_copper_lantern) 1개. 재료(배치 순서 무관): 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 구리 랜턴",
+      "Waxed Copper Lantern",
+      "minecraft:waxed_copper_lantern",
+      "waxed copper lantern from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_copper_lantern_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_copper_trapdoor_from_honeycomb",
+    "title": "밀랍칠한 구리 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 다락문 (minecraft:waxed_copper_trapdoor) 1개. 재료(배치 순서 무관): 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 구리 다락문",
+      "Waxed Copper Trapdoor",
+      "minecraft:waxed_copper_trapdoor",
+      "waxed copper trapdoor from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_copper_trapdoor_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper",
+    "title": "밀랍칠한 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper. 유형: 패턴 제작. 결과: 밀랍칠한 깎인 구리 (minecraft:waxed_cut_copper) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=밀랍칠한 구리 블록 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리",
+      "Waxed Cut Copper",
+      "minecraft:waxed_cut_copper",
+      "waxed cut copper"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_from_honeycomb",
+    "title": "밀랍칠한 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 (minecraft:waxed_cut_copper) 1개. 재료(배치 순서 무관): 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리",
+      "Waxed Cut Copper",
+      "minecraft:waxed_cut_copper",
+      "waxed cut copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_from_waxed_copper_block_stonecutting",
+    "title": "밀랍칠한 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_from_waxed_copper_block_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 깎인 구리 (minecraft:waxed_cut_copper) 4개. 입력 재료: 밀랍칠한 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리",
+      "Waxed Cut Copper",
+      "minecraft:waxed_cut_copper",
+      "waxed cut copper from waxed copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_from_waxed_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_slab",
+    "title": "밀랍칠한 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_slab. 유형: 패턴 제작. 결과: 밀랍칠한 깎인 구리 반 블록 (minecraft:waxed_cut_copper_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=밀랍칠한 깎인 구리 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 반 블록",
+      "Waxed Cut Copper Slab",
+      "minecraft:waxed_cut_copper_slab",
+      "waxed cut copper slab"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_slab_from_honeycomb",
+    "title": "밀랍칠한 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 반 블록 (minecraft:waxed_cut_copper_slab) 1개. 재료(배치 순서 무관): 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 반 블록",
+      "Waxed Cut Copper Slab",
+      "minecraft:waxed_cut_copper_slab",
+      "waxed cut copper slab from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_slab_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_slab_from_waxed_copper_block_stonecutting",
+    "title": "밀랍칠한 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_slab_from_waxed_copper_block_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 깎인 구리 반 블록 (minecraft:waxed_cut_copper_slab) 8개. 입력 재료: 밀랍칠한 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 반 블록",
+      "Waxed Cut Copper Slab",
+      "minecraft:waxed_cut_copper_slab",
+      "waxed cut copper slab from waxed copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_slab_from_waxed_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_slab_from_waxed_cut_copper_stonecutting",
+    "title": "밀랍칠한 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_slab_from_waxed_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 깎인 구리 반 블록 (minecraft:waxed_cut_copper_slab) 2개. 입력 재료: 밀랍칠한 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 반 블록",
+      "Waxed Cut Copper Slab",
+      "minecraft:waxed_cut_copper_slab",
+      "waxed cut copper slab from waxed cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_slab_from_waxed_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_stairs",
+    "title": "밀랍칠한 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_stairs. 유형: 패턴 제작. 결과: 밀랍칠한 깎인 구리 계단 (minecraft:waxed_cut_copper_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=밀랍칠한 깎인 구리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 계단",
+      "Waxed Cut Copper Stairs",
+      "minecraft:waxed_cut_copper_stairs",
+      "waxed cut copper stairs"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_stairs_from_honeycomb",
+    "title": "밀랍칠한 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 계단 (minecraft:waxed_cut_copper_stairs) 1개. 재료(배치 순서 무관): 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 계단",
+      "Waxed Cut Copper Stairs",
+      "minecraft:waxed_cut_copper_stairs",
+      "waxed cut copper stairs from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_stairs_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_stairs_from_waxed_copper_block_stonecutting",
+    "title": "밀랍칠한 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_stairs_from_waxed_copper_block_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 깎인 구리 계단 (minecraft:waxed_cut_copper_stairs) 4개. 입력 재료: 밀랍칠한 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 계단",
+      "Waxed Cut Copper Stairs",
+      "minecraft:waxed_cut_copper_stairs",
+      "waxed cut copper stairs from waxed copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_stairs_from_waxed_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_cut_copper_stairs_from_waxed_cut_copper_stonecutting",
+    "title": "밀랍칠한 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_stairs_from_waxed_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 깎인 구리 계단 (minecraft:waxed_cut_copper_stairs) 1개. 입력 재료: 밀랍칠한 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 계단",
+      "Waxed Cut Copper Stairs",
+      "minecraft:waxed_cut_copper_stairs",
+      "waxed cut copper stairs from waxed cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_cut_copper_stairs_from_waxed_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_chiseled_copper",
+    "title": "밀랍칠한 약간 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_chiseled_copper. 유형: 패턴 제작. 결과: 밀랍칠한 약간 녹슨 조각된 구리 (minecraft:waxed_exposed_chiseled_copper) 1개. 패턴(위에서 아래, ·는 빈 칸): # / #. 기호별 재료: #=밀랍칠한 약간 녹슨 깎인 구리 반 블록 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 조각된 구리",
+      "Waxed Exposed Chiseled Copper",
+      "minecraft:waxed_exposed_chiseled_copper",
+      "waxed exposed chiseled copper"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_chiseled_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_chiseled_copper_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 조각된 구리 (minecraft:waxed_exposed_chiseled_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 조각된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 조각된 구리",
+      "Waxed Exposed Chiseled Copper",
+      "minecraft:waxed_exposed_chiseled_copper",
+      "waxed exposed chiseled copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_chiseled_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_chiseled_copper_from_waxed_exposed_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_chiseled_copper_from_waxed_exposed_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 조각된 구리 (minecraft:waxed_exposed_chiseled_copper) 4개. 입력 재료: 밀랍칠한 약간 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 조각된 구리",
+      "Waxed Exposed Chiseled Copper",
+      "minecraft:waxed_exposed_chiseled_copper",
+      "waxed exposed chiseled copper from waxed exposed copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_chiseled_copper_from_waxed_exposed_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_chiseled_copper_from_waxed_exposed_cut_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_chiseled_copper_from_waxed_exposed_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 조각된 구리 (minecraft:waxed_exposed_chiseled_copper) 1개. 입력 재료: 밀랍칠한 약간 녹슨 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 조각된 구리",
+      "Waxed Exposed Chiseled Copper",
+      "minecraft:waxed_exposed_chiseled_copper",
+      "waxed exposed chiseled copper from waxed exposed cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_chiseled_copper_from_waxed_exposed_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_bars_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 창살",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 창살 (minecraft:waxed_exposed_copper_bars) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 창살 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 창살",
+      "Waxed Exposed Copper Bars",
+      "minecraft:waxed_exposed_copper_bars",
+      "waxed exposed copper bars from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_bars_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_bulb",
+    "title": "밀랍칠한 약간 녹슨 구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_bulb. 유형: 패턴 제작. 결과: 밀랍칠한 약간 녹슨 구리 전구 (minecraft:waxed_exposed_copper_bulb) 4개. 패턴(위에서 아래, ·는 빈 칸): ·C· / CBC / ·R·. 기호별 재료: C=밀랍칠한 약간 녹슨 구리 3개; B=블레이즈 막대기 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 전구",
+      "Waxed Exposed Copper Bulb",
+      "minecraft:waxed_exposed_copper_bulb",
+      "waxed exposed copper bulb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_bulb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_bulb_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 전구 (minecraft:waxed_exposed_copper_bulb) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 전구 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 전구",
+      "Waxed Exposed Copper Bulb",
+      "minecraft:waxed_exposed_copper_bulb",
+      "waxed exposed copper bulb from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_bulb_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_chain_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 사슬",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 사슬 (minecraft:waxed_exposed_copper_chain) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 사슬 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 사슬",
+      "Waxed Exposed Copper Chain",
+      "minecraft:waxed_exposed_copper_chain",
+      "waxed exposed copper chain from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_chain_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_chest_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 상자 (minecraft:waxed_exposed_copper_chest) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 상자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 상자",
+      "Waxed Exposed Copper Chest",
+      "minecraft:waxed_exposed_copper_chest",
+      "waxed exposed copper chest from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_chest_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_door_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 문 (minecraft:waxed_exposed_copper_door) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 문",
+      "Waxed Exposed Copper Door",
+      "minecraft:waxed_exposed_copper_door",
+      "waxed exposed copper door from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_door_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 (minecraft:waxed_exposed_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리",
+      "Waxed Exposed Copper",
+      "minecraft:waxed_exposed_copper",
+      "waxed exposed copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_golem_statue_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 골렘 동상",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 골렘 동상 (minecraft:waxed_exposed_copper_golem_statue) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 골렘 동상 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 골렘 동상",
+      "Waxed Exposed Copper Golem Statue",
+      "minecraft:waxed_exposed_copper_golem_statue",
+      "waxed exposed copper golem statue from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_golem_statue_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_grate",
+    "title": "밀랍칠한 약간 녹슨 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_grate. 유형: 패턴 제작. 결과: 밀랍칠한 약간 녹슨 구리 격자 (minecraft:waxed_exposed_copper_grate) 4개. 패턴(위에서 아래, ·는 빈 칸): ·M· / M·M / ·M·. 기호별 재료: M=밀랍칠한 약간 녹슨 구리 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 격자",
+      "Waxed Exposed Copper Grate",
+      "minecraft:waxed_exposed_copper_grate",
+      "waxed exposed copper grate"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_grate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_grate_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 격자 (minecraft:waxed_exposed_copper_grate) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 격자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 격자",
+      "Waxed Exposed Copper Grate",
+      "minecraft:waxed_exposed_copper_grate",
+      "waxed exposed copper grate from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_grate_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_grate_from_waxed_exposed_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_grate_from_waxed_exposed_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 구리 격자 (minecraft:waxed_exposed_copper_grate) 4개. 입력 재료: 밀랍칠한 약간 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 격자",
+      "Waxed Exposed Copper Grate",
+      "minecraft:waxed_exposed_copper_grate",
+      "waxed exposed copper grate from waxed exposed copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_grate_from_waxed_exposed_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_lantern_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 랜턴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 랜턴 (minecraft:waxed_exposed_copper_lantern) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 랜턴",
+      "Waxed Exposed Copper Lantern",
+      "minecraft:waxed_exposed_copper_lantern",
+      "waxed exposed copper lantern from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_lantern_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_copper_trapdoor_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 구리 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 다락문 (minecraft:waxed_exposed_copper_trapdoor) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 다락문",
+      "Waxed Exposed Copper Trapdoor",
+      "minecraft:waxed_exposed_copper_trapdoor",
+      "waxed exposed copper trapdoor from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_copper_trapdoor_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper. 유형: 패턴 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 (minecraft:waxed_exposed_cut_copper) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=밀랍칠한 약간 녹슨 구리 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리",
+      "Waxed Exposed Cut Copper",
+      "minecraft:waxed_exposed_cut_copper",
+      "waxed exposed cut copper"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 (minecraft:waxed_exposed_cut_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리",
+      "Waxed Exposed Cut Copper",
+      "minecraft:waxed_exposed_cut_copper",
+      "waxed exposed cut copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_from_waxed_exposed_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_from_waxed_exposed_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 깎인 구리 (minecraft:waxed_exposed_cut_copper) 4개. 입력 재료: 밀랍칠한 약간 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리",
+      "Waxed Exposed Cut Copper",
+      "minecraft:waxed_exposed_cut_copper",
+      "waxed exposed cut copper from waxed exposed copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_from_waxed_exposed_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_slab",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_slab. 유형: 패턴 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 반 블록 (minecraft:waxed_exposed_cut_copper_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=밀랍칠한 약간 녹슨 깎인 구리 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+      "Waxed Exposed Cut Copper Slab",
+      "minecraft:waxed_exposed_cut_copper_slab",
+      "waxed exposed cut copper slab"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_slab_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 반 블록 (minecraft:waxed_exposed_cut_copper_slab) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+      "Waxed Exposed Cut Copper Slab",
+      "minecraft:waxed_exposed_cut_copper_slab",
+      "waxed exposed cut copper slab from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_slab_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_slab_from_waxed_exposed_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_slab_from_waxed_exposed_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 깎인 구리 반 블록 (minecraft:waxed_exposed_cut_copper_slab) 8개. 입력 재료: 밀랍칠한 약간 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+      "Waxed Exposed Cut Copper Slab",
+      "minecraft:waxed_exposed_cut_copper_slab",
+      "waxed exposed cut copper slab from waxed exposed copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_slab_from_waxed_exposed_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_slab_from_waxed_exposed_cut_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_slab_from_waxed_exposed_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 깎인 구리 반 블록 (minecraft:waxed_exposed_cut_copper_slab) 2개. 입력 재료: 밀랍칠한 약간 녹슨 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+      "Waxed Exposed Cut Copper Slab",
+      "minecraft:waxed_exposed_cut_copper_slab",
+      "waxed exposed cut copper slab from waxed exposed cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_slab_from_waxed_exposed_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_stairs",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_stairs. 유형: 패턴 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 계단 (minecraft:waxed_exposed_cut_copper_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=밀랍칠한 약간 녹슨 깎인 구리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 계단",
+      "Waxed Exposed Cut Copper Stairs",
+      "minecraft:waxed_exposed_cut_copper_stairs",
+      "waxed exposed cut copper stairs"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_stairs_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 계단 (minecraft:waxed_exposed_cut_copper_stairs) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 계단",
+      "Waxed Exposed Cut Copper Stairs",
+      "minecraft:waxed_exposed_cut_copper_stairs",
+      "waxed exposed cut copper stairs from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_stairs_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_stairs_from_waxed_exposed_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_stairs_from_waxed_exposed_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 깎인 구리 계단 (minecraft:waxed_exposed_cut_copper_stairs) 4개. 입력 재료: 밀랍칠한 약간 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 계단",
+      "Waxed Exposed Cut Copper Stairs",
+      "minecraft:waxed_exposed_cut_copper_stairs",
+      "waxed exposed cut copper stairs from waxed exposed copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_stairs_from_waxed_exposed_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_cut_copper_stairs_from_waxed_exposed_cut_copper_stonecutting",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_stairs_from_waxed_exposed_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 약간 녹슨 깎인 구리 계단 (minecraft:waxed_exposed_cut_copper_stairs) 1개. 입력 재료: 밀랍칠한 약간 녹슨 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 계단",
+      "Waxed Exposed Cut Copper Stairs",
+      "minecraft:waxed_exposed_cut_copper_stairs",
+      "waxed exposed cut copper stairs from waxed exposed cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_cut_copper_stairs_from_waxed_exposed_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_exposed_lightning_rod_from_honeycomb",
+    "title": "밀랍칠한 약간 녹슨 피뢰침",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 피뢰침 (minecraft:waxed_exposed_lightning_rod) 1개. 재료(배치 순서 무관): 약간 녹슨 피뢰침 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 피뢰침",
+      "Waxed Exposed Lightning Rod",
+      "minecraft:waxed_exposed_lightning_rod",
+      "waxed exposed lightning rod from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_exposed_lightning_rod_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_lightning_rod_from_honeycomb",
+    "title": "밀랍칠한 피뢰침",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 피뢰침 (minecraft:waxed_lightning_rod) 1개. 재료(배치 순서 무관): 피뢰침 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 피뢰침",
+      "Waxed Lightning Rod",
+      "minecraft:waxed_lightning_rod",
+      "waxed lightning rod from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_lightning_rod_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_chiseled_copper",
+    "title": "밀랍칠한 산화된 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_chiseled_copper. 유형: 패턴 제작. 결과: 밀랍칠한 산화된 조각된 구리 (minecraft:waxed_oxidized_chiseled_copper) 1개. 패턴(위에서 아래, ·는 빈 칸): # / #. 기호별 재료: #=밀랍칠한 산화된 깎인 구리 반 블록 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 조각된 구리",
+      "Waxed Oxidized Chiseled Copper",
+      "minecraft:waxed_oxidized_chiseled_copper",
+      "waxed oxidized chiseled copper"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_chiseled_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_chiseled_copper_from_honeycomb",
+    "title": "밀랍칠한 산화된 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 조각된 구리 (minecraft:waxed_oxidized_chiseled_copper) 1개. 재료(배치 순서 무관): 산화된 조각된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 조각된 구리",
+      "Waxed Oxidized Chiseled Copper",
+      "minecraft:waxed_oxidized_chiseled_copper",
+      "waxed oxidized chiseled copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_chiseled_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_chiseled_copper_from_waxed_oxidized_copper_stonecutting",
+    "title": "밀랍칠한 산화된 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_chiseled_copper_from_waxed_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 조각된 구리 (minecraft:waxed_oxidized_chiseled_copper) 4개. 입력 재료: 밀랍칠한 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 조각된 구리",
+      "Waxed Oxidized Chiseled Copper",
+      "minecraft:waxed_oxidized_chiseled_copper",
+      "waxed oxidized chiseled copper from waxed oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_chiseled_copper_from_waxed_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_chiseled_copper_from_waxed_oxidized_cut_copper_stonecutting",
+    "title": "밀랍칠한 산화된 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_chiseled_copper_from_waxed_oxidized_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 조각된 구리 (minecraft:waxed_oxidized_chiseled_copper) 1개. 입력 재료: 밀랍칠한 산화된 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 조각된 구리",
+      "Waxed Oxidized Chiseled Copper",
+      "minecraft:waxed_oxidized_chiseled_copper",
+      "waxed oxidized chiseled copper from waxed oxidized cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_chiseled_copper_from_waxed_oxidized_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_bars_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 창살",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 창살 (minecraft:waxed_oxidized_copper_bars) 1개. 재료(배치 순서 무관): 산화된 구리 창살 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 창살",
+      "Waxed Oxidized Copper Bars",
+      "minecraft:waxed_oxidized_copper_bars",
+      "waxed oxidized copper bars from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_bars_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_bulb",
+    "title": "밀랍칠한 산화된 구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_bulb. 유형: 패턴 제작. 결과: 밀랍칠한 산화된 구리 전구 (minecraft:waxed_oxidized_copper_bulb) 4개. 패턴(위에서 아래, ·는 빈 칸): ·C· / CBC / ·R·. 기호별 재료: C=밀랍칠한 산화된 구리 3개; B=블레이즈 막대기 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 전구",
+      "Waxed Oxidized Copper Bulb",
+      "minecraft:waxed_oxidized_copper_bulb",
+      "waxed oxidized copper bulb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_bulb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_bulb_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 전구 (minecraft:waxed_oxidized_copper_bulb) 1개. 재료(배치 순서 무관): 산화된 구리 전구 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 전구",
+      "Waxed Oxidized Copper Bulb",
+      "minecraft:waxed_oxidized_copper_bulb",
+      "waxed oxidized copper bulb from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_bulb_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_chain_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 사슬",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 사슬 (minecraft:waxed_oxidized_copper_chain) 1개. 재료(배치 순서 무관): 산화된 구리 사슬 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 사슬",
+      "Waxed Oxidized Copper Chain",
+      "minecraft:waxed_oxidized_copper_chain",
+      "waxed oxidized copper chain from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_chain_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_chest_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 상자 (minecraft:waxed_oxidized_copper_chest) 1개. 재료(배치 순서 무관): 산화된 구리 상자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 상자",
+      "Waxed Oxidized Copper Chest",
+      "minecraft:waxed_oxidized_copper_chest",
+      "waxed oxidized copper chest from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_chest_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_door_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 문 (minecraft:waxed_oxidized_copper_door) 1개. 재료(배치 순서 무관): 산화된 구리 문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 문",
+      "Waxed Oxidized Copper Door",
+      "minecraft:waxed_oxidized_copper_door",
+      "waxed oxidized copper door from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_door_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 (minecraft:waxed_oxidized_copper) 1개. 재료(배치 순서 무관): 산화된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리",
+      "Waxed Oxidized Copper",
+      "minecraft:waxed_oxidized_copper",
+      "waxed oxidized copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_golem_statue_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 골렘 동상",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 골렘 동상 (minecraft:waxed_oxidized_copper_golem_statue) 1개. 재료(배치 순서 무관): 산화된 구리 골렘 동상 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 골렘 동상",
+      "Waxed Oxidized Copper Golem Statue",
+      "minecraft:waxed_oxidized_copper_golem_statue",
+      "waxed oxidized copper golem statue from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_golem_statue_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_grate",
+    "title": "밀랍칠한 산화된 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_grate. 유형: 패턴 제작. 결과: 밀랍칠한 산화된 구리 격자 (minecraft:waxed_oxidized_copper_grate) 4개. 패턴(위에서 아래, ·는 빈 칸): ·M· / M·M / ·M·. 기호별 재료: M=밀랍칠한 산화된 구리 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 격자",
+      "Waxed Oxidized Copper Grate",
+      "minecraft:waxed_oxidized_copper_grate",
+      "waxed oxidized copper grate"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_grate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_grate_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 격자 (minecraft:waxed_oxidized_copper_grate) 1개. 재료(배치 순서 무관): 산화된 구리 격자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 격자",
+      "Waxed Oxidized Copper Grate",
+      "minecraft:waxed_oxidized_copper_grate",
+      "waxed oxidized copper grate from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_grate_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_grate_from_waxed_oxidized_copper_stonecutting",
+    "title": "밀랍칠한 산화된 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_grate_from_waxed_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 구리 격자 (minecraft:waxed_oxidized_copper_grate) 4개. 입력 재료: 밀랍칠한 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 격자",
+      "Waxed Oxidized Copper Grate",
+      "minecraft:waxed_oxidized_copper_grate",
+      "waxed oxidized copper grate from waxed oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_grate_from_waxed_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_lantern_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 랜턴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 랜턴 (minecraft:waxed_oxidized_copper_lantern) 1개. 재료(배치 순서 무관): 산화된 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 랜턴",
+      "Waxed Oxidized Copper Lantern",
+      "minecraft:waxed_oxidized_copper_lantern",
+      "waxed oxidized copper lantern from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_lantern_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_copper_trapdoor_from_honeycomb",
+    "title": "밀랍칠한 산화된 구리 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 다락문 (minecraft:waxed_oxidized_copper_trapdoor) 1개. 재료(배치 순서 무관): 산화된 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 다락문",
+      "Waxed Oxidized Copper Trapdoor",
+      "minecraft:waxed_oxidized_copper_trapdoor",
+      "waxed oxidized copper trapdoor from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_copper_trapdoor_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper",
+    "title": "밀랍칠한 산화된 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper. 유형: 패턴 제작. 결과: 밀랍칠한 산화된 깎인 구리 (minecraft:waxed_oxidized_cut_copper) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=밀랍칠한 산화된 구리 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리",
+      "Waxed Oxidized Cut Copper",
+      "minecraft:waxed_oxidized_cut_copper",
+      "waxed oxidized cut copper"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_from_honeycomb",
+    "title": "밀랍칠한 산화된 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 (minecraft:waxed_oxidized_cut_copper) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리",
+      "Waxed Oxidized Cut Copper",
+      "minecraft:waxed_oxidized_cut_copper",
+      "waxed oxidized cut copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_from_waxed_oxidized_copper_stonecutting",
+    "title": "밀랍칠한 산화된 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_from_waxed_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 깎인 구리 (minecraft:waxed_oxidized_cut_copper) 4개. 입력 재료: 밀랍칠한 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리",
+      "Waxed Oxidized Cut Copper",
+      "minecraft:waxed_oxidized_cut_copper",
+      "waxed oxidized cut copper from waxed oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_from_waxed_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_slab",
+    "title": "밀랍칠한 산화된 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_slab. 유형: 패턴 제작. 결과: 밀랍칠한 산화된 깎인 구리 반 블록 (minecraft:waxed_oxidized_cut_copper_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=밀랍칠한 산화된 깎인 구리 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 반 블록",
+      "Waxed Oxidized Cut Copper Slab",
+      "minecraft:waxed_oxidized_cut_copper_slab",
+      "waxed oxidized cut copper slab"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_slab_from_honeycomb",
+    "title": "밀랍칠한 산화된 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 반 블록 (minecraft:waxed_oxidized_cut_copper_slab) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 반 블록",
+      "Waxed Oxidized Cut Copper Slab",
+      "minecraft:waxed_oxidized_cut_copper_slab",
+      "waxed oxidized cut copper slab from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_slab_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_slab_from_waxed_oxidized_copper_stonecutting",
+    "title": "밀랍칠한 산화된 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_slab_from_waxed_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 깎인 구리 반 블록 (minecraft:waxed_oxidized_cut_copper_slab) 8개. 입력 재료: 밀랍칠한 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 반 블록",
+      "Waxed Oxidized Cut Copper Slab",
+      "minecraft:waxed_oxidized_cut_copper_slab",
+      "waxed oxidized cut copper slab from waxed oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_slab_from_waxed_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_slab_from_waxed_oxidized_cut_copper_stonecutting",
+    "title": "밀랍칠한 산화된 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_slab_from_waxed_oxidized_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 깎인 구리 반 블록 (minecraft:waxed_oxidized_cut_copper_slab) 2개. 입력 재료: 밀랍칠한 산화된 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 반 블록",
+      "Waxed Oxidized Cut Copper Slab",
+      "minecraft:waxed_oxidized_cut_copper_slab",
+      "waxed oxidized cut copper slab from waxed oxidized cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_slab_from_waxed_oxidized_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_stairs",
+    "title": "밀랍칠한 산화된 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_stairs. 유형: 패턴 제작. 결과: 밀랍칠한 산화된 깎인 구리 계단 (minecraft:waxed_oxidized_cut_copper_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=밀랍칠한 산화된 깎인 구리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 계단",
+      "Waxed Oxidized Cut Copper Stairs",
+      "minecraft:waxed_oxidized_cut_copper_stairs",
+      "waxed oxidized cut copper stairs"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_stairs_from_honeycomb",
+    "title": "밀랍칠한 산화된 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 계단 (minecraft:waxed_oxidized_cut_copper_stairs) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 계단",
+      "Waxed Oxidized Cut Copper Stairs",
+      "minecraft:waxed_oxidized_cut_copper_stairs",
+      "waxed oxidized cut copper stairs from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_stairs_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_stairs_from_waxed_oxidized_copper_stonecutting",
+    "title": "밀랍칠한 산화된 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_stairs_from_waxed_oxidized_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 깎인 구리 계단 (minecraft:waxed_oxidized_cut_copper_stairs) 4개. 입력 재료: 밀랍칠한 산화된 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 계단",
+      "Waxed Oxidized Cut Copper Stairs",
+      "minecraft:waxed_oxidized_cut_copper_stairs",
+      "waxed oxidized cut copper stairs from waxed oxidized copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_stairs_from_waxed_oxidized_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_cut_copper_stairs_from_waxed_oxidized_cut_copper_stonecutting",
+    "title": "밀랍칠한 산화된 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_stairs_from_waxed_oxidized_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 산화된 깎인 구리 계단 (minecraft:waxed_oxidized_cut_copper_stairs) 1개. 입력 재료: 밀랍칠한 산화된 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 계단",
+      "Waxed Oxidized Cut Copper Stairs",
+      "minecraft:waxed_oxidized_cut_copper_stairs",
+      "waxed oxidized cut copper stairs from waxed oxidized cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_cut_copper_stairs_from_waxed_oxidized_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_oxidized_lightning_rod_from_honeycomb",
+    "title": "밀랍칠한 산화된 피뢰침",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 피뢰침 (minecraft:waxed_oxidized_lightning_rod) 1개. 재료(배치 순서 무관): 산화된 피뢰침 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 산화된 피뢰침",
+      "Waxed Oxidized Lightning Rod",
+      "minecraft:waxed_oxidized_lightning_rod",
+      "waxed oxidized lightning rod from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_oxidized_lightning_rod_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_chiseled_copper",
+    "title": "밀랍칠한 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_chiseled_copper. 유형: 패턴 제작. 결과: 밀랍칠한 녹슨 조각된 구리 (minecraft:waxed_weathered_chiseled_copper) 1개. 패턴(위에서 아래, ·는 빈 칸): # / #. 기호별 재료: #=밀랍칠한 녹슨 깎인 구리 반 블록 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 조각된 구리",
+      "Waxed Weathered Chiseled Copper",
+      "minecraft:waxed_weathered_chiseled_copper",
+      "waxed weathered chiseled copper"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_chiseled_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_chiseled_copper_from_honeycomb",
+    "title": "밀랍칠한 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 조각된 구리 (minecraft:waxed_weathered_chiseled_copper) 1개. 재료(배치 순서 무관): 녹슨 조각된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 조각된 구리",
+      "Waxed Weathered Chiseled Copper",
+      "minecraft:waxed_weathered_chiseled_copper",
+      "waxed weathered chiseled copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_chiseled_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_chiseled_copper_from_waxed_weathered_copper_stonecutting",
+    "title": "밀랍칠한 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_chiseled_copper_from_waxed_weathered_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 녹슨 조각된 구리 (minecraft:waxed_weathered_chiseled_copper) 4개. 입력 재료: 밀랍칠한 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 조각된 구리",
+      "Waxed Weathered Chiseled Copper",
+      "minecraft:waxed_weathered_chiseled_copper",
+      "waxed weathered chiseled copper from waxed weathered copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_chiseled_copper_from_waxed_weathered_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_chiseled_copper_from_waxed_weathered_cut_copper_stonecutting",
+    "title": "밀랍칠한 녹슨 조각된 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_chiseled_copper_from_waxed_weathered_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 녹슨 조각된 구리 (minecraft:waxed_weathered_chiseled_copper) 1개. 입력 재료: 밀랍칠한 녹슨 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 조각된 구리",
+      "Waxed Weathered Chiseled Copper",
+      "minecraft:waxed_weathered_chiseled_copper",
+      "waxed weathered chiseled copper from waxed weathered cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_chiseled_copper_from_waxed_weathered_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_bars_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 창살",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 창살 (minecraft:waxed_weathered_copper_bars) 1개. 재료(배치 순서 무관): 녹슨 구리 창살 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 창살",
+      "Waxed Weathered Copper Bars",
+      "minecraft:waxed_weathered_copper_bars",
+      "waxed weathered copper bars from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_bars_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_bulb",
+    "title": "밀랍칠한 녹슨 구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_bulb. 유형: 패턴 제작. 결과: 밀랍칠한 녹슨 구리 전구 (minecraft:waxed_weathered_copper_bulb) 4개. 패턴(위에서 아래, ·는 빈 칸): ·C· / CBC / ·R·. 기호별 재료: C=밀랍칠한 녹슨 구리 3개; B=블레이즈 막대기 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 전구",
+      "Waxed Weathered Copper Bulb",
+      "minecraft:waxed_weathered_copper_bulb",
+      "waxed weathered copper bulb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_bulb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_bulb_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 전구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 전구 (minecraft:waxed_weathered_copper_bulb) 1개. 재료(배치 순서 무관): 녹슨 구리 전구 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 전구",
+      "Waxed Weathered Copper Bulb",
+      "minecraft:waxed_weathered_copper_bulb",
+      "waxed weathered copper bulb from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_bulb_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_chain_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 사슬",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 사슬 (minecraft:waxed_weathered_copper_chain) 1개. 재료(배치 순서 무관): 녹슨 구리 사슬 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 사슬",
+      "Waxed Weathered Copper Chain",
+      "minecraft:waxed_weathered_copper_chain",
+      "waxed weathered copper chain from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_chain_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_chest_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 상자 (minecraft:waxed_weathered_copper_chest) 1개. 재료(배치 순서 무관): 녹슨 구리 상자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 상자",
+      "Waxed Weathered Copper Chest",
+      "minecraft:waxed_weathered_copper_chest",
+      "waxed weathered copper chest from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_chest_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_door_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 문 (minecraft:waxed_weathered_copper_door) 1개. 재료(배치 순서 무관): 녹슨 구리 문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 문",
+      "Waxed Weathered Copper Door",
+      "minecraft:waxed_weathered_copper_door",
+      "waxed weathered copper door from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_door_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 (minecraft:waxed_weathered_copper) 1개. 재료(배치 순서 무관): 녹슨 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리",
+      "Waxed Weathered Copper",
+      "minecraft:waxed_weathered_copper",
+      "waxed weathered copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_golem_statue_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 골렘 동상",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 골렘 동상 (minecraft:waxed_weathered_copper_golem_statue) 1개. 재료(배치 순서 무관): 녹슨 구리 골렘 동상 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 골렘 동상",
+      "Waxed Weathered Copper Golem Statue",
+      "minecraft:waxed_weathered_copper_golem_statue",
+      "waxed weathered copper golem statue from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_golem_statue_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_grate",
+    "title": "밀랍칠한 녹슨 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_grate. 유형: 패턴 제작. 결과: 밀랍칠한 녹슨 구리 격자 (minecraft:waxed_weathered_copper_grate) 4개. 패턴(위에서 아래, ·는 빈 칸): ·M· / M·M / ·M·. 기호별 재료: M=밀랍칠한 녹슨 구리 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 격자",
+      "Waxed Weathered Copper Grate",
+      "minecraft:waxed_weathered_copper_grate",
+      "waxed weathered copper grate"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_grate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_grate_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 격자 (minecraft:waxed_weathered_copper_grate) 1개. 재료(배치 순서 무관): 녹슨 구리 격자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 격자",
+      "Waxed Weathered Copper Grate",
+      "minecraft:waxed_weathered_copper_grate",
+      "waxed weathered copper grate from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_grate_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_grate_from_waxed_weathered_copper_stonecutting",
+    "title": "밀랍칠한 녹슨 구리 격자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_grate_from_waxed_weathered_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 녹슨 구리 격자 (minecraft:waxed_weathered_copper_grate) 4개. 입력 재료: 밀랍칠한 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 격자",
+      "Waxed Weathered Copper Grate",
+      "minecraft:waxed_weathered_copper_grate",
+      "waxed weathered copper grate from waxed weathered copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_grate_from_waxed_weathered_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_lantern_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 랜턴",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 랜턴 (minecraft:waxed_weathered_copper_lantern) 1개. 재료(배치 순서 무관): 녹슨 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 랜턴",
+      "Waxed Weathered Copper Lantern",
+      "minecraft:waxed_weathered_copper_lantern",
+      "waxed weathered copper lantern from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_lantern_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_copper_trapdoor_from_honeycomb",
+    "title": "밀랍칠한 녹슨 구리 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 다락문 (minecraft:waxed_weathered_copper_trapdoor) 1개. 재료(배치 순서 무관): 녹슨 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 다락문",
+      "Waxed Weathered Copper Trapdoor",
+      "minecraft:waxed_weathered_copper_trapdoor",
+      "waxed weathered copper trapdoor from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_copper_trapdoor_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper",
+    "title": "밀랍칠한 녹슨 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper. 유형: 패턴 제작. 결과: 밀랍칠한 녹슨 깎인 구리 (minecraft:waxed_weathered_cut_copper) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=밀랍칠한 녹슨 구리 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리",
+      "Waxed Weathered Cut Copper",
+      "minecraft:waxed_weathered_cut_copper",
+      "waxed weathered cut copper"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_from_honeycomb",
+    "title": "밀랍칠한 녹슨 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 (minecraft:waxed_weathered_cut_copper) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리",
+      "Waxed Weathered Cut Copper",
+      "minecraft:waxed_weathered_cut_copper",
+      "waxed weathered cut copper from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_from_waxed_weathered_copper_stonecutting",
+    "title": "밀랍칠한 녹슨 깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_from_waxed_weathered_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 녹슨 깎인 구리 (minecraft:waxed_weathered_cut_copper) 4개. 입력 재료: 밀랍칠한 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리",
+      "Waxed Weathered Cut Copper",
+      "minecraft:waxed_weathered_cut_copper",
+      "waxed weathered cut copper from waxed weathered copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_from_waxed_weathered_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_slab",
+    "title": "밀랍칠한 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_slab. 유형: 패턴 제작. 결과: 밀랍칠한 녹슨 깎인 구리 반 블록 (minecraft:waxed_weathered_cut_copper_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=밀랍칠한 녹슨 깎인 구리 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 반 블록",
+      "Waxed Weathered Cut Copper Slab",
+      "minecraft:waxed_weathered_cut_copper_slab",
+      "waxed weathered cut copper slab"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_slab_from_honeycomb",
+    "title": "밀랍칠한 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 반 블록 (minecraft:waxed_weathered_cut_copper_slab) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 반 블록",
+      "Waxed Weathered Cut Copper Slab",
+      "minecraft:waxed_weathered_cut_copper_slab",
+      "waxed weathered cut copper slab from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_slab_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_slab_from_waxed_weathered_copper_stonecutting",
+    "title": "밀랍칠한 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_slab_from_waxed_weathered_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 녹슨 깎인 구리 반 블록 (minecraft:waxed_weathered_cut_copper_slab) 8개. 입력 재료: 밀랍칠한 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 반 블록",
+      "Waxed Weathered Cut Copper Slab",
+      "minecraft:waxed_weathered_cut_copper_slab",
+      "waxed weathered cut copper slab from waxed weathered copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_slab_from_waxed_weathered_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_slab_from_waxed_weathered_cut_copper_stonecutting",
+    "title": "밀랍칠한 녹슨 깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_slab_from_waxed_weathered_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 녹슨 깎인 구리 반 블록 (minecraft:waxed_weathered_cut_copper_slab) 2개. 입력 재료: 밀랍칠한 녹슨 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 반 블록",
+      "Waxed Weathered Cut Copper Slab",
+      "minecraft:waxed_weathered_cut_copper_slab",
+      "waxed weathered cut copper slab from waxed weathered cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_slab_from_waxed_weathered_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_stairs",
+    "title": "밀랍칠한 녹슨 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_stairs. 유형: 패턴 제작. 결과: 밀랍칠한 녹슨 깎인 구리 계단 (minecraft:waxed_weathered_cut_copper_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=밀랍칠한 녹슨 깎인 구리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 계단",
+      "Waxed Weathered Cut Copper Stairs",
+      "minecraft:waxed_weathered_cut_copper_stairs",
+      "waxed weathered cut copper stairs"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_stairs_from_honeycomb",
+    "title": "밀랍칠한 녹슨 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 계단 (minecraft:waxed_weathered_cut_copper_stairs) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 계단",
+      "Waxed Weathered Cut Copper Stairs",
+      "minecraft:waxed_weathered_cut_copper_stairs",
+      "waxed weathered cut copper stairs from honeycomb"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_stairs_from_honeycomb.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_waxed_weathered_cut_copper_stairs_from_waxed_weathered_copper_stonecutting",
+    "title": "밀랍칠한 녹슨 깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_stairs_from_waxed_weathered_copper_stonecutting. 유형: 석재 절단기. 결과: 밀랍칠한 녹슨 깎인 구리 계단 (minecraft:waxed_weathered_cut_copper_stairs) 4개. 입력 재료: 밀랍칠한 녹슨 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 계단",
+      "Waxed Weathered Cut Copper Stairs",
+      "minecraft:waxed_weathered_cut_copper_stairs",
+      "waxed weathered cut copper stairs from waxed weathered copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/waxed_weathered_cut_copper_stairs_from_waxed_weathered_copper_stonecutting.json",
+    "result_kind": "fixed"
+  }
+]

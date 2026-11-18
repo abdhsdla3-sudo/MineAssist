@@ -1,0 +1,310 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "note": "Synthetic empty-inventory contexts; small smoke test, not general correctness score. Unknown-recipe case deliberately skips model call.",
+  "cases": [
+    {
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "호퍼 제작법과 필요한 재료를 알려줘",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: Minecraft Java 1.21.10 원본 제작법 hopper. 유형: 패턴 제작. 결과: 호퍼 (minecraft:hopper) 1개. 패턴(위에서 아래, ·는 빈 칸): I·I / ICI / ·I·. 기호별 재료: I=철 주괴 5개; C=상자 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: Minecraft Java 1.21.10에서 호퍼를 제작하려면 3×3 작업대가 필요합니다. 패턴은 I·I / ICI / ·I·로, I는 철 주괴 5개, C는 상자 1개입니다. 결과물은 호퍼 1개입니다. 태그는 해당 태그에 속한 재료 중 하나를 사용할 수 있습니다. 실제 제작 가능 여부는 게임 내에서 확인해야 합니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_recipe_hopper",
+            "title": "호퍼",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "recipe_crafting_shaped",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-19",
+            "text": "Minecraft Java 1.21.10 원본 제작법 hopper. 유형: 패턴 제작. 결과: 호퍼 (minecraft:hopper) 1개. 패턴(위에서 아래, ·는 빈 칸): I·I / ICI / ·I·. 기호별 재료: I=철 주괴 5개; C=상자 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/recipe/hopper.json"
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000200001522898674,
+          "rulesMs": 0.0012000018614344299,
+          "retrievalMs": 109.32629999661003,
+          "llmMs": 5620.985200002906,
+          "backendTotalMs": 5730.37850000037
+        }
+      }
+    },
+    {
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "구리 곡괭이 만드는 법을 알려줘",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: Minecraft Java 1.21.10 원본 제작법 copper_pickaxe. 유형: 패턴 제작. 결과: 구리 곡괭이 (minecraft:copper_pickaxe) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / ·#· / ·#·. 기호별 재료: X=태그 #minecraft:copper_tool_materials (구리 주괴) 3개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 구리 곡괭이는 3×3 작업대에서 제작합니다. 패턴은 XXX / ·#· / ·#· 형태로, X는 구리 주괴(3개), #는 막대기(2개)입니다. 태그 #minecraft:copper_tool_materials에 포함된 재료 중 하나를 사용합니다. 실제 재료 보유 여부는 게임에서 확인해야 합니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_recipe_copper_pickaxe",
+            "title": "구리 곡괭이",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "recipe_crafting_shaped",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-19",
+            "text": "Minecraft Java 1.21.10 원본 제작법 copper_pickaxe. 유형: 패턴 제작. 결과: 구리 곡괭이 (minecraft:copper_pickaxe) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / ·#· / ·#·. 기호별 재료: X=태그 #minecraft:copper_tool_materials (구리 주괴) 3개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/recipe/copper_pickaxe.json"
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.0002999986463692039,
+          "rulesMs": 0.0034000004234258085,
+          "retrievalMs": 123.06259999968461,
+          "llmMs": 3893.106399998942,
+          "backendTotalMs": 4016.264699999738
+        }
+      }
+    },
+    {
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "네더라이트 창 제작법을 알려줘",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [],
+        "llmStatus": "unavailable",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+          "1.21.10 제작법 근거를 찾지 못해 AI의 임의 레시피 생성을 생략했습니다."
+        ],
+        "timings": {
+          "graphMs": 0.000200001522898674,
+          "rulesMs": 0.0027999994927085936,
+          "retrievalMs": 154.7352999987197,
+          "llmMs": 0.0032999996619764715,
+          "backendTotalMs": 154.77219999957015
+        }
+      }
+    }
+  ]
+}

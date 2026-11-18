@@ -10,6 +10,13 @@ spec.loader.exec_module(collector)
 
 
 class WikiCollectionTest(unittest.TestCase):
+    def test_uses_article_body_not_a_small_parser_fragment_and_preserves_table_cells(self):
+        html = self.sample('<table><tr><td>input</td><td>output</td></tr></table><p>' + '본문 문장 ' * 30 + '</p>')
+        html = html.replace('<body>', '<body><div class="mw-parser-output"><p>small fragment</p></div>')
+        result = collector.extract(html)
+        self.assertNotIn('small fragment', str(result['sections']))
+        self.assertIn('input output', str(result['sections']))
+
     def sample(self, body: str) -> str:
         return ('<html><head><link rel="canonical" href="https://minecraft.wiki/w/Test">'
                 '<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/3.0/">'

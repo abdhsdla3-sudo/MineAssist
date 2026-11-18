@@ -1,0 +1,1936 @@
+[
+  {
+    "id": "game_recipe_diamond_from_blasting_deepslate_diamond_ore",
+    "title": "다이아몬드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_from_blasting_deepslate_diamond_ore. 유형: 용광로. 결과: 다이아몬드 (minecraft:diamond) 1개. 입력 재료: 심층암 다이아몬드 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드",
+      "Diamond",
+      "minecraft:diamond",
+      "diamond from blasting deepslate diamond ore"
+    ],
+    "resource": "data/minecraft/recipe/diamond_from_blasting_deepslate_diamond_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_from_blasting_diamond_ore",
+    "title": "다이아몬드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_from_blasting_diamond_ore. 유형: 용광로. 결과: 다이아몬드 (minecraft:diamond) 1개. 입력 재료: 다이아몬드 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드",
+      "Diamond",
+      "minecraft:diamond",
+      "diamond from blasting diamond ore"
+    ],
+    "resource": "data/minecraft/recipe/diamond_from_blasting_diamond_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_from_smelting_deepslate_diamond_ore",
+    "title": "다이아몬드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_from_smelting_deepslate_diamond_ore. 유형: 화로. 결과: 다이아몬드 (minecraft:diamond) 1개. 입력 재료: 심층암 다이아몬드 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드",
+      "Diamond",
+      "minecraft:diamond",
+      "diamond from smelting deepslate diamond ore"
+    ],
+    "resource": "data/minecraft/recipe/diamond_from_smelting_deepslate_diamond_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_from_smelting_diamond_ore",
+    "title": "다이아몬드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_from_smelting_diamond_ore. 유형: 화로. 결과: 다이아몬드 (minecraft:diamond) 1개. 입력 재료: 다이아몬드 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드",
+      "Diamond",
+      "minecraft:diamond",
+      "diamond from smelting diamond ore"
+    ],
+    "resource": "data/minecraft/recipe/diamond_from_smelting_diamond_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_helmet",
+    "title": "다이아몬드 투구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_helmet. 유형: 패턴 제작. 결과: 다이아몬드 투구 (minecraft:diamond_helmet) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / X·X. 기호별 재료: X=다이아몬드 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 투구",
+      "Diamond Helmet",
+      "minecraft:diamond_helmet",
+      "diamond helmet"
+    ],
+    "resource": "data/minecraft/recipe/diamond_helmet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_hoe",
+    "title": "다이아몬드 괭이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_hoe. 유형: 패턴 제작. 결과: 다이아몬드 괭이 (minecraft:diamond_hoe) 1개. 패턴(위에서 아래, ·는 빈 칸): XX / ·# / ·#. 기호별 재료: X=태그 #minecraft:diamond_tool_materials (다이아몬드) 2개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 괭이",
+      "Diamond Hoe",
+      "minecraft:diamond_hoe",
+      "diamond hoe"
+    ],
+    "resource": "data/minecraft/recipe/diamond_hoe.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_leggings",
+    "title": "다이아몬드 레깅스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_leggings. 유형: 패턴 제작. 결과: 다이아몬드 레깅스 (minecraft:diamond_leggings) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / X·X / X·X. 기호별 재료: X=다이아몬드 7개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 레깅스",
+      "Diamond Leggings",
+      "minecraft:diamond_leggings",
+      "diamond leggings"
+    ],
+    "resource": "data/minecraft/recipe/diamond_leggings.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_pickaxe",
+    "title": "다이아몬드 곡괭이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_pickaxe. 유형: 패턴 제작. 결과: 다이아몬드 곡괭이 (minecraft:diamond_pickaxe) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / ·#· / ·#·. 기호별 재료: X=태그 #minecraft:diamond_tool_materials (다이아몬드) 3개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 곡괭이",
+      "Diamond Pickaxe",
+      "minecraft:diamond_pickaxe",
+      "diamond pickaxe"
+    ],
+    "resource": "data/minecraft/recipe/diamond_pickaxe.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_shovel",
+    "title": "다이아몬드 삽",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_shovel. 유형: 패턴 제작. 결과: 다이아몬드 삽 (minecraft:diamond_shovel) 1개. 패턴(위에서 아래, ·는 빈 칸): X / # / #. 기호별 재료: X=태그 #minecraft:diamond_tool_materials (다이아몬드) 1개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 삽",
+      "Diamond Shovel",
+      "minecraft:diamond_shovel",
+      "diamond shovel"
+    ],
+    "resource": "data/minecraft/recipe/diamond_shovel.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_sword",
+    "title": "다이아몬드 검",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_sword. 유형: 패턴 제작. 결과: 다이아몬드 검 (minecraft:diamond_sword) 1개. 패턴(위에서 아래, ·는 빈 칸): X / X / #. 기호별 재료: X=태그 #minecraft:diamond_tool_materials (다이아몬드) 2개; #=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 검",
+      "Diamond Sword",
+      "minecraft:diamond_sword",
+      "diamond sword"
+    ],
+    "resource": "data/minecraft/recipe/diamond_sword.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diorite",
+    "title": "섬록암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diorite. 유형: 패턴 제작. 결과: 섬록암 (minecraft:diorite) 2개. 패턴(위에서 아래, ·는 빈 칸): CQ / QC. 기호별 재료: C=조약돌 2개; Q=네더 석영 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "섬록암",
+      "Diorite",
+      "minecraft:diorite",
+      "diorite"
+    ],
+    "resource": "data/minecraft/recipe/diorite.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diorite_slab",
+    "title": "섬록암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diorite_slab. 유형: 패턴 제작. 결과: 섬록암 반 블록 (minecraft:diorite_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=섬록암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "섬록암 반 블록",
+      "Diorite Slab",
+      "minecraft:diorite_slab",
+      "diorite slab"
+    ],
+    "resource": "data/minecraft/recipe/diorite_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diorite_slab_from_diorite_stonecutting",
+    "title": "섬록암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diorite_slab_from_diorite_stonecutting. 유형: 석재 절단기. 결과: 섬록암 반 블록 (minecraft:diorite_slab) 2개. 입력 재료: 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "섬록암 반 블록",
+      "Diorite Slab",
+      "minecraft:diorite_slab",
+      "diorite slab from diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/diorite_slab_from_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diorite_stairs",
+    "title": "섬록암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diorite_stairs. 유형: 패턴 제작. 결과: 섬록암 계단 (minecraft:diorite_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=섬록암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "섬록암 계단",
+      "Diorite Stairs",
+      "minecraft:diorite_stairs",
+      "diorite stairs"
+    ],
+    "resource": "data/minecraft/recipe/diorite_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diorite_stairs_from_diorite_stonecutting",
+    "title": "섬록암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diorite_stairs_from_diorite_stonecutting. 유형: 석재 절단기. 결과: 섬록암 계단 (minecraft:diorite_stairs) 1개. 입력 재료: 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "섬록암 계단",
+      "Diorite Stairs",
+      "minecraft:diorite_stairs",
+      "diorite stairs from diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/diorite_stairs_from_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diorite_wall",
+    "title": "섬록암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diorite_wall. 유형: 패턴 제작. 결과: 섬록암 담장 (minecraft:diorite_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=섬록암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "섬록암 담장",
+      "Diorite Wall",
+      "minecraft:diorite_wall",
+      "diorite wall"
+    ],
+    "resource": "data/minecraft/recipe/diorite_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diorite_wall_from_diorite_stonecutting",
+    "title": "섬록암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diorite_wall_from_diorite_stonecutting. 유형: 석재 절단기. 결과: 섬록암 담장 (minecraft:diorite_wall) 1개. 입력 재료: 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "섬록암 담장",
+      "Diorite Wall",
+      "minecraft:diorite_wall",
+      "diorite wall from diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/diorite_wall_from_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dispenser",
+    "title": "발사기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dispenser. 유형: 패턴 제작. 결과: 발사기 (minecraft:dispenser) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / #R#. 기호별 재료: #=조약돌 7개; X=활 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "발사기",
+      "Dispenser",
+      "minecraft:dispenser",
+      "dispenser"
+    ],
+    "resource": "data/minecraft/recipe/dispenser.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dried_ghast",
+    "title": "마른 가스트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dried_ghast. 유형: 패턴 제작. 결과: 마른 가스트 (minecraft:dried_ghast) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=가스트 눈물 8개; X=영혼 모래 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "마른 가스트",
+      "Dried Ghast",
+      "minecraft:dried_ghast",
+      "dried ghast"
+    ],
+    "resource": "data/minecraft/recipe/dried_ghast.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dried_kelp",
+    "title": "말린 켈프",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dried_kelp. 유형: 순서 없는 제작. 결과: 말린 켈프 (minecraft:dried_kelp) 9개. 재료(배치 순서 무관): 말린 켈프 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "말린 켈프",
+      "Dried Kelp",
+      "minecraft:dried_kelp",
+      "dried kelp"
+    ],
+    "resource": "data/minecraft/recipe/dried_kelp.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dried_kelp_block",
+    "title": "말린 켈프 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dried_kelp_block. 유형: 패턴 제작. 결과: 말린 켈프 블록 (minecraft:dried_kelp_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ###. 기호별 재료: #=말린 켈프 9개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "말린 켈프 블록",
+      "Dried Kelp Block",
+      "minecraft:dried_kelp_block",
+      "dried kelp block"
+    ],
+    "resource": "data/minecraft/recipe/dried_kelp_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dried_kelp_from_campfire_cooking",
+    "title": "말린 켈프",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_campfire_cooking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dried_kelp_from_campfire_cooking. 유형: 모닥불. 결과: 말린 켈프 (minecraft:dried_kelp) 1개. 입력 재료: 켈프. 기본 조리 시간: 600 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "말린 켈프",
+      "Dried Kelp",
+      "minecraft:dried_kelp",
+      "dried kelp from campfire cooking"
+    ],
+    "resource": "data/minecraft/recipe/dried_kelp_from_campfire_cooking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dried_kelp_from_smelting",
+    "title": "말린 켈프",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dried_kelp_from_smelting. 유형: 화로. 결과: 말린 켈프 (minecraft:dried_kelp) 1개. 입력 재료: 켈프. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "말린 켈프",
+      "Dried Kelp",
+      "minecraft:dried_kelp",
+      "dried kelp from smelting"
+    ],
+    "resource": "data/minecraft/recipe/dried_kelp_from_smelting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dried_kelp_from_smoking",
+    "title": "말린 켈프",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smoking",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dried_kelp_from_smoking. 유형: 훈연기. 결과: 말린 켈프 (minecraft:dried_kelp) 1개. 입력 재료: 켈프. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "말린 켈프",
+      "Dried Kelp",
+      "minecraft:dried_kelp",
+      "dried kelp from smoking"
+    ],
+    "resource": "data/minecraft/recipe/dried_kelp_from_smoking.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dripstone_block",
+    "title": "점적석 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dripstone_block. 유형: 패턴 제작. 결과: 점적석 블록 (minecraft:dripstone_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=뾰족한 점적석 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "점적석 블록",
+      "Dripstone Block",
+      "minecraft:dripstone_block",
+      "dripstone block"
+    ],
+    "resource": "data/minecraft/recipe/dripstone_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dropper",
+    "title": "공급기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dropper. 유형: 패턴 제작. 결과: 공급기 (minecraft:dropper) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / #·# / #R#. 기호별 재료: #=조약돌 7개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "공급기",
+      "Dropper",
+      "minecraft:dropper",
+      "dropper"
+    ],
+    "resource": "data/minecraft/recipe/dropper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dune_armor_trim_smithing_template",
+    "title": "대장장이 형판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dune_armor_trim_smithing_template. 유형: 패턴 제작. 결과: 대장장이 형판 (minecraft:dune_armor_trim_smithing_template) 2개. 패턴(위에서 아래, ·는 빈 칸): #S# / #C# / ###. 기호별 재료: #=다이아몬드 7개; S=대장장이 형판 1개; C=사암 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "대장장이 형판",
+      "Smithing Template",
+      "minecraft:dune_armor_trim_smithing_template",
+      "dune armor trim smithing template"
+    ],
+    "resource": "data/minecraft/recipe/dune_armor_trim_smithing_template.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dune_armor_trim_smithing_template_smithing_trim",
+    "title": "동적 제작법: dune armor trim smithing template smithing trim",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smithing_trim",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dune_armor_trim_smithing_template_smithing_trim. 유형: 갑옷 장식. 이 항목은 특수·동적 제작법입니다. 정적 리소스만으로 최종 결과·수량·모든 조건을 확정하지 않으며 실제 게임의 제작 판정이 필요합니다. 장식 템플릿: 대장장이 형판; 기본 아이템: 태그 #minecraft:trimmable_armor (가죽 장화 또는 구리 부츠 또는 사슬 부츠 또는 금 부츠 또는 철 부츠 또는 다이아몬드 부츠 또는 네더라이트 부츠 또는 가죽 바지 외 21종); 재료: 태그 #minecraft:trim_materials (자수정 조각 또는 구리 주괴 또는 다이아몬드 또는 에메랄드 또는 금 주괴 또는 철 주괴 또는 청금석 또는 네더라이트 주괴 외 3종).",
+    "keywords": [
+      "dune_armor_trim_smithing_template_smithing_trim",
+      "dune armor trim smithing template smithing trim",
+      "smithing_trim",
+      "갑옷 장식",
+      "대장장이 형판"
+    ],
+    "resource": "data/minecraft/recipe/dune_armor_trim_smithing_template_smithing_trim.json",
+    "result_kind": "dynamic_notice"
+  },
+  {
+    "id": "game_recipe_dye_black_bed",
+    "title": "검은색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_black_bed. 유형: 순서 없는 제작. 결과: 검은색 침대 (minecraft:black_bed) 1개. 재료(배치 순서 무관): 검은색 염료 1개; 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "검은색 침대",
+      "Black Bed",
+      "minecraft:black_bed",
+      "dye black bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_black_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_black_carpet",
+    "title": "검은색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_black_carpet. 유형: 순서 없는 제작. 결과: 검은색 양탄자 (minecraft:black_carpet) 1개. 재료(배치 순서 무관): 검은색 염료 1개; 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "검은색 양탄자",
+      "Black Carpet",
+      "minecraft:black_carpet",
+      "dye black carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_black_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_black_harness",
+    "title": "검은색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_black_harness. 유형: 순서 없는 제작. 결과: 검은색 하네스 (minecraft:black_harness) 1개. 재료(배치 순서 무관): 검은색 염료 1개; 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "검은색 하네스",
+      "Black Harness",
+      "minecraft:black_harness",
+      "dye black harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_black_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_black_wool",
+    "title": "검은색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_black_wool. 유형: 순서 없는 제작. 결과: 검은색 양털 (minecraft:black_wool) 1개. 재료(배치 순서 무관): 검은색 염료 1개; 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "검은색 양털",
+      "Black Wool",
+      "minecraft:black_wool",
+      "dye black wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_black_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_blue_bed",
+    "title": "파란색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_blue_bed. 유형: 순서 없는 제작. 결과: 파란색 침대 (minecraft:blue_bed) 1개. 재료(배치 순서 무관): 파란색 염료 1개; 검은색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "파란색 침대",
+      "Blue Bed",
+      "minecraft:blue_bed",
+      "dye blue bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_blue_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_blue_carpet",
+    "title": "파란색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_blue_carpet. 유형: 순서 없는 제작. 결과: 파란색 양탄자 (minecraft:blue_carpet) 1개. 재료(배치 순서 무관): 파란색 염료 1개; 검은색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "파란색 양탄자",
+      "Blue Carpet",
+      "minecraft:blue_carpet",
+      "dye blue carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_blue_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_blue_harness",
+    "title": "파란색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_blue_harness. 유형: 순서 없는 제작. 결과: 파란색 하네스 (minecraft:blue_harness) 1개. 재료(배치 순서 무관): 파란색 염료 1개; 검은색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "파란색 하네스",
+      "Blue Harness",
+      "minecraft:blue_harness",
+      "dye blue harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_blue_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_blue_wool",
+    "title": "파란색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_blue_wool. 유형: 순서 없는 제작. 결과: 파란색 양털 (minecraft:blue_wool) 1개. 재료(배치 순서 무관): 파란색 염료 1개; 검은색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "파란색 양털",
+      "Blue Wool",
+      "minecraft:blue_wool",
+      "dye blue wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_blue_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_brown_bed",
+    "title": "갈색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_brown_bed. 유형: 순서 없는 제작. 결과: 갈색 침대 (minecraft:brown_bed) 1개. 재료(배치 순서 무관): 갈색 염료 1개; 검은색 침대 또는 파란색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "갈색 침대",
+      "Brown Bed",
+      "minecraft:brown_bed",
+      "dye brown bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_brown_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_brown_carpet",
+    "title": "갈색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_brown_carpet. 유형: 순서 없는 제작. 결과: 갈색 양탄자 (minecraft:brown_carpet) 1개. 재료(배치 순서 무관): 갈색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "갈색 양탄자",
+      "Brown Carpet",
+      "minecraft:brown_carpet",
+      "dye brown carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_brown_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_brown_harness",
+    "title": "갈색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_brown_harness. 유형: 순서 없는 제작. 결과: 갈색 하네스 (minecraft:brown_harness) 1개. 재료(배치 순서 무관): 갈색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "갈색 하네스",
+      "Brown Harness",
+      "minecraft:brown_harness",
+      "dye brown harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_brown_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_brown_wool",
+    "title": "갈색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_brown_wool. 유형: 순서 없는 제작. 결과: 갈색 양털 (minecraft:brown_wool) 1개. 재료(배치 순서 무관): 갈색 염료 1개; 검은색 양털 또는 파란색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "갈색 양털",
+      "Brown Wool",
+      "minecraft:brown_wool",
+      "dye brown wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_brown_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_cyan_bed",
+    "title": "청록색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_cyan_bed. 유형: 순서 없는 제작. 결과: 청록색 침대 (minecraft:cyan_bed) 1개. 재료(배치 순서 무관): 청록색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 침대",
+      "Cyan Bed",
+      "minecraft:cyan_bed",
+      "dye cyan bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_cyan_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_cyan_carpet",
+    "title": "청록색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_cyan_carpet. 유형: 순서 없는 제작. 결과: 청록색 양탄자 (minecraft:cyan_carpet) 1개. 재료(배치 순서 무관): 청록색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 양탄자",
+      "Cyan Carpet",
+      "minecraft:cyan_carpet",
+      "dye cyan carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_cyan_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_cyan_harness",
+    "title": "청록색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_cyan_harness. 유형: 순서 없는 제작. 결과: 청록색 하네스 (minecraft:cyan_harness) 1개. 재료(배치 순서 무관): 청록색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 하네스",
+      "Cyan Harness",
+      "minecraft:cyan_harness",
+      "dye cyan harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_cyan_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_cyan_wool",
+    "title": "청록색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_cyan_wool. 유형: 순서 없는 제작. 결과: 청록색 양털 (minecraft:cyan_wool) 1개. 재료(배치 순서 무관): 청록색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 양털",
+      "Cyan Wool",
+      "minecraft:cyan_wool",
+      "dye cyan wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_cyan_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_gray_bed",
+    "title": "회색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_gray_bed. 유형: 순서 없는 제작. 결과: 회색 침대 (minecraft:gray_bed) 1개. 재료(배치 순서 무관): 회색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회색 침대",
+      "Gray Bed",
+      "minecraft:gray_bed",
+      "dye gray bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_gray_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_gray_carpet",
+    "title": "회색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_gray_carpet. 유형: 순서 없는 제작. 결과: 회색 양탄자 (minecraft:gray_carpet) 1개. 재료(배치 순서 무관): 회색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회색 양탄자",
+      "Gray Carpet",
+      "minecraft:gray_carpet",
+      "dye gray carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_gray_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_gray_harness",
+    "title": "회색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_gray_harness. 유형: 순서 없는 제작. 결과: 회색 하네스 (minecraft:gray_harness) 1개. 재료(배치 순서 무관): 회색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회색 하네스",
+      "Gray Harness",
+      "minecraft:gray_harness",
+      "dye gray harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_gray_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_gray_wool",
+    "title": "회색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_gray_wool. 유형: 순서 없는 제작. 결과: 회색 양털 (minecraft:gray_wool) 1개. 재료(배치 순서 무관): 회색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회색 양털",
+      "Gray Wool",
+      "minecraft:gray_wool",
+      "dye gray wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_gray_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_green_bed",
+    "title": "초록색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_green_bed. 유형: 순서 없는 제작. 결과: 초록색 침대 (minecraft:green_bed) 1개. 재료(배치 순서 무관): 초록색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "초록색 침대",
+      "Green Bed",
+      "minecraft:green_bed",
+      "dye green bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_green_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_green_carpet",
+    "title": "초록색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_green_carpet. 유형: 순서 없는 제작. 결과: 초록색 양탄자 (minecraft:green_carpet) 1개. 재료(배치 순서 무관): 초록색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "초록색 양탄자",
+      "Green Carpet",
+      "minecraft:green_carpet",
+      "dye green carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_green_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_green_harness",
+    "title": "초록색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_green_harness. 유형: 순서 없는 제작. 결과: 초록색 하네스 (minecraft:green_harness) 1개. 재료(배치 순서 무관): 초록색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "초록색 하네스",
+      "Green Harness",
+      "minecraft:green_harness",
+      "dye green harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_green_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_green_wool",
+    "title": "초록색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_green_wool. 유형: 순서 없는 제작. 결과: 초록색 양털 (minecraft:green_wool) 1개. 재료(배치 순서 무관): 초록색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "초록색 양털",
+      "Green Wool",
+      "minecraft:green_wool",
+      "dye green wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_green_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_blue_bed",
+    "title": "하늘색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_blue_bed. 유형: 순서 없는 제작. 결과: 하늘색 침대 (minecraft:light_blue_bed) 1개. 재료(배치 순서 무관): 하늘색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하늘색 침대",
+      "Light Blue Bed",
+      "minecraft:light_blue_bed",
+      "dye light blue bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_blue_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_blue_carpet",
+    "title": "하늘색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_blue_carpet. 유형: 순서 없는 제작. 결과: 하늘색 양탄자 (minecraft:light_blue_carpet) 1개. 재료(배치 순서 무관): 하늘색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하늘색 양탄자",
+      "Light Blue Carpet",
+      "minecraft:light_blue_carpet",
+      "dye light blue carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_blue_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_blue_harness",
+    "title": "하늘색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_blue_harness. 유형: 순서 없는 제작. 결과: 하늘색 하네스 (minecraft:light_blue_harness) 1개. 재료(배치 순서 무관): 하늘색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하늘색 하네스",
+      "Light Blue Harness",
+      "minecraft:light_blue_harness",
+      "dye light blue harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_blue_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_blue_wool",
+    "title": "하늘색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_blue_wool. 유형: 순서 없는 제작. 결과: 하늘색 양털 (minecraft:light_blue_wool) 1개. 재료(배치 순서 무관): 하늘색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하늘색 양털",
+      "Light Blue Wool",
+      "minecraft:light_blue_wool",
+      "dye light blue wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_blue_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_gray_bed",
+    "title": "회백색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_gray_bed. 유형: 순서 없는 제작. 결과: 회백색 침대 (minecraft:light_gray_bed) 1개. 재료(배치 순서 무관): 회백색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 침대",
+      "Light Gray Bed",
+      "minecraft:light_gray_bed",
+      "dye light gray bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_gray_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_gray_carpet",
+    "title": "회백색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_gray_carpet. 유형: 순서 없는 제작. 결과: 회백색 양탄자 (minecraft:light_gray_carpet) 1개. 재료(배치 순서 무관): 회백색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 양탄자",
+      "Light Gray Carpet",
+      "minecraft:light_gray_carpet",
+      "dye light gray carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_gray_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_gray_harness",
+    "title": "회백색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_gray_harness. 유형: 순서 없는 제작. 결과: 회백색 하네스 (minecraft:light_gray_harness) 1개. 재료(배치 순서 무관): 회백색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 하네스",
+      "Light Gray Harness",
+      "minecraft:light_gray_harness",
+      "dye light gray harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_gray_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_light_gray_wool",
+    "title": "회백색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_light_gray_wool. 유형: 순서 없는 제작. 결과: 회백색 양털 (minecraft:light_gray_wool) 1개. 재료(배치 순서 무관): 회백색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "회백색 양털",
+      "Light Gray Wool",
+      "minecraft:light_gray_wool",
+      "dye light gray wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_light_gray_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_lime_bed",
+    "title": "연두색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_lime_bed. 유형: 순서 없는 제작. 결과: 연두색 침대 (minecraft:lime_bed) 1개. 재료(배치 순서 무관): 연두색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 침대",
+      "Lime Bed",
+      "minecraft:lime_bed",
+      "dye lime bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_lime_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_lime_carpet",
+    "title": "연두색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_lime_carpet. 유형: 순서 없는 제작. 결과: 연두색 양탄자 (minecraft:lime_carpet) 1개. 재료(배치 순서 무관): 연두색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 양탄자",
+      "Lime Carpet",
+      "minecraft:lime_carpet",
+      "dye lime carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_lime_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_lime_harness",
+    "title": "연두색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_lime_harness. 유형: 순서 없는 제작. 결과: 연두색 하네스 (minecraft:lime_harness) 1개. 재료(배치 순서 무관): 연두색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 하네스",
+      "Lime Harness",
+      "minecraft:lime_harness",
+      "dye lime harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_lime_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_lime_wool",
+    "title": "연두색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_lime_wool. 유형: 순서 없는 제작. 결과: 연두색 양털 (minecraft:lime_wool) 1개. 재료(배치 순서 무관): 연두색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "연두색 양털",
+      "Lime Wool",
+      "minecraft:lime_wool",
+      "dye lime wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_lime_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_magenta_bed",
+    "title": "자홍색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_magenta_bed. 유형: 순서 없는 제작. 결과: 자홍색 침대 (minecraft:magenta_bed) 1개. 재료(배치 순서 무관): 자홍색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 침대",
+      "Magenta Bed",
+      "minecraft:magenta_bed",
+      "dye magenta bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_magenta_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_magenta_carpet",
+    "title": "자홍색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_magenta_carpet. 유형: 순서 없는 제작. 결과: 자홍색 양탄자 (minecraft:magenta_carpet) 1개. 재료(배치 순서 무관): 자홍색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 양탄자",
+      "Magenta Carpet",
+      "minecraft:magenta_carpet",
+      "dye magenta carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_magenta_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_magenta_harness",
+    "title": "자홍색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_magenta_harness. 유형: 순서 없는 제작. 결과: 자홍색 하네스 (minecraft:magenta_harness) 1개. 재료(배치 순서 무관): 자홍색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 하네스",
+      "Magenta Harness",
+      "minecraft:magenta_harness",
+      "dye magenta harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_magenta_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_magenta_wool",
+    "title": "자홍색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_magenta_wool. 유형: 순서 없는 제작. 결과: 자홍색 양털 (minecraft:magenta_wool) 1개. 재료(배치 순서 무관): 자홍색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "자홍색 양털",
+      "Magenta Wool",
+      "minecraft:magenta_wool",
+      "dye magenta wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_magenta_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_orange_bed",
+    "title": "주황색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_orange_bed. 유형: 순서 없는 제작. 결과: 주황색 침대 (minecraft:orange_bed) 1개. 재료(배치 순서 무관): 주황색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 침대",
+      "Orange Bed",
+      "minecraft:orange_bed",
+      "dye orange bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_orange_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_orange_carpet",
+    "title": "주황색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_orange_carpet. 유형: 순서 없는 제작. 결과: 주황색 양탄자 (minecraft:orange_carpet) 1개. 재료(배치 순서 무관): 주황색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 양탄자",
+      "Orange Carpet",
+      "minecraft:orange_carpet",
+      "dye orange carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_orange_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_orange_harness",
+    "title": "주황색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_orange_harness. 유형: 순서 없는 제작. 결과: 주황색 하네스 (minecraft:orange_harness) 1개. 재료(배치 순서 무관): 주황색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 하네스",
+      "Orange Harness",
+      "minecraft:orange_harness",
+      "dye orange harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_orange_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_orange_wool",
+    "title": "주황색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_orange_wool. 유형: 순서 없는 제작. 결과: 주황색 양털 (minecraft:orange_wool) 1개. 재료(배치 순서 무관): 주황색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "주황색 양털",
+      "Orange Wool",
+      "minecraft:orange_wool",
+      "dye orange wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_orange_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_pink_bed",
+    "title": "분홍색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_pink_bed. 유형: 순서 없는 제작. 결과: 분홍색 침대 (minecraft:pink_bed) 1개. 재료(배치 순서 무관): 분홍색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 침대",
+      "Pink Bed",
+      "minecraft:pink_bed",
+      "dye pink bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_pink_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_pink_carpet",
+    "title": "분홍색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_pink_carpet. 유형: 순서 없는 제작. 결과: 분홍색 양탄자 (minecraft:pink_carpet) 1개. 재료(배치 순서 무관): 분홍색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 양탄자",
+      "Pink Carpet",
+      "minecraft:pink_carpet",
+      "dye pink carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_pink_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_pink_harness",
+    "title": "분홍색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_pink_harness. 유형: 순서 없는 제작. 결과: 분홍색 하네스 (minecraft:pink_harness) 1개. 재료(배치 순서 무관): 분홍색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 하네스",
+      "Pink Harness",
+      "minecraft:pink_harness",
+      "dye pink harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_pink_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_pink_wool",
+    "title": "분홍색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_pink_wool. 유형: 순서 없는 제작. 결과: 분홍색 양털 (minecraft:pink_wool) 1개. 재료(배치 순서 무관): 분홍색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 양털",
+      "Pink Wool",
+      "minecraft:pink_wool",
+      "dye pink wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_pink_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_purple_bed",
+    "title": "보라색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_purple_bed. 유형: 순서 없는 제작. 결과: 보라색 침대 (minecraft:purple_bed) 1개. 재료(배치 순서 무관): 보라색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 빨간색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "보라색 침대",
+      "Purple Bed",
+      "minecraft:purple_bed",
+      "dye purple bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_purple_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_purple_carpet",
+    "title": "보라색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_purple_carpet. 유형: 순서 없는 제작. 결과: 보라색 양탄자 (minecraft:purple_carpet) 1개. 재료(배치 순서 무관): 보라색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "보라색 양탄자",
+      "Purple Carpet",
+      "minecraft:purple_carpet",
+      "dye purple carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_purple_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_purple_harness",
+    "title": "보라색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_purple_harness. 유형: 순서 없는 제작. 결과: 보라색 하네스 (minecraft:purple_harness) 1개. 재료(배치 순서 무관): 보라색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 빨간색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "보라색 하네스",
+      "Purple Harness",
+      "minecraft:purple_harness",
+      "dye purple harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_purple_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_purple_wool",
+    "title": "보라색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_purple_wool. 유형: 순서 없는 제작. 결과: 보라색 양털 (minecraft:purple_wool) 1개. 재료(배치 순서 무관): 보라색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 빨간색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "보라색 양털",
+      "Purple Wool",
+      "minecraft:purple_wool",
+      "dye purple wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_purple_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_red_bed",
+    "title": "빨간색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_red_bed. 유형: 순서 없는 제작. 결과: 빨간색 침대 (minecraft:red_bed) 1개. 재료(배치 순서 무관): 빨간색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 노란색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "빨간색 침대",
+      "Red Bed",
+      "minecraft:red_bed",
+      "dye red bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_red_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_red_carpet",
+    "title": "빨간색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_red_carpet. 유형: 순서 없는 제작. 결과: 빨간색 양탄자 (minecraft:red_carpet) 1개. 재료(배치 순서 무관): 빨간색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 노란색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "빨간색 양탄자",
+      "Red Carpet",
+      "minecraft:red_carpet",
+      "dye red carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_red_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_red_harness",
+    "title": "빨간색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_red_harness. 유형: 순서 없는 제작. 결과: 빨간색 하네스 (minecraft:red_harness) 1개. 재료(배치 순서 무관): 빨간색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 노란색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "빨간색 하네스",
+      "Red Harness",
+      "minecraft:red_harness",
+      "dye red harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_red_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_red_wool",
+    "title": "빨간색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_red_wool. 유형: 순서 없는 제작. 결과: 빨간색 양털 (minecraft:red_wool) 1개. 재료(배치 순서 무관): 빨간색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 노란색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "빨간색 양털",
+      "Red Wool",
+      "minecraft:red_wool",
+      "dye red wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_red_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_white_bed",
+    "title": "하얀색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_white_bed. 유형: 순서 없는 제작. 결과: 하얀색 침대 (minecraft:white_bed) 1개. 재료(배치 순서 무관): 하얀색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 노란색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하얀색 침대",
+      "White Bed",
+      "minecraft:white_bed",
+      "dye white bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_white_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_white_carpet",
+    "title": "하얀색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_white_carpet. 유형: 순서 없는 제작. 결과: 하얀색 양탄자 (minecraft:white_carpet) 1개. 재료(배치 순서 무관): 하얀색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 노란색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하얀색 양탄자",
+      "White Carpet",
+      "minecraft:white_carpet",
+      "dye white carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_white_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_white_harness",
+    "title": "하얀색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_white_harness. 유형: 순서 없는 제작. 결과: 하얀색 하네스 (minecraft:white_harness) 1개. 재료(배치 순서 무관): 하얀색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 노란색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하얀색 하네스",
+      "White Harness",
+      "minecraft:white_harness",
+      "dye white harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_white_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_white_wool",
+    "title": "하얀색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_white_wool. 유형: 순서 없는 제작. 결과: 하얀색 양털 (minecraft:white_wool) 1개. 재료(배치 순서 무관): 하얀색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 노란색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "하얀색 양털",
+      "White Wool",
+      "minecraft:white_wool",
+      "dye white wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_white_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_yellow_bed",
+    "title": "노란색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_yellow_bed. 유형: 순서 없는 제작. 결과: 노란색 침대 (minecraft:yellow_bed) 1개. 재료(배치 순서 무관): 노란색 염료 1개; 검은색 침대 또는 파란색 침대 또는 갈색 침대 또는 청록색 침대 또는 회색 침대 또는 초록색 침대 또는 하늘색 침대 또는 회백색 침대 또는 연두색 침대 또는 자홍색 침대 또는 주황색 침대 또는 분홍색 침대 또는 보라색 침대 또는 빨간색 침대 또는 하얀색 침대 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "노란색 침대",
+      "Yellow Bed",
+      "minecraft:yellow_bed",
+      "dye yellow bed"
+    ],
+    "resource": "data/minecraft/recipe/dye_yellow_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_yellow_carpet",
+    "title": "노란색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_yellow_carpet. 유형: 순서 없는 제작. 결과: 노란색 양탄자 (minecraft:yellow_carpet) 1개. 재료(배치 순서 무관): 노란색 염료 1개; 검은색 양탄자 또는 파란색 양탄자 또는 갈색 양탄자 또는 청록색 양탄자 또는 회색 양탄자 또는 초록색 양탄자 또는 하늘색 양탄자 또는 회백색 양탄자 또는 연두색 양탄자 또는 자홍색 양탄자 또는 주황색 양탄자 또는 분홍색 양탄자 또는 보라색 양탄자 또는 빨간색 양탄자 또는 하얀색 양탄자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "노란색 양탄자",
+      "Yellow Carpet",
+      "minecraft:yellow_carpet",
+      "dye yellow carpet"
+    ],
+    "resource": "data/minecraft/recipe/dye_yellow_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_yellow_harness",
+    "title": "노란색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_yellow_harness. 유형: 순서 없는 제작. 결과: 노란색 하네스 (minecraft:yellow_harness) 1개. 재료(배치 순서 무관): 노란색 염료 1개; 검은색 하네스 또는 파란색 하네스 또는 갈색 하네스 또는 청록색 하네스 또는 회색 하네스 또는 초록색 하네스 또는 하늘색 하네스 또는 회백색 하네스 또는 연두색 하네스 또는 자홍색 하네스 또는 주황색 하네스 또는 분홍색 하네스 또는 보라색 하네스 또는 빨간색 하네스 또는 하얀색 하네스 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "노란색 하네스",
+      "Yellow Harness",
+      "minecraft:yellow_harness",
+      "dye yellow harness"
+    ],
+    "resource": "data/minecraft/recipe/dye_yellow_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dye_yellow_wool",
+    "title": "노란색 양털",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dye_yellow_wool. 유형: 순서 없는 제작. 결과: 노란색 양털 (minecraft:yellow_wool) 1개. 재료(배치 순서 무관): 노란색 염료 1개; 검은색 양털 또는 파란색 양털 또는 갈색 양털 또는 청록색 양털 또는 회색 양털 또는 초록색 양털 또는 하늘색 양털 또는 회백색 양털 또는 연두색 양털 또는 자홍색 양털 또는 주황색 양털 또는 분홍색 양털 또는 보라색 양털 또는 빨간색 양털 또는 하얀색 양털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "노란색 양털",
+      "Yellow Wool",
+      "minecraft:yellow_wool",
+      "dye yellow wool",
+      "wool",
+      "양털"
+    ],
+    "resource": "data/minecraft/recipe/dye_yellow_wool.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_emerald",
+    "title": "에메랄드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 emerald. 유형: 순서 없는 제작. 결과: 에메랄드 (minecraft:emerald) 9개. 재료(배치 순서 무관): 에메랄드 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "에메랄드",
+      "Emerald",
+      "minecraft:emerald",
+      "emerald"
+    ],
+    "resource": "data/minecraft/recipe/emerald.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_emerald_block",
+    "title": "에메랄드 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 emerald_block. 유형: 패턴 제작. 결과: 에메랄드 블록 (minecraft:emerald_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ###. 기호별 재료: #=에메랄드 9개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "에메랄드 블록",
+      "Block of Emerald",
+      "minecraft:emerald_block",
+      "emerald block"
+    ],
+    "resource": "data/minecraft/recipe/emerald_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_emerald_from_blasting_deepslate_emerald_ore",
+    "title": "에메랄드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 emerald_from_blasting_deepslate_emerald_ore. 유형: 용광로. 결과: 에메랄드 (minecraft:emerald) 1개. 입력 재료: 심층암 에메랄드 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "에메랄드",
+      "Emerald",
+      "minecraft:emerald",
+      "emerald from blasting deepslate emerald ore"
+    ],
+    "resource": "data/minecraft/recipe/emerald_from_blasting_deepslate_emerald_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_emerald_from_blasting_emerald_ore",
+    "title": "에메랄드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_blasting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 emerald_from_blasting_emerald_ore. 유형: 용광로. 결과: 에메랄드 (minecraft:emerald) 1개. 입력 재료: 에메랄드 광석. 기본 조리 시간: 100 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "에메랄드",
+      "Emerald",
+      "minecraft:emerald",
+      "emerald from blasting emerald ore"
+    ],
+    "resource": "data/minecraft/recipe/emerald_from_blasting_emerald_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_emerald_from_smelting_deepslate_emerald_ore",
+    "title": "에메랄드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 emerald_from_smelting_deepslate_emerald_ore. 유형: 화로. 결과: 에메랄드 (minecraft:emerald) 1개. 입력 재료: 심층암 에메랄드 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "에메랄드",
+      "Emerald",
+      "minecraft:emerald",
+      "emerald from smelting deepslate emerald ore"
+    ],
+    "resource": "data/minecraft/recipe/emerald_from_smelting_deepslate_emerald_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_emerald_from_smelting_emerald_ore",
+    "title": "에메랄드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 emerald_from_smelting_emerald_ore. 유형: 화로. 결과: 에메랄드 (minecraft:emerald) 1개. 입력 재료: 에메랄드 광석. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "에메랄드",
+      "Emerald",
+      "minecraft:emerald",
+      "emerald from smelting emerald ore"
+    ],
+    "resource": "data/minecraft/recipe/emerald_from_smelting_emerald_ore.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_enchanting_table",
+    "title": "마법 부여대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 enchanting_table. 유형: 패턴 제작. 결과: 마법 부여대 (minecraft:enchanting_table) 1개. 패턴(위에서 아래, ·는 빈 칸): ·B· / D#D / ###. 기호별 재료: B=책 1개; D=다이아몬드 2개; #=흑요석 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "마법 부여대",
+      "Enchanting Table",
+      "minecraft:enchanting_table",
+      "enchanting table",
+      "마법부여대"
+    ],
+    "resource": "data/minecraft/recipe/enchanting_table.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_end_crystal",
+    "title": "엔드 수정",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 end_crystal. 유형: 패턴 제작. 결과: 엔드 수정 (minecraft:end_crystal) 1개. 패턴(위에서 아래, ·는 빈 칸): GGG / GEG / GTG. 기호별 재료: G=유리 7개; E=엔더의 눈 1개; T=가스트 눈물 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "엔드 수정",
+      "End Crystal",
+      "minecraft:end_crystal",
+      "end crystal"
+    ],
+    "resource": "data/minecraft/recipe/end_crystal.json",
+    "result_kind": "fixed"
+  }
+]

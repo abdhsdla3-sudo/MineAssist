@@ -23,6 +23,22 @@ class RetrievalTest(unittest.TestCase):
                 self.assertGreater(hit.to_dict()["revision"], 0)
                 self.assertIn("minecraft.wiki", hit.document.source)
 
+    def test_expanded_wiki_is_retrievable_and_links_to_recorded_revisions(self) -> None:
+        manifest = json.loads((Path(__file__).resolve().parents[2] / "sources/wiki-import.json").read_text(encoding="utf-8"))
+        revisions = {(page["source"], page["revision"]) for page in manifest["pages"]}
+        active = {row["id"] for row in manifest["active_summaries"]}
+        for question, category, expected in (("엘리트라 활공 방법", "basic", "wiki_elytra_use"),
+                                              ("물약 양조 시작", "basic", "wiki_brewing_use"),
+                                              ("구리 전구가 안 꺼져", "engineering", "wiki_copper_bulb_use"),
+                                              ("관측기 감지면", "engineering", "wiki_observer_use")):
+            with self.subTest(question=question):
+                doc = self.retriever.retrieve(question, category)[0].document
+                self.assertEqual(expected, doc.document_id)
+                self.assertIn((doc.source, doc.revision), revisions)
+        wiki = [doc for doc in self.documents if doc.document_id.startswith("wiki_")]
+        self.assertEqual(active, {doc.document_id for doc in wiki})
+        self.assertTrue(all((doc.source, doc.revision) in revisions for doc in wiki))
+
     def test_wiki_attribution_rejects_incomplete_or_invalid_metadata(self) -> None:
         row = json.loads((Path(__file__).resolve().parents[2] / "knowledge/wiki_basic.json").read_text(encoding="utf-8"))[0]
         for patch in ({"license": "unknown"}, {"revision": True}, {"attribution": ""}, {"revision": -1}):
@@ -58,7 +74,7 @@ class RetrievalTest(unittest.TestCase):
         self.assertEqual("basic_survival", hits[0].document.document_id)
 
     def test_unknown_question_has_no_invented_source(self) -> None:
-        self.assertEqual((), self.retriever.retrieve("엘리트라 비행 속도?", "basic"))
+        self.assertEqual((), self.retriever.retrieve("존재하지않는보라은하장치 작동 원리?", "basic"))
 
     def test_edition_version_category_are_exact_filters(self) -> None:
         document = next(doc for doc in self.documents if doc.document_id == "basic_torch")
@@ -67,7 +83,7 @@ class RetrievalTest(unittest.TestCase):
 
     def test_english_word_boundaries(self) -> None:
         self.assertEqual((), self.retriever.retrieve("lightingness craftingness foodstuff", "basic"))
-        self.assertEqual("basic_crafting", self.retriever.retrieve("CRAFT with planks", "basic")[0].document.document_id)
+        self.assertTrue(self.retriever.retrieve("CRAFT with planks", "basic")[0].document.mechanic.startswith("recipe_"))
 
     def test_stable_order_and_limit(self) -> None:
         self.assertEqual(self.retriever.retrieve("횃불 광질 제작", "basic"), self.retriever.retrieve("횃불 광질 제작", "basic"))

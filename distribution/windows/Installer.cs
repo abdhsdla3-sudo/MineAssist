@@ -171,7 +171,7 @@ internal static class Installer
         }
     }
 
-    private static string ChildPath(string root, string name)
+    internal static string ChildPath(string root, string name)
     {
         if (name.Split('/').Any(part => part.Length == 0 || part == "." || part == ".." || part.IndexOfAny(Path.GetInvalidFileNameChars()) >= 0))
         {
@@ -198,7 +198,7 @@ internal static class Installer
         }
     }
 
-    private static void CheckLauncherClosed()
+    internal static void CheckLauncherClosed()
     {
         foreach (string name in new[] { "MinecraftLauncher", "Minecraft" })
         {
@@ -219,7 +219,7 @@ internal static class Installer
             @"shell:AppsFolder\Microsoft.4297127D64EC6_8wekyb3d8bbwe!Minecraft");
     }
 
-    private sealed class FileChange
+    internal sealed class FileChange
     {
         private readonly string target;
         private readonly string staged;

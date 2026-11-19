@@ -15,6 +15,30 @@ setup_tool = load_tool("mineassist_ai_setup", ROOT / "distribution" / "ai-setup.
 
 
 class AISetupTest(unittest.TestCase):
+    def test_missing_selected_8b_uses_existing_ollama_and_saves_only_after_generation(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            game = Path(folder)
+            archive = builder.build_bundle(ROOT, game / "output")
+            with zipfile.ZipFile(archive) as source:
+                source.extractall(game)
+            executable = game / "ollama.exe"
+            executable.write_bytes(b"test-only")
+            with patch.object(setup_tool, "__file__", str(game / "0.19.2" / "ai-setup.py")), \
+                    patch("mineassist_backend.llm.OllamaProvider") as provider, \
+                    patch.object(setup_tool.shutil, "which", return_value=str(executable)), \
+                    patch.dict(os.environ, {"LOCALAPPDATA": str(game)}), \
+                    patch.object(setup_tool, "download_installer") as download, \
+                    patch.object(setup_tool.subprocess, "run") as run, \
+                    patch.object(setup_tool, "save_model") as save, \
+                    patch("builtins.input", return_value=""):
+                provider.return_value.status.return_value = {"availability": "model_missing"}
+                provider.return_value.generate.return_value = "준비됐습니다."
+                setup_tool.setup(game, check_only=False, model="qwen3:8b-q4_K_M")
+                download.assert_not_called()
+                self.assertEqual([str(executable), "pull", "qwen3:8b-q4_K_M"], run.call_args.args[0])
+                provider.return_value.generate.assert_called_once()
+                save.assert_called_once_with(game, "qwen3:8b-q4_K_M")
+
     def test_model_setting_preserves_existing_game_preferences(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             game = Path(folder)

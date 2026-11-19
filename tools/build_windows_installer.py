@@ -91,10 +91,34 @@ def build_installer(jar: Path) -> Path:
             archive.write(jar, "game/mods/MineAssist.jar")
             archive.write(api, "game/mods/Fabric-API.jar")
 
+        ai_payload = Path(folder) / "ai-backend.zip"
+        with zipfile.ZipFile(payload) as source, zipfile.ZipFile(ai_payload, "w", zipfile.ZIP_DEFLATED) as archive:
+            for name in source.namelist():
+                if name.startswith("game/mineassist/backend/"):
+                    archive.writestr(name[5:], source.read(name))
+        mod_hash = Path(folder) / "mod-sha256.txt"
+        mod_hash.write_text(hashlib.sha256(jar.read_bytes()).hexdigest(), encoding="utf-8")
+        compile_ai = [str(csc), "/nologo", "/warnaserror+", "/platform:x64", "/codepage:65001", "/utf8output",
+                      "/reference:System.Windows.Forms.dll", "/reference:System.IO.Compression.dll",
+                      "/reference:System.Web.Extensions.dll", f"/resource:{ai_payload},MineAssist.AIBackend",
+                      f"/resource:{mod_hash},MineAssist.ModHash"]
+        ai_source = str(WINDOWS / "AISetupLauncher.cs")
+        installer_source = str(WINDOWS / "Installer.cs")
+        ai_helper = Path(folder) / f"mineassist-{props['mod_version']}-windows-x64-ai-setup.exe"
+        subprocess.run([*compile_ai, "/target:winexe", "/main:AISetupLauncher", f"/out:{ai_helper}", ai_source, installer_source], check=True)
+        verify_ai = Path(folder) / "verify-ai-helper.exe"
+        subprocess.run([*compile_ai, "/target:exe", "/main:AISetupLauncherTest", f"/out:{verify_ai}",
+                        f"/resource:{jar},MineAssist.TestJar", ai_source, installer_source, str(WINDOWS / "AISetupLauncherTest.cs")], check=True)
+        subprocess.run([str(verify_ai), folder], check=True, timeout=60)
+        ai_target = OUTPUT / ai_helper.name
+        ai_helper.replace(ai_target)
+        with zipfile.ZipFile(payload, "a", zipfile.ZIP_DEFLATED) as archive:
+            archive.write(ai_target, "game/MineAssist-AI설치및복구.exe")
+
         removal = Path(folder) / "removal.json"
         with zipfile.ZipFile(payload) as archive:
             files = {name[5:]: hashlib.sha256(archive.read(name)).hexdigest() for name in archive.namelist()
-                     if name.startswith("game/mineassist/backend/") or name == "game/mods/MineAssist.jar"}
+                     if name.startswith("game/mineassist/backend/") or name in {"game/mods/MineAssist.jar", "game/MineAssist-AI설치및복구.exe"}}
         ai_settings = json.loads((ROOT / "distribution" / "ai-setup.json").read_text(encoding="utf-8"))
         files["mineassist/downloads/OllamaSetup.exe"] = ai_settings["installerSha256"]
         removal.write_text(json.dumps({"files": files, "runtime": runtime_hashes}, ensure_ascii=False), encoding="utf-8")

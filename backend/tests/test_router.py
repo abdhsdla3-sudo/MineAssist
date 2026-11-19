@@ -27,6 +27,25 @@ class RouterTest(unittest.TestCase):
                 self.assertEqual("engineering", route_question(question).mode)
                 self.assertEqual("player_structure", route_question(question).sensor_profile)
 
+    def test_redstone_component_questions_reach_engineering_knowledge(self) -> None:
+        for question in ("나무 버튼이랑 돌 버튼 신호 차이", "감압판 종류별 차이가 뭐야?", "스컬크 감지기가 뭘 감지해?",
+                         "덫 상자 열면 신호가 나와?", "슬라임 블록이랑 꿀 블록 차이", "버튼 하나로 켜고 끄는 회로",
+                         "밤에 자동으로 켜지는 가로등 만들기", "how does a t flip-flop work"):
+            with self.subTest(question=question):
+                self.assertEqual("engineering", route_question(question).mode)
+        # 신호기 (beacon) contains 신호 but is a survival block; recipes still win.
+        for question in ("신호기 어떻게 써?", "신호기 피라미드", "버튼 만드는 법"):
+            with self.subTest(question=question):
+                self.assertEqual("basic", route_question(question).mode)
+
+    def test_building_brewing_and_constructions_are_not_crafting_recipes(self) -> None:
+        for question in ("철 골렘 만드는 법", "눈 골렘 만드는 법", "야간 투시 물약 만드는 법", "물 엘리베이터 만드는 법", "삽으로 흙길 만드는 법"):
+            with self.subTest(question=question):
+                self.assertNotEqual("recipe_question", route_question(question).reason)
+        for question in ("횃불을 어떻게 만들어?", "호퍼 만드는 법", "철 골렘 제작법"):
+            with self.subTest(question=question):
+                self.assertEqual("recipe_question", route_question(question).reason)
+
     def test_recipe_takes_precedence(self) -> None:
         self.assertEqual("basic", route_question("호퍼 제작법 알려줘").mode)
 

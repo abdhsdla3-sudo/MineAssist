@@ -53,7 +53,7 @@ internal static class Installer
                     string selectedModel = ModelForChoice(modelChoice);
                     if (selectedModel != null)
                     {
-                        string backend = Path.Combine(game, "mineassist", "backend", "0.19.2");
+                        string backend = Path.Combine(game, "mineassist", "backend", BackendInfo.Version);
                         var start = new ProcessStartInfo(Path.Combine(backend, "runtime", "python.exe"),
                             "-I -B -X utf8 \"" + Path.Combine(backend, "ai-setup.py") + "\" --game-directory \"" + game + "\" --model " + selectedModel)
                         { UseShellExecute = false, WorkingDirectory = backend };

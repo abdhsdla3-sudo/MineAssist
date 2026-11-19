@@ -10,7 +10,22 @@ import stat
 import sys
 
 BUNDLE_SCHEMA = 1
-BACKEND_VERSION = "0.19.2"
+
+
+def _read_backend_version() -> str:
+    # Read (never import) __version__: next to this file in an installed bundle, or ../backend in the repository.
+    here = Path(__file__).resolve().parent
+    for base in (here, here.parent):
+        init = base / "backend" / "mineassist_backend" / "__init__.py"
+        if init.is_file():
+            match = re.search(r'^__version__ = "([0-9]+\.[0-9]+\.[0-9]+)"$', init.read_text(encoding="utf-8"), re.MULTILINE)
+            if match is None:
+                break
+            return match.group(1)
+    raise RuntimeError("Backend 버전을 확인할 수 없습니다.")
+
+
+BACKEND_VERSION = _read_backend_version()
 API_VERSION = 1
 MAX_FILE_BYTES = 2_097_152
 MAX_TOTAL_BYTES = 33_554_432

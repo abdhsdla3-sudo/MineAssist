@@ -24,7 +24,7 @@ public final class BackendProcessManagerTest {
 					Files.copy(zip, target);
 				}
 			}
-			Path bundle = install.resolve("0.19.2");
+			Path bundle = install.resolve(BackendProcessManager.bundledBackendVersion());
 			BackendProcessManager.validateBundle(bundle);
 			Path code = bundle.resolve("backend/mineassist_backend/server.py");
 			String original = Files.readString(code, StandardCharsets.UTF_8);

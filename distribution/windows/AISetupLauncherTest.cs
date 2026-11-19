@@ -18,7 +18,7 @@ internal static class AISetupLauncherTest
         Directory.CreateDirectory(Path.Combine(game, "saves"));
         File.WriteAllText(Path.Combine(game, "saves", "보관.txt"), "월드 보관");
         AISetupLauncher.Repair(game, () => { });
-        string bundle = Path.Combine(game, "mineassist", "backend", "0.19.2");
+        string bundle = Path.Combine(game, "mineassist", "backend", BackendInfo.Version);
         Assert(File.Exists(Path.Combine(bundle, "runtime", "python.exe")), "Python 없는 PC용 런타임 설치");
         var check = AISetupLauncher.Command(game, false, "qwen3:8b-q4_K_M");
         check.CreateNoWindow = true;

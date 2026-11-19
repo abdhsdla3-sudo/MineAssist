@@ -3,14 +3,14 @@ gradle.projectsEvaluated {
     def fabric = gradle.rootProject.project(':fabric')
     fabric.tasks.register('prepareFaultGameBackend', Copy) {
         dependsOn fabric.tasks.named('deleteGameTestRunDir'), gradle.rootProject.tasks.named('backendDistribution')
-        from { zipTree(gradle.rootProject.layout.buildDirectory.file('distributions/mineassist-backend-0.19.2.zip').get().asFile) }
+        from { zipTree(gradle.rootProject.backendDistributionZip.get().asFile) }
         into fabric.layout.buildDirectory.dir('run/clientGameTest/mineassist/backend')
         doLast {
             def runtime = gradle.rootProject.file('build/installer-inputs/python-3.14.10-embed-amd64.zip')
             if (!runtime.isFile()) { throw new GradleException('Run windowsInstaller first to prepare its verified embedded Python runtime.') }
             project.copy {
                 from project.zipTree(runtime)
-                into new File(destinationDir, '0.19.2/runtime')
+                into new File(destinationDir, "${gradle.rootProject.backendVersion}/runtime")
             }
             def config = fabric.layout.buildDirectory.file('run/clientGameTest/config/mineassist.json').get().asFile
             config.parentFile.mkdirs()

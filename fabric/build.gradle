@@ -56,7 +56,7 @@ if (providers.gradleProperty('clientGameTests').isPresent()) {
 		}
 		tasks.register('prepareGameTestBackend', Copy) {
 			dependsOn tasks.named('deleteGameTestRunDir'), rootProject.tasks.named('backendDistribution')
-			from { zipTree(rootProject.layout.buildDirectory.file('distributions/mineassist-backend-0.19.2.zip').get().asFile) }
+			from { zipTree(rootProject.backendDistributionZip.get().asFile) }
 			into layout.buildDirectory.dir('run/clientGameTest/mineassist/backend')
 		}
 		tasks.named('runClientGameTest') { dependsOn tasks.named('prepareGameTestBackend') }
@@ -178,7 +178,7 @@ tasks.register('backendProcessManagerTest', JavaExec) {
 	dependsOn testClasses, rootProject.tasks.named('backendDistribution')
 	classpath = sourceSets.test.runtimeClasspath
 	mainClass = 'com.mineassist.network.BackendProcessManagerTest'
-	args rootProject.layout.buildDirectory.file('distributions/mineassist-backend-0.19.2.zip').get().asFile.absolutePath
+	args rootProject.backendDistributionZip.get().asFile.absolutePath
 }
 
 tasks.register('buildSessionTest', JavaExec) {

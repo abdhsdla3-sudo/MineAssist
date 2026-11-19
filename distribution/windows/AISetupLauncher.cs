@@ -11,7 +11,7 @@ using System.Windows.Forms;
 
 internal static class AISetupLauncher
 {
-    private const string Version = "0.19.2";
+    private const string Version = BackendInfo.Version;
     private const string Title = "MineAssist 수동 설치 · Backend와 AI 준비";
 
     [STAThread]

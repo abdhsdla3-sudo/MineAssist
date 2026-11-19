@@ -4,6 +4,12 @@ plugins {
 
 def isWindows = System.getProperty('os.name').toLowerCase(java.util.Locale.ROOT).contains('windows')
 
+// Single source of truth: backend/mineassist_backend/__init__.py (__version__).
+def backendVersionMatcher = file('backend/mineassist_backend/__init__.py').getText('UTF-8') =~ /(?m)^__version__ = "([0-9]+\.[0-9]+\.[0-9]+)"$/
+if (!backendVersionMatcher.find()) { throw new GradleException('Cannot read __version__ from backend/mineassist_backend/__init__.py') }
+ext.backendVersion = backendVersionMatcher.group(1)
+ext.backendDistributionZip = layout.buildDirectory.file("distributions/mineassist-backend-${backendVersion}.zip")
+
 tasks.register('backendTest', Exec) {
 	group = 'verification'
 	description = 'Runs the local Python Backend unit and HTTP regression tests without loading AI models.'

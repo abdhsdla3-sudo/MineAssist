@@ -118,7 +118,7 @@ public final class BackendProcessManager implements AutoCloseable {
 			if (config.has("autoStartBackend") && !config.get("autoStartBackend").getAsBoolean()) { state = State.DISABLED; reason = "disabled"; return; }
 			if (backend.endpoint() == null) { fail("endpoint"); return; }
 			String directory = config.has("backendDirectory") ? config.get("backendDirectory").getAsString() : null;
-			Path bundle = directory == null ? gameDirectory.resolve("mineassist/backend/0.19.2") : Path.of(directory);
+			Path bundle = directory == null ? gameDirectory.resolve("mineassist/backend/" + bundledBackendVersion()) : Path.of(directory);
 			if (!bundle.isAbsolute() || bundle.toString().startsWith("\\\\")) { fail("bundle"); return; }
 			if (!Files.isRegularFile(bundle.resolve("manifest.json"))) { fail("missing_bundle"); return; }
 			validateBundle(bundle);
@@ -204,12 +204,25 @@ public final class BackendProcessManager implements AutoCloseable {
 		return runtime.resolve("python.exe");
 	}
 
-	public static void validateBundle(Path bundle) throws Exception {
-		JsonObject expected;
+	private static JsonObject bundledManifest() throws IOException {
 		try (var input = BackendProcessManager.class.getResourceAsStream("/mineassist/backend-manifest.json")) {
 			if (input == null) { throw new IOException("Missing bundled manifest"); }
-			expected = JsonParser.parseString(new String(input.readAllBytes(), StandardCharsets.UTF_8)).getAsJsonObject();
+			return JsonParser.parseString(new String(input.readAllBytes(), StandardCharsets.UTF_8)).getAsJsonObject();
 		}
+	}
+
+	/** Backend version this mod build was packaged with; also the default install folder name. */
+	public static String bundledBackendVersion() throws IOException {
+		JsonObject manifest = bundledManifest();
+		String version = manifest.has("backendVersion") && manifest.get("backendVersion").isJsonPrimitive()
+			? manifest.get("backendVersion").getAsString() : "";
+		// Used as a path segment, so accept only plain x.y.z.
+		if (!version.matches("[0-9]+\\.[0-9]+\\.[0-9]+")) { throw new IOException("Invalid bundled Backend version"); }
+		return version;
+	}
+
+	public static void validateBundle(Path bundle) throws Exception {
+		JsonObject expected = bundledManifest();
 		Path root = bundle.toAbsolutePath().normalize();
 		if (Files.isSymbolicLink(root) || Files.isSymbolicLink(root.resolve("manifest.json")) || Files.size(root.resolve("manifest.json")) > 262144) { throw new IOException("Invalid manifest"); }
 		JsonObject installed = JsonParser.parseString(Files.readString(root.resolve("manifest.json"), StandardCharsets.UTF_8)).getAsJsonObject();

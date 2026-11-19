@@ -4,6 +4,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -102,13 +103,20 @@ def build_installer(jar: Path) -> Path:
                       "/reference:System.Windows.Forms.dll", "/reference:System.IO.Compression.dll",
                       "/reference:System.Web.Extensions.dll", f"/resource:{ai_payload},MineAssist.AIBackend",
                       f"/resource:{mod_hash},MineAssist.ModHash"]
+        if re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", backend_version) is None:
+            raise ValueError("Backend 버전 형식이 잘못되었습니다.")
+        # Generated so the C# sources never hardcode the Backend folder version.
+        version_source = Path(folder) / "BackendInfo.cs"
+        version_source.write_text(
+            "internal static class BackendInfo\n{\n    public const string Version = \"" + backend_version + "\";\n}\n", encoding="utf-8")
+        version_source = str(version_source)
         ai_source = str(WINDOWS / "AISetupLauncher.cs")
         installer_source = str(WINDOWS / "Installer.cs")
         ai_helper = Path(folder) / f"mineassist-{props['mod_version']}-windows-x64-ai-setup.exe"
-        subprocess.run([*compile_ai, "/target:winexe", "/main:AISetupLauncher", f"/out:{ai_helper}", ai_source, installer_source], check=True)
+        subprocess.run([*compile_ai, "/target:winexe", "/main:AISetupLauncher", f"/out:{ai_helper}", ai_source, installer_source, version_source], check=True)
         verify_ai = Path(folder) / "verify-ai-helper.exe"
         subprocess.run([*compile_ai, "/target:exe", "/main:AISetupLauncherTest", f"/out:{verify_ai}",
-                        f"/resource:{jar},MineAssist.TestJar", ai_source, installer_source, str(WINDOWS / "AISetupLauncherTest.cs")], check=True)
+                        f"/resource:{jar},MineAssist.TestJar", ai_source, installer_source, version_source, str(WINDOWS / "AISetupLauncherTest.cs")], check=True)
         subprocess.run([str(verify_ai), folder], check=True, timeout=60)
         ai_target = OUTPUT / ai_helper.name
         ai_helper.replace(ai_target)
@@ -134,7 +142,7 @@ def build_installer(jar: Path) -> Path:
         verify_removal = Path(folder) / "verify-uninstaller.exe"
         subprocess.run([*compile_removal, "/reference:System.IO.Compression.FileSystem.dll", "/target:exe",
                         "/main:UninstallerTest", f"/out:{verify_removal}", f"/resource:{payload},MineAssist.Payload",
-                        removal_source, str(WINDOWS / "UninstallerTest.cs"), str(WINDOWS / "Installer.cs")], check=True)
+                        removal_source, str(WINDOWS / "UninstallerTest.cs"), str(WINDOWS / "Installer.cs"), version_source], check=True)
         subprocess.run([str(verify_removal), folder], check=True, timeout=60)
         removal_target = OUTPUT / uninstaller.name
         uninstaller.replace(removal_target)
@@ -144,9 +152,9 @@ def build_installer(jar: Path) -> Path:
                          "/reference:System.Windows.Forms.dll", "/reference:System.IO.Compression.dll",
                          "/reference:System.Web.Extensions.dll", f"/resource:{payload},MineAssist.Payload"]
         source = str(WINDOWS / "Installer.cs")
-        subprocess.run([*compile_setup, "/target:winexe", f"/out:{executable}", source], check=True)
+        subprocess.run([*compile_setup, "/target:winexe", f"/out:{executable}", source, version_source], check=True)
         verification = Path(folder) / "verify-installer.exe"
-        subprocess.run([*compile_setup, "/target:exe", "/main:InstallerTest", f"/out:{verification}", source,
+        subprocess.run([*compile_setup, "/target:exe", "/main:InstallerTest", f"/out:{verification}", source, version_source,
                         str(WINDOWS / "InstallerTest.cs")], check=True)
         subprocess.run([str(verification), folder], check=True, timeout=60)
         executable.replace(target)

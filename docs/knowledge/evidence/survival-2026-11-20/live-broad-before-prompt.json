@@ -1,0 +1,301 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "context": 8192,
+  "scope": "Actual local model, synthetic player states; retrieval coverage is not answer accuracy.",
+  "cases": [
+    {
+      "case": "diamond-stone",
+      "question": "이 다이아 캐려면 어떻게 해?",
+      "dimension": "minecraft:overworld",
+      "main_hand": "minecraft:stone_pickaxe",
+      "status": "generated",
+      "answer": "확인: 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 돌 곡괭이로는 다이아몬드 광석의 다이아몬드 드롭 조건을 충족하지 못합니다. 실제로 바라보는 블록과 주변 용암은 확인하지 못했습니다.\nAI 설명: 다이아몬드 광석을 캐려면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손에 있는 돌 곡괭이는 다이아몬드 광석을 캐는 조건을 충족하지 못합니다. 적절한 도구를 준비해 주변 환경을 확인한 후 시도하세요.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "game_diamond_harvest",
+          "title": "1.21.10 다이아몬드 광석의 채굴 도구",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "diamond_mining",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-20",
+          "text": "Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+          "score": 4.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+        },
+        {
+          "id": "wiki_diamond_mining",
+          "title": "다이아몬드 광석을 캐는 도구와 드롭",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "diamond_mining",
+          "source": "https://minecraft.wiki/w/Diamond_Ore",
+          "verifiedOn": "2026-11-20",
+          "text": "다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용한다. 나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못한다. 섬세한 손길은 광석 블록을 얻는 데, 행운은 다이아몬드 수확량에 관계하며 마법 부여가 관측되지 않았다면 적용됐다고 단정하지 않는다. 광석 아래 용암·추락 공간은 별도로 확인하고 광석 위치를 추측하지 않는다.",
+          "score": 4.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3905368
+        }
+      ]
+    },
+    {
+      "case": "diamond-iron",
+      "question": "이 다이아 캐려면 어떻게 해?",
+      "dimension": "minecraft:overworld",
+      "main_hand": "minecraft:iron_pickaxe",
+      "status": "generated",
+      "answer": "확인: 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 철 곡괭이는 다이아몬드 광석 채굴 도구 조건에 맞습니다. 실제로 바라보는 블록과 주변 용암은 확인하지 못했습니다.\nAI 설명: 다이아몬드 광석을 캐려면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손에 있는 철 곡괭이는 조건을 충족하므로 사용할 수 있습니다. 하지만 광석 위치, 주변 용암, 몹 등은 관측되지 않았으므로 추가 확인이 필요합니다.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "game_diamond_harvest",
+          "title": "1.21.10 다이아몬드 광석의 채굴 도구",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "diamond_mining",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-20",
+          "text": "Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+          "score": 4.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+        },
+        {
+          "id": "wiki_diamond_mining",
+          "title": "다이아몬드 광석을 캐는 도구와 드롭",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "diamond_mining",
+          "source": "https://minecraft.wiki/w/Diamond_Ore",
+          "verifiedOn": "2026-11-20",
+          "text": "다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용한다. 나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못한다. 섬세한 손길은 광석 블록을 얻는 데, 행운은 다이아몬드 수확량에 관계하며 마법 부여가 관측되지 않았다면 적용됐다고 단정하지 않는다. 광석 아래 용암·추락 공간은 별도로 확인하고 광석 위치를 추측하지 않는다.",
+          "score": 4.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3905368
+        }
+      ]
+    },
+    {
+      "case": "nether-water",
+      "question": "여기서 물 양동이 놓으면 돼?",
+      "dimension": "minecraft:the_nether",
+      "main_hand": "minecraft:iron_pickaxe",
+      "status": "generated",
+      "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 네더에서는 일반 물 양동이로 물을 놓으면 증발해 물 원천이 생기지 않습니다. 물을 필요로 하는 목적(낙하 방지, 불 꺼기 등)에 따라 대비해야 하며, 물 양동이만으로는 안전을 보장할 수 없습니다.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "wiki_nether_water",
+          "title": "네더의 물과 용암 대비",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "nether_water",
+          "source": "https://minecraft.wiki/w/Water",
+          "verifiedOn": "2026-11-20",
+          "text": "네더에서 일반 물 양동이로 물을 놓으려 하면 증발하여 일반 물 원천이 남지 않는다. 가마솥에 담긴 물 등 예외는 일반 물 블록을 바닥에 배치하는 것과 다르다. 오버월드나 엔드에 네더의 물 배치 제한을 그대로 적용하지 않는다. 물이 필요한 목적이 낙하 대비인지 불 끄기인지 확인하고 네더에서 가능한 대비를 설명한다. 물 양동이 보유만으로 안전을 보장하지 않는다.",
+          "score": 3.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3903405
+        }
+      ]
+    },
+    {
+      "case": "milk",
+      "question": "우유를 마시면 좋은 효과도 없어져?",
+      "dimension": "minecraft:overworld",
+      "main_hand": "minecraft:iron_pickaxe",
+      "status": "generated",
+      "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 우유는 상태 효과를 제거하지만, 체력이나 허기를 회복하는 기능은 없습니다. 현재 체력과 허기 모두 최대치이므로 효과가 없을 가능성이 높습니다. 다만, 특정 상태 효과가 걸려 있을 수 있으므로, 효과 목록을 확인하는 것이 좋습니다.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "wiki_milk_effects",
+          "title": "우유와 상태 효과",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "milk_effects",
+          "source": "https://minecraft.wiki/w/Milk_Bucket",
+          "verifiedOn": "2026-11-20",
+          "text": "우유는 독 같은 해로운 효과뿐 아니라 이로운 상태 효과도 제거한다. 체력이나 허기를 회복하는 만능 치료제는 아니다. 용암·낙하·질식 같은 피해 원인은 별도로 피해야 한다. 현재 효과 목록을 관측하지 않았다면 어떤 효과가 걸렸다고 단정하지 않는다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3903441
+        }
+      ]
+    },
+    {
+      "case": "compass",
+      "question": "나침반이 내 침대를 가리켜?",
+      "dimension": "minecraft:overworld",
+      "main_hand": "minecraft:iron_pickaxe",
+      "status": "generated",
+      "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 현재 차원이 오버월드이므로 일반 나침반은 월드 생성 지점이나 마지막으로 잔한 침대를 가리키지 않습니다. 나침반은 현재 위치에서 가장 가까운 침대를 가리키지만, 침대가 없거나 이동한 경우 방향이 변경됩니다. 현재 보유 도구는 철 곡괭이이므로, 침대 위치를 확인하려면 나침반을 사용해 방향을 파악해야 합니다.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "wiki_compass_spawn",
+          "title": "나침반과 침대 위치",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "compass_spawn",
+          "source": "https://minecraft.wiki/w/Compass",
+          "verifiedOn": "2026-11-20",
+          "text": "일반 나침반은 오버월드의 월드 생성 지점을 가리키며 마지막으로 잔 침대를 자동으로 가리키지 않는다. 다른 차원에서는 일반 나침반으로 귀환 방향을 알 수 있다고 보장하지 않는다. 자석석에 연결한 나침반과 회복 나침반의 목적은 별도다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3895359
+        }
+      ]
+    },
+    {
+      "case": "fishing",
+      "question": "낚시 보물이 작은 웅덩이에서도 나와?",
+      "dimension": "minecraft:overworld",
+      "main_hand": "minecraft:iron_pickaxe",
+      "status": "generated",
+      "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 낚시 보물은 일반적인 물에서 낚시할 때만 발생하며, 작은 웅덩이에서도 나올 수 있습니다. 하지만 보물 전리품은 낚시할 수 있는 조건과 별개로, 특정 확률과 조건을 만족해야 합니다. 작은 웅덩이에서도 낚시가 가능하다면, 보물이 나올 수 있지만, 확률은 낮을 수 있습니다. 보물은 낚시 전리품 테이블에서 정의된 아이템 중 하나로, 항상 드롭되는 것은 아닙니다.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "wiki_fishing_treasure",
+          "title": "낚시와 보물 조건",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "fishing_treasure",
+          "source": "https://minecraft.wiki/w/Fishing",
+          "verifiedOn": "2026-11-20",
+          "text": "물에서 낚시할 수 있다는 것과 보물 전리품 조건을 만족한다는 것은 다르다. Java Edition의 보물 낚시에는 열린 물 조건 등이 관계하므로 좁게 막힌 장치가 모든 보물을 주는 것은 아니다. 바다의 행운·미끼와 전리품 확률도 구분한다.",
+          "score": 2.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3827888
+        },
+        {
+          "id": "game_loot_candidates_gameplay_fishing_0",
+          "title": "낚시 전리품 후보 목록",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "loot_candidates",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-20",
+          "text": "Java 1.21.10 전리품 테이블 gameplay/fishing. 직접 표기된 아이템 후보 0종 중 1번째부터의 일부: 직접 아이템 항목 없음. 참조 태그·테이블: minecraft:gameplay/fishing/junk, minecraft:gameplay/fishing/treasure, minecraft:gameplay/fishing/fish. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있다. 참조의 전체 아이템, 모든 조건의 실행과 확률은 계산하지 않았다. 경험치·특수 이벤트는 별도다.",
+          "score": 5.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/loot_table/gameplay/fishing.json"
+        },
+        {
+          "id": "game_loot_candidates_gameplay_fishing_fish_0",
+          "title": "낚시 전리품 후보 목록",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "loot_candidates",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-20",
+          "text": "Java 1.21.10 전리품 테이블 gameplay/fishing/fish. 직접 표기된 아이템 후보 4종 중 1번째부터의 일부: 익히지 않은 대구 (minecraft:cod), 익히지 않은 연어 (minecraft:salmon), 열대어 (minecraft:tropical_fish), 복어 (minecraft:pufferfish). 참조 태그·테이블: 없음. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있다. 참조의 전체 아이템, 모든 조건의 실행과 확률은 계산하지 않았다. 경험치·특수 이벤트는 별도다.",
+          "score": 5.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/loot_table/gameplay/fishing/fish.json"
+        }
+      ]
+    },
+    {
+      "case": "saddle",
+      "question": "안장 이제 만들 수 있어?",
+      "dimension": "minecraft:overworld",
+      "main_hand": "minecraft:iron_pickaxe",
+      "status": "generated",
+      "answer": "확인: Minecraft Java 1.21.10 원본 제작법 saddle. 유형: 패턴 제작. 결과: 안장 (minecraft:saddle) 1개. 패턴(위에서 아래, ·는 빈 칸): ·X· / X#X. 기호별 재료: X=가죽 3개; #=철 주괴 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 안장은 3×3 작업대에서 제작할 수 있습니다. 패턴은 ·X· / X#X 형태이며, X는 가죽 3개, #는 철 주괴 1개입니다. 결과물은 안장 1개입니다. 태그는 해당 재료 중 하나를 의미하므로, 실제 재료 보유 여부는 게임에서 확인해야 합니다.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "game_recipe_saddle",
+          "title": "안장",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "recipe_crafting_shaped",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-19",
+          "text": "Minecraft Java 1.21.10 원본 제작법 saddle. 유형: 패턴 제작. 결과: 안장 (minecraft:saddle) 1개. 패턴(위에서 아래, ·는 빈 칸): ·X· / X#X. 기호별 재료: X=가죽 3개; #=철 주괴 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/recipe/saddle.json"
+        }
+      ]
+    },
+    {
+      "case": "raid",
+      "question": "습격은 대장 죽이면 바로 시작해?",
+      "dimension": "minecraft:overworld",
+      "main_hand": "minecraft:iron_pickaxe",
+      "status": "generated",
+      "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 습격은 대장 죽이면 바로 시작하지 않습니다. Java 1.21.10에서는 습격 징조가 먼저 발생해야 하며, 대장 처치는 징조의 조건을 충족시키는 일일 뿐입니다. 징조가 끝나야 습격이 시작되므로, 단순히 대장을 죽이는 것만으로는 습격이 발동하지 않습니다.",
+      "limitations": [
+        "질문 시점의 스냅샷만 분석합니다.",
+        "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+      ],
+      "sources": [
+        {
+          "id": "wiki_raid_omen_current",
+          "title": "1.21 이후 습격 발동",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "raid_omen_current",
+          "source": "https://minecraft.wiki/w/Raid",
+          "verifiedOn": "2026-11-20",
+          "text": "Java 1.21.10에서는 불길한 병으로 얻는 흉조와 마을에서 전환되는 습격 징조를 구분한다. 오래된 대장 처치 즉시 흉조 부여 설명을 그대로 적용하지 않는다. 습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 다르다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3878319
+        }
+      ]
+    }
+  ]
+}

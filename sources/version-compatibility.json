@@ -1,0 +1,23 @@
+{
+  "target_edition": "java",
+  "target_version": "1.21.10",
+  "reviewed_on": "2026-11-20",
+  "policy": "Older knowledge is eligible when its mechanics remain applicable to Java 1.21.10. Document minecraft_version denotes the answer target, not the first version that introduced a concept. This does not promise that the mod binary or every statement works on older game versions.",
+  "review_scope": "Selected primary-source summaries and exact target-version resources; not an exhaustive changelog or runtime validation of all mechanics.",
+  "compatible_concepts": [
+    {"topic": "Diamond ore harvest tier", "knowledge_ids": ["game_diamond_harvest", "wiki_diamond_mining"], "review": "Longstanding iron/diamond/netherite pickaxe eligibility cross-checked against 1.21.10 needs_iron_tool and incorrect_for_* tags. Newly available copper tools do not meet this tier."},
+    {"topic": "Dimension-specific bed and water behavior", "knowledge_ids": ["wiki_nether_water", "wiki_end_bed", "wiki_overworld_bed"], "review": "Retain stable concepts while checking target dimension flags. Water evaporation is not a statement that all uses of a water bucket have no effect."},
+    {"topic": "Food and status effects", "knowledge_ids": ["wiki_milk_effects", "wiki_honey_poison", "wiki_poison_limit"], "review": "Retain milk versus honey and poison versus wither distinctions from primary articles; do not infer unobserved effects."},
+    {"topic": "Farming, animals and navigation", "knowledge_ids": ["wiki_sugar_cane", "wiki_cow_breeding", "wiki_horse_taming", "wiki_compass_spawn", "wiki_recovery_compass"], "review": "Retain compatible concepts; crop, species, dimension and edition conditions remain separate."},
+    {"topic": "Enchanting and drops", "knowledge_ids": ["wiki_mending_equipped", "wiki_silk_touch_limits", "wiki_fortune_limits", "wiki_totem_held"], "review": "Retain stable concepts; supplement supported items, exclusions and original loot-condition scopes with target resources."}
+  ],
+  "changed_details": [
+    {"topic": "Ore distribution", "historical_advice": "Use a fixed old Y=11 diamond-mining rule", "target_handling": "Use 1.21.10 placed/configured ore features with biome references, rather than treating pre-1.18 distributions as current.", "evidence_manifest": "sources/game-conditions-1.21.10.json", "mechanic": "ore_generation"},
+    {"topic": "Saddle crafting", "historical_advice": "Saddles cannot be crafted", "target_handling": "1.21.6 introduced the recipe; 1.21.10 has 3 leather and 1 iron ingot.", "knowledge_ids": ["wiki_saddle_current"], "resource": "data/minecraft/recipe/saddle.json"},
+    {"topic": "Lead recipe", "historical_advice": "4 string and 1 slimeball", "target_handling": "Use the 1.21.10 recipe with 5 string.", "knowledge_ids": ["wiki_lead_current"], "resource": "data/minecraft/recipe/lead.json"},
+    {"topic": "Raid trigger", "historical_advice": "Killing a captain directly grants Bad Omen", "target_handling": "Use ominous bottles, Bad Omen and Raid Omen transitions for 1.21.10.", "knowledge_ids": ["wiki_raid_omen_current", "wiki_ominous_bottle"]},
+    {"topic": "Powder snow and leather boots", "historical_advice": "Leather boots always prevent sinking even on a long fall", "target_handling": "Distinguish walking from falling; do not promise protection on a high fall.", "knowledge_ids": ["wiki_powder_snow"]},
+    {"topic": "Netherite upgrades", "historical_advice": "Only a diamond item and netherite ingot are needed", "target_handling": "Consult target smithing recipes, including the upgrade template; do not substitute older recipes.", "resource": "data/minecraft/recipe/netherite_pickaxe_smithing.json"}
+  ],
+  "exclusions": ["Bedrock-only conditions are not activated as Java facts.", "Latest or upcoming wiki features are not imported merely because a raw article mentions them.", "Unreviewed raw article text is kept outside the answer knowledge directory.", "No claim of complete historical-version coverage or model weight training."]
+}

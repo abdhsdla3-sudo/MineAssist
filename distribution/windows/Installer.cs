@@ -48,12 +48,14 @@ internal static class Installer
                 using (Stream payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("MineAssist.Payload"))
                 {
                     string profile = Install(minecraft, game, payload, CheckLauncherClosed);
-                    if (MessageBox.Show("생성형 AI도 함께 설정할까요?\n\nOllama가 없으면 공식 설치 프로그램을 내려받고, Qwen3 4B 모델을 준비한 뒤 실제 답변 생성을 검사합니다. 앱·모델 다운로드에 수 GB와 설치 공간이 필요하며 PC 성능에 따라 시간이 걸립니다.\n\n‘아니요’를 선택하면 기본 규칙·지식 답변으로 사용할 수 있습니다.", Title,
-                        MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+                    var modelChoice = MessageBox.Show("AI 모델을 선택하세요.\n\n예: Qwen3 8B (기본, 모델 약 5.2GB)\n아니요: Qwen3 4B (가벼운 대안, 약 2.5GB)\n취소: AI 설치를 생략하고 기본 규칙·지식 답변 사용\n\n8B는 RAM 32GB·VRAM 12GB를 권장합니다. Ollama가 없으면 공식 앱도 내려받습니다. 인터넷과 약 15~20GB 여유 공간이 필요합니다. 실제 답변 생성 후 설정을 저장합니다.", Title,
+                        MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+                    string selectedModel = ModelForChoice(modelChoice);
+                    if (selectedModel != null)
                     {
                         string backend = Path.Combine(game, "mineassist", "backend", "0.19.2");
                         var start = new ProcessStartInfo(Path.Combine(backend, "runtime", "python.exe"),
-                            "-I -B -X utf8 \"" + Path.Combine(backend, "ai-setup.py") + "\" --game-directory \"" + game + "\"")
+                            "-I -B -X utf8 \"" + Path.Combine(backend, "ai-setup.py") + "\" --game-directory \"" + game + "\" --model " + selectedModel)
                         { UseShellExecute = false, WorkingDirectory = backend };
                         using (var process = Process.Start(start))
                         {
@@ -77,6 +79,11 @@ internal static class Installer
                 return 1;
             }
         }
+    }
+
+    internal static string ModelForChoice(DialogResult choice)
+    {
+        return choice == DialogResult.Yes ? "qwen3:8b-q4_K_M" : choice == DialogResult.No ? "qwen3:4b-instruct-2507-q4_K_M" : null;
     }
 
     internal static string Install(string minecraft, string game, Stream payload, Action checkLauncherClosed)

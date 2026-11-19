@@ -1,0 +1,22 @@
+[
+  {
+    "id": "game_diamond_harvest",
+    "title": "1.21.10 다이아몬드 광석의 채굴 도구",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "diamond_mining",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+    "keywords": [
+      "다이아",
+      "다이아몬드",
+      "다이아 캐",
+      "다이아 캘",
+      "다이아몬드 광석",
+      "diamond ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  }
+]

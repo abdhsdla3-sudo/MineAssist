@@ -1,0 +1,554 @@
+{
+  "target_version": "1.21.10",
+  "purpose": "Retrieval regression catalog, not answer templates or model training data.",
+  "unresolved_observations": [
+    "Aimed block identity and block state in basic mode",
+    "Local light, biome and nearby hazards or mobs",
+    "Active effects and enchantments",
+    "Full circuit timing and hidden blocks",
+    "All historical version changes and all Minecraft mechanics"
+  ],
+  "cases": [
+    {
+      "domain": "milk_effects",
+      "question": "우유 마시면 좋은 효과도 없어져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_milk_effects"
+      ]
+    },
+    {
+      "domain": "honey_poison",
+      "question": "꿀병으로 시듦도 없앨 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_honey_poison"
+      ]
+    },
+    {
+      "domain": "rotten_flesh",
+      "question": "썩은 살점을 먹어도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_rotten_flesh"
+      ]
+    },
+    {
+      "domain": "golden_apple",
+      "question": "황금 사과로 용암 버텨도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_golden_apple"
+      ]
+    },
+    {
+      "domain": "poison_limit",
+      "question": "독 걸렸는데 바로 죽어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_poison_limit"
+      ]
+    },
+    {
+      "domain": "mending_equipped",
+      "question": "수선 붙었는데 가방 속 도구가 수리 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mending_equipped"
+      ]
+    },
+    {
+      "domain": "unbreaking_chance",
+      "question": "내구성이면 안 부서져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_unbreaking_chance"
+      ]
+    },
+    {
+      "domain": "silk_touch_limits",
+      "question": "섬세한 손길로 몹 생성기 가져갈 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_silk_touch_limits"
+      ]
+    },
+    {
+      "domain": "fortune_limits",
+      "question": "행운 붙으면 철 블록도 늘어나?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_fortune_limits"
+      ]
+    },
+    {
+      "domain": "enchanted_book",
+      "question": "마법이 부여된 책 어떻게 써?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_enchanted_book"
+      ]
+    },
+    {
+      "domain": "trident_weather",
+      "question": "삼지창 집전이 비 오는데 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_trident_weather"
+      ]
+    },
+    {
+      "domain": "mace_smash",
+      "question": "철퇴 들면 낙하 피해 없어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mace_smash"
+      ]
+    },
+    {
+      "domain": "powder_snow",
+      "question": "가루눈에 가죽 장화 신으면 안전해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_powder_snow"
+      ]
+    },
+    {
+      "domain": "witch_combat",
+      "question": "마녀 때문에 독 걸렸어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_witch_combat"
+      ]
+    },
+    {
+      "domain": "drowned_trident",
+      "question": "드라운드 잡으면 삼지창 무조건 줘?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_drowned_trident"
+      ]
+    },
+    {
+      "domain": "phantom_rest",
+      "question": "팬텀이 자꾸 나와",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_phantom_rest"
+      ]
+    },
+    {
+      "domain": "sugar_cane",
+      "question": "사탕수수에 뼛가루 왜 안 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_sugar_cane"
+      ]
+    },
+    {
+      "domain": "bamboo_growth",
+      "question": "대나무 옆에 물 필요해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bamboo_growth"
+      ]
+    },
+    {
+      "domain": "cactus_growth",
+      "question": "선인장 때문에 아이템이 사라져",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_cactus_growth"
+      ]
+    },
+    {
+      "domain": "pumpkin_growth",
+      "question": "호박 줄기만 크고 열매가 없어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_pumpkin_growth"
+      ]
+    },
+    {
+      "domain": "melon_growth",
+      "question": "수박 줄기만 크고 열매가 없어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_melon_growth"
+      ]
+    },
+    {
+      "domain": "bone_meal_java",
+      "question": "뼛가루가 모든 작물에 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bone_meal_java"
+      ]
+    },
+    {
+      "domain": "bee_harvest",
+      "question": "벌통에서 꿀 수확하면 왜 공격해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bee_harvest"
+      ]
+    },
+    {
+      "domain": "cow_breeding",
+      "question": "소 번식 먹이가 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_cow_breeding"
+      ]
+    },
+    {
+      "domain": "sheep_wool",
+      "question": "양털이 다시 안 자라",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_sheep_wool"
+      ]
+    },
+    {
+      "domain": "chicken_breeding",
+      "question": "닭 먹이랑 달걀 부화 알려줘",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_chicken_breeding"
+      ]
+    },
+    {
+      "domain": "pig_breeding",
+      "question": "돼지 먹이는 밀이야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_pig_breeding"
+      ]
+    },
+    {
+      "domain": "horse_taming",
+      "question": "말 길들였는데 조종이 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_horse_taming"
+      ]
+    },
+    {
+      "domain": "saddle_current",
+      "question": "안장 이제 만들 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "game_recipe_saddle"
+      ]
+    },
+    {
+      "domain": "lead_current",
+      "question": "끈은 슬라임볼로 만드는 거야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_lead_current"
+      ]
+    },
+    {
+      "domain": "nether_wart_growth",
+      "question": "네더 사마귀를 영혼 흙에 심어도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_nether_wart_growth"
+      ]
+    },
+    {
+      "domain": "compass_spawn",
+      "question": "나침반이 내 침대를 가리켜?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_compass_spawn"
+      ]
+    },
+    {
+      "domain": "recovery_compass",
+      "question": "회복 나침반이 빙빙 돌아",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_recovery_compass"
+      ]
+    },
+    {
+      "domain": "lodestone_binding",
+      "question": "자석석 연결은 차원이 달라도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_lodestone_binding"
+      ]
+    },
+    {
+      "domain": "map_limits",
+      "question": "지도에 동굴이 다 나와?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_map_limits"
+      ]
+    },
+    {
+      "domain": "death_despawn",
+      "question": "죽었는데 아이템이 언제 사라져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_death_despawn"
+      ]
+    },
+    {
+      "domain": "fishing_treasure",
+      "question": "낚시 보물이 작은 웅덩이에서도 나와?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_fishing_treasure"
+      ]
+    },
+    {
+      "domain": "villager_restock",
+      "question": "주민 거래가 재입고 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_villager_restock"
+      ]
+    },
+    {
+      "domain": "villager_breeding",
+      "question": "주민 번식이 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_villager_breeding"
+      ]
+    },
+    {
+      "domain": "zombie_villager_cure",
+      "question": "좀비 주민 치료 어떻게 해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_zombie_villager_cure"
+      ]
+    },
+    {
+      "domain": "raid_omen_current",
+      "question": "습격은 대장 죽이면 바로 시작해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_raid_omen_current"
+      ]
+    },
+    {
+      "domain": "ominous_bottle",
+      "question": "불길한 병 들고 있으면 흉조가 생겨?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_ominous_bottle"
+      ]
+    },
+    {
+      "domain": "trial_chambers",
+      "question": "시련의 회당 준비 알려줘",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_trial_chambers"
+      ]
+    },
+    {
+      "domain": "vault_keys",
+      "question": "금고는 열쇠로 계속 열 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_vault_keys"
+      ]
+    },
+    {
+      "domain": "breeze_combat",
+      "question": "브리즈 바람 공격을 어떻게 피해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_breeze_combat"
+      ]
+    },
+    {
+      "domain": "bogged_poison",
+      "question": "보그드 화살은 왜 아파?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bogged_poison"
+      ]
+    },
+    {
+      "domain": "monument_fatigue",
+      "question": "바다 유적에서 채굴 피로가 계속 생겨",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_monument_fatigue"
+      ]
+    },
+    {
+      "domain": "conduit_frame",
+      "question": "전달체 틀에 반 블록 써도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_conduit_frame"
+      ]
+    },
+    {
+      "domain": "beacon_base",
+      "question": "신호기 아래 구리 블록 써도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_beacon_base"
+      ]
+    },
+    {
+      "domain": "desert_pyramid_trap",
+      "question": "사막 피라미드 함정은 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_desert_pyramid_trap"
+      ]
+    },
+    {
+      "domain": "mansion_exploration",
+      "question": "삼림 대저택 모든 방에 보물 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mansion_exploration"
+      ]
+    },
+    {
+      "domain": "outpost_captain",
+      "question": "약탈자 전초기지 대장은 어떻게 조심해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_outpost_captain"
+      ]
+    },
+    {
+      "domain": "totem_held",
+      "question": "불사의 토템은 가방에만 넣어도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_totem_held"
+      ]
+    },
+    {
+      "domain": "mining",
+      "question": "이 다이아 캐려면 어떻게 해?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "wiki_diamond_mining"
+      ]
+    },
+    {
+      "domain": "mining",
+      "question": "레드스톤 광석은 어떤 도구로 캐?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_harvest_redstone_ore"
+      ]
+    },
+    {
+      "domain": "loot",
+      "question": "크리퍼가 음반을 드롭하려면?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_loot_condition_entities_creeper_1"
+      ]
+    },
+    {
+      "domain": "loot",
+      "question": "네더 요새 상자 전리품 뭐 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:the_nether",
+      "expected_prefixes": [
+        "game_loot_candidates_chests_nether_bridge"
+      ]
+    },
+    {
+      "domain": "loot",
+      "question": "유리 부수면 왜 안 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_loot_condition_blocks_glass"
+      ]
+    },
+    {
+      "domain": "enchantment",
+      "question": "행운이랑 섬세한 손길 같이 붙어?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_enchantment_silk_touch"
+      ]
+    },
+    {
+      "domain": "ore",
+      "question": "철 광석 어디 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_ore_generation_ore_iron"
+      ]
+    },
+    {
+      "domain": "ore",
+      "question": "다이아 어디 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_ore_generation_ore_diamond"
+      ]
+    },
+    {
+      "domain": "dimension",
+      "question": "침대 써도 돼?",
+      "mode": "basic",
+      "dimension": "minecraft:the_nether",
+      "expected_prefixes": [
+        "wiki_nether_bed"
+      ]
+    },
+    {
+      "domain": "dimension",
+      "question": "침대 써도 돼?",
+      "mode": "basic",
+      "dimension": "minecraft:the_end",
+      "expected_prefixes": [
+        "wiki_end_bed"
+      ]
+    },
+    {
+      "domain": "dimension",
+      "question": "물 양동이 쓸 수 있어?",
+      "mode": "basic",
+      "dimension": "minecraft:the_nether",
+      "expected_prefixes": [
+        "wiki_nether_water"
+      ]
+    },
+    {
+      "domain": "dimension",
+      "question": "물 양동이 쓸 수 있어?",
+      "mode": "basic",
+      "dimension": "minecraft:the_end",
+      "expected_prefixes": [
+        "wiki_end_water"
+      ]
+    },
+    {
+      "domain": "cave",
+      "question": "워든은 어떻게 잡아?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "wiki_cave_warden"
+      ]
+    }
+  ]
+}

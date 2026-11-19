@@ -10,6 +10,8 @@ from datetime import date
 from urllib.parse import urlsplit
 from .embeddings import EmbeddingProvider, EmbeddingUnavailableError, normalize_vector
 from .recipe_intent import is_recipe_question
+from .survival import retrieval_hints as survival_hints, focus_mechanics
+from .knowledge_intent import BULK_MECHANICS, allows_evidence, is_loot_question, is_enchantment_question, is_harvest_question, is_ore_location_question, explicit_loot_question
 
 KNOWLEDGE_DIRECTORY = Path(__file__).resolve().parents[2] / "knowledge"
 
@@ -98,7 +100,7 @@ def load_documents(directory: Path = KNOWLEDGE_DIRECTORY) -> tuple[KnowledgeDocu
                         or type(citation[2]) is not int or citation[2] <= 0):
                     raise ValueError(f"Invalid knowledge attribution: {path.name}")
             resource = row.get("resource")
-            if resource is not None and (not isinstance(resource, str) or not re.fullmatch(r"data/minecraft/recipe/[a-z0-9_/-]+\.json", resource)
+            if resource is not None and (not isinstance(resource, str) or not re.fullmatch(r"data/minecraft/(?:recipe|dimension_type|tags/block|loot_table|enchantment|worldgen/placed_feature)/[a-z0-9_/-]+\.json", resource)
                                          or ".." in resource or len(resource) > 200):
                 raise ValueError(f"Invalid knowledge resource: {path.name}")
             documents.append(KnowledgeDocument(*(row[field] for field in fields), tuple(keywords), *citation, resource))
@@ -112,7 +114,7 @@ class KnowledgeRetriever:
 
     def __init__(self, documents: tuple[KnowledgeDocument, ...], embedding_provider: EmbeddingProvider | None = None) -> None:
         self.documents = documents
-        self.semantic_documents = tuple(document for document in documents if not document.mechanic.startswith("recipe_"))
+        self.semantic_documents = tuple(document for document in documents if not document.mechanic.startswith("recipe_") and document.mechanic not in BULK_MECHANICS)
         self.embedding_provider = embedding_provider
         self.vectors: dict[str, tuple[float, ...]] = {}
         if embedding_provider is not None:
@@ -134,13 +136,15 @@ class KnowledgeRetriever:
     def status(self) -> dict:
         return {"configured": self.embedding_provider is not None, "indexReady": bool(self.vectors), "method": "hybrid" if self.vectors else "lexical"}
 
-    def retrieve(self, question: str, category: str, *, edition: str = "java", minecraft_version: str = "1.21.10", limit: int = 3, mechanic_prefix: str | None = None) -> tuple[RetrievalHit, ...]:
+    def retrieve(self, question: str, category: str, *, edition: str = "java", minecraft_version: str = "1.21.10", limit: int = 3, mechanic_prefix: str | None = None, mechanics: tuple[str, ...] | None = None) -> tuple[RetrievalHit, ...]:
         if not 1 <= limit <= 10:
             raise ValueError("Retrieval limit must be between 1 and 10")
         query = _normalize(question)
         recipe_mode = mechanic_prefix is None and category == "basic" and is_recipe_question(query)
         candidates = tuple(document for document in self.documents if (document.edition, document.minecraft_version, document.category) == (edition, minecraft_version, category)
                            and (mechanic_prefix is None or document.mechanic.startswith(mechanic_prefix))
+                           and (mechanics is None or document.mechanic in mechanics)
+                           and allows_evidence(document.mechanic, question, document.keywords)
                            and (document.mechanic.startswith("recipe_") if recipe_mode else not document.mechanic.startswith("recipe_") or mechanic_prefix is not None and mechanic_prefix.startswith("recipe_")))
         query_vector = None
         if candidates and not recipe_mode and not (mechanic_prefix or "").startswith("recipe_") and self.vectors and self.embedding_provider is not None:
@@ -159,20 +163,64 @@ class KnowledgeRetriever:
             for keyword in {_normalize(word) for word in document.keywords}:
                 # Korean particles attach to nouns; English short words need boundaries.
                 if re.search(r"[가-힣]", keyword):
-                    matched = bool(re.search(r"(?<![가-힣])" + re.escape(keyword) + r"(?:으로|에서|을|를|이|가|은|는|의|도|에|로)?(?=$|\s|[?!.])", query)) if len(keyword) == 1 else keyword in query
+                    matched = bool(re.search(r"(?<![가-힣])" + re.escape(keyword) + r"(?:으로|에서|을|를|이|가|은|는|의|도|에|로)?(?=$|\s|[?!.]|어디|어떻게|얼마|뭐|많|캐|캘|이면)", query)) if len(keyword) == 1 else keyword in query
                 else:
                     matched = re.search(r"(?<![a-z0-9_])" + re.escape(keyword) + r"(?![a-z0-9_])", query) is not None
                 score += int(matched)
-            similarity = 0.0 if query_vector is None else math.fsum(left * right for left, right in zip(query_vector, self.vectors[document.document_id], strict=True))
+            if score and document.mechanic in BULK_MECHANICS:
+                if document.mechanic.startswith("loot_"):
+                    # Prefer the named loot owner over an unrelated table whose
+                    # possible output happens to match a word in the question.
+                    owner = _normalize(document.title.split(" → ", 1)[0].split(" 전리품", 1)[0])
+                    owner_match = max((len(word) for word in map(_normalize, document.keywords)
+                                       if len(word) > 1 and word in owner and word in query), default=0)
+                    score += min(4, owner_match / 2)
+                if is_ore_location_question(question) and not explicit_loot_question(question):
+                    score += 3 * int(document.mechanic == "ore_generation")
+                elif is_enchantment_question(question):
+                    score += 3 * int(document.mechanic == "enchantment_properties")
+                elif is_loot_question(question):
+                    score += 3 * int(document.mechanic.startswith("loot_"))
+                elif is_harvest_question(question):
+                    score += 3 * int(document.mechanic == "harvest_tool_requirement")
+            indexed = query_vector is not None and document.document_id in self.vectors
+            similarity = 0.0 if not indexed else math.fsum(left * right for left, right in zip(query_vector, self.vectors[document.document_id], strict=True))
             if score or query_vector is not None and similarity >= 0.6:
-                hits.append(RetrievalHit(document, score + max(0.0, similarity), "lexical" if query_vector is None else "hybrid"))
+                hits.append(RetrievalHit(document, score + max(0.0, similarity), "hybrid" if indexed else "lexical"))
         if recipe_mode and not hits:
             if any(word in query for word in ("작업대", "제작대", "판자", "원목")):
                 return self.retrieve(question, category, edition=edition, minecraft_version=minecraft_version, limit=limit, mechanic_prefix="crafting")
             return ()
-        return tuple(sorted(hits, key=lambda hit: (-hit.score, hit.document.document_id))[:limit])
+        return tuple(sorted(hits, key=lambda hit: (-hit.score, hit.document.mechanic in BULK_MECHANICS, hit.document.document_id))[:limit])
 
 
-def retrieval_query(question: str, finding_codes: tuple[str, ...] = ()) -> str:
+def retrieval_query(question: str, finding_codes: tuple[str, ...] = (), *, player_dimension: str | None = None) -> str:
     # Deterministic findings can select mechanics even when the question is vague.
-    return " ".join((question, *finding_codes))
+    return " ".join((question, *finding_codes, survival_hints(question, player_dimension) if player_dimension is not None else "")).strip()
+
+
+def retrieve_for_player(retriever: KnowledgeRetriever, question: str, dimension: str) -> tuple[RetrievalHit, ...]:
+    query = retrieval_query(question, player_dimension=dimension)
+    focus = focus_mechanics(question, dimension)
+    dimension_mechanics = {"overworld_bed", "nether_bed", "end_bed", "overworld_water", "nether_water", "end_water"}
+    if focus and set(focus) <= dimension_mechanics:
+        # A bed mentioned in a compass question, or water in a farming question,
+        # should not hide the actual subject behind a dimension-only filter.
+        ordinary = retriever.retrieve(question, "basic")
+        if any(hit.document.mechanic not in dimension_mechanics and
+               any(len(word) >= 3 and _normalize(word) in _normalize(question) for word in hit.document.keywords)
+               for hit in ordinary):
+            focus, query = (), question
+    if is_enchantment_question(question) or is_loot_question(question) and "ore_generation" not in focus:
+        focus = ()
+    hits = retriever.retrieve(query, "basic", mechanics=focus or None)
+    if not hits and focus:
+        hits = retriever.retrieve(query, "basic")
+    if hits and all(hit.document.mechanic in BULK_MECHANICS for hit in hits):
+        guides = retriever.retrieve(question, "basic", mechanics=tuple({doc.mechanic for doc in retriever.semantic_documents}))
+        # Preserve a specific procedural guide alongside raw resource evidence;
+        # otherwise a loot table can crowd out the conditions for using it.
+        for guide in guides:
+            if any(" " in word and len(word) >= 4 and _normalize(word) in _normalize(question) for word in guide.document.keywords):
+                return (guide, *hits[:2])
+    return hits

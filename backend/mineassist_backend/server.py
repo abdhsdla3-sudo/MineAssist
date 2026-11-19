@@ -16,7 +16,7 @@ from . import __version__
 from .graph import build_structure_graph
 from .parser import RequestValidationError, parse_request
 from .rules import analyze_request
-from .rag import KnowledgeRetriever, load_documents, retrieval_query
+from .rag import KnowledgeRetriever, load_documents, retrieval_query, retrieve_for_player
 from .llm import LLMConfig, create_provider
 from .embeddings import OllamaEmbeddingProvider
 from .response import generate_response
@@ -145,10 +145,13 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
         if path == "/retrieve":
             findings = analyze_request(parsed).findings if parsed.mode == "engineering" else ()
-            query = retrieval_query(parsed.question, tuple(finding.code for finding in findings))
+            query = retrieval_query(parsed.question, tuple(finding.code for finding in findings), player_dimension=parsed.player.dimension if parsed.mode == "basic" else None)
             if parsed.redstone is not None:
                 query += " 레드스톤 논리 " + parsed.redstone.goal + " " + retrieval_hints(parsed)
-            hits = self.server.retriever.retrieve(query, parsed.mode, mechanic_prefix="redstone_") if parsed.redstone is not None else self.server.retriever.retrieve(query, parsed.mode)
+            if parsed.mode == "basic":
+                hits = retrieve_for_player(self.server.retriever, parsed.question, parsed.player.dimension)
+            else:
+                hits = self.server.retriever.retrieve(query, parsed.mode, mechanic_prefix="redstone_") if parsed.redstone is not None else self.server.retriever.retrieve(query, parsed.mode)
             self._send_json(HTTPStatus.OK, {"status": "ok", "retrieval": {"method": hits[0].method if hits else "none", "documents": [hit.to_dict() for hit in hits]}})
             return
 

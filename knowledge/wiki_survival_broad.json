@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "wiki_milk_effects",
+    "title": "우유와 상태 효과",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "milk_effects",
+    "source": "https://minecraft.wiki/w/Milk_Bucket",
+    "verified_on": "2026-11-20",
+    "text": "우유는 독 같은 해로운 효과뿐 아니라 이로운 상태 효과도 제거한다. 체력이나 허기를 회복하는 만능 치료제는 아니다. 용암·낙하·질식 같은 피해 원인은 별도로 피해야 한다. 현재 효과 목록을 관측하지 않았다면 어떤 효과가 걸렸다고 단정하지 않는다.",
+    "keywords": [
+      "우유",
+      "우유 양동이",
+      "효과 제거",
+      "milk"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3903441
+  },
+  {
+    "id": "wiki_honey_poison",
+    "title": "꿀병과 독 해제",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "honey_poison",
+    "source": "https://minecraft.wiki/w/Honey_Bottle",
+    "verified_on": "2026-11-20",
+    "text": "꿀병을 마시면 독 효과를 제거하고 허기를 회복한다. 우유처럼 모든 상태 효과를 지우지 않으므로 다른 이로운 효과를 유지하며 독을 해제할 때 구분한다. 시듦 등 다른 효과까지 제거한다고 안내하지 않는다.",
+    "keywords": [
+      "꿀병",
+      "꿀 병",
+      "독 해제",
+      "honey bottle"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3753993
+  },
+  {
+    "id": "wiki_rotten_flesh",
+    "title": "썩은 살점의 식량 위험",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "rotten_flesh",
+    "source": "https://minecraft.wiki/w/Rotten_Flesh",
+    "verified_on": "2026-11-20",
+    "text": "썩은 살점은 먹을 수 있지만 허기 효과가 걸릴 수 있어 안정적인 주식으로 삼기 어렵다. 대체 음식과 현재 허기를 함께 확인한다. 썩은 살점 섭취를 독이나 즉사로 설명하지 않는다.",
+    "keywords": [
+      "썩은 살점",
+      "썩은살점",
+      "rotten flesh"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3900231
+  },
+  {
+    "id": "wiki_golden_apple",
+    "title": "황금 사과와 마법이 부여된 황금 사과",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "golden_apple",
+    "source": "https://minecraft.wiki/w/Golden_Apple",
+    "verified_on": "2026-11-20",
+    "text": "일반 황금 사과는 재생과 흡수 효과를 주며 마법이 부여된 황금 사과와 효과 구성이 다르다. 일반 황금 사과에 화염 저항까지 있다고 가정하지 않는다. 좀비 주민 치료에는 나약함과 일반 황금 사과를 함께 사용한다.",
+    "keywords": [
+      "황금 사과",
+      "황금사과",
+      "golden apple"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3894706
+  },
+  {
+    "id": "wiki_poison_limit",
+    "title": "독 피해의 한계와 다른 위험",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "poison_limit",
+    "source": "https://minecraft.wiki/w/Poison",
+    "verified_on": "2026-11-20",
+    "text": "일반적인 독 효과만으로는 체력이 반 칸 아래로 내려가지 않지만 다른 공격이나 낙하 피해로 죽을 수 있다. 시듦은 독과 다른 효과이며 독의 생존 하한을 그대로 적용하지 않는다. 안전 지대로 이동한 뒤 우유나 꿀병 같은 해제 수단을 검토한다.",
+    "keywords": [
+      "독",
+      "중독",
+      "poison"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3869967
+  },
+  {
+    "id": "wiki_mending_equipped",
+    "title": "수선과 경험치 수리 대상",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "mending_equipped",
+    "source": "https://minecraft.wiki/w/Mending",
+    "verified_on": "2026-11-20",
+    "text": "수선은 경험치 구슬을 얻을 때 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리할 수 있다. 가방 속 모든 아이템이 자동 수리되는 것은 아니다. 수선 유무·장착 위치·내구도·경험치 수집을 확인하며 보유 목록만 보고 수선을 적용했다고 단정하지 않는다.",
+    "keywords": [
+      "수선",
+      "경험치 수리",
+      "mending"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3904855
+  },
+  {
+    "id": "wiki_unbreaking_chance",
+    "title": "내구성은 파괴 불가가 아니다",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "unbreaking_chance",
+    "source": "https://minecraft.wiki/w/Unbreaking",
+    "verified_on": "2026-11-20",
+    "text": "내구성 마법은 내구도 소모 가능성을 줄이는 방식이며 무한 내구도를 주지 않는다. 아이템 종류에 따라 소모 판정이 다를 수 있다. 남은 내구도가 낮다면 수리나 교체를 준비하고 수선과 내구성을 구분한다.",
+    "keywords": [
+      "내구성",
+      "안 부서져",
+      "unbreaking"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3848942
+  },
+  {
+    "id": "wiki_silk_touch_limits",
+    "title": "섬세한 손길의 적용 범위",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "silk_touch_limits",
+    "source": "https://minecraft.wiki/w/Silk_Touch",
+    "verified_on": "2026-11-20",
+    "text": "섬세한 손길은 지원되는 블록을 원래 블록 형태로 얻는 데 쓰인다. 모든 블록에 적용되지 않으며 서바이벌에서 몹 생성기를 섬세한 손길로 회수할 수 있다고 안내하지 않는다. 행운과의 배타 조건, 블록별 전리품 조건은 1.21.10 게임 데이터로 확인한다.",
+    "keywords": [
+      "섬세한 손길",
+      "섬손",
+      "silk touch"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3904859
+  },
+  {
+    "id": "wiki_fortune_limits",
+    "title": "행운의 수확량과 한계",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "fortune_limits",
+    "source": "https://minecraft.wiki/w/Fortune",
+    "verified_on": "2026-11-20",
+    "text": "행운은 지원되는 블록의 드롭 수량이나 확률에 영향을 준다. 모든 블록에서 아이템이 무조건 증가하는 것은 아니며 철이나 다이아몬드 블록 자체를 증식시키는 효과가 아니다. 해당 광석의 도구 등급 조건과 섬세한 손길의 배타 조건도 확인한다.",
+    "keywords": [
+      "행운",
+      "fortune"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3904858
+  },
+  {
+    "id": "wiki_enchanted_book",
+    "title": "마법이 부여된 책 적용",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "enchanted_book",
+    "source": "https://minecraft.wiki/w/Enchanted_Book",
+    "verified_on": "2026-11-20",
+    "text": "마법이 부여된 책은 모루에서 호환되는 장비에 적용한다. 장비별 지원 마법, 서로 배타적인 마법, 경험치 비용과 이전 작업 비용을 확인한다. 책의 마법이 모든 장비에 적용되거나 모루 비용이 항상 일정하다고 안내하지 않는다.",
+    "keywords": [
+      "마법이 부여된 책",
+      "마법 책",
+      "인챈트 책",
+      "enchanted book"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3783273
+  },
+  {
+    "id": "wiki_trident_weather",
+    "title": "삼지창 마법과 물·날씨 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "trident_weather",
+    "source": "https://minecraft.wiki/w/Trident",
+    "verified_on": "2026-11-20",
+    "text": "급류는 물속이나 비를 맞는 상황 같은 사용 조건이 필요하다. 집전으로 번개를 부르려면 단순한 비가 아니라 뇌우 등 조건을 확인해야 한다. 충절은 던진 삼지창 회수와 관계한다. 급류는 충절·집전과 함께 부여할 수 없으며 실제 마법과 날씨를 관측하지 않았다면 확인을 요청한다.",
+    "keywords": [
+      "삼지창",
+      "급류",
+      "집전",
+      "충절",
+      "trident"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3899904
+  },
+  {
+    "id": "wiki_mace_smash",
+    "title": "철퇴 강타의 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "mace_smash",
+    "source": "https://minecraft.wiki/w/Mace",
+    "verified_on": "2026-11-20",
+    "text": "철퇴는 낙하하며 공격하는 강타를 활용하는 무기다. 항상 낙하 피해를 무시하는 장비가 아니며 강타 성공 조건과 착지 위험을 구분한다. 높은 곳에서 무작정 뛰어내리는 실험보다 낮고 안전한 위치에서 공격 성공 여부를 확인한다.",
+    "keywords": [
+      "철퇴",
+      "강타",
+      "mace"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3899290
+  },
+  {
+    "id": "wiki_powder_snow",
+    "title": "가루눈의 침하와 동결",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "powder_snow",
+    "source": "https://minecraft.wiki/w/Powder_Snow",
+    "verified_on": "2026-11-20",
+    "text": "가죽 장화는 가루눈 위를 걷는 데 도움이 되고 가죽 방어구는 동결을 막는 데 쓰인다. 그러나 1.21.10에서는 높은 곳에서 떨어질 때 장화만 믿고 가루눈 위에 착지해도 된다고 보장하면 안 된다. 웅크리기와 낙하 상황을 구분하고 안전한 블록으로 빠져나올 길을 마련한다.",
+    "keywords": [
+      "가루눈",
+      "동결",
+      "가죽 장화",
+      "powder snow"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3898710
+  },
+  {
+    "id": "wiki_witch_combat",
+    "title": "마녀와 물약 대응",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "witch_combat",
+    "source": "https://minecraft.wiki/w/Witch",
+    "verified_on": "2026-11-20",
+    "text": "마녀는 해로운 투척용 물약을 사용하고 자신을 회복하거나 보호할 수 있다. 단순히 방어구만으로 독 같은 상태 효과가 전부 막힌다고 안내하지 않는다. 거리를 유지할 경로, 음식과 효과 해제 수단을 준비하고 현재 효과는 따로 확인한다.",
+    "keywords": [
+      "마녀",
+      "witch"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905611
+  },
+  {
+    "id": "wiki_drowned_trident",
+    "title": "드라운드와 삼지창 획득",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "drowned_trident",
+    "source": "https://minecraft.wiki/w/Drowned",
+    "verified_on": "2026-11-20",
+    "text": "드라운드는 물속 전투와 삼지창 공격을 주의해야 하는 몹이다. 모든 드라운드가 삼지창을 주는 것은 아니며 Java Edition의 장비 보유·처치·드롭 조건을 구분한다. 좀비를 물에 넣기만 하면 반드시 삼지창을 얻는다고 안내하지 않는다.",
+    "keywords": [
+      "드라운드",
+      "드라운",
+      "삼지창 드롭",
+      "drowned"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3902748
+  },
+  {
+    "id": "wiki_phantom_rest",
+    "title": "팬텀과 휴식",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "phantom_rest",
+    "source": "https://minecraft.wiki/w/Phantom",
+    "verified_on": "2026-11-20",
+    "text": "팬텀 출현은 휴식하지 않은 기간과 밤·하늘 등 조건에 관계한다. 현재 위치만 보고 반드시 출현한다고 단정하지 않는다. 오버월드에서 안전하게 침대를 사용해 휴식을 관리하며 네더나 엔드에서 침대를 사용하라고 안내하지 않는다.",
+    "keywords": [
+      "팬텀",
+      "잠 안 자",
+      "phantom"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905594
+  },
+  {
+    "id": "wiki_sugar_cane",
+    "title": "사탕수수의 물과 성장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "sugar_cane",
+    "source": "https://minecraft.wiki/w/Sugar_Cane",
+    "verified_on": "2026-11-20",
+    "text": "사탕수수는 적합한 바닥 옆에 물이 있는 배치가 필요하다. 밀 농지의 물 4칸 규칙을 그대로 적용하지 않는다. Java 1.21.10에서 뼛가루로 사탕수수를 즉시 키운다고 안내하지 않으며 바닥·옆 물·위 공간을 확인한다.",
+    "keywords": [
+      "사탕수수",
+      "사탕 수수",
+      "sugar cane"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3899892
+  },
+  {
+    "id": "wiki_bamboo_growth",
+    "title": "대나무 성장 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "bamboo_growth",
+    "source": "https://minecraft.wiki/w/Bamboo",
+    "verified_on": "2026-11-20",
+    "text": "대나무는 적합한 바닥, 위쪽 성장 공간과 밝기 같은 조건을 확인한다. 사탕수수처럼 옆에 물이 반드시 있어야 한다고 안내하지 않는다. 수확할 때 맨 아래 부분을 남겨 재성장시키는 방식과 전체 제거를 구분한다.",
+    "keywords": [
+      "대나무",
+      "bamboo"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3906109
+  },
+  {
+    "id": "wiki_cactus_growth",
+    "title": "선인장 성장과 아이템 소실",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "cactus_growth",
+    "source": "https://minecraft.wiki/w/Cactus",
+    "verified_on": "2026-11-20",
+    "text": "선인장은 적합한 모래 계열 바닥과 옆 공간을 확인한다. 사탕수수처럼 물 옆에 심어야 하는 작물이 아니다. 선인장에 닿는 아이템이 파괴될 수 있으므로 수확물 이동 경로와 직접 충돌하는지 확인한다.",
+    "keywords": [
+      "선인장",
+      "cactus"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3902732
+  },
+  {
+    "id": "wiki_pumpkin_growth",
+    "title": "호박 줄기와 열매 공간",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "pumpkin_growth",
+    "source": "https://minecraft.wiki/w/Pumpkin",
+    "verified_on": "2026-11-20",
+    "text": "호박 줄기의 성장과 열매가 생기는 과정은 다르다. 자란 줄기 옆에 호박이 생길 적절한 빈 공간과 바닥을 남겨야 한다. 뼛가루로 줄기를 성장시켰다고 곧바로 열매가 반드시 생기는 것은 아니다.",
+    "keywords": [
+      "호박",
+      "호박 줄기",
+      "pumpkin"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905247
+  },
+  {
+    "id": "wiki_melon_growth",
+    "title": "수박 줄기와 열매 공간",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "melon_growth",
+    "source": "https://minecraft.wiki/w/Melon",
+    "verified_on": "2026-11-20",
+    "text": "수박은 줄기 옆에 열매가 생길 적절한 공간과 바닥이 필요하다. 줄기가 완전히 자랐더라도 사방을 막으면 수확할 열매가 생기지 않을 수 있다. 줄기 성장과 열매 생성 조건을 나눠 확인한다.",
+    "keywords": [
+      "수박",
+      "수박 줄기",
+      "melon"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3778101
+  },
+  {
+    "id": "wiki_bone_meal_java",
+    "title": "뼛가루의 작물별 차이",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "bone_meal_java",
+    "source": "https://minecraft.wiki/w/Bone_Meal",
+    "verified_on": "2026-11-20",
+    "text": "뼛가루는 지원되는 식물의 성장을 돕지만 모든 식물에 작동하지 않는다. Java 1.21.10에서 사탕수수·선인장·네더 사마귀에 뼛가루를 쓰는 방법을 일반 성장법으로 안내하지 않는다. Bedrock 공략과 섞지 말고 작물별 조건을 확인한다.",
+    "keywords": [
+      "뼛가루",
+      "뼈가루",
+      "bone meal"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3874640
+  },
+  {
+    "id": "wiki_bee_harvest",
+    "title": "벌통의 꿀 수확과 벌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "bee_harvest",
+    "source": "https://minecraft.wiki/w/Beehive",
+    "verified_on": "2026-11-20",
+    "text": "꿀이 찬 벌통이나 벌집에 병을 사용하면 꿀병, 가위를 사용하면 벌집 조각을 얻는다. 수확 과정에서 벌이 적대할 수 있어 아래 모닥불 연기 등 안전 조건을 확인한다. 벌이 든 벌집을 옮길 때는 섬세한 손길과 벌이 안에 있는지 확인한다. 연기 경로와 실제 벌 상태는 별도 관측이 필요하다.",
+    "keywords": [
+      "벌통",
+      "벌집",
+      "꿀 수확",
+      "beehive"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3893979
+  },
+  {
+    "id": "wiki_cow_breeding",
+    "title": "소 번식과 우유",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "cow_breeding",
+    "source": "https://minecraft.wiki/w/Cow",
+    "verified_on": "2026-11-20",
+    "text": "소는 밀을 이용해 번식시키고 성체 소에 양동이를 사용해 우유를 얻는다. 번식 가능한 성체 두 마리와 재번식 대기 여부를 확인한다. 밀을 바닥에 던지기만 하면 모든 소가 자동 번식하는 것은 아니다.",
+    "keywords": [
+      "소 번식",
+      "소 먹이",
+      "우유 얻",
+      "cow"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905360
+  },
+  {
+    "id": "wiki_sheep_wool",
+    "title": "양털 수확과 재성장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "sheep_wool",
+    "source": "https://minecraft.wiki/w/Sheep",
+    "verified_on": "2026-11-20",
+    "text": "양은 가위로 양털을 수확할 수 있고 풀을 먹어 양털을 다시 자라게 한다. 주변 풀과 먹을 수 있는 환경을 확인한다. 양 번식에는 밀을 사용하며 모든 동물에게 같은 먹이를 주는 것은 아니다.",
+    "keywords": [
+      "양털",
+      "양 번식",
+      "양 먹이",
+      "sheep"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905561
+  },
+  {
+    "id": "wiki_chicken_breeding",
+    "title": "닭 번식과 달걀",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "chicken_breeding",
+    "source": "https://minecraft.wiki/w/Chicken",
+    "verified_on": "2026-11-20",
+    "text": "닭 번식에는 지원되는 씨앗을 사용한다. 달걀을 던져 닭이 태어날 수 있지만 항상 부화하는 것은 아니다. 달걀 획득, 던지기, 번식을 서로 다른 과정으로 설명한다.",
+    "keywords": [
+      "닭 번식",
+      "닭 먹이",
+      "달걀 부화",
+      "chicken"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905355
+  },
+  {
+    "id": "wiki_pig_breeding",
+    "title": "돼지의 먹이와 조종",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "pig_breeding",
+    "source": "https://minecraft.wiki/w/Pig",
+    "verified_on": "2026-11-20",
+    "text": "돼지는 당근·감자·비트로 번식시킬 수 있다. 말이나 소처럼 밀을 기본 번식 먹이로 안내하지 않는다. 안장과 당근 낚싯대의 역할을 구분하고 탑승만 하면 자유롭게 조종된다고 단정하지 않는다.",
+    "keywords": [
+      "돼지 번식",
+      "돼지 먹이",
+      "돼지 타",
+      "pig"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905567
+  },
+  {
+    "id": "wiki_horse_taming",
+    "title": "말 길들이기와 안장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "horse_taming",
+    "source": "https://minecraft.wiki/w/Horse",
+    "verified_on": "2026-11-20",
+    "text": "말을 길들이는 것과 조종하는 것은 다르다. 길들인 말도 안장 없이 방향 조종이 제한된다. 탑승 반복으로 길들이기를 시도하고 길들였는지·안장을 장착했는지 확인한다. 모든 탈것이 말과 동일한 먹이·장비 조건을 쓰는 것은 아니다.",
+    "keywords": [
+      "말 길들이",
+      "말 타",
+      "말 조종",
+      "horse",
+      "말 길들"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905364
+  },
+  {
+    "id": "wiki_saddle_current",
+    "title": "1.21.10 안장 획득",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "saddle_current",
+    "source": "https://minecraft.wiki/w/Saddle",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10에서는 가죽 3개와 철 주괴 1개로 안장을 제작할 수 있다. 1.21.6 이전 공략의 안장은 제작할 수 없다는 설명을 현재 버전에 적용하지 않는다. 거래나 전리품으로도 얻을 수 있으며 실제 제작 배치는 현재 게임 리소스 제작법을 우선한다.",
+    "keywords": [
+      "안장",
+      "saddle"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3887847
+  },
+  {
+    "id": "wiki_lead_current",
+    "title": "1.21.10 끈 제작과 연결",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "lead_current",
+    "source": "https://minecraft.wiki/w/Lead",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10의 끈 제작법은 실 5개를 사용하는 현재 제작법을 확인한다. 오래된 실 4개와 슬라임볼 공략을 현재 버전의 제작법으로 안내하지 않는다. 끈을 사용할 수 있는 대상인지와 연결 거리·장애물도 확인한다.",
+    "keywords": [
+      "끈",
+      "목줄",
+      "lead"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3903397
+  },
+  {
+    "id": "wiki_nether_wart_growth",
+    "title": "네더 사마귀 재배",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "nether_wart_growth",
+    "source": "https://minecraft.wiki/w/Nether_Wart",
+    "verified_on": "2026-11-20",
+    "text": "네더 사마귀는 영혼 모래에 심는다. 영혼 흙이나 일반 농지와 혼동하지 않는다. 네더에서만 자라는 것은 아니며 오버월드에서도 적합한 바닥에 재배할 수 있다. 뼛가루로 성장시키는 작물이 아니므로 성장 단계와 시간 경과를 확인한다.",
+    "keywords": [
+      "네더 사마귀",
+      "네더사마귀",
+      "nether wart"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3899155
+  },
+  {
+    "id": "wiki_compass_spawn",
+    "title": "나침반과 침대 위치",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "compass_spawn",
+    "source": "https://minecraft.wiki/w/Compass",
+    "verified_on": "2026-11-20",
+    "text": "일반 나침반은 오버월드의 월드 생성 지점을 가리키며 마지막으로 잔 침대를 자동으로 가리키지 않는다. 다른 차원에서는 일반 나침반으로 귀환 방향을 알 수 있다고 보장하지 않는다. 자석석에 연결한 나침반과 회복 나침반의 목적은 별도다.",
+    "keywords": [
+      "나침반",
+      "compass"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3895359
+  },
+  {
+    "id": "wiki_recovery_compass",
+    "title": "회복 나침반의 차원 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recovery_compass",
+    "source": "https://minecraft.wiki/w/Recovery_Compass",
+    "verified_on": "2026-11-20",
+    "text": "회복 나침반은 마지막으로 사망한 위치를 찾는 데 쓰인다. 사망한 차원과 현재 차원이 다르거나 기록된 사망 위치가 없으면 유효한 방향을 가리키지 않는다. 가리키는 장소에 아이템이 아직 남아 있다는 뜻은 아니다.",
+    "keywords": [
+      "회복 나침반",
+      "회복나침반",
+      "recovery compass"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3789766
+  },
+  {
+    "id": "wiki_lodestone_binding",
+    "title": "자석석 나침반의 연결",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "lodestone_binding",
+    "source": "https://minecraft.wiki/w/Lodestone",
+    "verified_on": "2026-11-20",
+    "text": "자석석에 나침반을 사용해 해당 자석석을 가리키도록 연결한다. 연결한 자석석의 차원과 실제 존재 여부를 확인한다. 일반 나침반과 연결된 나침반을 구분하고 다른 차원의 자석석을 현재 차원에서 정상적으로 추적한다고 안내하지 않는다. 제작법은 현재 게임 리소스를 사용한다.",
+    "keywords": [
+      "자석석",
+      "lodestone"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3892412
+  },
+  {
+    "id": "wiki_map_limits",
+    "title": "지도의 탐색 범위",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "map_limits",
+    "source": "https://minecraft.wiki/w/Map",
+    "verified_on": "2026-11-20",
+    "text": "지도는 탐색한 지역을 기록하며 한 장이 모든 월드와 지하 동굴을 상세히 보여 주는 것은 아니다. 지도 확대 단계·현재 차원·탐색 범위를 확인한다. 지도가 있다고 목적지나 집의 좌표를 자동으로 아는 것은 아니다.",
+    "keywords": [
+      "지도",
+      "map"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3901259
+  },
+  {
+    "id": "wiki_death_despawn",
+    "title": "사망 아이템과 복귀",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "death_despawn",
+    "source": "https://minecraft.wiki/w/Death",
+    "verified_on": "2026-11-20",
+    "text": "사망 시 아이템 보존은 keepInventory 같은 게임 규칙과 상황에 따라 달라진다. 바닥에 떨어진 아이템은 로드되어 처리되는 시간에 따라 사라질 수 있어 실제 시계로 무조건 5분이라고 보장하지 않는다. 사망 위치·차원·로드 상태·용암이나 폭발에 의한 파괴 여부를 구분한다.",
+    "keywords": [
+      "죽었",
+      "죽으면",
+      "사망",
+      "아이템 사라",
+      "death"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3825501
+  },
+  {
+    "id": "wiki_fishing_treasure",
+    "title": "낚시와 보물 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "fishing_treasure",
+    "source": "https://minecraft.wiki/w/Fishing",
+    "verified_on": "2026-11-20",
+    "text": "물에서 낚시할 수 있다는 것과 보물 전리품 조건을 만족한다는 것은 다르다. Java Edition의 보물 낚시에는 열린 물 조건 등이 관계하므로 좁게 막힌 장치가 모든 보물을 주는 것은 아니다. 바다의 행운·미끼와 전리품 확률도 구분한다.",
+    "keywords": [
+      "낚시",
+      "낚싯대",
+      "fishing",
+      "낚시 보물"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3827888
+  },
+  {
+    "id": "wiki_villager_restock",
+    "title": "주민 거래 재입고",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "villager_restock",
+    "source": "https://minecraft.wiki/w/Villager",
+    "verified_on": "2026-11-20",
+    "text": "Java 주민의 거래 재입고에는 자신의 작업대 접근과 일하는 시간 등 조건을 확인한다. 침대만 놓으면 모든 거래가 즉시 재입고된다고 안내하지 않는다. 직업·작업대 연결·이동 가능 여부를 살피며 Bedrock 조건을 그대로 섞지 않는다.",
+    "keywords": [
+      "주민 재입고",
+      "거래 잠김",
+      "거래 안",
+      "villager restock",
+      "재입고",
+      "주민 거래"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3903119
+  },
+  {
+    "id": "wiki_villager_breeding",
+    "title": "주민 번식과 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "villager_breeding",
+    "source": "https://minecraft.wiki/w/Village",
+    "verified_on": "2026-11-20",
+    "text": "주민 번식에는 번식 의사와 먹이, 아기를 위한 유효한 침대 및 접근 공간 같은 조건이 관계한다. 직업 작업대를 놓기만 하면 주민이 자동으로 늘어나는 것은 아니다. 침대 위 공간·여분 침대·주민 상태를 확인하며 현재 관측하지 않은 침대 수를 지어내지 않는다.",
+    "keywords": [
+      "주민 번식",
+      "주민 늘리",
+      "village breeding"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3896088
+  },
+  {
+    "id": "wiki_zombie_villager_cure",
+    "title": "좀비 주민 치료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "zombie_villager_cure",
+    "source": "https://minecraft.wiki/w/Zombie_Villager",
+    "verified_on": "2026-11-20",
+    "text": "좀비 주민에게 나약함 효과를 적용한 뒤 일반 황금 사과를 사용하면 치료를 시작할 수 있다. 황금 사과만 던지거나 일반 좀비에게 사용하면 주민이 되는 것은 아니다. 치료 중 햇빛·공격으로 죽지 않도록 보호하고 완료까지 기다린다.",
+    "keywords": [
+      "좀비 주민",
+      "좀비주민",
+      "주민 치료",
+      "zombie villager"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3902019
+  },
+  {
+    "id": "wiki_raid_omen_current",
+    "title": "1.21 이후 습격 발동",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "raid_omen_current",
+    "source": "https://minecraft.wiki/w/Raid",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10에서는 불길한 병으로 얻는 흉조와 마을에서 전환되는 습격 징조를 구분한다. 오래된 대장 처치 즉시 흉조 부여 설명을 그대로 적용하지 않는다. 습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 다르다.",
+    "keywords": [
+      "습격",
+      "불길한 징조",
+      "raid"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3878319
+  },
+  {
+    "id": "wiki_ominous_bottle",
+    "title": "불길한 병과 시련",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "ominous_bottle",
+    "source": "https://minecraft.wiki/w/Ominous_Bottle",
+    "verified_on": "2026-11-20",
+    "text": "불길한 병을 마시면 흉조를 얻으며 마을이나 시련 생성기 근처에서 다른 징조로 이어질 수 있다. 병을 소지하는 것만으로 즉시 습격이 시작되는 것은 아니다. 현재 효과·지역·의도한 이벤트를 확인하고 초보자에게 무조건 마시도록 권하지 않는다.",
+    "keywords": [
+      "불길한 병",
+      "불길한병",
+      "흉조",
+      "ominous bottle"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3873155
+  },
+  {
+    "id": "wiki_trial_chambers",
+    "title": "시련의 회당과 생성기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "trial_chambers",
+    "source": "https://minecraft.wiki/w/Trial_Chambers",
+    "verified_on": "2026-11-20",
+    "text": "시련의 회당은 시련 생성기와 금고가 있는 지하 구조물이다. 일반 몹 생성기와 시련 생성기의 활성·보상·재사용 조건을 구분한다. 방 안 몹이 모두 같거나 생성기를 부수면 금고 보상을 모두 얻는다고 설명하지 않는다. 장비와 회복 수단을 준비한다.",
+    "keywords": [
+      "시련의 회당",
+      "시련 생성기",
+      "trial chambers"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3897446
+  },
+  {
+    "id": "wiki_vault_keys",
+    "title": "금고의 열쇠와 플레이어별 보상",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "vault_keys",
+    "source": "https://minecraft.wiki/w/Vault",
+    "verified_on": "2026-11-20",
+    "text": "일반 금고와 불길한 금고는 맞는 열쇠가 필요하다. 보상은 플레이어별 해제 기록과 관계하므로 같은 금고에 열쇠를 계속 넣으면 같은 플레이어가 무한히 보상을 받는다고 안내하지 않는다. 전리품 후보와 실제 확정 보상을 구분한다.",
+    "keywords": [
+      "금고",
+      "시련 열쇠",
+      "불길한 금고",
+      "vault"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3844425
+  },
+  {
+    "id": "wiki_breeze_combat",
+    "title": "브리즈와 바람 공격",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "breeze_combat",
+    "source": "https://minecraft.wiki/w/Breeze",
+    "verified_on": "2026-11-20",
+    "text": "브리즈는 바람 공격으로 밀쳐내거나 주변 장치에 영향을 줄 수 있다. 낙하나 주변 지형 위험을 함께 고려하고 모든 투사체가 평범한 몹처럼 통한다고 단정하지 않는다. 현재 적 수나 안전한 엄폐물은 관측 없이 만들어내지 않는다.",
+    "keywords": [
+      "브리즈",
+      "breeze"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905581
+  },
+  {
+    "id": "wiki_bogged_poison",
+    "title": "보그드의 독 화살",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "bogged_poison",
+    "source": "https://minecraft.wiki/w/Bogged",
+    "verified_on": "2026-11-20",
+    "text": "보그드는 독 화살을 사용하는 스켈레톤 계열 몹이다. 원거리 공격에 대비하고 독 효과의 해제 수단을 준비한다. 독만으로 즉사하지 않는다는 사실을 전투가 안전하다는 뜻으로 설명하지 않는다.",
+    "keywords": [
+      "보그드",
+      "bogged"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3905580
+  },
+  {
+    "id": "wiki_monument_fatigue",
+    "title": "바다 유적과 채굴 피로",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "monument_fatigue",
+    "source": "https://minecraft.wiki/w/Ocean_Monument",
+    "verified_on": "2026-11-20",
+    "text": "바다 유적 탐험에는 호흡·이동·전투 준비가 필요하다. 엘더 가디언의 채굴 피로로 블록 파괴가 느려질 수 있다. 우유로 효과를 제거해도 근처 엘더 가디언에 의해 다시 걸릴 수 있어 영구 해결로 보장하지 않는다. 물속이라고 모든 빈 공간에 공기가 있다고 가정하지 않는다.",
+    "keywords": [
+      "바다 유적",
+      "해저 유적",
+      "채굴 피로",
+      "ocean monument"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3887174
+  },
+  {
+    "id": "wiki_conduit_frame",
+    "title": "전달체 활성화 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "conduit_frame",
+    "source": "https://minecraft.wiki/w/Conduit",
+    "verified_on": "2026-11-20",
+    "text": "전달체는 중심을 포함한 3×3×3 물 공간과 적절한 틀을 확인한다. 프리즈머린·짙은 프리즈머린·프리즈머린 벽돌·바다 랜턴 중 유효한 블록을 정해진 틀에 최소 16개 사용한다. 계단·반 블록·담장은 유효한 틀 블록으로 세지 않는다. 단순히 주변에 블록을 많이 놓는 것과 올바른 틀을 구분한다.",
+    "keywords": [
+      "전달체",
+      "conduit"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3887428
+  },
+  {
+    "id": "wiki_beacon_base",
+    "title": "신호기 피라미드와 효과",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "beacon_base",
+    "source": "https://minecraft.wiki/w/Beacon",
+    "verified_on": "2026-11-20",
+    "text": "신호기는 유효한 광물 블록 피라미드와 빛의 경로, 선택한 효과와 지불 아이템을 확인한다. 철·금·에메랄드·다이아몬드·네더라이트 블록으로 밑단을 만들 수 있지만 구리 블록을 같은 밑단 재료로 안내하지 않는다. 피라미드 층수와 범위·효과를 구분한다.",
+    "keywords": [
+      "신호기",
+      "beacon"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3892262
+  },
+  {
+    "id": "wiki_desert_pyramid_trap",
+    "title": "사막 피라미드 함정",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "desert_pyramid_trap",
+    "source": "https://minecraft.wiki/w/Desert_Pyramid",
+    "verified_on": "2026-11-20",
+    "text": "사막 피라미드 아래 전리품 방에는 압력판과 TNT 함정을 주의한다. 중앙으로 곧장 떨어지기보다 안전한 경로로 접근하고 함정 작동 가능성을 먼저 확인한다. 전리품 후보가 있다고 특정 아이템이 반드시 나온다고 보장하지 않는다.",
+    "keywords": [
+      "사막 피라미드",
+      "사막 신전",
+      "desert pyramid"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3857051
+  },
+  {
+    "id": "wiki_mansion_exploration",
+    "title": "삼림 대저택 탐험",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "mansion_exploration",
+    "source": "https://minecraft.wiki/w/Woodland_Mansion",
+    "verified_on": "2026-11-20",
+    "text": "삼림 대저택에는 우민과 여러 방이 있어 전투·조명·귀환 준비가 필요하다. 모든 대저택에 특정 방이나 전리품이 반드시 존재한다고 가정하지 않는다. 실제로 보지 않은 방 위치나 적의 좌표를 만들어 안내하지 않는다.",
+    "keywords": [
+      "삼림 대저택",
+      "삼림대저택",
+      "woodland mansion"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3899850
+  },
+  {
+    "id": "wiki_outpost_captain",
+    "title": "약탈자 전초기지와 대장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "outpost_captain",
+    "source": "https://minecraft.wiki/w/Pillager_Outpost",
+    "verified_on": "2026-11-20",
+    "text": "약탈자 전초기지는 반복 출현과 원거리 공격을 주의한다. 현재 Java 버전의 대장 관련 불길한 병과 징조 메커니즘을 오래된 처치 즉시 흉조 공략과 구분한다. 전초기지 상자 전리품은 후보 목록이며 확정 보상이 아니다.",
+    "keywords": [
+      "약탈자 전초기지",
+      "약탈자 대장",
+      "pillager outpost"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3885818
+  },
+  {
+    "id": "wiki_totem_held",
+    "title": "불사의 토템 사용 슬롯",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "totem_held",
+    "source": "https://minecraft.wiki/w/Totem_of_Undying",
+    "verified_on": "2026-11-20",
+    "text": "불사의 토템은 치명적인 피해 순간 주 손이나 보조 손에 들고 있어야 작동할 수 있다. 가방에 소지하기만 하면 보호된다고 안내하지 않는다. 공허 등 모든 사망 원인을 막는 만능 보호 장치가 아니며 실제 손 슬롯과 피해 상황을 확인한다.",
+    "keywords": [
+      "불사의 토템",
+      "불사 토템",
+      "totem of undying"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3871180
+  }
+]

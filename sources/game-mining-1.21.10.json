@@ -1,0 +1,36 @@
+{
+  "minecraft_version": "1.21.10",
+  "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+  "game_archive_sha256": "e65ca028bc58da12bf8413066c90ecd4d48c94fb351d9bbd22ecdff5c87f9482",
+  "diamondHarvestPickaxes": [
+    "minecraft:iron_pickaxe",
+    "minecraft:diamond_pickaxe",
+    "minecraft:netherite_pickaxe"
+  ],
+  "resources": {
+    "data/minecraft/tags/block/mineable/pickaxe.json": "6900137a33f1b7f4321ebdbcb22914b19d9a8e35fcb891db0530ff911be2d0e1",
+    "data/minecraft/tags/block/stone_buttons.json": "1ebb5c3d79c2828ace64c52636451f05ea536411050c3d198646dc60d367051c",
+    "data/minecraft/tags/block/walls.json": "7124e8b44110efc945df32e09bf88dae84413d38558c8073e84e98532391ef97",
+    "data/minecraft/tags/block/shulker_boxes.json": "c9d65740aa756f65066575b7b6d810e6f4ba4e3c64ca159ee8aef04ece089aa4",
+    "data/minecraft/tags/block/anvil.json": "35b635afc68b437deab9e22b105f2157142f3c8982e9ae58768fce792794d9f9",
+    "data/minecraft/tags/block/cauldrons.json": "12ddaf45c37b545b22dbc7f05da886e6c97300e020e998a9d1bec68cd51b998c",
+    "data/minecraft/tags/block/rails.json": "fa33f7e0ee5381b318e70b3a0a96a73ea420c75355ac77e9ae69933491585a99",
+    "data/minecraft/tags/block/copper_chests.json": "09fd20c394be6e02fd845abc57fd8f50c5731f373707831f54ea49da0b9136e5",
+    "data/minecraft/tags/block/copper_golem_statues.json": "5f71ff30a9bd7f06790ea7bd7c622644ea01d1cfc609ff056c565194524208a5",
+    "data/minecraft/tags/block/lightning_rods.json": "54efd924cb3670c6894bd5a1d3cefd40f80752a98c8c457c78210a8e3efd0e36",
+    "data/minecraft/tags/block/lanterns.json": "b29e59abdf277ea3450e0645831e9ebf9f97303999b7484a8ecac2ebb55d6055",
+    "data/minecraft/tags/block/chains.json": "975502467d1cb8b7a7951d27ecd87b43aa24c23905a5dc0e874251a06bdc3822",
+    "data/minecraft/tags/block/bars.json": "d7f4ccdb7bd2102c3688d00cec6499e50c6dd4e1b44c8a8ef3e401335d32dc05",
+    "data/minecraft/tags/block/needs_iron_tool.json": "38ddda4cdd6d06afa8afa328f3606c944f736ef6e85e376121c84bbb8743d2e5",
+    "data/minecraft/tags/block/incorrect_for_wooden_tool.json": "dbe4a0337c74949f118c6252dd75488c75c41b672b753f1f5222d5def15711ac",
+    "data/minecraft/tags/block/needs_diamond_tool.json": "fce3d4bef99721711ffb1bcdd72812c82e55e90d02417fa3065c260c0f96b833",
+    "data/minecraft/tags/block/needs_stone_tool.json": "d48fa0068e63cc11ebd6702abb65035a0ef1daf0f39188cdc6c7f5c3bf3ce067",
+    "data/minecraft/tags/block/incorrect_for_stone_tool.json": "5fe30a57d8935ba07c4b1f3d76498655ac4e8471e118474c18e42ca5caa9ca47",
+    "data/minecraft/tags/block/incorrect_for_copper_tool.json": "5fe30a57d8935ba07c4b1f3d76498655ac4e8471e118474c18e42ca5caa9ca47",
+    "data/minecraft/tags/block/incorrect_for_gold_tool.json": "dbe4a0337c74949f118c6252dd75488c75c41b672b753f1f5222d5def15711ac",
+    "data/minecraft/tags/block/incorrect_for_iron_tool.json": "61c0fa3215f263a2bd4a01d504e03e3d83613f9f09a76d060136b37941abc78e",
+    "data/minecraft/tags/block/incorrect_for_diamond_tool.json": "b83114c23eeec820ce7eca52011f13013fb6c64002254be7aebe1e4b36244d48",
+    "data/minecraft/tags/block/incorrect_for_netherite_tool.json": "b83114c23eeec820ce7eca52011f13013fb6c64002254be7aebe1e4b36244d48"
+  },
+  "scope": "Vanilla diamond ore harvest-tool tags only, not a complete mining simulator."
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-20",
+  "mod_version": "0.28.3",
+  "backend_version": "0.19.2",
+  "minecraft_version": "1.21.10",
+  "command": "gradlew.bat check build windowsInstaller --no-daemon --console=plain",
+  "result": "BUILD SUCCESSFUL",
+  "python_tests": 250,
+  "java_and_distribution_checks": "passed",
+  "windows_installer_checks": "passed: profile, reinstall, rollback, bundled Python, model selection",
+  "manual_ai_helper_checks": "passed: install/repair, embedded Python, model/path selection, preservation, mixed-build rejection",
+  "uninstaller_checks": "passed: repeat removal, world/config/shared-file preservation, traversal and model selection",
+  "retrieval_cases_covered": 66,
+  "retrieval_cases_total": 66,
+  "text_checks": "Strict UTF-8, JSON parsing, Korean replacement-character and private absolute-path checks passed",
+  "scope": "Automated checks plus actual local 8B generation with synthetic player states. No new real Minecraft-world UI session was run for this batch. Generated outputs include documented errors; this is not an accuracy benchmark."
+}

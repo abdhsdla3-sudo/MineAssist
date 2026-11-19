@@ -12,6 +12,9 @@ internal static class InstallerTest
 {
     private static void Main(string[] args)
     {
+        Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.Yes) == "qwen3:8b-q4_K_M", "기본 AI 모델 8B 선택");
+        Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.No) == "qwen3:4b-instruct-2507-q4_K_M", "4B 선택 유지");
+        Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.Cancel) == null, "AI 설치 생략");
         string root = Path.Combine(args[0], "한글 경로");
         string minecraft = Path.Combine(root, ".minecraft");
         string game = Path.Combine(root, "MineAssist");

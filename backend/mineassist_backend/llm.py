@@ -22,6 +22,10 @@ class LLMUnavailableError(RuntimeError):
     pass
 
 
+class LLMTimeoutError(LLMUnavailableError):
+    pass
+
+
 def clean_answer(value: object) -> str:
     # Match Minecraft/Java's UTF-16 string limit, including supplementary characters.
     if not isinstance(value, str) or sum(2 if ord(character) > 0xFFFF else 1 for character in value) > MAX_ANSWER_CHARACTERS:
@@ -177,6 +181,8 @@ class OllamaProvider:
             result = json.loads(body.decode("utf-8"))
         except (HTTPError, URLError, HTTPException, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
             # Do not expose upstream bodies, model prompts, or context in errors.
+            if isinstance(error, TimeoutError) or isinstance(error, URLError) and isinstance(error.reason, TimeoutError):
+                raise LLMTimeoutError("Local LLM deadline exceeded") from error
             raise LLMUnavailableError("Local LLM request failed") from error
         if not isinstance(result, dict) or result.get("error") or result.get("done") is not True:
             raise LLMUnavailableError("LLM returned an incomplete response")

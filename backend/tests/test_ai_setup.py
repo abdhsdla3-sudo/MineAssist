@@ -78,10 +78,10 @@ class AISetupTest(unittest.TestCase):
                 setup_tool.setup(game, check_only=False)
                 download.assert_called_once()
                 self.assertEqual(2, run.call_count)
-                self.assertEqual(["pull", "qwen3:4b-instruct-2507-q4_K_M"], run.call_args.args[0][-2:])
+                self.assertEqual(["pull", "qwen3:8b-q4_K_M"], run.call_args.args[0][-2:])
                 self.assertEqual("127.0.0.1:11434", run.call_args.kwargs["env"]["OLLAMA_HOST"])
                 provider.return_value.generate.assert_called_once()
-                save.assert_called_once_with(game, "qwen3:4b-instruct-2507-q4_K_M")
+                save.assert_called_once_with(game, "qwen3:8b-q4_K_M")
 
     def test_check_only_never_installs_downloads_generates_or_saves(self) -> None:
         with tempfile.TemporaryDirectory() as folder:

@@ -1,0 +1,927 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "context": 8192,
+  "note": "Synthetic player states, actual user-supplied diamond question. Not held-out accuracy or user-world capture.",
+  "cases": [
+    {
+      "case": "diamond-stone",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "이 다이아 캐려면 어떻게 해?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:stone_pickaxe",
+            "displayName": "Stone Pickaxe",
+            "count": 1,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 돌 곡괭이로는 다이아몬드 광석의 다이아몬드 드롭 조건을 충족하지 못합니다. 실제 시선 대상과 주변 용암은 수집하지 않았습니다.\nAI 설명: 다이아몬드 광석을 캐려면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손에 있는 돌 곡괭이는 조건을 충족하지 않으므로, 적절한 곡괭이를 준비해야 합니다. 주변 용암이나 몹은 확인하지 않았으므로, 추가로 주의가 필요합니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_diamond_harvest",
+            "title": "1.21.10 다이아몬드 광석의 채굴 도구",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-20",
+            "text": "Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+          },
+          {
+            "id": "wiki_diamond_mining",
+            "title": "다이아몬드 광석을 캐는 도구와 드롭",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://minecraft.wiki/w/Diamond_Ore",
+            "verifiedOn": "2026-11-20",
+            "text": "다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용한다. 나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못한다. 섬세한 손길은 광석 블록을 얻는 데, 행운은 다이아몬드 수확량에 관계하며 마법 부여가 관측되지 않았다면 적용됐다고 단정하지 않는다. 광석 아래 용암·추락 공간은 별도로 확인하고 광석 위치를 추측하지 않는다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3905368
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.0011000010999850929,
+          "rulesMs": 0.004900000931229442,
+          "retrievalMs": 1.920299997436814,
+          "llmMs": 6494.22510000295,
+          "backendTotalMs": 6496.260499996424
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "다이아몬드 광석을 캐려면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손에 있는 돌 곡괭이는 조건을 충족하지 않으므로, 적절한 곡괭이를 준비해야 합니다. 주변 용암이나 몹은 확인하지 않았으므로, 추가로 주의가 필요합니다."
+    },
+    {
+      "case": "diamond-iron",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "이 다이아 캐려면 어떻게 해?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:iron_pickaxe",
+            "displayName": "Iron Pickaxe",
+            "count": 1,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 철 곡괭이는 다이아몬드 광석 채굴 도구 조건에 맞습니다. 실제 시선 대상과 주변 용암은 수집하지 않았습니다.\nAI 설명: 다이아몬드 광석을 캐려면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손에 철 곡괭이가 있으므로 조건을 충족합니다. 하지만 용암· mobs·빛 등 주변 환경은 확인하지 않았으므로 안전을 위해 주의하세요.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_diamond_harvest",
+            "title": "1.21.10 다이아몬드 광석의 채굴 도구",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-20",
+            "text": "Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+          },
+          {
+            "id": "wiki_diamond_mining",
+            "title": "다이아몬드 광석을 캐는 도구와 드롭",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://minecraft.wiki/w/Diamond_Ore",
+            "verifiedOn": "2026-11-20",
+            "text": "다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용한다. 나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못한다. 섬세한 손길은 광석 블록을 얻는 데, 행운은 다이아몬드 수확량에 관계하며 마법 부여가 관측되지 않았다면 적용됐다고 단정하지 않는다. 광석 아래 용암·추락 공간은 별도로 확인하고 광석 위치를 추측하지 않는다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3905368
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000300002284348011,
+          "rulesMs": 0.0029000002541579306,
+          "retrievalMs": 0.531300000147894,
+          "llmMs": 2682.862400004524,
+          "backendTotalMs": 2683.530199996312
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "다이아몬드 광석을 캐려면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손에 철 곡괭이가 있으므로 조건을 충족합니다. 하지만 용암· mobs·빛 등 주변 환경은 확인하지 않았으므로 안전을 위해 주의하세요."
+    },
+    {
+      "case": "nether-bed",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "여기서 침대 써도 돼?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:the_nether",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 네더에서는 침대를 사용할 수 없습니다. 네더에서 침대를 사용하면 폭발하는 것으로 알려져 있습니다. 현재 차원이 네더이므로 침대를 사용하면 위험할 수 있습니다. 다른 차원으로 이동하거나, 다른 장소에서 잠을 자야 합니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "wiki_nether_bed",
+            "title": "네더에서 침대 사용",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "nether_bed",
+            "source": "https://minecraft.wiki/w/Bed",
+            "verifiedOn": "2026-11-18",
+            "text": "네더에서 플레이어가 침대로 잠을 자려 하면 폭발한다. 네더의 리스폰 지점을 침대로 설정할 수 없다. 현재 장소가 네더인지 실제 차원 정보를 확인한다. 침대가 존재한다는 관측만으로 사용하거나 폭발했다고 단정하지 않는다.",
+            "score": 2.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3903414
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.00029999500839039683,
+          "rulesMs": 0.0026000052457675338,
+          "retrievalMs": 0.7133999970392324,
+          "llmMs": 1947.2644999987097,
+          "backendTotalMs": 1948.0624999996508
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "네더에서는 침대를 사용할 수 없습니다. 네더에서 침대를 사용하면 폭발하는 것으로 알려져 있습니다. 현재 차원이 네더이므로 침대를 사용하면 위험할 수 있습니다. 다른 차원으로 이동하거나, 다른 장소에서 잠을 자야 합니다."
+    },
+    {
+      "case": "nether-water",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "여기서 물 놓아도 돼?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:the_nether",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 네더에서는 물 양동이로 물을 놓을 수 없습니다. 일반 물 블록 설치는 제한적이며, 불타는 상태나 화염 저항 효과 여부는 별도로 확인해야 합니다. 물을 놓는 행위가 불타는지 확인하지 않으면 위험할 수 있습니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "wiki_nether_water",
+            "title": "네더의 물과 용암 대비",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "nether_water",
+            "source": "https://minecraft.wiki/w/Water",
+            "verifiedOn": "2026-11-18",
+            "text": "네더에서는 일반적으로 물 양동이로 물 원천을 놓을 수 없다. 오버월드처럼 물을 부어 추락이나 화재를 해결할 수 있다고 안내하지 않는다. 가마솥에 담긴 물 등 예외와 일반 물 블록 설치를 구분한다. 플레이어가 실제로 불타는지나 화염 저항 효과가 있는지는 별도 관측이 필요하다.",
+            "score": 2.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3903405
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000100000761449337,
+          "rulesMs": 0.0021000014385208488,
+          "retrievalMs": 0.5765000023529865,
+          "llmMs": 2032.5720000037109,
+          "backendTotalMs": 2033.223900005396
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "네더에서는 물 양동이로 물을 놓을 수 없습니다. 일반 물 블록 설치는 제한적이며, 불타는 상태나 화염 저항 효과 여부는 별도로 확인해야 합니다. 물을 놓는 행위가 불타는지 확인하지 않으면 위험할 수 있습니다."
+    },
+    {
+      "case": "end-water",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "여기서 물 놓아도 돼?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:the_end",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 현재 차원은 엔드입니다. 물을 놓을 수 있지만, 물 양동이를 보유하고 있는지 확인해야 합니다. 엔드에서는 일반 물 양동이로 물을 놓을 수 있으며, 네더의 제한이 적용되지 않습니다. 다만, 지형과 설치 타이밍을 확인해야 합니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "wiki_end_water",
+            "title": "엔드의 물 사용과 네더의 차이",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "end_water",
+            "source": "https://minecraft.wiki/w/Water",
+            "verifiedOn": "2026-11-20",
+            "text": "엔드에서는 일반 물 양동이로 물을 놓을 수 있다. 네더의 일반 물 배치 제한을 엔드에 적용하지 않는다. 물은 엔더맨 대응이나 착지에 활용할 수 있지만 지형·설치 타이밍을 확인해야 하며 공허에서 무조건 구조된다고 보장하지 않는다. 플레이어가 실제 물 양동이를 보유하는지는 별도 확인한다.",
+            "score": 2.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3903405
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000200001522898674,
+          "rulesMs": 0.0032000025385059416,
+          "retrievalMs": 0.6915999983903021,
+          "llmMs": 2094.313300003705,
+          "backendTotalMs": 2095.0986000025296
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "현재 차원은 엔드입니다. 물을 놓을 수 있지만, 물 양동이를 보유하고 있는지 확인해야 합니다. 엔드에서는 일반 물 양동이로 물을 놓을 수 있으며, 네더의 제한이 적용되지 않습니다. 다만, 지형과 설치 타이밍을 확인해야 합니다."
+    },
+    {
+      "case": "end-return",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "엔드에서 어떻게 돌아가?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:the_end",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 엔드에서 오버월드로 돌아가려면 엔더 드래곤을 처치해야 합니다. 드래곤을 처치하면 중앙 섬의 출구 차원문이 활성화되며, 이를 통해 오버월드로 귀환할 수 있습니다. 현재 드래곤 처치 여부와 출구 차원문 활성 여부를 확인해야 합니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "wiki_end_return",
+            "title": "엔드에서 오버월드로 귀환",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "end_return",
+            "source": "https://minecraft.wiki/w/Ender_Dragon",
+            "verifiedOn": "2026-11-20",
+            "text": "엔드 중앙 섬의 출구 차원문은 엔더 드래곤 처치와 연결되어 활성화된다. 외곽 섬 관문을 이용한 중앙 섬 복귀와 오버월드로 나가는 출구 차원문을 구분한다. 현재 드래곤 처치 여부·출구 활성 여부·발견 위치를 모르면 확인을 요청한다. 사망 귀환을 일반적인 안전한 해결책으로 권하지 않으며 아이템 손실 위험을 설명한다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3903655
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000200001522898674,
+          "rulesMs": 0.0023999964469112456,
+          "retrievalMs": 0.7968999998411164,
+          "llmMs": 2321.3230000037584,
+          "backendTotalMs": 2322.2026000003098
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "엔드에서 오버월드로 돌아가려면 엔더 드래곤을 처치해야 합니다. 드래곤을 처치하면 중앙 섬의 출구 차원문이 활성화되며, 이를 통해 오버월드로 귀환할 수 있습니다. 현재 드래곤 처치 여부와 출구 차원문 활성 여부를 확인해야 합니다."
+    },
+    {
+      "case": "warden",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "워든은 횃불로 막아?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 워든은 횃불로 막을 수 없습니다. 밝기 증가만으로 감지 조건을 방지할 수 없으며, 진동이나 소리에 민감합니다. 초보자는 정면 전투를 피하고, 웅크리기나 방패·갑옷으로 모든 공격을 막는다고 보장하지 않습니다. 현재 상태에서는 워든의 위치나 경고 횟수를 알 수 없습니다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "wiki_cave_warden",
+            "title": "워든과 스컬크 비명체",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "cave_warden",
+            "source": "https://minecraft.wiki/w/Warden",
+            "verifiedOn": "2026-11-20",
+            "text": "워든은 자연 생성된 스컬크 비명체의 경고 조건 등에 의해 나타날 수 있으며 밝기를 높이는 것만으로 이를 막지 못한다. 진동·소리와 관련된 감지에 주의하고 초보자에게 정면 전투를 기본 해결책으로 권하지 않는다. 웅크리기만 하면 모든 감지를 피한다거나 방패·갑옷이 모든 공격을 막는다고 보장하지 않는다. 현재 경고 횟수나 워든 위치는 관측 없이 알 수 없다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3902517
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.00029999500839039683,
+          "rulesMs": 0.0024000037228688598,
+          "retrievalMs": 0.749099999666214,
+          "llmMs": 2609.8390000042855,
+          "backendTotalMs": 2610.677199998463
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "워든은 횃불로 막을 수 없습니다. 밝기 증가만으로 감지 조건을 방지할 수 없으며, 진동이나 소리에 민감합니다. 초보자는 정면 전투를 피하고, 웅크리기나 방패·갑옷으로 모든 공격을 막는다고 보장하지 않습니다. 현재 상태에서는 워든의 위치나 경고 횟수를 알 수 없습니다."
+    },
+    {
+      "case": "cave-ready",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "동굴 들어가도 돼?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 7,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "확인: 현재 체력 7/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 체력이 절반 이하이므로 이동 전에 회복 가능 여부부터 확인하세요.\nAI 설명: 현재 체력이 7/20로 절반 이하이므로, 동굴로 이동 전에 체력 회복 여부를 확인해야 합니다. 또한, 음식, 조명, 도구가 준비되어 있는지 확인하세요. 현재 휴대품 정보가 부족해 정확한 상태를 판단할 수 없습니다.",
+        "targets": [],
+        "suggestions": [
+          "현재 체력이 절반 이하입니다. 이동 전에 회복 가능 여부부터 확인하세요.",
+          "탐험 전 음식, 도구와 조명 보유 상태를 확인하세요."
+        ],
+        "findings": [],
+        "sources": [
+          {
+            "id": "wiki_cave_preparation",
+            "title": "동굴 탐험 준비",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "cave_preparation",
+            "source": "https://minecraft.wiki/w/Cave",
+            "verifiedOn": "2026-11-20",
+            "text": "동굴에는 낙하, 어둠 속 몹, 용암, 물과 갈라진 통로 위험이 있다. 음식·조명·곡괭이·이동용 블록과 귀환 경로를 준비한다. 현재 차원이 오버월드라는 사실이나 Y좌표만으로 동굴 내부의 몹·밝기·안전한 길을 알 수 없다. 준비 질문은 실제 체력과 휴대품을 함께 확인하고 광석 채굴 질문에는 해당 광석의 도구 조건부터 답한다.",
+            "score": 1.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3904752
+          }
+        ],
+        "llmStatus": "generated",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "이전 스냅샷에는 휴대품 속성 정보가 없어 음식·도구 보유 여부를 판정하지 않았습니다.",
+          "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000200001522898674,
+          "rulesMs": 0.0029000002541579306,
+          "retrievalMs": 0.6560000038007274,
+          "llmMs": 2259.7793999957503,
+          "backendTotalMs": 2260.516700000153
+        }
+      },
+      "modelError": null,
+      "rawModelAnswer": "현재 체력이 7/20로 절반 이하이므로, 동굴로 이동 전에 체력 회복 여부를 확인해야 합니다. 또한, 음식, 조명, 도구가 준비되어 있는지 확인하세요. 현재 휴대품 정보가 부족해 정확한 상태를 판단할 수 없습니다."
+    }
+  ]
+}

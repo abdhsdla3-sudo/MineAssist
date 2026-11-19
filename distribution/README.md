@@ -35,7 +35,7 @@ start-backend.cmd
 
 ```bat
 set "MINEASSIST_LLM_PROVIDER=ollama"
-set "MINEASSIST_LLM_MODEL=qwen3:4b-instruct-2507-q4_K_M"
+set "MINEASSIST_LLM_MODEL=qwen3:8b-q4_K_M"
 start-backend.cmd
 ```
 
@@ -44,3 +44,5 @@ start-backend.cmd
 실행 중 파일을 덮어쓰지 않습니다. 새 버전은 별도 버전 폴더에 설치하고 `--check` 성공 후 사용합니다. 이전 폴더는 보존합니다. 실패하면 새 창을 종료하고 이전 버전의 CMD를 다시 실행합니다. 같은 버전의 재설치가 필요하면 실행을 종료한 뒤 기존 폴더를 백업하고 깨끗한 폴더에 압축 해제하세요. 손상 파일을 manifest에서 제외해서 검사를 우회하지 마세요.
 
 개발 저장소·Gradle 캐시·개인 월드에 접근할 필요가 없습니다. manifest의 건설 스키마 1과 health의 build.catalog.v1 capability는 catalog 조회/해석 계약이며 전체 건설 기능의 완성을 의미하지 않습니다. 검증 완료 설계는 현재 0개입니다.
+
+새 AI 설정의 기본 모델은 8B이며 4B도 선택할 수 있습니다. 모델 가중치는 ZIP에 포함하지 않고 설치 시 다운로드합니다. 이미 4B를 저장한 사용자는 AI 설치 도우미에서 8B를 선택해야 변경됩니다.

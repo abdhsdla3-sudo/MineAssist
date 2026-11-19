@@ -100,7 +100,7 @@ def setup(game: Path, *, check_only: bool, model: str | None = None) -> None:
 
     print("게임과 MineAssist Backend를 종료한 상태에서 진행하세요.")
     print("Ollama가 없으면 공식 앱을 설치합니다. 선택 모델이 없으면 4B 약 2.5GB, 8B 약 5.2GB를 다운로드합니다.")
-    print("앱 설치 공간과 다운로드 파일을 포함해 약 10GB 이상의 여유 공간을 권장합니다.")
+    print("앱·모델·다운로드 임시 파일을 위해 약 15~20GB의 여유 공간을 권장합니다.")
     if input("AI 설치와 실제 답변 테스트를 진행하려면 Enter, 취소하려면 N을 입력하세요. ").strip().lower() == "n":
         return
 

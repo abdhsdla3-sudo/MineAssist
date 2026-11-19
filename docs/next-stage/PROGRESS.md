@@ -151,3 +151,7 @@ native 배치 fixture는 호퍼/빈 공간·상자 상태·보유품 검사다. 
 - Backend ZIP: `build/distributions/mineassist-backend-0.19.2.zip`, 47,657 bytes.
 - ZIP SHA-256: `D451F4BA82710B5933621CDA23E80A7139D12E8D5A2EEB6026BC738A3835DCBE`.
 - 로컬 실행 증거: `fabric/build/verification-next-stage/`, `build/final-next-stage-check.log`, `build/final-offline-gametest.log`. build 산출물·테스트 월드·스크린샷은 Git 제외이며 clean 시 삭제될 수 있다.
+
+## 2026-11-20 생존 지식·이전 버전 호환성 보완
+
+버전을 유지한 후속 업데이트로 일반·환경 요약 149개, 제작법 1,461개, 게임 조건 자료 3,647개를 검색합니다. 이전부터 유지된 개념은 현재 버전에 유효한 범위에서 포함하고, 바뀐 제작법·광석 분포·습격 조건은 구분했습니다. Python 250개와 Java/배포 JAR/Windows 설치기 검사가 통과했으며 검색 회귀 사례 66개를 점검했습니다. 실제 8B 답변 오류와 관측 한계도 남아 있습니다. 현재 범위·근거·공유 배포 해시는 [생존 지식 확장 기록](../knowledge/SURVIVAL_CONTEXT_2026-11-20.md)과 해당 evidence 디렉터리를 참고하세요. 이번 배치의 실제 게임 UI 시연은 별도로 수행하지 않았습니다.

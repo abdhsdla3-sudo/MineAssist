@@ -5,7 +5,7 @@ import threading
 import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from mineassist_backend.llm import LLMConfig, LLMUnavailableError, MAX_RESPONSE_BYTES, OllamaProvider, create_provider
+from mineassist_backend.llm import LLMConfig, LLMUnavailableError, LLMTimeoutError, MAX_RESPONSE_BYTES, OllamaProvider, create_provider
 
 
 class FakeOllamaHandler(BaseHTTPRequestHandler):
@@ -38,6 +38,15 @@ class FakeOllamaHandler(BaseHTTPRequestHandler):
 
 
 class LLMTest(unittest.TestCase):
+    def test_transport_timeout_is_distinct_from_missing_model(self):
+        from unittest.mock import patch
+        from urllib.error import URLError
+        provider = OllamaProvider(LLMConfig("ollama", "test-model"))
+        for error in (TimeoutError("deadline"), URLError(TimeoutError("deadline"))):
+            with self.subTest(error=type(error).__name__), patch.object(provider.opener, "open", side_effect=error):
+                with self.assertRaises(LLMTimeoutError):
+                    provider.generate("system", "user")
+
     @classmethod
     def setUpClass(cls) -> None:
         cls.server = ThreadingHTTPServer(("127.0.0.1", 0), FakeOllamaHandler)

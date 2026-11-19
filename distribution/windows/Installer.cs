@@ -65,7 +65,7 @@ internal static class Installer
                             }
                         }
                     }
-                    MessageBox.Show("Minecraft Java Edition 1.21.10용 설치가 완료되었습니다. 런처의 Java Edition 화면에서 ‘" + profile + "’을 선택하고 ‘플레이’를 누르세요.\n\n싱글플레이 월드에서 K를 눌러 MineAssist를 열 수 있습니다.\n\n전용 게임 폴더를 사용하므로 평소 쓰던 게임 설정과 월드는 기존 프로필에 있습니다.",
+                    MessageBox.Show("Minecraft Java Edition 1.21.10용 설치가 완료되었습니다. 런처의 Java Edition 화면에서 ‘" + profile + "’을 선택하고 ‘플레이’를 누르세요.\n\n싱글플레이 월드에서 K를 눌러 MineAssist를 열 수 있습니다.\n\n전용 게임 폴더를 사용하므로 평소 쓰던 게임 설정과 월드는 기존 프로필에 있습니다.\n\n사용을 중단할 때는 전용 게임 폴더의 MineAssist-간편삭제.exe를 실행하세요.",
                         Title, MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 OpenLauncher();

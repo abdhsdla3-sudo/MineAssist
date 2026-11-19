@@ -91,6 +91,30 @@ def build_installer(jar: Path) -> Path:
             archive.write(jar, "game/mods/MineAssist.jar")
             archive.write(api, "game/mods/Fabric-API.jar")
 
+        removal = Path(folder) / "removal.json"
+        with zipfile.ZipFile(payload) as archive:
+            files = {name[5:]: hashlib.sha256(archive.read(name)).hexdigest() for name in archive.namelist()
+                     if name.startswith("game/mineassist/backend/") or name == "game/mods/MineAssist.jar"}
+        ai_settings = json.loads((ROOT / "distribution" / "ai-setup.json").read_text(encoding="utf-8"))
+        files["mineassist/downloads/OllamaSetup.exe"] = ai_settings["installerSha256"]
+        removal.write_text(json.dumps({"files": files, "runtime": runtime_hashes}, ensure_ascii=False), encoding="utf-8")
+        uninstaller = Path(folder) / f"mineassist-{props['mod_version']}-windows-x64-uninstall.exe"
+        compile_removal = [str(csc), "/nologo", "/warnaserror+", "/platform:x64", "/codepage:65001", "/utf8output",
+                           "/reference:System.Windows.Forms.dll", "/reference:System.IO.Compression.dll",
+                           "/reference:System.Web.Extensions.dll", "/reference:System.Management.dll",
+                           f"/resource:{removal},MineAssist.Removal"]
+        removal_source = str(WINDOWS / "Uninstaller.cs")
+        subprocess.run([*compile_removal, "/target:winexe", f"/out:{uninstaller}", removal_source], check=True)
+        with zipfile.ZipFile(payload, "a", zipfile.ZIP_DEFLATED) as archive:
+            archive.write(uninstaller, "game/MineAssist-간편삭제.exe")
+        verify_removal = Path(folder) / "verify-uninstaller.exe"
+        subprocess.run([*compile_removal, "/reference:System.IO.Compression.FileSystem.dll", "/target:exe",
+                        "/main:UninstallerTest", f"/out:{verify_removal}", f"/resource:{payload},MineAssist.Payload",
+                        removal_source, str(WINDOWS / "UninstallerTest.cs"), str(WINDOWS / "Installer.cs")], check=True)
+        subprocess.run([str(verify_removal), folder], check=True, timeout=60)
+        removal_target = OUTPUT / uninstaller.name
+        uninstaller.replace(removal_target)
+
         executable = Path(folder) / target.name
         compile_setup = [str(csc), "/nologo", "/warnaserror+", "/platform:x64", "/codepage:65001", "/utf8output",
                          "/reference:System.Windows.Forms.dll", "/reference:System.IO.Compression.dll",
@@ -111,6 +135,7 @@ def build_installer(jar: Path) -> Path:
         with zipfile.ZipFile(share, "w", zipfile.ZIP_DEFLATED) as archive, zipfile.ZipFile(payload) as contents:
             archive.writestr(prefix + "사용 가이드.txt", guide_bytes)
             archive.write(target, prefix + "간편 설치/" + target.name)
+            archive.write(removal_target, prefix + "간편 삭제/" + removal_target.name)
             for name in contents.namelist():
                 if name.startswith("game/"):
                     archive.writestr(prefix + "수동 설치/" + name[5:], contents.read(name))

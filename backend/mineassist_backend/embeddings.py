@@ -8,6 +8,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import ProxyHandler, Request, build_opener
 
 from .llm import LLMConfig, _RejectRedirect, _canonical_model_name
+from . import cancellation
 from .transport import DeadlineHTTPHandler
 
 MAX_EMBEDDING_BYTES = 1_048_576
@@ -68,6 +69,7 @@ class OllamaEmbeddingProvider:
                 raise EmbeddingUnavailableError("Embedding response is too large")
             result = json.loads(body.decode("utf-8"))
         except (HTTPError, URLError, HTTPException, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
+            cancellation.check()
             raise EmbeddingUnavailableError("Local embedding request failed") from error
         vectors = result.get("embeddings") if isinstance(result, dict) else None
         model = result.get("model") if isinstance(result, dict) else None

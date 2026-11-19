@@ -11,6 +11,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
+from . import cancellation
 from .transport import DeadlineHTTPHandler
 
 MAX_RESPONSE_BYTES = 262_144
@@ -147,6 +148,7 @@ class OllamaProvider:
         return self._generate(system_prompt, user_prompt, schema, timeout_seconds)
 
     def _generate(self, system_prompt: str, user_prompt: str, schema: dict | None = None, timeout_seconds: float | None = None) -> str:
+        cancellation.check()
         if len(system_prompt) + len(user_prompt) > MAX_PROMPT_CHARACTERS:
             raise LLMUnavailableError("LLM prompt is too large")
         payload = {
@@ -180,6 +182,8 @@ class OllamaProvider:
                 raise LLMUnavailableError("LLM response is too large")
             result = json.loads(body.decode("utf-8"))
         except (HTTPError, URLError, HTTPException, TimeoutError, OSError, UnicodeDecodeError, ValueError, RecursionError) as error:
+            # The game abandoned the question: stop here instead of falling back or retrying.
+            cancellation.check()
             # Do not expose upstream bodies, model prompts, or context in errors.
             if isinstance(error, TimeoutError) or isinstance(error, URLError) and isinstance(error.reason, TimeoutError):
                 raise LLMTimeoutError("Local LLM deadline exceeded") from error

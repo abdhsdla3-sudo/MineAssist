@@ -7,6 +7,8 @@ from http.client import HTTPConnection
 from time import monotonic
 from urllib.request import HTTPHandler
 
+from . import cancellation
+
 
 class DeadlineSocket(socket.socket):
     def __init__(self, *args, deadline: float, **kwargs) -> None:
@@ -55,9 +57,19 @@ class _DeadlineHTTPConnection(HTTPConnection):
         self.deadline = monotonic() + timeout
 
     def connect(self) -> None:
+        cancellation.check()
         super().connect()
         self.sock = DeadlineSocket.wrap(self.sock, deadline=self.deadline)
+        # A cancelled game request shuts this socket down, which ends the model call.
+        self._cancellation = cancellation.current()
+        cancellation.register_socket(self.sock)
         self.sock._remaining_timeout()
+
+    def close(self) -> None:
+        token = getattr(self, "_cancellation", None)
+        if token is not None and self.sock is not None:
+            token.unregister(self.sock)
+        super().close()
 
 
 class DeadlineHTTPHandler(HTTPHandler):

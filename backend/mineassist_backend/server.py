@@ -12,7 +12,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
 from urllib.parse import urlsplit
 
-from . import __version__
+from . import __version__, cancellation
 from .graph import build_structure_graph
 from .parser import RequestValidationError, parse_request
 from .rules import analyze_request
@@ -183,7 +183,14 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 if not managed_job:
                     self._send_error(HTTPStatus.SERVICE_UNAVAILABLE, "managed_stopping", "Managed Backend is stopping")
                     return
-            self._send_json(HTTPStatus.OK, operation())
+            try:
+                # Closing the game connection (/ai cancel, disconnect) stops model work and frees the slot.
+                with cancellation.watch_client(self.connection):
+                    result = operation()
+            except cancellation.RequestCancelled:
+                self.close_connection = True
+                return
+            self._send_json(HTTPStatus.OK, result)
         finally:
             if managed_job:
                 self.server.managed.end_job()

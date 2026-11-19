@@ -7,7 +7,7 @@ from mineassist_backend.llm import DisabledProvider
 from mineassist_backend.parser import parse_request
 from mineassist_backend.rag import KnowledgeRetriever, load_documents
 from mineassist_backend.response import build_prompt, generate_response
-from tests.fixtures import barrel_flow_request, engineering_request
+from tests.fixtures import barrel_flow_request, engineering_request, redstone_request
 
 
 class FakeProvider:
@@ -19,6 +19,52 @@ class FakeProvider:
 class ResponseTest(unittest.TestCase):
     def setUp(self) -> None:
         self.retriever = KnowledgeRetriever(load_documents())
+
+    def test_ordinary_redstone_snapshot_has_ports_sources_and_useful_fallback(self) -> None:
+        payload = redstone_request()
+        payload.pop("redstone")
+        payload["question"] = "램프가 안 켜져. 왜 그래?"
+        payload["structure"]["structureBlocks"].append({"role": "REPEATER", "position": {"x": 1, "y": 4, "z": 1},
+            "state": {"blockId": "minecraft:repeater", "properties": {"facing": "south", "powered": "true", "locked": "false"}}, "blockEntity": None})
+        request = parse_request(payload)
+        result = generate_response(request, self.retriever, DisabledProvider())
+        self.assertIn("중계기", result.answer)
+        self.assertIn("powered=true", result.answer)
+        self.assertIn("lit=false", result.answer)
+        self.assertIn("입력 인접 칸", result.answer)
+        self.assertNotIn("호퍼 방향", " ".join(result.suggestions))
+        self.assertTrue(result.sources)
+        self.assertTrue(all(hit.document.mechanic.startswith("redstone_") for hit in result.sources))
+        prompt = json.loads(build_prompt(request, (), result.sources))
+        self.assertIsNone(prompt["redstoneAssessment"])
+        ports = prompt["redstoneEvidence"]["ports"]
+        self.assertEqual({"x": 1, "y": 4, "z": 2}, ports[0]["inputPosition"])
+        self.assertEqual("minecraft:redstone_lamp", ports[0]["inputCell"]["blockId"])
+        self.assertEqual("input", ports[0]["adjacentLamps"][0]["side"])
+        self.assertTrue(ports[0]["componentOutputActive"])
+        self.assertNotIn("outputCell", ports[0])
+        self.assertEqual(0, prompt["redstoneEvidence"]["probeCount"])
+
+    def test_plain_redstone_explanation_rejects_unobserved_component_repairs(self) -> None:
+        class BadProvider:
+            def generate(self, system_prompt, user_prompt):
+                self.system = system_prompt
+                return "관측기의 방향을 확인하세요. 중계기의 잠금을 해제하세요."
+        payload = redstone_request()
+        payload.pop("redstone")
+        request = parse_request(payload)
+        provider = BadProvider()
+        result = generate_response(request, self.retriever, provider, llm_enabled=True)
+        self.assertEqual("unavailable", result.llm_status)
+        self.assertNotIn("AI 설명:", result.answer)
+        self.assertIn("현재 관측", result.answer)
+
+    def test_nearby_lever_does_not_turn_hopper_diagnosis_into_redstone_lesson(self) -> None:
+        payload = engineering_request()
+        payload["structure"]["structureBlocks"].append(redstone_request()["structure"]["structureBlocks"][0])
+        result = generate_response(parse_request(payload), self.retriever, DisabledProvider())
+        self.assertTrue(any(not hit.document.mechanic.startswith("redstone_") for hit in result.sources))
+        self.assertNotIn("현재 관측:", result.answer)
 
     def test_barrel_full_answer_keeps_rule_coordinate(self) -> None:
         response = generate_response(parse_request(barrel_flow_request()), self.retriever, DisabledProvider())

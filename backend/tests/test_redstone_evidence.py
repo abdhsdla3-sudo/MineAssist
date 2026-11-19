@@ -4,7 +4,7 @@ from copy import deepcopy
 import unittest
 
 from mineassist_backend.parser import parse_request, RequestValidationError
-from mineassist_backend.redstone_evidence import local_evidence
+from mineassist_backend.redstone_evidence import local_evidence, snapshot_explanation_is_grounded
 from mineassist_backend.response import build_prompt
 from tests.fixtures import redstone_request
 
@@ -19,6 +19,25 @@ def wire():
 
 
 class LocalRedstoneEvidenceTest(unittest.TestCase):
+    def test_plain_snapshot_rejects_wrong_lamp_side_and_unnecessary_reversal(self):
+        raw = redstone_request()
+        raw.pop("redstone")
+        raw["structure"]["structureBlocks"].append({"role": "REPEATER", "position": {"x": 1, "y": 4, "z": 1},
+            "state": {"blockId": "minecraft:repeater", "properties": {"facing": "north", "powered": "true", "locked": "false"}}, "blockEntity": None})
+        request = parse_request(raw)
+        self.assertFalse(snapshot_explanation_is_grounded("램프는 중계기 입력 쪽에 있습니다.", request))
+        self.assertFalse(snapshot_explanation_is_grounded("중계기의 출력 방향을 램프 쪽으로 바꾸세요.", request))
+        self.assertFalse(snapshot_explanation_is_grounded("중계기 방향이 잘못 설정된 경우 램프가 꺼질 수 있습니다.", request))
+        self.assertFalse(snapshot_explanation_is_grounded("입력 신호가 없어 출력도 전달되지 않았습니다.", request))
+        self.assertTrue(snapshot_explanation_is_grounded("램프는 중계기 출력 쪽이며 방향을 바꿀 필요 없습니다. 입력 전원을 확인하세요.", request))
+        self.assertEqual("output", local_evidence(request)["ports"][0]["adjacentLamps"][0]["side"])
+        raw["structure"]["structureBlocks"][2]["state"]["properties"]["lit"] = "true"
+        raw["structure"]["target"]["state"]["properties"]["lit"] = "true"
+        request = parse_request(raw)
+        self.assertFalse(snapshot_explanation_is_grounded("중계기 출력은 ON이지만 램프가 켜지지 않아요.", request))
+        self.assertFalse(snapshot_explanation_is_grounded("램프가 켜져 있으므로 추가적인 고장은 배제됩니다.", request))
+        self.assertTrue(snapshot_explanation_is_grounded("램프는 현재 켜져 있습니다. 문제가 났던 입력을 알려주세요.", request))
+
     def test_air_gap_requires_an_explicit_observation_not_a_missing_component(self):
         raw = redstone_request()
         raw["structure"]["structureBlocks"].append(wire())
@@ -39,7 +58,11 @@ class LocalRedstoneEvidenceTest(unittest.TestCase):
                 port = local_evidence(parse_request(raw))["ports"][0]
                 self.assertEqual({"x": offset[0], "y": 4, "z": 2 + offset[1]}, port["inputPosition"])
                 self.assertEqual({"x": -offset[0], "y": 4, "z": 2 - offset[1]}, port["outputPosition"])
-                self.assertNotIn("inputCell", port)
+                if facing == "east":
+                    self.assertEqual("minecraft:redstone_lamp", port["inputCell"]["blockId"])
+                    self.assertNotIn("neighborSignal", port["inputCell"])
+                else:
+                    self.assertNotIn("inputCell", port)
 
     def test_invalid_or_conflicting_probes_are_rejected(self):
         mutations = [lambda r: r["redstone"].update(probes=[probe()] * 449),

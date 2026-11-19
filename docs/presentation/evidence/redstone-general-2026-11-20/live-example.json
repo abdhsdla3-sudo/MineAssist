@@ -1,0 +1,226 @@
+{
+  "note": "Synthetic ordinary engineering snapshot, not recovered user world.",
+  "request": {
+    "schemaVersion": 2,
+    "mode": "engineering",
+    "question": "중계기 옆에 램프가 있는데 가루에 신호가 있어도 램프가 안 켜져. 왜 그런지 설명해줘.",
+    "player": {
+      "x": 1.5,
+      "y": 64.0,
+      "z": -2.5,
+      "dimension": "minecraft:overworld",
+      "health": 20.0,
+      "maxHealth": 20.0,
+      "hunger": 20,
+      "saturation": 5.0,
+      "mainHand": {
+        "id": "minecraft:air",
+        "displayName": "Air",
+        "count": 0,
+        "maxStackSize": 64,
+        "damage": 0,
+        "maxDamage": 0
+      },
+      "offHand": {
+        "id": "minecraft:air",
+        "displayName": "Air",
+        "count": 0,
+        "maxStackSize": 64,
+        "damage": 0,
+        "maxDamage": 0
+      },
+      "inventory": [],
+      "equipment": {
+        "head": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "chest": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "legs": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "feet": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        }
+      }
+    },
+    "structure": {
+      "target": {
+        "role": "TARGET",
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": 2
+        },
+        "state": {
+          "blockId": "minecraft:redstone_lamp",
+          "properties": {
+            "lit": "false"
+          }
+        },
+        "blockEntity": null
+      },
+      "structureBlocks": [
+        {
+          "role": "LEVER",
+          "position": {
+            "x": 0,
+            "y": 4,
+            "z": 0
+          },
+          "state": {
+            "blockId": "minecraft:lever",
+            "properties": {
+              "powered": "false",
+              "facing": "north",
+              "face": "floor"
+            }
+          },
+          "blockEntity": null
+        },
+        {
+          "role": "LEVER",
+          "position": {
+            "x": 2,
+            "y": 4,
+            "z": 0
+          },
+          "state": {
+            "blockId": "minecraft:lever",
+            "properties": {
+              "powered": "false",
+              "facing": "north",
+              "face": "floor"
+            }
+          },
+          "blockEntity": null
+        },
+        {
+          "role": "REDSTONE_LAMP",
+          "position": {
+            "x": 1,
+            "y": 4,
+            "z": 2
+          },
+          "state": {
+            "blockId": "minecraft:redstone_lamp",
+            "properties": {
+              "lit": "false"
+            }
+          },
+          "blockEntity": null
+        },
+        {
+          "role": "REPEATER",
+          "position": {
+            "x": 1,
+            "y": 4,
+            "z": 1
+          },
+          "state": {
+            "blockId": "minecraft:repeater",
+            "properties": {
+              "facing": "south",
+              "powered": "true",
+              "locked": "false",
+              "delay": "1"
+            }
+          },
+          "blockEntity": null
+        }
+      ]
+    }
+  },
+  "response": {
+    "responseVersion": 1,
+    "mode": "engineering",
+    "cause": "no_confirmed_issue",
+    "answer": "확인: 레드스톤 부품의 현재 상태를 읽었습니다. 원하는 동작과 입력별 출력 관측이 있어야 오작동을 비교할 수 있습니다. 현재 관측: 레버 (0,4,0) powered=false, facing=north; 레버 (2,4,0) powered=false, facing=north; 램프 (1,4,2) lit=false; 중계기 (1,4,1) powered=true, facing=south, locked=false. 인접 관측: 입력 인접 칸 (1, 4, 2)은 minecraft:redstone_lamp입니다.\nAI 설명: 중계기의 powered=true이지만 입력 인접 칸의 램프 lit=false로 신호가 전달되지 않았습니다. 중계기의 입력 쪽에 램프가 위치해 있어 직접 출력 대상이 아닙니다. 중계기의 출력 방향이 램프를 향하도록 바꾸는 실험 후 확인하세요.",
+    "targets": [],
+    "suggestions": [
+      "어떤 입력에서 램프가 켜지길 원하는지 알려주고, 레버를 바꾼 뒤 램프·중계기 상태가 어떻게 변하는지 확인하세요. AND/OR/NOT 목표 비교가 필요하면 /ai logic으로 입력별 출력을 측정할 수 있습니다."
+    ],
+    "findings": [],
+    "sources": [
+      {
+        "id": "redstone_observation",
+        "title": "레드스톤 진단의 근거와 한계",
+        "edition": "java",
+        "minecraftVersion": "1.21.10",
+        "category": "engineering",
+        "mechanic": "redstone_observation",
+        "source": "https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic",
+        "verifiedOn": "2026-11-15",
+        "text": "기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화한다. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측한다. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없다. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증한다.",
+        "score": 3.0,
+        "retrievalMethod": "lexical"
+      },
+      {
+        "id": "wiki_redstone_repeater_direction",
+        "title": "중계기의 입력과 출력 방향",
+        "edition": "java",
+        "minecraftVersion": "1.21.10",
+        "category": "engineering",
+        "mechanic": "redstone_repeater_direction",
+        "source": "https://minecraft.wiki/w/Redstone_Repeater",
+        "verifiedOn": "2026-11-18",
+        "text": "중계기는 뒤에서 받은 신호를 앞으로 전달하는 방향성 부품이다. 사용자가 원하는 신호 경로와 중계기의 실제 방향이 반대인지 비교한다. 신호는 단순히 가까이 있다는 이유만으로 입력되지 않으므로 전원·배선·뒤쪽 입력을 확인한다. 중계기를 관측하지 않았다면 기존 중계기를 뒤집으라고 지시하지 않는다.",
+        "score": 2.0,
+        "retrievalMethod": "lexical",
+        "license": "CC BY-NC-SA 3.0",
+        "attribution": "Minecraft Wiki contributors",
+        "revision": 3889176
+      },
+      {
+        "id": "wiki_redstone_lamp",
+        "title": "램프가 켜지는 조건과 관측 한계",
+        "edition": "java",
+        "minecraftVersion": "1.21.10",
+        "category": "engineering",
+        "mechanic": "redstone_lamp",
+        "source": "https://minecraft.wiki/w/Redstone_Lamp",
+        "verifiedOn": "2026-11-18",
+        "text": "레드스톤 램프는 유효한 레드스톤 전원을 받으면 빛을 낸다. 기본 게임의 일반적인 고장 진단에서 램프 자체가 마모되어 고장 났다고 설명하지 않는다. 램프가 꺼져 있다면 실제 공급 전원·주변 블록과 배선 경로·입력 조건을 확인한다. 관측한 꺼짐 상태만으로 특정 배선이나 부품의 결함 위치를 확정하지 않는다.",
+        "score": 1.0,
+        "retrievalMethod": "lexical",
+        "license": "CC BY-NC-SA 3.0",
+        "attribution": "Minecraft Wiki contributors",
+        "revision": 3844060
+      }
+    ],
+    "llmStatus": "generated",
+    "limitations": [
+      "질문 시점의 스냅샷만 분석합니다.",
+      "레드스톤 신호는 0~15이며 이 학습은 OFF/ON으로 단순화합니다. 관측 범위 밖 배선·클록·순차 회로·업데이트 순서는 판정하지 않습니다.",
+      "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+    ],
+    "timings": {
+      "graphMs": 0.016199999663513154,
+      "rulesMs": 0.005599998985417187,
+      "retrievalMs": 1.2764999992214143,
+      "llmMs": 2079.092700005276,
+      "backendTotalMs": 2080.4812999995193
+    }
+  }
+}

@@ -7,6 +7,16 @@ from .models import ParsedRequest
 REDSTONE_ROLES = frozenset({"LEVER", "REDSTONE_WIRE", "REDSTONE_TORCH", "REPEATER", "COMPARATOR", "REDSTONE_LAMP"})
 
 
+def is_redstone_context(request: ParsedRequest) -> bool:
+    if request.structure is None:
+        return False
+    if request.redstone is not None:
+        return True
+    target = request.structure.target.block_id
+    target_is_component = any(block.block_id == target and block.role in REDSTONE_ROLES for block in request.structure.blocks)
+    return target_is_component or bool(request.structure.blocks) and all(block.role in REDSTONE_ROLES for block in request.structure.blocks)
+
+
 def expected_output(goal: str, a: bool, b: bool = False) -> bool:
     if goal == "NOT":
         return not a

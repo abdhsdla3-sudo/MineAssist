@@ -1,0 +1,14 @@
+{
+  "location": "%APPDATA%/.minecraft/mods/MineAssist.jar",
+  "modVersion": "0.28.3",
+  "sha256": "86ef04c7dd8b1da275bd28f75a40b94ec8f5d63b367fa44da9d51c808491009a",
+  "scannerContainsRedstoneRoles": false,
+  "hasRedstoneLessonCommand": false,
+  "hasRedstoneProbeCollector": false,
+  "backendManifestFileCount": 25,
+  "currentBuild": {
+    "sha256": "3a4fbab28f7a6f489888d5e81e83511f86601d3e63d61d3458997cc592b4a3ff",
+    "hasRedstoneLessonCommand": true,
+    "backendManifestFileCount": 56
+  }
+}

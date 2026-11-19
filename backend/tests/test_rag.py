@@ -6,7 +6,7 @@ import json
 from tempfile import TemporaryDirectory
 from pathlib import Path
 
-from mineassist_backend.rag import KnowledgeRetriever, load_documents, retrieval_query
+from mineassist_backend.rag import KnowledgeRetriever, load_documents, retrieval_query, retrieve_for_player
 
 
 class RetrievalTest(unittest.TestCase):
@@ -22,6 +22,24 @@ class RetrievalTest(unittest.TestCase):
                 self.assertEqual("CC BY-NC-SA 3.0", hit.to_dict()["license"])
                 self.assertGreater(hit.to_dict()["revision"], 0)
                 self.assertIn("minecraft.wiki", hit.document.source)
+
+    def test_game_logic_knowledge_is_retrievable_with_current_version_facts(self) -> None:
+        for question, category, expected in (("스폰 청크에 농장 지으면 계속 돌아가?", "basic", "wiki_chunk_loading"),
+                                              ("몬스터가 생성되는 밝기 조건이 뭐야?", "basic", "wiki_mob_spawning"),
+                                              ("땅에 떨어진 아이템은 언제 사라져?", "basic", "wiki_item_entity"),
+                                              ("레드스톤 틱이 뭐야?", "engineering", "wiki_redstone_tick_power"),
+                                              ("피스톤 준연결 때문에 혼자 켜져", "engineering", "wiki_quasi_connectivity"),
+                                              ("t 플립플롭 만들고 싶어", "engineering", "wiki_memory_circuit")):
+            with self.subTest(question=question):
+                hits = (retrieve_for_player(self.retriever, question, "minecraft:overworld") if category == "basic"
+                        else self.retriever.retrieve(question, category))
+                self.assertIn(expected, [hit.document.document_id for hit in hits])
+        chunk = next(doc for doc in self.documents if doc.document_id == "wiki_chunk_loading")
+        # Spawn chunks were removed in Java 1.21.9; the summary must not repeat the old always-loaded advice.
+        self.assertIn("1.21.9", chunk.text)
+        self.assertIn("제거", chunk.text)
+        spawning = next(doc for doc in self.documents if doc.document_id == "wiki_mob_spawning")
+        self.assertIn("블록 밝기가 0", spawning.text)
 
     def test_expanded_wiki_is_retrievable_and_links_to_recorded_revisions(self) -> None:
         manifest = json.loads((Path(__file__).resolve().parents[2] / "sources/wiki-import.json").read_text(encoding="utf-8"))

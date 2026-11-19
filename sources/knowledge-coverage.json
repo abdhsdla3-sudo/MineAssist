@@ -549,6 +549,833 @@
       "expected_prefixes": [
         "wiki_cave_warden"
       ]
+    },
+    {
+      "domain": "wiki_tick_time",
+      "question": "마크에서 틱이 뭐야? 하루는 몇 분이야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_tick_time"
+      ]
+    },
+    {
+      "domain": "wiki_random_tick",
+      "question": "멀리 가면 밀이 안 자라는 이유가 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_random_tick"
+      ]
+    },
+    {
+      "domain": "wiki_chunk_loading",
+      "question": "스폰 청크에 농장 지으면 계속 돌아가?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_chunk_loading"
+      ]
+    },
+    {
+      "domain": "wiki_block_update",
+      "question": "블록 업데이트가 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_block_update"
+      ]
+    },
+    {
+      "domain": "wiki_mob_spawning",
+      "question": "몬스터가 생성되는 밝기 조건이 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mob_spawning"
+      ]
+    },
+    {
+      "domain": "wiki_light_level",
+      "question": "횃불 몇 칸마다 놔야 몹이 안 나와?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_light_level"
+      ]
+    },
+    {
+      "domain": "wiki_damage_calc",
+      "question": "치명타는 어떻게 터져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_damage_calc"
+      ]
+    },
+    {
+      "domain": "wiki_item_entity",
+      "question": "땅에 떨어진 아이템은 언제 사라져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_item_entity"
+      ]
+    },
+    {
+      "domain": "wiki_breeding",
+      "question": "동물 번식하고 다시 번식하려면 얼마나 기다려?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_breeding"
+      ]
+    },
+    {
+      "domain": "wiki_monster_spawner",
+      "question": "스포너 부수지 않고 멈추는 방법은?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_monster_spawner"
+      ]
+    },
+    {
+      "domain": "wiki_status_effects",
+      "question": "상태 효과는 어디서 확인해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_status_effects"
+      ]
+    },
+    {
+      "domain": "wiki_health_regen",
+      "question": "피가 안 차는 이유가 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_health_regen"
+      ]
+    },
+    {
+      "domain": "wiki_daylight_cycle",
+      "question": "마크에서 낮은 몇 분이야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_daylight_cycle"
+      ]
+    },
+    {
+      "domain": "wiki_crop_farming",
+      "question": "밀 농사할 때 물은 몇 칸까지 닿아?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_crop_farming"
+      ]
+    },
+    {
+      "domain": "wiki_redstone_tick_power",
+      "question": "레드스톤 틱이 뭐야? 강한 신호랑 약한 신호 차이는?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_redstone_tick_power"
+      ]
+    },
+    {
+      "domain": "wiki_quasi_connectivity",
+      "question": "신호를 껐는데 피스톤이 계속 늘어나 있어",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_quasi_connectivity"
+      ]
+    },
+    {
+      "domain": "wiki_logic_gates",
+      "question": "레드스톤 xor 회로 어떻게 만들어?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_logic_gates"
+      ]
+    },
+    {
+      "domain": "wiki_clock_circuit",
+      "question": "레드스톤 클럭 회로 만드는 법",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_clock_circuit"
+      ]
+    },
+    {
+      "domain": "wiki_pulse_circuit",
+      "question": "레드스톤 신호를 짧게 한 번만 주고 싶어",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_pulse_circuit"
+      ]
+    },
+    {
+      "domain": "wiki_memory_circuit",
+      "question": "버튼 하나로 켜고 끄는 회로 만들고 싶어",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_memory_circuit"
+      ]
+    },
+    {
+      "domain": "wiki_button_signal",
+      "question": "나무 버튼이랑 돌 버튼 신호 차이",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_button_signal"
+      ]
+    },
+    {
+      "domain": "wiki_pressure_plate_signal",
+      "question": "감압판 종류별 차이가 뭐야?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_pressure_plate_signal"
+      ]
+    },
+    {
+      "domain": "wiki_target_block",
+      "question": "표적 블록 신호 세기는 어떻게 정해져?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_target_block"
+      ]
+    },
+    {
+      "domain": "wiki_daylight_detector",
+      "question": "밤에 자동으로 켜지는 가로등 만들기",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_daylight_detector"
+      ]
+    },
+    {
+      "domain": "wiki_sculk_sensor",
+      "question": "스컬크 감지기가 뭘 감지해?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_sculk_sensor"
+      ]
+    },
+    {
+      "domain": "wiki_redstone_block",
+      "question": "레드스톤 블록은 꺼지지 않아?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_redstone_block"
+      ]
+    },
+    {
+      "domain": "wiki_note_block",
+      "question": "소리 블록 악기는 어떻게 바꿔?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_note_block"
+      ]
+    },
+    {
+      "domain": "wiki_tripwire",
+      "question": "철사 덫 갈고리 몇 칸까지 연결돼?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_tripwire"
+      ]
+    },
+    {
+      "domain": "wiki_trapped_chest",
+      "question": "덫 상자 열면 신호가 나와?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_trapped_chest"
+      ]
+    },
+    {
+      "domain": "wiki_lightning_rod",
+      "question": "피뢰침 설치하면 집에 불 안 나?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_lightning_rod"
+      ]
+    },
+    {
+      "domain": "wiki_composter_signal",
+      "question": "퇴비통 쓰는 법 알려줘",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_composter_signal"
+      ]
+    },
+    {
+      "domain": "wiki_tnt_fuse",
+      "question": "TNT는 몇 초 뒤에 터져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_tnt_fuse"
+      ]
+    },
+    {
+      "domain": "wiki_slime_honey",
+      "question": "슬라임 블록이랑 꿀 블록 차이",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_slime_honey"
+      ]
+    },
+    {
+      "domain": "wiki_bubble_column",
+      "question": "물 엘리베이터 만드는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bubble_column"
+      ]
+    },
+    {
+      "domain": "wiki_detector_rail",
+      "question": "감지 레일은 언제 신호를 내?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_detector_rail"
+      ]
+    },
+    {
+      "domain": "wiki_activator_rail",
+      "question": "활성화 레일 용도가 뭐야?",
+      "mode": "engineering",
+      "expected_prefixes": [
+        "wiki_activator_rail"
+      ]
+    },
+    {
+      "domain": "wiki_copper_golem",
+      "question": "구리 골렘으로 아이템 정리하는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_copper_golem"
+      ]
+    },
+    {
+      "domain": "wiki_first_day",
+      "question": "마크 처음 시작하면 뭐부터 해야 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_first_day"
+      ]
+    },
+    {
+      "domain": "wiki_mining_strategy",
+      "question": "다이아 광질은 어떻게 하는 게 좋아?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mining_strategy",
+        "wiki_diamond_mining"
+      ]
+    },
+    {
+      "domain": "wiki_torch_use",
+      "question": "횃불 밝기가 얼마야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_torch_use"
+      ]
+    },
+    {
+      "domain": "wiki_shovel_use",
+      "question": "삽으로 흙길 만드는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_shovel_use"
+      ]
+    },
+    {
+      "domain": "wiki_hoe_use",
+      "question": "괭이로 뭘 할 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_hoe_use"
+      ]
+    },
+    {
+      "domain": "wiki_shears_use",
+      "question": "양털 죽이지 않고 얻는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_shears_use",
+        "wiki_sheep_wool"
+      ]
+    },
+    {
+      "domain": "wiki_flint_steel",
+      "question": "네더 차원문 불 붙이는 도구",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_flint_steel"
+      ]
+    },
+    {
+      "domain": "wiki_netherite_upgrade",
+      "question": "다이아 장비를 네더라이트로 바꾸려면?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_netherite_upgrade"
+      ]
+    },
+    {
+      "domain": "wiki_ladder_scaffold",
+      "question": "비계 쓰는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_ladder_scaffold"
+      ]
+    },
+    {
+      "domain": "wiki_smelting_fuel",
+      "question": "석탄 하나로 몇 개 구울 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_smelting_fuel"
+      ]
+    },
+    {
+      "domain": "wiki_ender_pearl_use",
+      "question": "엔더 진주 던지면 피해 받아?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_ender_pearl_use"
+      ]
+    },
+    {
+      "domain": "wiki_bundle_use",
+      "question": "꾸러미에 몇 개까지 들어가?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bundle_use"
+      ]
+    },
+    {
+      "domain": "wiki_spyglass_use",
+      "question": "망원경 만드는 재료",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_spyglass_use"
+      ]
+    },
+    {
+      "domain": "wiki_brush_archaeology",
+      "question": "수상한 모래 어떻게 파?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_brush_archaeology"
+      ]
+    },
+    {
+      "domain": "wiki_snow_golem",
+      "question": "눈 골렘 만드는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_snow_golem"
+      ]
+    },
+    {
+      "domain": "wiki_wolf_taming",
+      "question": "늑대 길들이는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_wolf_taming"
+      ]
+    },
+    {
+      "domain": "wiki_cat_taming",
+      "question": "크리퍼 막는 데 고양이 효과 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_cat_taming"
+      ]
+    },
+    {
+      "domain": "wiki_axolotl",
+      "question": "아홀로틀 어떻게 데려가?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_axolotl"
+      ]
+    },
+    {
+      "domain": "wiki_allay",
+      "question": "알레이는 뭘 해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_allay"
+      ]
+    },
+    {
+      "domain": "wiki_sniffer",
+      "question": "스니퍼 알 어디서 구해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_sniffer"
+      ]
+    },
+    {
+      "domain": "wiki_armadillo",
+      "question": "늑대 갑옷 재료 어디서 구해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_armadillo",
+        "wiki_wolf_taming"
+      ]
+    },
+    {
+      "domain": "wiki_camel",
+      "question": "낙타는 몇 명 탈 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_camel"
+      ]
+    },
+    {
+      "domain": "wiki_creaking",
+      "question": "크리킹이 안 죽어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_creaking"
+      ]
+    },
+    {
+      "domain": "wiki_silverfish",
+      "question": "돌 캐다가 좀벌레가 나왔어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_silverfish"
+      ]
+    },
+    {
+      "domain": "wiki_vindicator",
+      "question": "변명자 상대하는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_vindicator"
+      ]
+    },
+    {
+      "domain": "wiki_evoker",
+      "question": "불사의 토템 어디서 얻어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_evoker"
+      ]
+    },
+    {
+      "domain": "wiki_ravager",
+      "question": "파괴수 잡는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_ravager"
+      ]
+    },
+    {
+      "domain": "wiki_zombified_piglin",
+      "question": "좀비 피글린 때리면 다 몰려와?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_zombified_piglin"
+      ]
+    },
+    {
+      "domain": "wiki_husk_stray",
+      "question": "사막에서 낮에도 좀비가 안 타",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_husk_stray"
+      ]
+    },
+    {
+      "domain": "wiki_cave_spider",
+      "question": "폐광 거미가 독을 줘",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_cave_spider"
+      ]
+    },
+    {
+      "domain": "wiki_trial_spawner",
+      "question": "시련 생성기 다시 쓰려면 얼마나 기다려?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_trial_spawner"
+      ]
+    },
+    {
+      "domain": "wiki_wind_charge",
+      "question": "돌풍구로 뭘 할 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_wind_charge"
+      ]
+    },
+    {
+      "domain": "wiki_regeneration_potion",
+      "question": "재생 물약 재료가 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_regeneration_potion"
+      ]
+    },
+    {
+      "domain": "wiki_night_vision",
+      "question": "야간 투시 물약 만드는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_night_vision"
+      ]
+    },
+    {
+      "domain": "wiki_water_breathing",
+      "question": "물속에서 숨 안 막히게 하는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_water_breathing"
+      ]
+    },
+    {
+      "domain": "wiki_efficiency_ench",
+      "question": "효율 마법 부여 최대 몇 레벨이야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_efficiency_ench"
+      ]
+    },
+    {
+      "domain": "wiki_feather_falling",
+      "question": "낙하 피해 줄이는 마법 부여",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_feather_falling"
+      ]
+    },
+    {
+      "domain": "wiki_looting_ench",
+      "question": "몹 드롭 늘리는 마법 부여",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_looting_ench"
+      ]
+    },
+    {
+      "domain": "wiki_respiration_ench",
+      "question": "물속에서 숨 오래 참는 마법 부여",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_respiration_ench"
+      ]
+    },
+    {
+      "domain": "wiki_armor_points",
+      "question": "어떤 갑옷이 제일 좋아?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_armor_points"
+      ]
+    },
+    {
+      "domain": "wiki_tool_tiers",
+      "question": "곡괭이 등급별로 뭘 캘 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_tool_tiers"
+      ]
+    },
+    {
+      "domain": "wiki_axe_shield",
+      "question": "도끼로 방패 무력화 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_axe_shield"
+      ]
+    },
+    {
+      "domain": "wiki_sword_sweep",
+      "question": "검 휩쓸기 공격은 어떻게 해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_sword_sweep"
+      ]
+    },
+    {
+      "domain": "wiki_bow_crossbow",
+      "question": "활이랑 쇠뇌 차이가 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bow_crossbow"
+      ]
+    },
+    {
+      "domain": "wiki_bucket_use",
+      "question": "양동이로 뭘 뜰 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bucket_use"
+      ]
+    },
+    {
+      "domain": "wiki_fall_damage_rule",
+      "question": "몇 칸에서 떨어지면 데미지 받아?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_fall_damage_rule"
+      ]
+    },
+    {
+      "domain": "wiki_drowning_rule",
+      "question": "물속에서 숨 어떻게 채워?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_drowning_rule"
+      ]
+    },
+    {
+      "domain": "wiki_zombie_basic",
+      "question": "좀비가 문을 부술 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_zombie_basic"
+      ]
+    },
+    {
+      "domain": "wiki_spider_basic",
+      "question": "거미가 벽 타고 올라오는데 막는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_spider_basic"
+      ]
+    },
+    {
+      "domain": "wiki_slime_chunk",
+      "question": "슬라임볼 어디서 구해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_slime_chunk"
+      ]
+    },
+    {
+      "domain": "wiki_wither_summon",
+      "question": "위더 어떻게 소환해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_wither_summon"
+      ]
+    },
+    {
+      "domain": "wiki_stronghold_find",
+      "question": "요새 어떻게 찾아?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_stronghold_find"
+      ]
+    },
+    {
+      "domain": "wiki_potion_basics",
+      "question": "물약 지속 시간 늘리는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_potion_basics"
+      ]
+    },
+    {
+      "domain": "wiki_trading_basics",
+      "question": "주민 거래 목록 바꾸는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_trading_basics"
+      ]
+    },
+    {
+      "domain": "wiki_iron_golem",
+      "question": "철 골렘 만드는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_iron_golem"
+      ]
+    },
+    {
+      "domain": "wiki_boat_minecart",
+      "question": "얼음길에서 보트가 빨라?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_boat_minecart"
+      ]
+    },
+    {
+      "domain": "wiki_rail_basics",
+      "question": "레일 까는 법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_rail_basics"
+      ]
+    },
+    {
+      "domain": "wiki_bee_pollination",
+      "question": "벌 번식은 뭘로 해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bee_pollination"
+      ]
+    },
+    {
+      "domain": "wiki_freezing_rule",
+      "question": "가루눈에 빠지면 얼어 죽어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_freezing_rule"
+      ]
+    },
+    {
+      "domain": "wiki_turtle_scute",
+      "question": "거북 인갑은 어떻게 얻어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_turtle_scute"
+      ]
+    },
+    {
+      "domain": "wiki_dolphin_grace",
+      "question": "돌고래한테 물고기 주면 뭐 해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_dolphin_grace"
+      ]
+    },
+    {
+      "domain": "wiki_guardian_monument",
+      "question": "엘더 가디언 채굴 피로 대처법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_guardian_monument"
+      ]
+    },
+    {
+      "domain": "wiki_ancient_city",
+      "question": "고대 도시에서 워든 안 나오게 하려면?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_ancient_city"
+      ]
+    },
+    {
+      "domain": "wiki_experience_points",
+      "question": "경험치 빨리 모으는 방법",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_experience_points"
+      ]
+    },
+    {
+      "domain": "wiki_durability_rule",
+      "question": "곡괭이 내구도 어떻게 고쳐?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_durability_rule"
+      ]
+    },
+    {
+      "domain": "wiki_campfire_use",
+      "question": "모닥불로 고기 굽기",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_campfire_use"
+      ]
     }
   ]
 }

@@ -5,10 +5,12 @@ using System.IO;
 using System.IO.Compression;
 using System.Linq;
 using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
+using Microsoft.Win32;
 
 internal static class Installer
 {
@@ -48,8 +50,14 @@ internal static class Installer
                 using (Stream payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("MineAssist.Payload"))
                 {
                     string profile = Install(minecraft, game, payload, CheckLauncherClosed);
-                    var modelChoice = MessageBox.Show("AI 모델을 선택하세요.\n\n예: Qwen3 8B (기본, 모델 약 5.2GB)\n아니요: Qwen3 4B (가벼운 대안, 약 2.5GB)\n취소: AI 설치를 생략하고 기본 규칙·지식 답변 사용\n\n8B는 RAM 32GB·VRAM 12GB를 권장합니다. Ollama가 없으면 공식 앱도 내려받습니다. 인터넷과 약 15~20GB 여유 공간이 필요합니다. 실제 답변 생성 후 설정을 저장합니다.", Title,
-                        MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question);
+                    long ram = SystemSpecs.TotalRamBytes();
+                    long gpu = SystemSpecs.LargestGpuMemoryBytes();
+                    bool prefer8B = SystemSpecs.Recommend(ram, gpu) == SystemSpecs.Model8B;
+                    var modelChoice = MessageBox.Show("AI 모델을 선택하세요.\n\n" + SystemSpecs.Describe(ram, gpu) + " → " + (prefer8B ? "8B" : "4B") + " 권장\n\n"
+                        + "예: Qwen3 8B (답변 정확도 높음, 약 5.2GB, 그래픽 메모리 8GB 이상)" + (prefer8B ? " ← 권장" : "") + "\n"
+                        + "아니요: Qwen3 4B (가벼움, 약 2.5GB, 그래픽 메모리 8GB 미만이거나 그래픽 카드가 없는 PC)" + (prefer8B ? "" : " ← 권장") + "\n"
+                        + "취소: AI 설치를 생략하고 기본 규칙·지식 답변 사용\n\nOllama가 없으면 공식 앱도 내려받습니다. 인터넷과 약 15~20GB 여유 공간이 필요합니다. 실제 답변 생성 후 설정을 저장합니다.", Title,
+                        MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question, prefer8B ? MessageBoxDefaultButton.Button1 : MessageBoxDefaultButton.Button2);
                     string selectedModel = ModelForChoice(modelChoice);
                     if (selectedModel != null)
                     {
@@ -83,7 +91,7 @@ internal static class Installer
 
     internal static string ModelForChoice(DialogResult choice)
     {
-        return choice == DialogResult.Yes ? "qwen3:8b-q4_K_M" : choice == DialogResult.No ? "qwen3:4b-instruct-2507-q4_K_M" : null;
+        return choice == DialogResult.Yes ? SystemSpecs.Model8B : choice == DialogResult.No ? SystemSpecs.Model4B : null;
     }
 
     internal static string Install(string minecraft, string game, Stream payload, Action checkLauncherClosed)
@@ -289,4 +297,98 @@ internal static class Installer
             return File.Exists(target) && new FileInfo(target).Length == bytes.Length && File.ReadAllBytes(target).SequenceEqual(bytes);
         }
     }
+}
+
+/// <summary>Recommends a local model from this PC's memory. Both models stay selectable.</summary>
+internal static class SystemSpecs
+{
+    internal const string Model8B = "qwen3:8b-q4_K_M";
+    internal const string Model4B = "qwen3:4b-instruct-2507-q4_K_M";
+    private const long GiB = 1024L * 1024 * 1024;
+    // Measured with an 8,192-token context (docs/knowledge/MODEL_COMPARISON_2026-11-20.md): 8B used 6.3GB of
+    // GPU memory and 4B 3.9GB at similar speed, and 8B answered clearly better. Cards sold as 8GB can report
+    // slightly less, hence 7.5GiB.
+    private const long GpuFor8B = 15 * GiB / 2;
+    private const long RamFor8BWithoutGpuInfo = 16 * GiB;
+
+    internal static string Recommend(long ramBytes, long gpuBytes)
+    {
+        if (gpuBytes > 0) { return gpuBytes >= GpuFor8B ? Model8B : Model4B; }
+        // GPU memory unreadable: judge by system memory, since the model may then run largely on the CPU.
+        return ramBytes >= RamFor8BWithoutGpuInfo ? Model8B : Model4B;
+    }
+
+    internal static string Describe(long ramBytes, long gpuBytes)
+    {
+        return "이 PC: RAM " + (ramBytes > 0 ? Gb(ramBytes) : "확인 불가") + ", 그래픽 메모리 " + (gpuBytes > 0 ? Gb(gpuBytes) : "확인 불가");
+    }
+
+    private static string Gb(long bytes)
+    {
+        return Math.Round(bytes / (double)GiB).ToString("0") + "GB";
+    }
+
+    internal static long TotalRamBytes()
+    {
+        var status = new MemoryStatusEx { Length = (uint)Marshal.SizeOf(typeof(MemoryStatusEx)) };
+        return GlobalMemoryStatusEx(ref status) ? (long)status.TotalPhys : 0;
+    }
+
+    internal static long LargestGpuMemoryBytes()
+    {
+        long largest = 0;
+        try
+        {
+            using (var adapters = Registry.LocalMachine.OpenSubKey(@"SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}"))
+            {
+                if (adapters == null) { return 0; }
+                foreach (string name in adapters.GetSubKeyNames().Where(name => name.Length == 4 && name.All(char.IsDigit)))
+                {
+                    try
+                    {
+                        using (var adapter = adapters.OpenSubKey(name))
+                        {
+                            if (adapter == null) { continue; }
+                            largest = Math.Max(largest, ToBytes(adapter.GetValue("HardwareInformation.qwMemorySize")));
+                            largest = Math.Max(largest, ToBytes(adapter.GetValue("HardwareInformation.MemorySize")));
+                        }
+                    }
+                    catch (System.Security.SecurityException) { }
+                    catch (UnauthorizedAccessException) { }
+                }
+            }
+        }
+        catch (System.Security.SecurityException) { }
+        catch (UnauthorizedAccessException) { }
+        catch (IOException) { }
+        return largest;
+    }
+
+    internal static long ToBytes(object value)
+    {
+        if (value is long) { return (long)value; }
+        if (value is int) { return unchecked((uint)(int)value); }
+        var bytes = value as byte[];
+        if (bytes == null) { return 0; }
+        if (bytes.Length >= 8) { return BitConverter.ToInt64(bytes, 0); }
+        return bytes.Length >= 4 ? BitConverter.ToUInt32(bytes, 0) : 0;
+    }
+
+    [StructLayout(LayoutKind.Sequential)]
+    private struct MemoryStatusEx
+    {
+        public uint Length;
+        public uint MemoryLoad;
+        public ulong TotalPhys;
+        public ulong AvailPhys;
+        public ulong TotalPageFile;
+        public ulong AvailPageFile;
+        public ulong TotalVirtual;
+        public ulong AvailVirtual;
+        public ulong AvailExtendedVirtual;
+    }
+
+    [DllImport("kernel32.dll", SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    private static extern bool GlobalMemoryStatusEx(ref MemoryStatusEx buffer);
 }

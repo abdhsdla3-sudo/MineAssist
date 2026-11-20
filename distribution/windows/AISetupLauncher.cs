@@ -24,13 +24,16 @@ internal static class AISetupLauncher
             var browse = new Button { Left = 555, Top = 63, Width = 95, Text = "폴더 선택" };
             browse.Click += (sender, args) => { using (var picker = new FolderBrowserDialog()) { if (picker.ShowDialog() == DialogResult.OK) { folder.Text = picker.SelectedPath; } } };
             var model = new ComboBox { Left = 20, Top = 125, Width = 630, DropDownStyle = ComboBoxStyle.DropDownList };
-            model.Items.Add("Qwen3 8B · 개발 PC 사용 모델 · 약 5.2GB · RAM 32GB / VRAM 12GB 권장");
-            model.Items.Add("Qwen3 4B · 가벼운 대안 · 약 2.5GB · 답변 정확도에 한계");
-            model.SelectedIndex = 0;
+            long ram = SystemSpecs.TotalRamBytes();
+            long gpu = SystemSpecs.LargestGpuMemoryBytes();
+            bool prefer8B = SystemSpecs.Recommend(ram, gpu) == SystemSpecs.Model8B;
+            model.Items.Add("Qwen3 8B · 답변 정확도 높음 · 약 5.2GB · 그래픽 메모리 8GB 이상" + (prefer8B ? " · 이 PC 권장" : ""));
+            model.Items.Add("Qwen3 4B · 가벼움 · 약 2.5GB · 그래픽 메모리 8GB 미만 또는 그래픽 카드 없음" + (prefer8B ? "" : " · 이 PC 권장"));
+            model.SelectedIndex = prefer8B ? 0 : 1;
             var repair = new Button { Left = 20, Top = 255, Width = 270, Height = 38, Text = "Backend만 설치·복구 및 검사" };
             var ai = new Button { Left = 310, Top = 255, Width = 340, Height = 38, Text = "Backend 준비 + Ollama·모델 설치" };
             form.Controls.AddRange(new Control[] { new Label { Left = 20, Top = 15, Width = 630, Height = 40, Text = "Minecraft와 런처·Backend를 종료하세요.\n받은 파일의 폴더가 아니라 실제 Fabric 프로필의 게임 폴더를 선택하세요." }, folder, browse,
-                new Label { Left = 20, Top = 103, Width = 630, Text = "AI 모델 선택 (Backend만 검사할 때는 다운로드하지 않습니다)" }, model,
+                new Label { Left = 20, Top = 103, Width = 630, Text = "AI 모델 선택 · " + SystemSpecs.Describe(ram, gpu) + " (Backend만 검사할 때는 다운로드하지 않습니다)" }, model,
                 new Label { Left = 20, Top = 170, Width = 630, Height = 70, Text = "이 배포물의 MineAssist.jar가 선택한 폴더의 mods에 있어야 합니다.\nBackend·전용 Python을 설치하거나 복구합니다. Fabric은 따로 준비하세요.\nAI 설치는 인터넷과 약 15~20GB 여유 공간이 필요하며 설치 창에서 확인합니다.\n월드·다른 모드는 보관합니다. 별도의 Python 설치는 필요하지 않습니다." }, repair, ai });
             Action<bool> execute = installAI =>
             {
@@ -47,7 +50,7 @@ internal static class AISetupLauncher
                             Installer.CheckLauncherClosed();
                             string game = Path.GetFullPath(folder.Text);
                             Repair(game, Installer.CheckLauncherClosed);
-                            var start = Command(game, installAI, model.SelectedIndex == 0 ? "qwen3:8b-q4_K_M" : "qwen3:4b-instruct-2507-q4_K_M");
+                            var start = Command(game, installAI, model.SelectedIndex == 0 ? SystemSpecs.Model8B : SystemSpecs.Model4B);
                             if (!installAI) { start.RedirectStandardOutput = true; start.RedirectStandardError = true; start.CreateNoWindow = true; }
                             using (var process = Process.Start(start))
                             {

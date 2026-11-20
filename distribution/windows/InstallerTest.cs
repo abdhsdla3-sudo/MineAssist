@@ -15,6 +15,17 @@ internal static class InstallerTest
         Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.Yes) == "qwen3:8b-q4_K_M", "기본 AI 모델 8B 선택");
         Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.No) == "qwen3:4b-instruct-2507-q4_K_M", "4B 선택 유지");
         Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.Cancel) == null, "AI 설치 생략");
+        const long GiB = 1024L * 1024 * 1024;
+        Assert(SystemSpecs.Recommend(32 * GiB, 12 * GiB) == SystemSpecs.Model8B, "12GB 그래픽 메모리는 8B 권장");
+        Assert(SystemSpecs.Recommend(16 * GiB, 8 * GiB - 256L * 1024 * 1024) == SystemSpecs.Model8B, "8GB로 판매된 카드는 8B 권장");
+        Assert(SystemSpecs.Recommend(32 * GiB, 6 * GiB) == SystemSpecs.Model4B, "6GB 그래픽 메모리는 4B 권장");
+        Assert(SystemSpecs.Recommend(16 * GiB, 512L * 1024 * 1024) == SystemSpecs.Model4B, "내장 그래픽은 4B 권장");
+        Assert(SystemSpecs.Recommend(16 * GiB, 0) == SystemSpecs.Model8B && SystemSpecs.Recommend(8 * GiB, 0) == SystemSpecs.Model4B, "그래픽 메모리 확인 불가 시 RAM 기준");
+        Assert(SystemSpecs.ToBytes(12 * GiB) == 12 * GiB && SystemSpecs.ToBytes(unchecked((int)0x80000000)) == 0x80000000L
+            && SystemSpecs.ToBytes(BitConverter.GetBytes(12 * GiB)) == 12 * GiB && SystemSpecs.ToBytes(BitConverter.GetBytes(0x40000000u)) == GiB
+            && SystemSpecs.ToBytes("x") == 0, "레지스트리 메모리 값 변환");
+        Assert(SystemSpecs.Describe(32 * GiB, 0) == "이 PC: RAM 32GB, 그래픽 메모리 확인 불가", "사양 안내 문구");
+        Assert(SystemSpecs.TotalRamBytes() > 0, "RAM 확인");
         string root = Path.Combine(args[0], "한글 경로");
         string minecraft = Path.Combine(root, ".minecraft");
         string game = Path.Combine(root, "MineAssist");

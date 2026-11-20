@@ -5,7 +5,7 @@ import threading
 import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-from mineassist_backend.llm import LLMConfig, LLMUnavailableError, LLMTimeoutError, MAX_RESPONSE_BYTES, OllamaProvider, create_provider
+from mineassist_backend.llm import LLMConfig, LLMUnavailableError, LLMTimeoutError, MAX_RESPONSE_BYTES, OllamaProvider, clean_answer, create_provider
 
 
 class FakeOllamaHandler(BaseHTTPRequestHandler):
@@ -125,6 +125,12 @@ class LLMTest(unittest.TestCase):
     def test_disabled_status_does_not_probe(self) -> None:
         self.assertEqual("disabled", create_provider(LLMConfig()).status()["availability"])
         self.assertEqual([], FakeOllamaHandler.get_paths)
+
+    def test_answer_drops_markup_minecraft_cannot_render(self) -> None:
+        self.assertEqual("호퍼의 enabled 값이 false입니다.", clean_answer("호퍼의 `enabled` 값이 `false`입니다."))
+        self.assertEqual('{"a": "b"}', clean_answer('{"a": "`b`"}'))
+        with self.assertRaises(LLMUnavailableError):
+            clean_answer("``` ```")
 
     def test_invalid_or_incomplete_response(self) -> None:
         for result in (None, [], {"done": False}, {"done": True, "message": {"content": ""}}, {"done": True, "message": {"content": "\x00§\t"}}, {"error": "failure"}):

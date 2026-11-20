@@ -73,6 +73,13 @@ class ParserTest(unittest.TestCase):
         with self.assertRaises(RequestValidationError):
             parse_request(raw)
 
+    def test_non_object_structure_block_rejected(self) -> None:
+        for value in (0.5, None, "block", [], 1):
+            raw = engineering_request()
+            raw["structure"]["structureBlocks"][0] = value
+            with self.subTest(value=value), self.assertRaises(RequestValidationError):
+                parse_request(raw)
+
     def test_basic_rejects_structure_and_oversized_question(self) -> None:
         raw = engineering_request()
         raw["mode"] = "basic"

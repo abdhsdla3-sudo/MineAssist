@@ -206,6 +206,16 @@ class ServerTest(unittest.TestCase):
         self.assertEqual("engineering", payload["response"]["mode"])
         self.assertEqual("disabled", payload["response"]["llmStatus"])
 
+    def test_assist_internal_error_answers_and_frees_slot(self) -> None:
+        with patch("mineassist_backend.server.generate_response", side_effect=KeyError("bug")), \
+                patch.object(self.server.RequestHandlerClass, "log_error"):
+            status, payload = self.request("POST", "/assist", json.dumps(engineering_request()).encode("utf-8"))
+        self.assertEqual(HTTPStatus.INTERNAL_SERVER_ERROR, status)
+        self.assertEqual("internal_error", payload["code"])
+        self.assertNotIn("bug", payload["message"])
+        status, payload = self.request("POST", "/assist", json.dumps(engineering_request()).encode("utf-8"))
+        self.assertEqual(HTTPStatus.OK, status)
+
     def test_assist_rejects_busy_without_blocking(self) -> None:
         self.server.assistant_slots.acquire()
         self.server.assistant_slots.acquire()

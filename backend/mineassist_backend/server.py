@@ -6,6 +6,7 @@ import threading
 import socket
 import os
 import ipaddress
+import traceback
 from time import monotonic
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -189,6 +190,12 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                     result = operation()
             except cancellation.RequestCancelled:
                 self.close_connection = True
+                return
+            except Exception:  # noqa: BLE001
+                # A bug in analysis must still answer the game instead of dropping the connection.
+                # The traceback goes to the console only; the response never carries details or context.
+                self.log_error("assistant job failed:\n%s", traceback.format_exc())
+                self._send_error(HTTPStatus.INTERNAL_SERVER_ERROR, "internal_error", "Assistant failed to process the request")
                 return
             self._send_json(HTTPStatus.OK, result)
         finally:

@@ -31,7 +31,8 @@ def clean_answer(value: object) -> str:
     # Match Minecraft/Java's UTF-16 string limit, including supplementary characters.
     if not isinstance(value, str) or sum(2 if ord(character) > 0xFFFF else 1 for character in value) > MAX_ANSWER_CHARACTERS:
         raise LLMUnavailableError("LLM returned an invalid answer")
-    cleaned = "".join(character for character in value if character != "§" and (character.isprintable() or character == "\n")).strip()
+    # Minecraft chat shows Markdown code marks literally (e.g. `enabled`), so drop backticks too.
+    cleaned = "".join(character for character in value if character not in "§`" and (character.isprintable() or character == "\n")).strip()
     if not cleaned:
         raise LLMUnavailableError("LLM returned an empty answer after text validation")
     return cleaned

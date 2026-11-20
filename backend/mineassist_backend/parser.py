@@ -226,7 +226,9 @@ def _omission_count(value: dict[str, Any], key: str, path: str) -> int:
     return count
 
 
-def _parse_block(value: dict[str, Any], path: str, schema_version: int) -> BlockSnapshot:
+def _parse_block(value: Any, path: str, schema_version: int) -> BlockSnapshot:
+    # structureBlocks entries come straight from a JSON list; reject non-objects instead of crashing.
+    value = _as_object(value, path)
     position = _object(value, "position", path)
     state = _object(value, "state", path)
     raw_properties = _object(state, "properties", f"{path}.state")

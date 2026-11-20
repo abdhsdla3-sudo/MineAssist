@@ -20,6 +20,22 @@ class ResponseTest(unittest.TestCase):
     def setUp(self) -> None:
         self.retriever = KnowledgeRetriever(load_documents())
 
+    def test_concept_question_without_scanned_devices_answers_from_knowledge(self) -> None:
+        # In game a routed "레드스톤 틱이 뭐야?" scans the block under the player; nothing there is a device.
+        ground = {"role": "TARGET", "position": {"x": 0, "y": 63, "z": 0},
+                  "state": {"blockId": "minecraft:grass_block", "properties": {"snowy": "false"}}, "blockEntity": None}
+        payload = engineering_request()
+        payload["question"] = "레드스톤 틱이 뭐야?"
+        payload["structure"] = {"target": ground, "structureBlocks": []}
+        request = parse_request(payload)
+        result = generate_response(request, self.retriever, DisabledProvider())
+        self.assertEqual("concept_question", result.cause)
+        self.assertEqual("wiki_redstone_tick_power", result.sources[0].document.document_id)
+        self.assertNotIn("호퍼", result.answer + " ".join(result.suggestions))
+        prompt = json.loads(build_prompt(request, (), result.sources))
+        self.assertNotIn("player", prompt)
+        self.assertNotIn("structure", prompt)
+
     def test_ordinary_redstone_snapshot_has_ports_sources_and_useful_fallback(self) -> None:
         payload = redstone_request()
         payload.pop("redstone")

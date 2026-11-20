@@ -60,6 +60,19 @@ final class RedstoneLearningGameTest {
 			command(singleplayer, "ai logic explain");
 			context.waitFor(client -> MineAssistClientGameTest.chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("검사한 모든 입력 조합에서 목표 출력과 일치")), 1800);
 			context.takeScreenshot("mineassist-redstone-not-repaired");
+			// A routed redstone concept question asked while looking at the sky, with no device nearby, must still be answered.
+			context.runOnClient(client -> client.gui.getChat().clearMessages(true));
+			command(singleplayer, "tp @p 40.5 4 40.5 0 -90"); // away from the lesson circuit
+			context.waitTicks(3);
+			command(singleplayer, "ai ask 레드스톤 틱이 뭐야?");
+			context.waitFor(client -> MineAssistClientGameTest.chatMessages(client).stream()
+				.anyMatch(message -> message.content().getString().contains("원리 설명으로 답합니다")), 1800);
+			context.runOnClient(client -> {
+				if (MineAssistClientGameTest.chatMessages(client).stream().anyMatch(message -> message.content().getString().contains("바라보는 블록이 없습니다"))) {
+					throw new AssertionError("A routed concept question must not require a targeted block");
+				}
+			});
+			context.takeScreenshot("mineassist-redstone-concept-no-target");
 		}
 	}
 

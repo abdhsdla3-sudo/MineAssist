@@ -55,6 +55,11 @@ public final class EngineeringCommand {
 		}
 		long started = System.nanoTime();
 		StructureScanResult scanResult = WorldStructureScanner.scan(player);
+		if (accepted && scanResult.targetPosition().isEmpty()) {
+			// A routed concept question ("레드스톤 틱이 뭐야?") needs no target; scan where the player stands
+			// so the Backend can still answer from knowledge instead of the question being dropped.
+			scanResult = WorldStructureScanner.scanAt(player.level(), player.blockPosition().below());
+		}
 
 		if (BackendCommandSupport.isDebugEnabled()) {
 			source.sendSuccess(() -> Component.translatable("command.mineassist.engineering.header"), false);

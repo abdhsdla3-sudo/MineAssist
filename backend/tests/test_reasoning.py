@@ -35,6 +35,41 @@ class ReasoningTest(unittest.TestCase):
         valid = {**invalid, "explanation": "측정한 모든 조합이 일치하며 고장을 단정할 근거가 없습니다.", "nextQuestion": "관측 범위 밖 경로나 장시간 동작은 별도로 확인할 수 있습니다."}
         self.assertIn("일치", render_reasoning(valid, matching))
 
+    def test_incomplete_measurement_never_claims_the_goal_is_met(self) -> None:
+        # Seen in game: 0/2 NOT rows, yet the model copied "목표와 출력이 일치합니다".
+        payload = redstone_request("NOT", ())
+        payload["redstone"]["observations"] = []
+        request = parse_request(payload)
+        claim = {"explanation": "측정한 입력 조합에서 목표와 출력이 일치합니다.", "hypotheses": [], "nextQuestion": "다른 목표가 있나요?"}
+        with self.assertRaises(ReasoningValidationError):
+            render_reasoning(claim, request)
+        honest = {**claim, "explanation": "아직 측정하지 않은 입력 조합이 있어 목표 동작 충족 여부를 판단할 수 없습니다."}
+        self.assertIn("판단할 수 없습니다", render_reasoning(honest, request))
+
+        class Provider:
+            def generate_structured(self, system, user, schema, **kwargs):
+                self.system = system
+                return json.dumps(honest, ensure_ascii=False)
+        provider = Provider()
+        generate_response(request, KnowledgeRetriever(load_documents()), provider, llm_enabled=True)
+        self.assertIn("INCOMPLETE", provider.system)
+        self.assertNotIn("측정한 입력 조합에서 목표와 출력이 일치합니다", provider.system)
+
+    def test_table_matching_another_gate_gets_an_aligned_example(self) -> None:
+        # An AND goal that behaves like OR was rejected 1 in 3 live runs for blaming an unobserved torch.
+        class Provider:
+            def generate_structured(self, system, user, schema, **kwargs):
+                self.system = system
+                return json.dumps(plan(), ensure_ascii=False)
+        for goal, outputs, observed in (("AND", (False, True, True, True), "OR"), ("OR", (False, False, False, True), "AND")):
+            with self.subTest(goal=goal):
+                provider = Provider()
+                generate_response(parse_request(redstone_request(goal, outputs)), KnowledgeRetriever(load_documents()), provider, llm_enabled=True)
+                self.assertIn(f"matches {observed}, not the goal {goal}", provider.system)
+                example = json.loads(provider.system.split("aligned to these observations: ", 1)[1].split(" Hypotheses and predictions", 1)[0])
+                self.assertEqual([1, 2], example["hypotheses"][0]["evidenceRows"])
+                self.assertEqual(goal == "OR", example["hypotheses"][0]["test"]["predictedOutput"])
+
     def test_model_plan_renders_hypothesis_evidence_and_test_without_replacing_measurements(self) -> None:
         class Provider:
             def generate_structured(self, system, user, schema, **kwargs):

@@ -39,12 +39,14 @@ class RouterTest(unittest.TestCase):
                 self.assertEqual("basic", route_question(question).mode)
 
     def test_building_brewing_and_constructions_are_not_crafting_recipes(self) -> None:
-        for question in ("철 골렘 만드는 법", "눈 골렘 만드는 법", "야간 투시 물약 만드는 법", "물 엘리베이터 만드는 법", "삽으로 흙길 만드는 법"):
+        for question in ("철 골렘 만드는 법", "눈 골렘 만드는 법", "야간 투시 물약 만드는 법", "물 엘리베이터 만드는 법", "삽으로 흙길 만드는 법",
+                         "네더 차원문 만드는 법", "호퍼로 아이템 분류기 만드는 법"):
             with self.subTest(question=question):
                 self.assertNotEqual("recipe_question", route_question(question).reason)
         for question in ("횃불을 어떻게 만들어?", "호퍼 만드는 법", "철 골렘 제작법"):
             with self.subTest(question=question):
                 self.assertEqual("recipe_question", route_question(question).reason)
+        self.assertEqual("engineering", route_question("호퍼로 아이템 분류기 만드는 법").mode)
 
     def test_recipe_takes_precedence(self) -> None:
         self.assertEqual("basic", route_question("호퍼 제작법 알려줘").mode)

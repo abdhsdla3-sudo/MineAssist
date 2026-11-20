@@ -57,6 +57,27 @@ class RetrievalTest(unittest.TestCase):
         self.assertEqual(active, {doc.document_id for doc in wiki})
         self.assertTrue(all((doc.source, doc.revision) in revisions for doc in wiki))
 
+    def test_live_play_questions_reach_specific_evidence(self) -> None:
+        # Questions whose live answers were wrong or skipped on 2026-11-20.
+        armor = {hit.document.document_id for hit in retrieve_for_player(self.retriever, "철 갑옷 만드는 법", "minecraft:overworld")}
+        self.assertEqual({"game_recipe_iron_helmet", "game_recipe_iron_chestplate", "game_recipe_iron_leggings", "game_recipe_iron_boots"}, armor)
+        for question, dimension, expected in (("네더 차원문 만드는 법", "overworld", "wiki_nether_portal"),
+                                              ("차원문이 꺼졌는데 어떻게 돌아가?", "the_nether", "wiki_nether_portal"),
+                                              ("엔드 크리스탈 부수는 법", "the_end", "wiki_end_dragon"),
+                                              ("드래곤 잡고 집에 어떻게 가?", "the_end", "wiki_end_return"),
+                                              ("깊은 어둠에서 워든 나오면 어떻게 해?", "overworld", "wiki_cave_warden"),
+                                              ("용암을 만나면 어떻게 해야 돼?", "overworld", "wiki_cave_lava")):
+            with self.subTest(question=question):
+                hits = retrieve_for_player(self.retriever, question, "minecraft:" + dimension)
+                self.assertIn(expected, [hit.document.document_id for hit in hits])
+        for question, expected in (("레드스톤 틱이 뭐야?", "wiki_redstone_tick_power"), ("호퍼로 아이템 분류기 만드는 법", "wiki_item_sorter"),
+                                   ("레드스톤 AND 게이트 어떻게 만들어?", "wiki_logic_gates")):
+            with self.subTest(question=question):
+                hits = self.retriever.retrieve(question, "engineering")
+                self.assertEqual(expected, hits[0].document.document_id)
+                if "호퍼" not in question:
+                    self.assertFalse(any(hit.document.mechanic.startswith("hopper") for hit in hits))
+
     def test_wiki_attribution_rejects_incomplete_or_invalid_metadata(self) -> None:
         row = json.loads((Path(__file__).resolve().parents[2] / "knowledge/wiki_basic.json").read_text(encoding="utf-8"))[0]
         for patch in ({"license": "unknown"}, {"revision": True}, {"attribution": ""}, {"revision": -1}):

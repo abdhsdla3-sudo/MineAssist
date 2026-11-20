@@ -9246,12 +9246,18 @@
       "source": "https://ko.minecraft.wiki/w/%EB%AA%A8%EB%8B%A5%EB%B6%88",
       "revision": 98468,
       "scope": "Selected Java 1.21.10 mechanics, including compatible older concepts; not exhaustive runtime validation"
+    },
+    {
+      "id": "wiki_item_sorter",
+      "source": "https://minecraft.wiki/w/Hopper",
+      "revision": 3882525,
+      "scope": "Selected Java 1.21.10 mechanics, including compatible older concepts; not exhaustive runtime validation"
     }
   ],
   "expansion_summary": {
     "raw_articles": 488,
     "text_characters": 8428942,
-    "active_wiki_entries": 232,
+    "active_wiki_entries": 233,
     "curation_scope": "Review stable older concepts against target Java 1.21.10; exclude incompatible edition/version details."
   }
 }

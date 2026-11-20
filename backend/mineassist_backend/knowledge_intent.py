@@ -15,6 +15,8 @@ def is_harvest_question(question: str) -> bool:
 
 def is_loot_question(question: str) -> bool:
     compact = re.sub(r"\s+", "", question.casefold())
+    # "워든 나오면 어떻게 해?" asks how to handle a mob that appears, not what it drops.
+    compact = re.sub(r"나오면(?:어떻게|뭐해|뭘해|도망)", "", compact)
     return any(term in compact for term in ("드롭", "드랍", "전리품", "보상", "떨어뜨", "떨구", "뭐줘", "뭘줘", "무엇을줘", "안줘", "안줌", "나와", "나오", "나왔", "상자내용", "상자에뭐", "상자안에뭐", "어디서얻", "어디서구", "얻는법", "구하는법", "죽이면뭐", "잡으면뭐")) or bool(re.search(r"\b(loot|drops?)\b", question, re.I))
 
 

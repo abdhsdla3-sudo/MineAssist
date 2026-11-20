@@ -141,6 +141,13 @@ class KnowledgeRetriever:
             raise ValueError("Retrieval limit must be between 1 and 10")
         query = _normalize(question)
         recipe_mode = mechanic_prefix is None and category == "basic" and is_recipe_question(query)
+        if recipe_mode:
+            # "철 갑옷" names a set; recipes exist only per piece.
+            armor = re.search(r"(가죽|사슬|철|금|다이아몬드|다이아|네더라이트)\s*갑옷", query)
+            if armor:
+                material = "다이아몬드" if armor.group(1) == "다이아" else armor.group(1)
+                query += " " + " ".join(f"{material} {piece}" for piece in ("투구", "흉갑", "레깅스", "부츠"))
+                limit = max(limit, 4)
         candidates = tuple(document for document in self.documents if (document.edition, document.minecraft_version, document.category) == (edition, minecraft_version, category)
                            and (mechanic_prefix is None or document.mechanic.startswith(mechanic_prefix))
                            and (mechanics is None or document.mechanic in mechanics)
@@ -158,8 +165,10 @@ class KnowledgeRetriever:
             except EmbeddingUnavailableError:
                 query_vector = None
         hits = []
+        specificity: dict[str, int] = {}
         for document in candidates:
             score = 0
+            longest = 0
             for keyword in {_normalize(word) for word in document.keywords}:
                 # Korean particles attach to nouns; English short words need boundaries.
                 if re.search(r"[가-힣]", keyword):
@@ -167,6 +176,8 @@ class KnowledgeRetriever:
                 else:
                     matched = re.search(r"(?<![a-z0-9_])" + re.escape(keyword) + r"(?![a-z0-9_])", query) is not None
                 score += int(matched)
+                longest = max(longest, len(keyword) if matched else 0)
+            specificity[document.document_id] = longest
             if score and document.mechanic in BULK_MECHANICS:
                 if document.mechanic.startswith("loot_"):
                     # Prefer the named loot owner over an unrelated table whose
@@ -191,7 +202,10 @@ class KnowledgeRetriever:
             if any(word in query for word in ("작업대", "제작대", "판자", "원목")):
                 return self.retrieve(question, category, edition=edition, minecraft_version=minecraft_version, limit=limit, mechanic_prefix="crafting")
             return ()
-        return tuple(sorted(hits, key=lambda hit: (-hit.score, hit.document.mechanic in BULK_MECHANICS, hit.document.document_id))[:limit])
+        # On equal scores the longer matched keyword is the more specific subject
+        # ("레드스톤 틱" over a generic "레드스톤").
+        return tuple(sorted(hits, key=lambda hit: (-hit.score, hit.document.mechanic in BULK_MECHANICS,
+                                                   -specificity[hit.document.document_id], hit.document.document_id))[:limit])
 
 
 def retrieval_query(question: str, finding_codes: tuple[str, ...] = (), *, player_dimension: str | None = None) -> str:

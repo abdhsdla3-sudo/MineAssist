@@ -34,8 +34,10 @@ MineAssist/
 │  ├─ rag/
 │  └─ llm/
 ├─ knowledge/               (출처 포함 UTF-8 한국어 지식)
-├─ evaluation/              (평가 단계)
-├─ docs/
+├─ sources/                 (지식 출처 목록, 실사용 질문 채점 기준)
+├─ tools/                   (빌드·지식 수집·실측 평가 스크립트)
+├─ distribution/            (Windows 설치기·AI 설치 도우미·삭제 프로그램)
+├─ docs/                    (과거 기록은 docs/history/)
 ├─ PROJECT_CONTEXT.md
 └─ README.md
 ```

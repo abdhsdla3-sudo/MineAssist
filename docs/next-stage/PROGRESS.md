@@ -84,7 +84,7 @@ mod 0.28.3 / Backend 0.19.2 / Minecraft Java Edition 1.21.10을 유지한다.
 
 ## 이전 개발 기록
 
-2026-10-24~25 구현 기록. 사용자 지시대로 mod 0.28.3 / Backend 0.19.2 / MC Java 1.21.10을 유지한다. 기존 태그와 VERIFICATION.md의 과거 검증/hash는 이번 배포물의 증거로 사용하지 않는다.
+2026-10-24~25 구현 기록. 사용자 지시대로 mod 0.28.3 / Backend 0.19.2 / MC Java 1.21.10을 유지한다. 기존 태그와 docs/history/VERIFICATION_2026-10-24.md의 과거 검증/hash는 이번 배포물의 증거로 사용하지 않는다.
 
 ## 구현 상태
 
@@ -150,7 +150,7 @@ native 배치 fixture는 호퍼/빈 공간·상자 상태·보유품 검사다. 
 - JAR SHA-256: `6432355EC6441000C51250CD69152EDED37145FB9A56C94641C074C3B6FF6EAD`.
 - Backend ZIP: `build/distributions/mineassist-backend-0.19.2.zip`, 47,657 bytes.
 - ZIP SHA-256: `D451F4BA82710B5933621CDA23E80A7139D12E8D5A2EEB6026BC738A3835DCBE`.
-- 로컬 실행 증거: `fabric/build/verification-next-stage/`, `build/final-next-stage-check.log`, `build/final-offline-gametest.log`. build 산출물·테스트 월드·스크린샷은 Git 제외이며 clean 시 삭제될 수 있다.
+- 로컬 실행 증거: 스크린샷·게임 로그(`fabric/build/verification-next-stage/`)는 2026-11-20 정리 때 저장소 밖 `MineAssist-보관/fabric-build-이전자료/`로 옮겼다. 당시 실행 로그 `build/final-next-stage-check.log`, `build/final-offline-gametest.log`는 같은 정리에서 삭제했다. Git에는 포함하지 않는다.
 
 ## 2026-11-20 생존 지식·이전 버전 호환성 보완
 

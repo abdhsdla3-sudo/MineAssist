@@ -10,7 +10,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를
 - [설치와 첫 실행 안내](GETTING_STARTED.md)
 - Windows x64 간편 설치 EXE와 기존 JAR/Backend ZIP 수동 설치를 제공합니다.
 - [다음 업데이트 구현 상태·검증·남은 범위](docs/next-stage/PROGRESS.md): 명칭/help, Backend ZIP·자동 실행, catalog 미리보기와 건설 검사 기반. 단계별 건설 전체는 아직 미완성입니다.
-- [v0.28.3 검증 범위와 남은 한계](VERIFICATION.md)
+- [v0.28.3 첫 배포 검증 기록(2026-10-24)](docs/history/VERIFICATION_2026-10-24.md)
 - Fabric Loader 0.17.3
 - Fabric API 0.136.0+1.21.10
 - Fabric 기반 프로젝트 구성

@@ -50,14 +50,7 @@ internal static class Installer
                 using (Stream payload = Assembly.GetExecutingAssembly().GetManifestResourceStream("MineAssist.Payload"))
                 {
                     string profile = Install(minecraft, game, payload, CheckLauncherClosed);
-                    long ram = SystemSpecs.TotalRamBytes();
-                    long gpu = SystemSpecs.LargestGpuMemoryBytes();
-                    bool prefer8B = SystemSpecs.Recommend(ram, gpu) == SystemSpecs.Model8B;
-                    var modelChoice = MessageBox.Show("AI 모델을 선택하세요.\n\n" + SystemSpecs.Describe(ram, gpu) + " → " + (prefer8B ? "8B" : "4B") + " 권장\n\n"
-                        + "예: Qwen3 8B (답변 정확도 높음, 약 5.2GB, 그래픽 메모리 8GB 이상)" + (prefer8B ? " ← 권장" : "") + "\n"
-                        + "아니요: Qwen3 4B (가벼움, 약 2.5GB, 그래픽 메모리 8GB 미만이거나 그래픽 카드가 없는 PC)" + (prefer8B ? "" : " ← 권장") + "\n"
-                        + "취소: AI 설치를 생략하고 기본 규칙·지식 답변 사용\n\nOllama가 없으면 공식 앱도 내려받습니다. 인터넷과 약 15~20GB 여유 공간이 필요합니다. 실제 답변 생성 후 설정을 저장합니다.", Title,
-                        MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question, prefer8B ? MessageBoxDefaultButton.Button1 : MessageBoxDefaultButton.Button2);
+                    var modelChoice = AskModel(SystemSpecs.TotalRamBytes(), SystemSpecs.LargestGpuMemoryBytes());
                     string selectedModel = ModelForChoice(modelChoice);
                     if (selectedModel != null)
                     {
@@ -87,6 +80,17 @@ internal static class Installer
                 return 1;
             }
         }
+    }
+
+    internal static DialogResult AskModel(long ram, long gpu)
+    {
+        bool prefer8B = SystemSpecs.Recommend(ram, gpu) == SystemSpecs.Model8B;
+        return MessageBox.Show("AI 모델을 선택하세요.\n\n" + SystemSpecs.Describe(ram, gpu) + " → " + (prefer8B ? "8B" : "4B") + " 권장\n\n"
+            + "예: Qwen3 8B · 답변 정확도 높음 · 약 5.2GB" + (prefer8B ? "  ← 권장" : "") + "\n"
+            + "아니요: Qwen3 4B · 가벼움 · 약 2.5GB" + (prefer8B ? "" : "  ← 권장") + "\n"
+            + "취소: AI 설치 생략 (기본 규칙·지식 답변만 사용)\n\n"
+            + "그래픽 메모리 8GB 이상이면 8B, 그보다 작거나\n그래픽 카드가 없으면 4B를 권장합니다.\n\nOllama가 없으면 공식 앱도 내려받습니다. 인터넷과 약 15~20GB 여유 공간이 필요합니다. 실제 답변 생성 후 설정을 저장합니다.", Title,
+            MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question, prefer8B ? MessageBoxDefaultButton.Button1 : MessageBoxDefaultButton.Button2);
     }
 
     internal static string ModelForChoice(DialogResult choice)

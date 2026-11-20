@@ -163,7 +163,8 @@ class OllamaProvider:
         }
         if schema is not None:
             payload["format"] = schema
-        if self.config.model in {"qwen3:8b", "qwen3:8b-q4_K_M"}:
+        if self.config.model in {"qwen3:8b", "qwen3:8b-q4_K_M"} or self.config.model.startswith("qwen3.5:"):
+            # Qwen3.5 thinks by default too; thinking would consume the 512-token answer budget.
             # Keep the output budget for the user-visible plan and JSON fields.
             payload["think"] = False
         request = Request(

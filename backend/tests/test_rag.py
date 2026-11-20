@@ -57,6 +57,13 @@ class RetrievalTest(unittest.TestCase):
         self.assertEqual(active, {doc.document_id for doc in wiki})
         self.assertTrue(all((doc.source, doc.revision) in revisions for doc in wiki))
 
+    def test_nether_fortress_phrase_shadows_the_stronghold_keyword(self) -> None:
+        nether = [hit.document.document_id for hit in retrieve_for_player(self.retriever, "네더 요새는 어떻게 찾아?", "minecraft:the_nether")]
+        self.assertIn("wiki_fortress_use", nether)
+        self.assertNotIn("wiki_stronghold_find", nether)
+        overworld = [hit.document.document_id for hit in retrieve_for_player(self.retriever, "요새는 어떻게 찾아?", "minecraft:overworld")]
+        self.assertEqual("wiki_stronghold_find", overworld[0])
+
     def test_live_play_questions_reach_specific_evidence(self) -> None:
         # Questions whose live answers were wrong or skipped on 2026-11-20.
         armor = {hit.document.document_id for hit in retrieve_for_player(self.retriever, "철 갑옷 만드는 법", "minecraft:overworld")}

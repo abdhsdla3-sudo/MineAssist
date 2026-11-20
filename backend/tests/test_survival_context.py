@@ -126,5 +126,26 @@ class SurvivalContextTest(unittest.TestCase):
                 self.assertFalse((root / "knowledge.json").exists())
 
 
+
+class UnverifiedSufficiencyTest(unittest.TestCase):
+    def test_claims_of_already_having_materials_are_dropped(self) -> None:
+        from mineassist_backend.survival import drop_unverified_sufficiency
+        answer = "철 블록 4개를 T자로 놓습니다. 현재 보유한 제작 재료가 충분하므로, 즉시 제작할 수 있습니다."
+        self.assertEqual("철 블록 4개를 T자로 놓습니다.", drop_unverified_sufficiency(answer))
+        general = "침대는 양털 3개와 판자 3개로 바로 만들 수 있습니다."
+        self.assertEqual(general, drop_unverified_sufficiency(general))
+
+
+class EndTripSuppliesTest(unittest.TestCase):
+    def test_missing_torches_are_not_flagged_for_an_end_trip(self) -> None:
+        from mineassist_backend.readiness import describe_supplies
+        from tests.fixtures import player_context
+        payload = {"schemaVersion": 3, "mode": "basic", "question": "q", "player": player_context(), "structure": None}
+        payload["player"]["supplies"] = {"consumableFoodCount": 5, "usablePickaxeCount": 1, "torchCount": 0, "hasLowDurabilityPickaxe": False}
+        player = parse_request(payload).player
+        self.assertIn("횃불", " ".join(describe_supplies(player, "동굴 가도 돼?")[1]))
+        self.assertNotIn("횃불", " ".join(describe_supplies(player, "엔드 가려면 뭐 준비해야 돼?")[1]))
+
+
 if __name__ == "__main__":
     unittest.main()

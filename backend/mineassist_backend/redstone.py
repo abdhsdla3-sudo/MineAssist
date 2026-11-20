@@ -72,7 +72,7 @@ def explanation_is_grounded(answer: str, request: ParsedRequest) -> bool:
     """Reject obvious repairs of nonexistent parts, not a general factuality proof."""
     observed = {block.role for block in request.structure.blocks}
     # A real recurring error: vanilla lamps do not have an intrinsic wear/failure state.
-    for match in re.finditer(r"(?:램프(?:\s*자체)?(?:가|의)?\s*(?:고장|마모|불량)|lamp\s+(?:itself\s+)?(?:is\s+)?(?:broken|faulty|worn))", answer.casefold()):
+    for match in re.finditer(r"(?:램프(?:\s*자체)?(?:가|의)?\s*(?:고장|마모|불량)|램프\s*자체(?:의|에)?\s*(?:문제|결함|이상)|lamp\s+(?:itself\s+)?(?:is\s+)?(?:broken|faulty|worn))", answer.casefold()):
         following = answer[match.end():match.end() + 24]
         if not any(negation in following for negation in ("아니", "않", "없", "단정하지")):
             return False
@@ -82,5 +82,8 @@ def explanation_is_grounded(answer: str, request: ParsedRequest) -> bool:
         for role, aliases in names.items():
             if role not in observed and any(alias in sentence for alias in aliases):
                 if any(action in sentence for action in ("방향", "잠금", "재배치", "고장", "점검", "확인", "문제")) and "추가" not in sentence:
+                    # "횃불 고장의 증거가 아닙니다" denies the fault; only an asserted one is unsupported.
+                    if re.search(r"(?:" + "|".join(aliases) + r").{0,12}(?:고장|문제).{0,12}(?:아니|아닙|않|없|단정하지)", sentence):
+                        continue
                     return False
     return True

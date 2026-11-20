@@ -166,15 +166,24 @@ class KnowledgeRetriever:
                 query_vector = None
         hits = []
         specificity: dict[str, int] = {}
+        # A Korean phrase in the question that names another document ("네더 요새") shadows the
+        # shorter keyword inside it ("요새" = stronghold), so the shorter one does not match there.
+        phrases = {keyword for document in candidates for keyword in map(_normalize, document.keywords)
+                   if " " in keyword and re.search(r"[가-힣]", keyword) and keyword in query}
         for document in candidates:
             score = 0
             longest = 0
-            for keyword in {_normalize(word) for word in document.keywords}:
+            own = {_normalize(word) for word in document.keywords}
+            for keyword in own:
                 # Korean particles attach to nouns; English short words need boundaries.
                 if re.search(r"[가-힣]", keyword):
                     matched = bool(re.search(r"(?<![가-힣])" + re.escape(keyword) + r"(?:으로|에서|을|를|이|가|은|는|의|도|에|로)?(?=$|\s|[?!.]|어디|어떻게|얼마|뭐|많|캐|캘|이면)", query)) if len(keyword) == 1 else keyword in query
                 else:
                     matched = re.search(r"(?<![a-z0-9_])" + re.escape(keyword) + r"(?![a-z0-9_])", query) is not None
+                if matched and re.search(r"[가-힣]", keyword):
+                    shadows = [phrase for phrase in phrases if phrase not in own and keyword in phrase and keyword != phrase]
+                    if shadows and all(keyword not in query.replace(phrase, " ") for phrase in shadows):
+                        matched = False
                 score += int(matched)
                 longest = max(longest, len(keyword) if matched else 0)
             specificity[document.document_id] = longest

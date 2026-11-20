@@ -40,6 +40,17 @@ def explanation_is_grounded(answer: str) -> bool:
     return not any(re.search(pattern, answer) for pattern in unsupported)
 
 
+UNVERIFIED_SUFFICIENCY = re.compile(r"(?:재료|자원)[^.!?\n]{0,6}충분|(?:바로|즉시)\s*(?:제작|만들)[^.!?\n]{0,4}수\s*있|조건을\s*충족하므로")
+
+
+def drop_unverified_sufficiency(answer: str) -> str:
+    """Remove "you already have enough materials" sentences: the model repeatedly asserted it without the items."""
+    sentences = re.split(r"(?<=[.!?])\s+", answer.strip())
+    kept = [sentence for sentence in sentences
+            if not (UNVERIFIED_SUFFICIENCY.search(sentence) and re.search(r"현재|보유|가진|갖고", sentence))]
+    return " ".join(kept) if kept else answer
+
+
 def retrieval_hints(question: str, current_dimension: str) -> str:
     if is_recipe_question(question):
         return ""

@@ -25,15 +25,32 @@ def plan() -> dict:
 class ReasoningTest(unittest.TestCase):
     def test_intrinsic_lamp_failure_and_repairs_of_a_matching_circuit_are_rejected(self) -> None:
         value = plan()
-        value["hypotheses"][0]["alternative"] = "레드스톤 램프 자체가 고장났을 수 있습니다."
+        value["explanation"] = "레드스톤 램프 자체가 고장났을 수 있습니다."
         with self.assertRaises(ReasoningValidationError):
             render_reasoning(value, parse_request(redstone_request()))
+        value = plan()
+        value["hypotheses"][0]["cause"] = "출력이 꺼진 것은 램프 자체의 문제일 수 있습니다."
+        with self.assertRaises(ReasoningValidationError):
+            render_reasoning(value, parse_request(redstone_request()))
+        # An ungrounded side alternative is replaced instead of discarding the whole grounded diagnosis.
+        value = plan()
+        value["hypotheses"][0]["alternative"] = "램프가 고장남"
+        rendered = render_reasoning(value, parse_request(redstone_request()))
+        self.assertNotIn("고장", rendered)
+        self.assertIn("관측 범위 밖", rendered)
         matching = parse_request(redstone_request(outputs=(False, True, True, True)))
         invalid = {"explanation": "출력이 맞지만 중계기가 잘못 설치되었을 수 있습니다.", "hypotheses": [], "nextQuestion": "중계기를 다시 설치해 주세요."}
         with self.assertRaises(ReasoningValidationError):
             render_reasoning(invalid, matching)
         valid = {**invalid, "explanation": "측정한 모든 조합이 일치하며 고장을 단정할 근거가 없습니다.", "nextQuestion": "관측 범위 밖 경로나 장시간 동작은 별도로 확인할 수 있습니다."}
         self.assertIn("일치", render_reasoning(valid, matching))
+
+    def test_denying_a_fault_of_an_unobserved_torch_is_grounded(self) -> None:
+        from mineassist_backend.redstone import explanation_is_grounded
+        request = parse_request(redstone_request("NOT", (False, True)))
+        self.assertTrue(explanation_is_grounded("반전 동작이 없음을 나타내며, 횃불 고장의 증거가 아닙니다.", request))
+        self.assertFalse(explanation_is_grounded("횃불이 고장났습니다.", request))
+        self.assertFalse(explanation_is_grounded("횃불 방향을 점검하세요.", request))
 
     def test_incomplete_measurement_never_claims_the_goal_is_met(self) -> None:
         # Seen in game: 0/2 NOT rows, yet the model copied "목표와 출력이 일치합니다".

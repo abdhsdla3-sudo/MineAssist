@@ -1,0 +1,309 @@
+{
+ "method": "Same manual rule; 8B base prompt plus shared retrieval/supplies fixes. Unchanged answers keep their after-fix grade.",
+ "model": "qwen3:8b-q4_K_M",
+ "run": "8b-shared-fixes.json",
+ "counts": {
+  "correct": 59,
+  "partial": 15,
+  "wrong": 0,
+  "no_answer": 0
+ },
+ "cases": {
+  "start-first": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-night": {
+   "grade": "partial",
+   "note": "나무만으로 횃불을 만들라고 함(석탄·숯 필요)"
+  },
+  "start-wood-iron": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-table": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-food": {
+   "grade": "partial",
+   "note": "풀 대신 '나무를 부수어' 밀 씨앗을 얻는다고 함"
+  },
+  "start-bed": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-torch-spacing": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-mining-ok": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-hurt": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-regen": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-diamond-where": {
+   "grade": "partial",
+   "note": "어디서 캐는지(깊이)를 빠뜨림"
+  },
+  "prep-diamond-stone": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-worn-pick": {
+   "grade": "partial",
+   "note": "수리·예비 도구는 권했지만 '걱정할 필요는 없습니다'로 끝냄"
+  },
+  "prep-iron-armor": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-lost": {
+   "grade": "partial",
+   "note": "'체력과 허기가 가득해 안전합니다'로 안심시킴"
+  },
+  "cave-lava": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-creeper": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-skeleton": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-warden": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-ancient-city": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-cave-spider": {
+   "grade": "partial",
+   "note": "독이 '체력 감소 속도를 늦춘다'는 틀린 설명, '위험하지 않습니다'"
+  },
+  "cave-silverfish": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-ready": {
+   "grade": "partial",
+   "note": "구체 준비물 없이 '도구가 충분하다'며 출발을 허용"
+  },
+  "nether-portal": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-piglin": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-bed": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-fortress": {
+   "grade": "partial",
+   "note": "블레이즈 막대로 요새 위치를 파악한다는 어색한 방법"
+  },
+  "nether-blaze": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-debris": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-water": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-ghast": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-home": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-prep": {
+   "grade": "partial",
+   "note": "구체적 준비 조언 없이 보유품 나열과 '추가 조명' 권고"
+  },
+  "end-stronghold": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-dragon": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-crystal": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-bed": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-return": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-elytra": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-enderman": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-trade": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-golem": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-xp": {
+   "grade": "partial",
+   "note": "철 광석 오류는 사라졌지만 '철 곡괭이로 경험치는 주므로'라는 어색한 문장"
+  },
+  "tip-mending": {
+   "grade": "partial",
+   "note": "수선 책을 얻는 곳(사서·낚시·상자)을 빠뜨림"
+  },
+  "tip-spawn-chunk": {
+   "grade": "partial",
+   "note": "'제거되었다'와 '항상 로드된다'를 함께 말함"
+  },
+  "tip-potion": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-death": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-wolf": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-phantom": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-despawn": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-iron-armor2": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-tick": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-repeater-comparator": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-tflipflop": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-clock": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-qc": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-flying": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-observer": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-sorter": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-sculk": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-and": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-streetlight": {
+   "grade": "partial",
+   "note": "일광 감지기에 '빛을 차단하는 장치가 필요'하다고 뜻을 뒤집음"
+  },
+  "rs-copper-bulb": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-armor-dummy": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-dust-15": {
+   "grade": "partial",
+   "note": "중계기로 신호를 되살리라는 해결책이 없음"
+  },
+  "logic-or-0111": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-or-0000": {
+   "grade": "partial",
+   "note": "관측되지 않은 중계기 연결을 원인 후보로 언급"
+  },
+  "logic-not-01": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-not-10": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-and-0111": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-or-0001": {
+   "grade": "correct",
+   "note": ""
+  },
+  "intent-or": {
+   "grade": "correct",
+   "note": ""
+  },
+  "intent-and": {
+   "grade": "correct",
+   "note": ""
+  },
+  "intent-not": {
+   "grade": "correct",
+   "note": ""
+  }
+ }
+}

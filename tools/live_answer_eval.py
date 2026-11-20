@@ -19,7 +19,7 @@ PROJECT = Path(sys.argv[1])
 OUT = Path(sys.argv[2])
 ONLY = sys.argv[3] if len(sys.argv) > 3 else None
 PORT = 8799
-MODEL = "qwen3:8b-q4_K_M"
+MODEL = os.environ.get("MINEASSIST_EVAL_MODEL", "qwen3:8b-q4_K_M")
 BASE = f"http://127.0.0.1:{PORT}"
 
 # ---------------------------------------------------------------- player states
@@ -216,7 +216,8 @@ def run_case(cid, area, question, build_request):
     return {"case": cid, "area": area, "question": question, "mode": route["mode"], "outcome": classify(response),
             "client_timeout_65s": elapsed > 65, "seconds": elapsed, "answer": response["answer"],
             "sources": [source["id"] for source in response.get("sources", [])],
-            "limitations": response.get("limitations", []), "reasoning": response.get("reasoning")}
+            "limitations": response.get("limitations", []), "reasoning": response.get("reasoning"),
+            "timings": response.get("timings")}
 
 def main():
     env = dict(os.environ, MINEASSIST_LLM_PROVIDER="ollama", MINEASSIST_LLM_MODEL=MODEL,

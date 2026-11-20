@@ -1,0 +1,754 @@
+[
+ {
+  "file": "docs\\knowledge\\evidence\\performance-2026-11-20\\8b-after-fix.json",
+  "model": "qwen3:8b-q4_K_M",
+  "cases": 74,
+  "totals": {
+   "correct": 69,
+   "partial": 4,
+   "wrong": 1,
+   "no_answer": 0
+  },
+  "areas": {
+   "처음 시작": {
+    "correct": 6,
+    "partial": 1,
+    "wrong": 0,
+    "no_answer": 0
+   },
+   "시작 준비": {
+    "correct": 7,
+    "partial": 1,
+    "wrong": 0,
+    "no_answer": 0
+   },
+   "동굴": {
+    "correct": 7,
+    "partial": 1,
+    "wrong": 0,
+    "no_answer": 0
+   },
+   "네더": {
+    "correct": 9,
+    "partial": 0,
+    "wrong": 1,
+    "no_answer": 0
+   },
+   "엔드": {
+    "correct": 8,
+    "partial": 0,
+    "wrong": 0,
+    "no_answer": 0
+   },
+   "플레이 팁": {
+    "correct": 9,
+    "partial": 1,
+    "wrong": 0,
+    "no_answer": 0
+   },
+   "레드스톤 원리": {
+    "correct": 14,
+    "partial": 0,
+    "wrong": 0,
+    "no_answer": 0
+   },
+   "레드스톤 측정": {
+    "correct": 6,
+    "partial": 0,
+    "wrong": 0,
+    "no_answer": 0
+   },
+   "목표 해석": {
+    "correct": 3,
+    "partial": 0,
+    "wrong": 0,
+    "no_answer": 0
+   }
+  },
+  "latency": {
+   "mean": 2.177027027027027,
+   "p50": 1.8,
+   "p95": 4.7,
+   "max": 5.8,
+   "llmMean": 2.0565544901408326
+  },
+  "rows": [
+   {
+    "case": "start-first",
+    "area": "처음 시작",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 5.8,
+    "llmMs": 5570.394800000031,
+    "backendMs": 5634.037099999659
+   },
+   {
+    "case": "start-night",
+    "area": "처음 시작",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1498.2210999996823,
+    "backendMs": 1520.5497999995714
+   },
+   {
+    "case": "start-wood-iron",
+    "area": "처음 시작",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1327.5353999997606,
+    "backendMs": 1510.8977999998388
+   },
+   {
+    "case": "start-table",
+    "area": "처음 시작",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1369.8288999994475,
+    "backendMs": 1529.658099999324
+   },
+   {
+    "case": "start-food",
+    "area": "처음 시작",
+    "grade": "partial",
+    "notes": [
+     "missing:익혀|굽|구워|화로|모닥불"
+    ],
+    "seconds": 1.9,
+    "llmMs": 1705.9047000002465,
+    "backendMs": 1767.6048000002993
+   },
+   {
+    "case": "start-bed",
+    "area": "처음 시작",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1343.8865999996779,
+    "backendMs": 1474.8940999998013
+   },
+   {
+    "case": "start-torch-spacing",
+    "area": "처음 시작",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.3,
+    "llmMs": 1899.4935999999143,
+    "backendMs": 2132.6482000004034
+   },
+   {
+    "case": "prep-mining-ok",
+    "area": "시작 준비",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.4,
+    "llmMs": 1163.001599999916,
+    "backendMs": 1220.0336000005336
+   },
+   {
+    "case": "prep-hurt",
+    "area": "시작 준비",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1524.7027000004891,
+    "backendMs": 1526.0285000003933
+   },
+   {
+    "case": "prep-regen",
+    "area": "시작 준비",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.4,
+    "llmMs": 1339.381499999945,
+    "backendMs": 1368.3098000001337
+   },
+   {
+    "case": "prep-diamond-where",
+    "area": "시작 준비",
+    "grade": "partial",
+    "notes": [
+     "missing:-5[0-9]|-6[0-4]|깊은|딥슬레이트|지하"
+    ],
+    "seconds": 1.8,
+    "llmMs": 1758.3168000001024,
+    "backendMs": 1776.1894000004759
+   },
+   {
+    "case": "prep-diamond-stone",
+    "area": "시작 준비",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1546.9302000001335,
+    "backendMs": 1548.0978999994477
+   },
+   {
+    "case": "prep-worn-pick",
+    "area": "시작 준비",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.8,
+    "llmMs": 1436.2192999997205,
+    "backendMs": 1684.740800000327
+   },
+   {
+    "case": "prep-iron-armor",
+    "area": "시작 준비",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.1,
+    "llmMs": 1714.1763999998147,
+    "backendMs": 1911.090200000217
+   },
+   {
+    "case": "cave-lost",
+    "area": "동굴",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1412.5521000005392,
+    "backendMs": 1487.3152000000118
+   },
+   {
+    "case": "cave-lava",
+    "area": "동굴",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1488.49699999937,
+    "backendMs": 1512.7647999997862
+   },
+   {
+    "case": "cave-creeper",
+    "area": "동굴",
+    "grade": "partial",
+    "notes": [
+     "missing:폭발"
+    ],
+    "seconds": 1.8,
+    "llmMs": 1608.3855999995649,
+    "backendMs": 1631.1709000001429
+   },
+   {
+    "case": "cave-skeleton",
+    "area": "동굴",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.4,
+    "llmMs": 1370.3994999996212,
+    "backendMs": 1398.3258999996906
+   },
+   {
+    "case": "cave-warden",
+    "area": "동굴",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1588.2345999998506,
+    "backendMs": 1589.6159000003536
+   },
+   {
+    "case": "cave-ancient-city",
+    "area": "동굴",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.8,
+    "llmMs": 1539.7525999997015,
+    "backendMs": 1735.7317999994848
+   },
+   {
+    "case": "cave-cave-spider",
+    "area": "동굴",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1606.8082000001596,
+    "backendMs": 1662.8125999995973
+   },
+   {
+    "case": "cave-silverfish",
+    "area": "동굴",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.1,
+    "llmMs": 1754.2116999993596,
+    "backendMs": 1970.2452999999878
+   },
+   {
+    "case": "nether-ready",
+    "area": "네더",
+    "grade": "wrong",
+    "notes": [
+     "missing:곡괭이|음식|갑옷|장비|방어"
+    ],
+    "seconds": 1.3,
+    "llmMs": 1046.403199999986,
+    "backendMs": 1047.9833999997936
+   },
+   {
+    "case": "nether-portal",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1553.470500000003,
+    "backendMs": 1607.3894999999538
+   },
+   {
+    "case": "nether-piglin",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1472.8574999999182,
+    "backendMs": 1497.2183999998379
+   },
+   {
+    "case": "nether-bed",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.0,
+    "llmMs": 893.793100000039,
+    "backendMs": 917.8938999993989
+   },
+   {
+    "case": "nether-fortress",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1619.6232000002055,
+    "backendMs": 1641.7797999993127
+   },
+   {
+    "case": "nether-blaze",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.0,
+    "llmMs": 1746.7090000000098,
+    "backendMs": 1922.6111999996647
+   },
+   {
+    "case": "nether-debris",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.1,
+    "llmMs": 1990.4114000000845,
+    "backendMs": 1992.1494000000166
+   },
+   {
+    "case": "nether-water",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.4,
+    "llmMs": 1336.794199999531,
+    "backendMs": 1391.8547000002945
+   },
+   {
+    "case": "nether-ghast",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1489.5253000004232,
+    "backendMs": 1491.3016000000425
+   },
+   {
+    "case": "nether-home",
+    "area": "네더",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.1,
+    "llmMs": 1913.846299999932,
+    "backendMs": 1915.0773000001209
+   },
+   {
+    "case": "end-prep",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 4.3,
+    "llmMs": 4256.672000000435,
+    "backendMs": 4257.926399999633
+   },
+   {
+    "case": "end-stronghold",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 3.3,
+    "llmMs": 3118.746799999826,
+    "backendMs": 3148.459600000024
+   },
+   {
+    "case": "end-dragon",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 3.7,
+    "llmMs": 3493.6525000002803,
+    "backendMs": 3494.8834999995597
+   },
+   {
+    "case": "end-crystal",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.0,
+    "llmMs": 1800.9540000002744,
+    "backendMs": 1994.1569000002346
+   },
+   {
+    "case": "end-bed",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.4,
+    "llmMs": 1278.172600000289,
+    "backendMs": 1332.4842000001809
+   },
+   {
+    "case": "end-return",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.4,
+    "llmMs": 1373.312800000349,
+    "backendMs": 1398.1007000002137
+   },
+   {
+    "case": "end-elytra",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.0,
+    "llmMs": 1691.5490999999747,
+    "backendMs": 1893.7424000005194
+   },
+   {
+    "case": "end-enderman",
+    "area": "엔드",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1499.2905999997674,
+    "backendMs": 1561.8507999997746
+   },
+   {
+    "case": "tip-trade",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1395.905600000333,
+    "backendMs": 1417.963900000359
+   },
+   {
+    "case": "tip-golem",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1540.4679000002943,
+    "backendMs": 1560.412599999836
+   },
+   {
+    "case": "tip-xp",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.2,
+    "llmMs": 2008.509000000231,
+    "backendMs": 2029.1479000006802
+   },
+   {
+    "case": "tip-mending",
+    "area": "플레이 팁",
+    "grade": "partial",
+    "notes": [
+     "missing:사서|낚시|상자"
+    ],
+    "seconds": 1.6,
+    "llmMs": 1527.5590999999622,
+    "backendMs": 1549.9307999998564
+   },
+   {
+    "case": "tip-spawn-chunk",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.8,
+    "llmMs": 1654.8634000000675,
+    "backendMs": 1681.404200000543
+   },
+   {
+    "case": "tip-potion",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1564.1086000005089,
+    "backendMs": 1586.545500000284
+   },
+   {
+    "case": "tip-death",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1552.5531000002957,
+    "backendMs": 1577.1586999999272
+   },
+   {
+    "case": "tip-wolf",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.8,
+    "llmMs": 1696.2376999999833,
+    "backendMs": 1716.0438000000795
+   },
+   {
+    "case": "tip-phantom",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1503.1386999999086,
+    "backendMs": 1692.2961999998734
+   },
+   {
+    "case": "tip-despawn",
+    "area": "플레이 팁",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.0,
+    "llmMs": 1798.6546000001908,
+    "backendMs": 1856.201300000066
+   },
+   {
+    "case": "prep-iron-armor2",
+    "area": "시작 준비",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1736.513300000297,
+    "backendMs": 1866.7920999996568
+   },
+   {
+    "case": "rs-tick",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.1,
+    "llmMs": 1846.0509999995338,
+    "backendMs": 1849.705399999948
+   },
+   {
+    "case": "rs-repeater-comparator",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 4.7,
+    "llmMs": 4621.505299999626,
+    "backendMs": 4622.417999999925
+   },
+   {
+    "case": "rs-tflipflop",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1809.8968000003879,
+    "backendMs": 1810.9927000004973
+   },
+   {
+    "case": "rs-clock",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 5.3,
+    "llmMs": 5219.428499999594,
+    "backendMs": 5220.349000000169
+   },
+   {
+    "case": "rs-qc",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1785.7633000003261,
+    "backendMs": 1786.6133999996237
+   },
+   {
+    "case": "rs-flying",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.7,
+    "llmMs": 1602.6670999999624,
+    "backendMs": 1603.5772000004727
+   },
+   {
+    "case": "rs-observer",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.0,
+    "llmMs": 1899.0221000003658,
+    "backendMs": 1899.95479999925
+   },
+   {
+    "case": "rs-sorter",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 4.3,
+    "llmMs": 4131.178399999953,
+    "backendMs": 4132.042100000035
+   },
+   {
+    "case": "rs-sculk",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.9,
+    "llmMs": 2823.5817000004317,
+    "backendMs": 2824.419499999749
+   },
+   {
+    "case": "rs-and",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1800.2027000002272,
+    "backendMs": 1802.0861000004516
+   },
+   {
+    "case": "rs-streetlight",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.1,
+    "llmMs": 1883.601099999396,
+    "backendMs": 1884.5790999994279
+   },
+   {
+    "case": "rs-copper-bulb",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.9,
+    "llmMs": 1679.7716999999466,
+    "backendMs": 1680.6151999999202
+   },
+   {
+    "case": "rs-armor-dummy",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.0,
+    "llmMs": 1918.7826999996105,
+    "backendMs": 1919.6679999995467
+   },
+   {
+    "case": "rs-dust-15",
+    "area": "레드스톤 원리",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 2.1,
+    "llmMs": 1922.1915000007357,
+    "backendMs": 1923.3070000000225
+   },
+   {
+    "case": "logic-or-0111",
+    "area": "레드스톤 측정",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.4,
+    "llmMs": 1278.9444000000003,
+    "backendMs": 1279.5816999996532
+   },
+   {
+    "case": "logic-or-0000",
+    "area": "레드스톤 측정",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 5.8,
+    "llmMs": 5709.160200000042,
+    "backendMs": 5709.906499999306
+   },
+   {
+    "case": "logic-not-01",
+    "area": "레드스톤 측정",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 4.3,
+    "llmMs": 4102.568600000268,
+    "backendMs": 4103.547400000025
+   },
+   {
+    "case": "logic-not-10",
+    "area": "레드스톤 측정",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.6,
+    "llmMs": 1488.8931999994384,
+    "backendMs": 1489.5563000000038
+   },
+   {
+    "case": "logic-and-0111",
+    "area": "레드스톤 측정",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 4.7,
+    "llmMs": 4634.177999999338,
+    "backendMs": 4634.8579000004975
+   },
+   {
+    "case": "logic-or-0001",
+    "area": "레드스톤 측정",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 4.8,
+    "llmMs": 4736.850499999491,
+    "backendMs": 4737.549299999955
+   },
+   {
+    "case": "intent-or",
+    "area": "목표 해석",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.2,
+    "llmMs": null,
+    "backendMs": null
+   },
+   {
+    "case": "intent-and",
+    "area": "목표 해석",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.0,
+    "llmMs": null,
+    "backendMs": null
+   },
+   {
+    "case": "intent-not",
+    "area": "목표 해석",
+    "grade": "correct",
+    "notes": [],
+    "seconds": 1.0,
+    "llmMs": null,
+    "backendMs": null
+   }
+  ]
+ }
+]

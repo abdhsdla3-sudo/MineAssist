@@ -1,9 +1,11 @@
 from __future__ import annotations
 
+import re
+
 from .models import PlayerSnapshot
 
 
-def describe_supplies(player: PlayerSnapshot) -> tuple[str, tuple[str, ...], str]:
+def describe_supplies(player: PlayerSnapshot, question: str = "") -> tuple[str, tuple[str, ...], str]:
     supplies = player.supplies
     suggestions = []
     if player.health <= player.max_health / 2:
@@ -19,7 +21,9 @@ def describe_supplies(player: PlayerSnapshot) -> tuple[str, tuple[str, ...], str
         missing.append("소모형 음식")
     if supplies.usable_pickaxe_count == 0:
         missing.append("사용 가능한 곡괭이")
-    if supplies.torch_count == 0:
+    # Torches are an Overworld/cave need; in an End trip the missing-torch notice misled models
+    # into saying torches protect against endermen.
+    if supplies.torch_count == 0 and not re.search(r"엔드|엔더 ?드래곤|end", question.casefold()):
         missing.append("횃불")
     if missing:
         suggestions.append("이번 휴대품 확인에서 " + ", ".join(missing) + "을 찾지 못했습니다. 필요에 맞춰 준비하세요.")

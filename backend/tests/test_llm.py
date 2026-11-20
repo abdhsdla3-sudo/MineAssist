@@ -80,6 +80,15 @@ class LLMTest(unittest.TestCase):
         self.assertEqual("2m", FakeOllamaHandler.received["keep_alive"])
         self.assertEqual("왜 멈췄어?", FakeOllamaHandler.received["messages"][1]["content"])
 
+    def test_thinking_is_disabled_only_for_known_thinking_models(self) -> None:
+        url = f"http://127.0.0.1:{self.server.server_port}"
+        self.provider.generate("근거만 사용", "왜 멈췄어?")
+        self.assertNotIn("think", FakeOllamaHandler.received)
+        for model in ("qwen3:8b-q4_K_M", "qwen3.5:9b"):
+            FakeOllamaHandler.result = {**FakeOllamaHandler.result, "model": model}
+            OllamaProvider(LLMConfig("ollama", model, url, 1)).generate("근거만 사용", "왜 멈췄어?")
+            self.assertIs(False, FakeOllamaHandler.received["think"], model)
+
     def test_structured_generation_passes_schema_and_bounded_token_budget(self) -> None:
         schema = {"type": "object", "properties": {"goal": {"type": "string"}}, "required": ["goal"]}
         self.provider.generate_structured("JSON으로 답하세요", "원하는 동작", schema)

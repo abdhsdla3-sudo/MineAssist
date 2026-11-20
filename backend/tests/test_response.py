@@ -36,6 +36,14 @@ class ResponseTest(unittest.TestCase):
         self.assertNotIn("player", prompt)
         self.assertNotIn("structure", prompt)
 
+    def test_player_summary_reports_main_hand_durability_only_for_damageable_items(self) -> None:
+        from mineassist_backend.response import _player_summary
+        payload = engineering_request()
+        payload["player"]["mainHand"] = {**payload["player"]["mainHand"], "id": "minecraft:iron_pickaxe", "damage": 240, "maxDamage": 250}
+        self.assertEqual({"remaining": 10, "max": 250}, _player_summary(parse_request(payload))["mainHandDurability"])
+        payload["player"]["mainHand"] = {**payload["player"]["mainHand"], "id": "minecraft:cobblestone", "damage": 0, "maxDamage": 0}
+        self.assertNotIn("mainHandDurability", _player_summary(parse_request(payload)))
+
     def test_ordinary_redstone_snapshot_has_ports_sources_and_useful_fallback(self) -> None:
         payload = redstone_request()
         payload.pop("redstone")

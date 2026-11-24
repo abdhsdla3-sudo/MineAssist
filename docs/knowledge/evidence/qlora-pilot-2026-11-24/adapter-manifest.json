@@ -1,0 +1,10 @@
+{
+  "adapter_model.safetensors": {
+    "bytes": 87360584,
+    "sha256": "7f3abc0b04b667aed66bc1d9e5d937ec2b450e350ea75e0af89370e4af9b1531"
+  },
+  "adapter_config.json": {
+    "bytes": 1003,
+    "sha256": "a2f531ba0e0e13e771878a4eee9ea7544ed25024a363fb5ba9626b4dcb54437b"
+  }
+}

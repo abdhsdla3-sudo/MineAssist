@@ -1,0 +1,34 @@
+{
+  "dataset": "mineassist-sft-pilot-v1",
+  "date": "2026-11-24",
+  "minecraft": "1.21.10",
+  "splits": {
+    "train": {
+      "count": 96,
+      "sha256": "b00179442150276a2379be4212fd0f8718afa610cec276190574fd7fc34a267f"
+    },
+    "dev": {
+      "count": 16,
+      "sha256": "7559f11d8d213f8374cdaa3e00cff7afe376cea28c8def8fb81bcfcad2eed657"
+    },
+    "test": {
+      "count": 32,
+      "sha256": "6727ad007ba7e67d919786b11192a7ff1864e97fb8eb7b4720ff66d14e15af37"
+    }
+  },
+  "seed": 1124,
+  "families": [
+    "recovery",
+    "wood",
+    "risk",
+    "diamond",
+    "bed",
+    "water",
+    "not_gate",
+    "controls"
+  ],
+  "systemPrompt": "당신은 Minecraft Java 1.21.10의 MineAssist 길잡이예요. 질문과 실제 관측을 연결해 우선할 행동과 이유를 한국어 해요체로 짧게 설명하세요. 실제 관측과 추측을 구분하고 보지 않은 몹·용암·밝기나 안전을 확정하지 마세요. 재료·도구·차원 조건은 주어진 지식을 따르세요. JSON {\"sentences\":[{\"text\":\"안내 문장\",\"evidence\":\"근거 원문\",\"source\":\"근거 id\"}]}로 답하세요. 2~3개의 text를 쓰고 각 evidence는 observation 또는 knowledge의 연속된 원문을 10자 이상 그대로 복사하세요. source는 observation 또는 knowledge의 id예요. 근거를 뒤집거나 아이템을 추가하지 마세요.",
+  "review": "AI-authored, source-linked synthetic pilot, not human reviewed and not real gameplay logs",
+  "scope": "Held-out wordings and numeric states within the same eight scenario families. Not an unseen-topic or general Minecraft benchmark.",
+  "selection": "Use dev only for checkpoint selection. Freeze test before training; do not tune after viewing test results."
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-24",
+  "run": "pilot-v1-2026-11-24",
+  "evaluated_and_inspected": [
+    "test-recovery-7-1",
+    "test-controls-7-1",
+    "test-water-7-1",
+    "test-diamond-7-1",
+    "test-wood-7-0",
+    "test-risk-7-0",
+    "test-water-7-0",
+    "test-risk-7-1",
+    "test-recovery-7-0",
+    "test-not_gate-7-1",
+    "test-bed-7-1",
+    "test-not_gate-7-0",
+    "test-wood-7-1",
+    "test-diamond-7-0",
+    "test-controls-7-0",
+    "test-bed-7-0"
+  ],
+  "reserved_not_generated": [
+    "test-bed-8-1",
+    "test-diamond-8-1",
+    "test-not_gate-8-1",
+    "test-bed-8-0",
+    "test-controls-8-0",
+    "test-risk-8-0",
+    "test-recovery-8-1",
+    "test-wood-8-0",
+    "test-diamond-8-0",
+    "test-wood-8-1",
+    "test-water-8-1",
+    "test-controls-8-1",
+    "test-water-8-0",
+    "test-not_gate-8-0",
+    "test-risk-8-1",
+    "test-recovery-8-0"
+  ],
+  "policy": "Repeat v1 for reproduction only. If these outcomes inform v2 changes, do not report these evaluated IDs as unseen v2 performance. Train/dev/test JSONL and original manifest remain frozen."
+}

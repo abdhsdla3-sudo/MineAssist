@@ -1,0 +1,44 @@
+{
+  "epochs": 3,
+  "learningRate": 0.0001,
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "maxLength": 1024,
+  "gradientAccumulation": 8,
+  "seed": 1124,
+  "targetModules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "quantization": "NF4 double quantization",
+  "computeDtype": "bfloat16",
+  "optimizer": "torch AdamW",
+  "evaluation": "greedy, max_new_tokens=384; held-out wording index 7, both states in 8 families (16 cases). Wording index 8 reserved.",
+  "checkpointSelection": "lowest dev assistant-token loss; test not inspected until training ends",
+  "data": {
+    "train": {
+      "count": 96,
+      "sha256": "b00179442150276a2379be4212fd0f8718afa610cec276190574fd7fc34a267f"
+    },
+    "dev": {
+      "count": 16,
+      "sha256": "7559f11d8d213f8374cdaa3e00cff7afe376cea28c8def8fb81bcfcad2eed657"
+    },
+    "test": {
+      "count": 32,
+      "sha256": "6727ad007ba7e67d919786b11192a7ff1864e97fb8eb7b4720ff66d14e15af37"
+    }
+  },
+  "base": {
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "license": "apache-2.0",
+    "weightBytes": 16381516776
+  }
+}

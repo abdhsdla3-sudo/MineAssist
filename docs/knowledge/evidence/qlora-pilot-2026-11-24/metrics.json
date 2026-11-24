@@ -1,0 +1,15 @@
+{
+  "base_nf4": {
+    "json": 16,
+    "quotes": 3,
+    "scenario": 6,
+    "all": 1
+  },
+  "qlora_nf4": {
+    "json": 16,
+    "quotes": 16,
+    "scenario": 9,
+    "all": 9
+  },
+  "examplesPerCondition": 16
+}

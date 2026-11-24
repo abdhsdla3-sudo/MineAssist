@@ -1,0 +1,4 @@
+# Frozen byte hashes must survive Windows Git checkouts.
+*.jsonl text eol=lf
+*.json text eol=lf
+*.sha256 text eol=lf

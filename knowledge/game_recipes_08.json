@@ -65,7 +65,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 muddy_mangrove_roots. 유형: 순서 없는 제작. 결과: 진흙에 묻힌 맹그로브나무 뿌리 (minecraft:muddy_mangrove_roots) 1개. 재료(배치 순서 무관): 진흙 1개; 맹그로브나무 뿌리 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 muddy_mangrove_roots. 유형: 순서 없는 제작. 결과: 진흙에 묻힌 맹그로브나무 뿌리 (minecraft:muddy_mangrove_roots) 1개. 재료(배치 순서 무관): 진흙 1개; 맹그로브나무 뿌리 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "진흙에 묻힌 맹그로브나무 뿌리",
       "Muddy Mangrove Roots",
@@ -84,7 +84,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 mushroom_stew. 유형: 순서 없는 제작. 결과: 버섯 스튜 (minecraft:mushroom_stew) 1개. 재료(배치 순서 무관): 갈색 버섯 1개; 빨간색 버섯 1개; 그릇 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 mushroom_stew. 유형: 순서 없는 제작. 결과: 버섯 스튜 (minecraft:mushroom_stew) 1개. 재료(배치 순서 무관): 갈색 버섯 1개; 빨간색 버섯 1개; 그릇 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "버섯 스튜",
       "Mushroom Stew",
@@ -445,7 +445,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_ingot_from_netherite_block. 유형: 순서 없는 제작. 결과: 네더라이트 주괴 (minecraft:netherite_ingot) 9개. 재료(배치 순서 무관): 네더라이트 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 netherite_ingot_from_netherite_block. 유형: 순서 없는 제작. 결과: 네더라이트 주괴 (minecraft:netherite_ingot) 9개. 재료(배치 순서 무관): 네더라이트 블록 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "네더라이트 주괴",
       "Netherite Ingot",
@@ -637,7 +637,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 oak_button. 유형: 순서 없는 제작. 결과: 참나무 버튼 (minecraft:oak_button) 1개. 재료(배치 순서 무관): 참나무 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_button. 유형: 순서 없는 제작. 결과: 참나무 버튼 (minecraft:oak_button) 1개. 재료(배치 순서 무관): 참나무 판자 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "참나무 버튼",
       "Oak Button",
@@ -656,7 +656,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 oak_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 참나무 보트 (minecraft:oak_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 참나무 보트 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 참나무 보트 (minecraft:oak_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 참나무 보트 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "상자가 실린 참나무 보트",
       "Oak Boat with Chest",
@@ -753,7 +753,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 oak_planks. 유형: 순서 없는 제작. 결과: 참나무 판자 (minecraft:oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:oak_logs (참나무 원목 또는 참나무 또는 껍질 벗긴 참나무 원목 또는 껍질 벗긴 참나무) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 oak_planks. 유형: 순서 없는 제작. 결과: 참나무 판자 (minecraft:oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:oak_logs (참나무 원목 또는 참나무 또는 껍질 벗긴 참나무 원목 또는 껍질 벗긴 참나무) 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "참나무 판자",
       "Oak Planks",
@@ -985,7 +985,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 orange_candle. 유형: 순서 없는 제작. 결과: 주황색 초 (minecraft:orange_candle) 1개. 재료(배치 순서 무관): 초 1개; 주황색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_candle. 유형: 순서 없는 제작. 결과: 주황색 초 (minecraft:orange_candle) 1개. 재료(배치 순서 무관): 초 1개; 주황색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "주황색 초",
       "Orange Candle",
@@ -1044,7 +1044,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_open_eyeblossom. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 뜬 눈망울꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_open_eyeblossom. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 뜬 눈망울꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "주황색 염료",
       "Orange Dye",
@@ -1063,7 +1063,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_orange_tulip. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 주황색 튤립 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_orange_tulip. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 주황색 튤립 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "주황색 염료",
       "Orange Dye",
@@ -1082,7 +1082,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_red_yellow. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 2개. 재료(배치 순서 무관): 빨간색 염료 1개; 노란색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_red_yellow. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 2개. 재료(배치 순서 무관): 빨간색 염료 1개; 노란색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "주황색 염료",
       "Orange Dye",
@@ -1101,7 +1101,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_torchflower. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 횃불꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 orange_dye_from_torchflower. 유형: 순서 없는 제작. 결과: 주황색 염료 (minecraft:orange_dye) 1개. 재료(배치 순서 무관): 횃불꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "주황색 염료",
       "Orange Dye",
@@ -1540,7 +1540,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 packed_mud. 유형: 순서 없는 제작. 결과: 단단한 진흙 (minecraft:packed_mud) 1개. 재료(배치 순서 무관): 진흙 1개; 밀 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 packed_mud. 유형: 순서 없는 제작. 결과: 단단한 진흙 (minecraft:packed_mud) 1개. 재료(배치 순서 무관): 진흙 1개; 밀 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "단단한 진흙",
       "Packed Mud",
@@ -1618,7 +1618,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_button. 유형: 순서 없는 제작. 결과: 창백한 참나무 버튼 (minecraft:pale_oak_button) 1개. 재료(배치 순서 무관): 창백한 참나무 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_button. 유형: 순서 없는 제작. 결과: 창백한 참나무 버튼 (minecraft:pale_oak_button) 1개. 재료(배치 순서 무관): 창백한 참나무 판자 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "창백한 참나무 버튼",
       "Pale Oak Button",
@@ -1637,7 +1637,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 창백한 참나무 보트 (minecraft:pale_oak_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 창백한 참나무 보트 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 창백한 참나무 보트 (minecraft:pale_oak_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 창백한 참나무 보트 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "상자가 실린 창백한 참나무 보트",
       "Pale Oak Boat with Chest",
@@ -1734,7 +1734,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_planks. 유형: 순서 없는 제작. 결과: 창백한 참나무 판자 (minecraft:pale_oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:pale_oak_logs (창백한 참나무 원목 또는 창백한 참나무 또는 껍질 벗긴 창백한 참나무 원목 또는 껍질 벗긴 창백한 참나무) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pale_oak_planks. 유형: 순서 없는 제작. 결과: 창백한 참나무 판자 (minecraft:pale_oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:pale_oak_logs (창백한 참나무 원목 또는 창백한 참나무 또는 껍질 벗긴 창백한 참나무 원목 또는 껍질 벗긴 창백한 참나무) 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "창백한 참나무 판자",
       "Pale Oak Planks",

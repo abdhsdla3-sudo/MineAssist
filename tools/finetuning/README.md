@@ -41,6 +41,18 @@ D:\AI\MineAssistTraining\venv\Scripts\python.exe -X utf8 tools\finetuning\run_pi
 
 비교 대상은 **같은 NF4 기반 모델 + 같은 프롬프트 + 같은 자료 + 같은 greedy 생성**에서 어댑터 유무만 바꾼 것이다. 기존 Ollama의 Q4_K_M 실행 결과와 동일한 조건이라고 주장하지 않는다. 간단한 형식 검사 점수가 오르더라도 조언이 부적절하거나 제작법·관측 해석이 틀릴 수 있어 원문을 별도로 확인해야 한다.
 
+## 문장 고르기(pick) 4B 학습 (2026-12-06)
+
+8B를 4B로 바꾸려는 실험이다. 결과와 판단은 [모델 크기 줄이기](../../docs/knowledge/MODEL_SIZE_2026-12-06.md)에 있다.
+
+- 자료: `build_pick_dataset.py`로 만든다. `training/pick-v3`는 질문 문서의 문장만 정답으로 쓴다(기본값). `training/pick-v4`는 `--labels teacher --empty-ratio 0.2`로 8B가 고른 문장 전부를 정답으로 쓴다(v3는 문장을 너무 적게 골랐다). 질문은 `knowledge/questions/doc_questions.json`이고, 입력은 실제 백엔드가 만든 고르기 프롬프트다. 평가 질문(74문항, 커뮤니티 질문)은 빼며, 문서 단위로 개발셋을 나눈다.
+- 원본: `Qwen/Qwen3-4B-Instruct-2507` (`download_model.py --model`), 작업 공간 `D:\AI\MineAssistTraining\qwen3-4b`
+- 학습: `run_pick.py` (방식은 위와 같고 최대 길이 4,096). 학습 뒤 bf16 원본에 병합해 `runs/<이름>/merged`에 저장한다. 병합만 다시 할 때는 `--merge-only`를 쓴다.
+- Ollama 등록 (Ollama 0.40은 GGUF를 받으면서 q4_K_M으로 양자화하지 못한다):
+  1. llama.cpp의 `convert_hf_to_gguf.py merged --outtype f16`로 변환한다. Qwen에는 필요 없는 `sentencepiece`를 먼저 불러오므로, 패키지가 없으면 `FileNotFoundError`를 내는 대체 모듈을 `PYTHONPATH`에 둔다.
+  2. llama.cpp 소스에서 `llama-quantize`만 CPU용으로 빌드한다(Visual Studio 18의 MSVC와 CMake, `/D_ALLOW_KEYWORD_MACROS`). 그 뒤 `Q4_K_M`으로 양자화한다.
+  3. `FROM <q4_K_M.gguf>`에 원본 4B의 TEMPLATE·PARAMETER(`ollama show qwen3:4b-instruct-2507-q4_K_M --modelfile`)를 붙여 `ollama create`한다.
+
 ## 공식 참고
 
 - Qwen 모델: https://huggingface.co/Qwen/Qwen3-8B

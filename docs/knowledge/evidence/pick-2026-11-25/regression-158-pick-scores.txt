@@ -1,0 +1,74 @@
+
+docs\knowledge\evidence\pick-2026-11-25\regression-158-pick.json [qwen3:8b-q4_K_M] 158 cases
+  correct=112  partial=6  wrong=8  no_answer=5  unrubricated=27  | 응답 평균 1.1s p50 1.0s p95 1.5s 최대 11.3s | LLM 평균 0.9s
+  처음 시작: correct=7
+  시작 준비: correct=6 partial=2
+  동굴: correct=8
+  네더: correct=10
+  엔드: correct=8
+  플레이 팁: correct=8 partial=1 wrong=1
+  커뮤니티 상식: correct=18 partial=2 wrong=4
+  보강 1차 질문: correct=27 wrong=2 no_answer=1
+  처음 보는 질문 2: no_answer=3 unrubricated=27
+  레드스톤 원리: correct=12 partial=1 wrong=1
+  레드스톤 측정: correct=5 no_answer=1
+  목표 해석: correct=3
+    correct   start-table: review:number:12
+    correct   start-bed: review:number:12
+    correct   start-torch-spacing: review:number:20
+    correct   prep-mining-ok: guard:pick:bridge_unverified_observation
+    correct   prep-hurt: review:number:6; review:number:20
+    correct   prep-regen: review:number:4
+    partial   prep-diamond-where: missing:-5[0-9]|-6[0-4]|깊은|딥슬레이트|지하
+    wrong     tip-spawn-chunk: missing:제거|없어|사라
+    partial   tip-potion: review:name:있어 물약; missing:블레이즈 가루
+    wrong     comm-iron-farm: missing:주민; missing:좀비|겁
+    wrong     comm-zero-tick: missing:작동하지 않|안 된|막혀|고쳐
+    wrong     comm-enderman-farm: forbid:오버월드.*뒤틀린 숲
+    partial   comm-nether-highway: missing:얼음|레일
+    partial   comm-dig-down: missing:계단|2×1|사다리
+    wrong     comm-cramming: missing:끼임|24
+    partial   prep-iron-armor2: missing:투구|헬멧; missing:흉갑; missing:부츠|신발
+    correct   hold-shield: review:number:12
+    correct   hold-witch: review:number:20
+    correct   hold-slime: guard:pick:number:64
+    wrong     hold-breeding: missing:밀
+    wrong     hold-fishing: missing:물고기|대구|연어
+    no_answer hold-deepslate: failed(unavailable)
+    unrubricated fresh-honey: 
+    no_answer fresh-ice: failed(unavailable)
+    unrubricated fresh-map: 
+    unrubricated fresh-compass: 
+    unrubricated fresh-armor-trim: 
+    no_answer fresh-horse: failed(unavailable)
+    unrubricated fresh-drowned: 
+    unrubricated fresh-pillager-outpost: 
+    unrubricated fresh-mushroom: 
+    unrubricated fresh-cake: guard:unowned:우유 양동이
+    unrubricated fresh-grindstone: guard:pick:bridge_without_picks
+    unrubricated fresh-smithing: 
+    unrubricated fresh-ghast-tear: 
+    unrubricated fresh-nether-star: 
+    unrubricated fresh-end-city: 
+    no_answer fresh-dragon-egg: failed(unavailable)
+    unrubricated fresh-totem: 
+    unrubricated fresh-campfire: 
+    unrubricated fresh-sniffer: 
+    unrubricated fresh-axolotl: 
+    unrubricated fresh-bee-angry: 
+    unrubricated fresh-hunger-fast: review:number:4; review:number:20
+    unrubricated fresh-night-vision: guard:pick:bridge_unverified_observation
+    unrubricated fresh-silk-touch: 
+    unrubricated fresh-fortune: 
+    partial   rs-repeater-comparator: missing:지연
+    wrong     rs-qc: missing:준연결|QC|quasi
+    correct   logic-or-0111: review:number:4
+    no_answer logic-or-0000: failed(unavailable)
+    correct   logic-not-01: review:number:4
+    correct   logic-and-0111: review:number:4
+    correct   logic-or-0001: review:number:4
+    unrubricated fresh-tnt-cannon: 
+    unrubricated fresh-target-block: 
+    unrubricated fresh-note-block: 
+    unrubricated fresh-dropper-elevator: 
+    unrubricated fresh-sticky-piston: 

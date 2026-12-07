@@ -1,0 +1,67 @@
+[
+  {
+    "id": "wiki_lava_bucket",
+    "title": "용암 뜨기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "lava_bucket",
+    "source": "https://minecraft.wiki/w/Bucket",
+    "verified_on": "2026-11-21",
+    "text": "빈 양동이로 용암 원천 블록을 사용하면 용암 양동이가 된다. 오버월드에서는 Y 0 위의 작은 용암 호수, 동굴과 협곡의 Y -55 ~ -63, Y 0 아래 일부 대수층에서 용암을 찾을 수 있다. 흐르는 용암은 뜰 수 없고 원천 블록이어야 한다. 용암을 담은 가마솥에서도 뜰 수 있다. 용암 양동이는 화로 연료로 아이템 100개를 굽고 빈 양동이가 남는다. 뜰 때 옆의 용암이 흘러올 수 있으니 불 저항이나 물 양동이를 준비한다.",
+    "keywords": [
+      "용암 양동이",
+      "용암 뜨",
+      "용암 떠",
+      "용암을 떠",
+      "용암 담",
+      "lava bucket"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3883304
+  },
+  {
+    "id": "wiki_shulker_box_get",
+    "title": "셜커 상자 얻기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "shulker_box_get",
+    "source": "https://minecraft.wiki/w/Shulker_Box",
+    "verified_on": "2026-11-21",
+    "text": "셜커 상자는 셜커 껍데기 2개와 상자 1개로 만든다. 셜커 껍데기는 엔드 도시의 셜커를 처치하면 확률로 떨어진다. 엔드 도시는 엔더 드래곤을 처치한 뒤 생기는 엔드 관문으로 바깥 섬에 가야 찾을 수 있다. 셜커 상자는 부숴도 안의 아이템이 그대로 남아 들고 다닐 수 있다. 염료로 색을 바꿔도 내용물은 유지된다.",
+    "keywords": [
+      "셜커 상자",
+      "셜커박스",
+      "셜커 박스",
+      "셜커 껍데기",
+      "shulker box",
+      "shulker shell"
+    ],
+    "license": "CC BY-NC-SA 3.0",
+    "attribution": "Minecraft Wiki contributors",
+    "revision": 3863460
+  },
+  {
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "id": "game_copper_ingot_uses",
+    "title": "구리 주괴의 쓰임새",
+    "mechanic": "item_uses",
+    "verified_on": "2026-11-21",
+    "text": "Java 1.21.10 게임 제작법에서 구리 주괴를 재료로 쓰는 것: 구리 도구(곡괭이·도끼·삽·괭이·검)와 구리 갑옷(투구·흉갑·레깅스·부츠), 피뢰침, 망원경, 솔, 구리 블록, 구리 상자, 구리 문·다락문·창살·사슬, 구리 조각, 갑옷 장식 재료. 구리 도구·갑옷은 1.21.9에 추가되었다. 구리 광석은 돌 곡괭이 이상으로 캘 수 있고 구운 구리 원석이 구리 주괴가 된다. 구리 블록은 시간이 지나면 산화되며 밀랍으로 막을 수 있다.",
+    "keywords": [
+      "구리",
+      "구리 주괴",
+      "구리 어디에",
+      "구리 용도",
+      "구리 쓰임",
+      "구리는 어디",
+      "copper ingot",
+      "copper"
+    ]
+  }
+]

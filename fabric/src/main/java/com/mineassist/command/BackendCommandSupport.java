@@ -100,6 +100,9 @@ public final class BackendCommandSupport {
 
 	public static int routeQuestion(CommandSourceStack source, String question) throws CommandSyntaxException {
 		var player = source.getPlayerOrException();
+		if (com.mineassist.ui.ControlHelp.matches(question)) {
+			return com.mineassist.ui.ControlHelp.show(source);
+		}
 		if (!beginRequest(source, question)) {
 			return 0;
 		}
@@ -281,7 +284,7 @@ public final class BackendCommandSupport {
 		), false));
 		if (!response.sources().isEmpty()) {
 			var references = Component.empty();
-			for (var reference : response.sources()) {
+			for (var reference : response.sources().stream().limit(DEBUG_METRICS ? 10 : 2).toList()) {
 				if (!references.getSiblings().isEmpty()) {
 					references.append(Component.literal(" · "));
 				}
@@ -289,8 +292,10 @@ public final class BackendCommandSupport {
 			}
 			source.sendSuccess(() -> Component.translatable("command.mineassist.response.sources", references), false);
 		}
-		for (String limitation : response.limitations()) {
-			source.sendSuccess(() -> Component.translatable("command.mineassist.response.limitation", limitation), false);
+		if (DEBUG_METRICS) {
+			for (String limitation : response.limitations()) {
+				source.sendSuccess(() -> Component.translatable("command.mineassist.response.limitation", limitation), false);
+			}
 		}
 	}
 }

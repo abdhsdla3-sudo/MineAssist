@@ -64,10 +64,56 @@ class RetrievalTest(unittest.TestCase):
         overworld = [hit.document.document_id for hit in retrieve_for_player(self.retriever, "요새는 어떻게 찾아?", "minecraft:overworld")]
         self.assertEqual("wiki_stronghold_find", overworld[0])
 
+    def test_community_farm_questions_reach_their_guides(self) -> None:
+        # Community slang (철팜, 리롤, 0틱) and "만드는 법" for constructions, not recipes.
+        for question, expected in (("철팜 어떻게 만들어?", "wiki_iron_farm"), ("금팜 만들려면 어디에 지어?", "wiki_gold_farm"),
+                                   ("몹을 용암으로 죽이면 경험치 안 나와?", "wiki_farm_xp_rule"), ("0틱 농장 아직 돼?", "wiki_zero_tick_removed"),
+                                   ("조약돌 생성기 만들었는데 흑요석이 생겨", "wiki_cobblestone_gen"), ("사서 리롤 어떻게 해?", "wiki_trading_hall"),
+                                   ("가장 좋은 연료가 뭐야?", "wiki_fuel_ranking"), ("소를 한 칸에 많이 넣었더니 죽어", "wiki_entity_cramming"),
+                                   ("레이드팜 만드는 법", "wiki_raid_farm"), ("네더 고속도로 만드는 법", "wiki_nether_hub")):
+            with self.subTest(question=question):
+                hits = retrieve_for_player(self.retriever, question, "minecraft:overworld")
+                self.assertEqual(expected, hits[0].document.document_id)
+        self.assertEqual("wiki_hopper_speed", self.retriever.retrieve("호퍼 속도가 몇이야?", "engineering")[0].document.document_id)
+        enderman = next(doc for doc in self.documents if doc.document_id == "wiki_enderman_farm")
+        # Warped forests are a Nether biome; an early draft wrongly placed them in the Overworld.
+        self.assertIn("네더의 뒤틀린 숲", enderman.text)
+
+    def test_first_held_out_questions_reach_concrete_guides(self) -> None:
+        # hold-* questions (2026-11-20) that got no or unrelated knowledge and wrong 8B answers.
+        for question, dimension, expected in (("근처에 몬스터가 있어서 잠을 못 자", "overworld", "wiki_overworld_bed"),
+                                              ("용암 양동이는 어떻게 떠?", "overworld", "wiki_lava_bucket"),
+                                              ("삼지창은 어디서 얻어?", "overworld", "wiki_drowned_trident"),
+                                              ("깃발 든 약탈자를 잡으면 어떻게 돼?", "overworld", "wiki_outpost_captain"),
+                                              ("슬라임은 어디서 나와?", "overworld", "wiki_slime_chunk"),
+                                              ("네더에서 금 광석 캐면 피글린이 화내?", "the_nether", "wiki_nether_piglin"),
+                                              ("네더 용암 바다는 어떻게 건너?", "the_nether", "wiki_nether_strider"),
+                                              ("셜커 상자는 어떻게 얻어?", "overworld", "wiki_shulker_box_get"),
+                                              ("주민이 직업을 안 가져", "overworld", "wiki_villager_use"),
+                                              ("모루로 계속 고치면 비용이 올라가?", "overworld", "wiki_anvil_use"),
+                                              ("네더에서 부활 지점 정하려면 어떻게 해?", "the_nether", "wiki_nether_anchor"),
+                                              ("크리퍼가 무서워하는 동물 있어?", "overworld", "wiki_cat_taming"),
+                                              ("며칠 동안 안 자면 무슨 일이 생겨?", "overworld", "wiki_phantom_rest"),
+                                              ("구리는 어디에 써?", "overworld", "game_copper_ingot_uses")):
+            with self.subTest(question=question):
+                hits = retrieve_for_player(self.retriever, question, "minecraft:" + dimension)
+                self.assertEqual(expected, hits[0].document.document_id)
+        comparator = self.retriever.retrieve("비교기 뺄셈 모드가 뭐야?", "engineering", mechanic_prefix="redstone_", limit=4)
+        self.assertIn("wiki_redstone_comparator", [hit.document.document_id for hit in comparator])
+
     def test_live_play_questions_reach_specific_evidence(self) -> None:
         # Questions whose live answers were wrong or skipped on 2026-11-20.
         armor = {hit.document.document_id for hit in retrieve_for_player(self.retriever, "철 갑옷 만드는 법", "minecraft:overworld")}
         self.assertEqual({"game_recipe_iron_helmet", "game_recipe_iron_chestplate", "game_recipe_iron_leggings", "game_recipe_iron_boots"}, armor)
+        # Player names that differ from the official ones (found by the 2026-11-21 fresh questions).
+        titles = lambda question: {hit.document.title for hit in retrieve_for_player(self.retriever, question, "minecraft:overworld")}
+        self.assertEqual({"빈 지도"}, titles("지도는 어떻게 만들고 써?"))
+        self.assertEqual({"지도 제작대"}, titles("지도 제작대 만드는 법"))
+        self.assertEqual({"버섯 스튜"}, titles("버섯 수프는 어떻게 만들어?"))
+        self.assertEqual({"비트 수프"}, titles("비트 수프 만드는 법"))
+        self.assertEqual({"네더라이트 " + piece for piece in ("투구", "흉갑", "레깅스", "부츠", "검", "곡괭이", "도끼", "삽", "괭이")},
+                         titles("네더라이트 장비는 어떻게 만들어?"))
+        self.assertEqual({"다이아몬드 " + piece for piece in ("검", "곡괭이", "도끼", "삽", "괭이")}, titles("다이아 도구 만드는 법"))
         for question, dimension, expected in (("네더 차원문 만드는 법", "overworld", "wiki_nether_portal"),
                                               ("차원문이 꺼졌는데 어떻게 돌아가?", "the_nether", "wiki_nether_portal"),
                                               ("엔드 크리스탈 부수는 법", "the_end", "wiki_end_dragon"),

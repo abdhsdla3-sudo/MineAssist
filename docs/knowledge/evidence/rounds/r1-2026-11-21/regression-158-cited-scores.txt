@@ -1,0 +1,86 @@
+
+docs\knowledge\evidence\rounds\r1-2026-11-21\regression-158-cited.json [qwen3:8b-q4_K_M] 158 cases
+  correct=107  partial=15  wrong=4  no_answer=5  unrubricated=27  | 응답 평균 3.5s p50 3.5s p95 4.8s 최대 6.8s | LLM 평균 3.4s
+  처음 시작: correct=5 partial=1 wrong=1
+  시작 준비: correct=3 partial=4 wrong=1
+  동굴: correct=7 partial=1
+  네더: correct=10
+  엔드: correct=8
+  플레이 팁: correct=8 partial=1 no_answer=1
+  커뮤니티 상식: correct=17 partial=6 wrong=1
+  보강 1차 질문: correct=27 partial=1 wrong=1 no_answer=1
+  처음 보는 질문 2: no_answer=3 unrubricated=27
+  레드스톤 원리: correct=13 partial=1
+  레드스톤 측정: correct=6
+  목표 해석: correct=3
+    correct   start-wood-iron: guard:cite:quote_not_found
+    correct   start-table: guard:cite:quote_not_found
+    partial   start-bed: missing:판자
+    wrong     start-torch-spacing: missing:1[0-3] ?칸|1[0-3]블록|1[0-3] 블록
+    correct   prep-mining-ok: guard:cite:quote_not_found
+    partial   prep-regen: guard:cite:quote_not_found; missing:18
+    partial   prep-diamond-where: guard:cite:quote_not_found; guard:cite:quote_not_found; missing:철 곡괭이|철·|철,
+    wrong     prep-worn-pick: guard:cite:number:10; guard:cite:number:250; missing:수리|모루|새 곡괭이|교체|새로운|여분|예비
+    partial   prep-iron-armor: missing:레깅스|각반
+    correct   cave-lost: guard:cite:quote_not_found
+    partial   cave-warden: guard:cite:quote_not_found; missing:피하|도망|싸우지|정면|거리
+    correct   nether-ready: guard:cite:quote_not_found; guard:unowned:영혼 횃불
+    correct   nether-water: guard:unowned:물 양동이
+    correct   end-prep: guard:cite:quote_not_found
+    correct   end-crystal: guard:cite:quote_not_found
+    correct   end-elytra: guard:cite:quote_not_found
+    partial   tip-trade: missing:에메랄드
+    correct   tip-spawn-chunk: guard:cite:quote_not_found
+    no_answer tip-phantom: rejected_by_grounding_check
+    correct   comm-iron-farm: guard:cite:quote_not_found
+    partial   comm-iron-no-golem: guard:cite:quote_not_found; missing:처치|멀리
+    partial   comm-mob-farm: guard:cite:quote_not_found; missing:24
+    wrong     comm-kelp-fuel: missing:말린 켈프|켈프 블록; missing:20
+    partial   comm-reroll: missing:거래하지 않|고정
+    partial   comm-cure-discount: missing:나약함; missing:황금 사과
+    correct   comm-raid-farm: guard:cite:quote_not_found
+    partial   comm-best-fuel: missing:100
+    correct   comm-shulker: guard:cite:quote_not_found
+    partial   comm-dig-down: missing:계단|2×1|사다리
+    correct   comm-spawn-proof: guard:cite:quote_not_found
+    partial   prep-iron-armor2: missing:부츠|신발
+    correct   hold-sleep-monsters: guard:number:8x5
+    partial   hold-shield: missing:판자
+    correct   hold-lava-bucket: guard:cite:quote_not_found
+    correct   hold-slime: guard:cite:quote_not_found
+    wrong     hold-deepslate: guard:cite:quote_not_found; guard:cite:quote_not_found; missing:단단|경도|느리
+    no_answer hold-creeper-cat: rejected_by_grounding_check
+    no_answer fresh-honey: failed(unavailable)
+    unrubricated fresh-ice: guard:cite:quote_not_found; guard:cite:quote_not_found
+    unrubricated fresh-map: 
+    unrubricated fresh-compass: 
+    unrubricated fresh-armor-trim: 
+    no_answer fresh-horse: failed(unavailable)
+    unrubricated fresh-drowned: 
+    unrubricated fresh-pillager-outpost: 
+    unrubricated fresh-mushroom: 
+    unrubricated fresh-cake: 
+    unrubricated fresh-grindstone: 
+    unrubricated fresh-smithing: guard:cite:quote_not_found
+    unrubricated fresh-ghast-tear: 
+    unrubricated fresh-nether-star: 
+    unrubricated fresh-end-city: 
+    no_answer fresh-dragon-egg: failed(unavailable)
+    unrubricated fresh-totem: 
+    unrubricated fresh-campfire: 
+    unrubricated fresh-sniffer: 
+    unrubricated fresh-axolotl: 
+    unrubricated fresh-bee-angry: 
+    unrubricated fresh-hunger-fast: 
+    unrubricated fresh-night-vision: 
+    unrubricated fresh-silk-touch: guard:cite:quote_not_found; guard:cite:quote_not_found
+    unrubricated fresh-fortune: guard:cite:quote_not_found; guard:cite:quote_not_found
+    correct   rs-sculk: guard:cite:quote_not_found
+    partial   rs-dust-15: guard:cite:quote_not_found; missing:15
+    correct   logic-not-01: review:number:4
+    correct   hold-hopper-lock: guard:cite:quote_not_found
+    unrubricated fresh-tnt-cannon: 
+    unrubricated fresh-target-block: 
+    unrubricated fresh-note-block: guard:cite:quote_not_found
+    unrubricated fresh-dropper-elevator: 
+    unrubricated fresh-sticky-piston: 

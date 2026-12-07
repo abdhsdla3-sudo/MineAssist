@@ -13,3 +13,6 @@ out/
 *.log
 __pycache__/
 *.pyc
+
+# Real-play evaluation logs contain inventory and world state; keep them out of Git.
+play-log/

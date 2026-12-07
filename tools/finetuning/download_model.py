@@ -6,11 +6,12 @@ from huggingface_hub import HfApi, snapshot_download
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--workspace", type=Path, default=Path("D:/AI/MineAssistTraining"))
+parser.add_argument("--model", default="Qwen/Qwen3-8B")
 parser.add_argument("--revision", default="b968826d9c46dd6066d109eabc6255188de91218")
 args = parser.parse_args()
 ROOT = args.workspace
 ROOT.mkdir(parents=True, exist_ok=True)
-info = HfApi(token=False).model_info("Qwen/Qwen3-8B", revision=args.revision, files_metadata=True)
+info = HfApi(token=False).model_info(args.model, revision=args.revision, files_metadata=True)
 record = {"model": info.id, "revision": info.sha, "license": "apache-2.0",
           "weightBytes": sum(file.size or 0 for file in info.siblings if file.rfilename.endswith(".safetensors"))}
 (ROOT / "base-model.json").write_text(json.dumps(record, indent=2), encoding="utf-8")

@@ -13,7 +13,7 @@
 
 ## 수집 범위와 버전 검토
 
-영문·한국어 위키의 선택 문서 488개(본문 8,428,942자)를 수집했다. 요청 대상은 249개 주제의 두 언어 문서 498개이며 실패 10건은 manifest에 남긴다. 전체 위키 수집이나 학습을 완료한 것이 아니다. 최신 원문에는 다른 에디션·후속 버전·과거 이력이 섞여 있어 전체를 Java 1.21.10 지식으로 등록하지 않았다. 활성 위키 요약은 232개이다. 이전 버전부터 유지된 개념도 현재 버전에 유효하면 포함하고 바뀐 세부 조건은 구분했다. 모든 게임 조건을 실행 검증한 뜻은 아니다.
+영문·한국어 위키의 선택 문서 515개(본문 9,007,417자)를 수집했다. 처음 요청한 249개 주제의 두 언어 문서 498개 중 실패 10건은 manifest에 남겼고, 2026-11-20에 커뮤니티에서 자주 묻는 농장·레드스톤 주제의 영문 문서 27개를 더했다. 전체 위키 수집이나 학습을 완료한 것이 아니다. 최신 원문에는 다른 에디션·후속 버전·과거 이력이 섞여 있어 전체를 Java 1.21.10 지식으로 등록하지 않았다. 활성 위키 요약은 265개이다. 이전 버전부터 유지된 개념도 현재 버전에 유효하면 포함하고 바뀐 세부 조건은 구분했다. 모든 게임 조건을 실행 검증한 뜻은 아니다.
 
 별도의 1.21.10 게임 리소스 기반 제작법 1,461개, 차원·다이아몬드 수확 조건 4개와 게임 조건 자료 3,647개는 위키 본문이 아니다. sources/game-*.json과 distribution/NOTICE.txt에서 출처를 구분한다.
 
@@ -509,3 +509,30 @@
 - [en · Block update](https://minecraft.wiki/w/Block_update) — 수정 3678708 · [기여 이력](https://minecraft.wiki/w/Block_update?action=history)
 - [en · Tutorial:Crop farming](https://minecraft.wiki/w/Tutorial:Crop_farming) — 수정 3887545 · [기여 이력](https://minecraft.wiki/w/Tutorial:Crop_farming?action=history)
 - [en · Random Tick](https://minecraft.wiki/w/Random_Tick) — 수정 3848702 · [기여 이력](https://minecraft.wiki/w/Random_Tick?action=history)
+- [en · Tutorial:Iron golem farming](https://minecraft.wiki/w/Tutorial:Iron_golem_farming) — 수정 3883940 · [기여 이력](https://minecraft.wiki/w/Tutorial:Iron_golem_farming?action=history)
+- [en · Tutorial:Zombified piglin farming](https://minecraft.wiki/w/Tutorial:Zombified_piglin_farming) — 수정 3861772 · [기여 이력](https://minecraft.wiki/w/Tutorial:Zombified_piglin_farming?action=history)
+- [en · Tutorial:Mob farm](https://minecraft.wiki/w/Tutorial:Mob_farm) — 수정 3893701 · [기여 이력](https://minecraft.wiki/w/Tutorial:Mob_farm?action=history)
+- [en · Experience](https://minecraft.wiki/w/Experience) — 수정 3906342 · [기여 이력](https://minecraft.wiki/w/Experience?action=history)
+- [en · Damage](https://minecraft.wiki/w/Damage#Entity_cramming) — 수정 3902807 · [기여 이력](https://minecraft.wiki/w/Damage?action=history)
+- [en · Tutorial:Automatic smelting](https://minecraft.wiki/w/Tutorial:Automatic_smelting) — 수정 3893761 · [기여 이력](https://minecraft.wiki/w/Tutorial:Automatic_smelting?action=history)
+- [en · Tutorial:Zero-ticking](https://minecraft.wiki/w/Tutorial:Zero-ticking) — 수정 3870168 · [기여 이력](https://minecraft.wiki/w/Tutorial:Zero-ticking?action=history)
+- [en · Tutorial:Sugar cane farming](https://minecraft.wiki/w/Tutorial:Sugar_cane_farming) — 수정 3723866 · [기여 이력](https://minecraft.wiki/w/Tutorial:Sugar_cane_farming?action=history)
+- [en · Tutorial:Kelp farming](https://minecraft.wiki/w/Tutorial:Kelp_farming) — 수정 3894882 · [기여 이력](https://minecraft.wiki/w/Tutorial:Kelp_farming?action=history)
+- [en · Tutorial:Bamboo farming](https://minecraft.wiki/w/Tutorial:Bamboo_farming) — 수정 3894798 · [기여 이력](https://minecraft.wiki/w/Tutorial:Bamboo_farming?action=history)
+- [en · Tutorial:Cobblestone farming](https://minecraft.wiki/w/Tutorial:Cobblestone_farming) — 수정 3847033 · [기여 이력](https://minecraft.wiki/w/Tutorial:Cobblestone_farming?action=history)
+- [en · Tutorial:Villager trading hall](https://minecraft.wiki/w/Tutorial:Villager_trading_hall) — 수정 3874687 · [기여 이력](https://minecraft.wiki/w/Tutorial:Villager_trading_hall?action=history)
+- [en · Villager](https://minecraft.wiki/w/Villager) — 수정 3906362 · [기여 이력](https://minecraft.wiki/w/Villager?action=history)
+- [en · Tutorial:Raid farming](https://minecraft.wiki/w/Tutorial:Raid_farming) — 수정 3817797 · [기여 이력](https://minecraft.wiki/w/Tutorial:Raid_farming?action=history)
+- [en · Tutorial:Guardian farming](https://minecraft.wiki/w/Tutorial:Guardian_farming) — 수정 3853867 · [기여 이력](https://minecraft.wiki/w/Tutorial:Guardian_farming?action=history)
+- [en · Tutorial:Enderman farming](https://minecraft.wiki/w/Tutorial:Enderman_farming) — 수정 3803267 · [기여 이력](https://minecraft.wiki/w/Tutorial:Enderman_farming?action=history)
+- [en · Tutorial:Slime farming](https://minecraft.wiki/w/Tutorial:Slime_farming) — 수정 3788299 · [기여 이력](https://minecraft.wiki/w/Tutorial:Slime_farming?action=history)
+- [en · Tutorial:Wither skeleton farming](https://minecraft.wiki/w/Tutorial:Wither_skeleton_farming) — 수정 3883942 · [기여 이력](https://minecraft.wiki/w/Tutorial:Wither_skeleton_farming?action=history)
+- [en · Tutorial:Blaze farming](https://minecraft.wiki/w/Tutorial:Blaze_farming) — 수정 3833523 · [기여 이력](https://minecraft.wiki/w/Tutorial:Blaze_farming?action=history)
+- [en · Tutorial:Shulker farming](https://minecraft.wiki/w/Tutorial:Shulker_farming) — 수정 3799105 · [기여 이력](https://minecraft.wiki/w/Tutorial:Shulker_farming?action=history)
+- [en · Tutorial:Creeper farming](https://minecraft.wiki/w/Tutorial:Creeper_farming) — 수정 3797480 · [기여 이력](https://minecraft.wiki/w/Tutorial:Creeper_farming?action=history)
+- [en · Tutorial:Witch farming](https://minecraft.wiki/w/Tutorial:Witch_farming) — 수정 3812773 · [기여 이력](https://minecraft.wiki/w/Tutorial:Witch_farming?action=history)
+- [en · Tutorial:Egg farming](https://minecraft.wiki/w/Tutorial:Egg_farming#chicken_farm) — 수정 3833540 · [기여 이력](https://minecraft.wiki/w/Tutorial:Egg_farming?action=history)
+- [en · Tutorial:Wool farming](https://minecraft.wiki/w/Tutorial:Wool_farming) — 수정 3873152 · [기여 이력](https://minecraft.wiki/w/Tutorial:Wool_farming?action=history)
+- [en · Tutorial:Nether hub](https://minecraft.wiki/w/Tutorial:Nether_hub) — 수정 3870186 · [기여 이력](https://minecraft.wiki/w/Tutorial:Nether_hub?action=history)
+- [en · Tutorial:Things not to do](https://minecraft.wiki/w/Tutorial:Things_not_to_do) — 수정 3906380 · [기여 이력](https://minecraft.wiki/w/Tutorial:Things_not_to_do?action=history)
+- [en · Tutorial:Spawn-proofing](https://minecraft.wiki/w/Tutorial:Spawn-proofing) — 수정 3789438 · [기여 이력](https://minecraft.wiki/w/Tutorial:Spawn-proofing?action=history)

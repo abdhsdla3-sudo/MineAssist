@@ -23,11 +23,11 @@ class ReadinessTest(unittest.TestCase):
 
     def test_observed_supplies_are_used_without_safety_guarantee(self) -> None:
         response = self.response()
-        self.assertIn("소모형 음식 3개", response.answer)
+        self.assertIn("먹을 음식 3개", response.answer)
         self.assertIn("곡괭이 1개", response.answer)
         self.assertIn("횃불 16개", response.answer)
         self.assertLess(response.answer.index("음식 3개"), response.answer.index("탐험 전"))
-        self.assertTrue(any("안전을 보장하지" in limitation for limitation in response.limitations))
+        self.assertTrue(any("안전하다고 말할 수는 없어요" in limitation for limitation in response.limitations))
         self.assertNotIn("찾지 못", " ".join(response.suggestions))
         self.assertEqual((), response.targets)
 
@@ -36,7 +36,7 @@ class ReadinessTest(unittest.TestCase):
         self.payload["player"]["supplies"].update(consumableFoodCount=0, usablePickaxeCount=0, torchCount=0)
         response = self.response()
         self.assertTrue(any("체력이 절반 이하" in value for value in response.suggestions))
-        self.assertTrue(any("찾지 못" in value for value in response.suggestions))
+        self.assertTrue(any("보이지 않아요" in value for value in response.suggestions))
 
     def test_low_health_checks_reach_model_and_warning_cannot_be_overwritten(self) -> None:
         class DriftingProvider:
@@ -48,8 +48,8 @@ class ReadinessTest(unittest.TestCase):
         provider = DriftingProvider()
         response = generate_response(parse_request(self.payload), self.retriever, provider, llm_enabled=True)
         self.assertEqual("generated", response.llm_status)
-        self.assertTrue(response.answer.startswith("확인: 현재 체력 7/20"))
-        self.assertIn("체력이 절반 이하", response.answer.splitlines()[0])
+        self.assertTrue(response.answer.startswith("지금 체력이 7/20"))
+        self.assertIn("절반 이하", response.answer.splitlines()[0])
         checks = provider.context["playerChecks"]
         self.assertTrue(checks["healthAtMostHalf"])
         self.assertIn("횃불 16개", checks["suppliesSummary"])
@@ -63,7 +63,7 @@ class ReadinessTest(unittest.TestCase):
         self.payload["player"]["health"] = 7
         response = generate_response(parse_request(self.payload), self.retriever, LongProvider(), llm_enabled=True)
         self.assertEqual("unavailable", response.llm_status)
-        self.assertIn("체력 7/20", response.answer)
+        self.assertIn("체력이 7/20", response.answer)
         self.assertIn("음식 3개", response.answer)
 
     def test_low_durability_flag_is_preserved_in_prompt_and_advice(self) -> None:
@@ -77,7 +77,7 @@ class ReadinessTest(unittest.TestCase):
         del self.payload["player"]["supplies"]
         response = self.response()
         self.assertNotIn("음식 0개", response.answer)
-        self.assertTrue(any("이전 스냅샷" in value for value in response.limitations))
+        self.assertTrue(any("이전 버전 모드" in value for value in response.limitations))
 
     def test_legacy_snapshot_still_warns_about_observed_low_health(self) -> None:
         self.payload["schemaVersion"] = 2

@@ -210,7 +210,14 @@ tasks.named('test') {
 	failOnNoDiscoveredTests = false
 }
 
+tasks.register('controlHelpTest', JavaExec) {
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.ui.ControlHelpTest'
+}
+
 tasks.named('check') {
+	dependsOn tasks.named('controlHelpTest')
 	dependsOn tasks.named('buildSessionTest')
 	dependsOn tasks.named('backendProcessManagerTest')
 	dependsOn tasks.named('jsonSerializationTest')

@@ -1,0 +1,2842 @@
+{
+ "round": "r4-2026-11-25",
+ "model": "qwen3:8b-q4_K_M",
+ "answerFormat": "cited",
+ "queryRewrite": "off",
+ "temperature": 0.0,
+ "repeat": 1,
+ "variants": 2,
+ "results": [
+  {
+   "questionId": "qb-001",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-001/v0/s0",
+   "area": "생존",
+   "question": "숯은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "숯은 화로에 짙은 참나무 원목이나 짙은 참나무 등을 넣고 연료를 넣어 굽는 거예요. 1개 만들려면 200 게임 틱, 즉 약 10초 정도 걸려요. 게임에서 재료가 있는지 확인하고 화로에 넣어 보세요.",
+   "sources": [
+    "game_recipe_charcoal"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "숯은 화로에 짙은 참나무 원목이나 짙은 참나무 등을 넣고 연료를 넣어 굽는 거예요.",
+      "evidence": "태그 #minecraft:logs_that_burn (짙은 참나무 원목 또는 짙은 참나무 등 36가지 중 아무거나)",
+      "source": "game_recipe_charcoal"
+     },
+     {
+      "sentence": "1개 만들려면 200 게임 틱, 즉 약 10초 정도 걸려요.",
+      "evidence": "기본 조리 시간: 200 게임 틱",
+      "source": "game_recipe_charcoal"
+     },
+     {
+      "sentence": "게임에서 재료가 있는지 확인하고 화로에 넣어 보세요.",
+      "evidence": "실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+      "source": "game_recipe_charcoal"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 167.9710999960662,
+    "llmMs": 3120.5616000006557,
+    "backendTotalMs": 3289.1734000004362
+   }
+  },
+  {
+   "questionId": "qb-001",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-001/v1/s0",
+   "area": "생존",
+   "question": "석탄 없을 때 숯 만드는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 6.2,
+   "answer": "석탄은 석탄 블록 1개를 2×2 제작 칸에 놓으면 9개 만들어져요. 석탄 광석을 용광로에 넣고 연료를 넣으면 석탄 1개 만들어져요. 심층암 석탄 광석도 용광로로 석탄 1개 만들 수 있어요.",
+   "sources": [
+    "game_recipe_coal",
+    "game_recipe_coal_from_blasting_coal_ore",
+    "game_recipe_coal_from_blasting_deepslate_coal_ore"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "석탄은 석탄 블록 1개를 2×2 제작 칸에 놓으면 9개 만들어져요.",
+      "evidence": "석탄 블록 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다.",
+      "source": "game_recipe_coal"
+     },
+     {
+      "sentence": "석탄 광석을 용광로에 넣고 연료를 넣으면 석탄 1개 만들어져요.",
+      "evidence": "입력 재료: 석탄 광석. 기본 조리 시간: 100 게임 틱.",
+      "source": "game_recipe_coal_from_blasting_coal_ore"
+     },
+     {
+      "sentence": "심층암 석탄 광석도 용광로로 석탄 1개 만들 수 있어요.",
+      "evidence": "입력 재료: 심층암 석탄 광석. 기본 조리 시간: 100 게임 틱.",
+      "source": "game_recipe_coal_from_blasting_deepslate_coal_ore"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 170.43469999771332,
+    "llmMs": 5927.86669999623,
+    "backendTotalMs": 6098.812100004579
+   }
+  },
+  {
+   "questionId": "qb-003",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-003/v0/s0",
+   "area": "생존",
+   "question": "물 양동이는 어디에 쓰면 좋아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.8,
+   "answer": "물 양동이는 오버월드에서 물 원천을 설치할 때 사용해요. 물을 담은 블록을 바닥이나 벽에 설치하면 물이 흐를 수 있어요. 용암과 물이 만나면 화재가 생길 수 있으니 주의해요. 물을 쏟을 때 주변에 용암이 없어야 해요. 동굴이나 깊은 곳에서 물을 쏟아 물을 저장하거나 불을 끄는 데 쓸 수 있어요. 하지만 설치할 때는 주변 환경을 확인해 주세요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "물 양동이는 오버월드에서 물 원천을 설치할 때 사용해요. 물을 담은 블록을 바닥이나 벽에 설치하면 물이 흐를 수 있어요.",
+      "evidence": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있다.",
+      "source": "wiki_overworld_water"
+     },
+     {
+      "sentence": "용암과 물이 만나면 화재가 생길 수 있으니 주의해요. 물을 쏟을 때 주변에 용암이 없어야 해요.",
+      "evidence": "용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 다르다.",
+      "source": "wiki_overworld_water"
+     },
+     {
+      "sentence": "동굴이나 깊은 곳에서 물을 쏟아 물을 저장하거나 불을 끄는 데 쓸 수 있어요. 하지만 설치할 때는 주변 환경을 확인해 주세요.",
+      "evidence": "동굴에서 물을 착지나 불 끄기에 활용할 수 있지만 실제 바닥·설치 시점·흐름을 확인해야 하며 무조건 안전하다고 보장하지 않는다.",
+      "source": "wiki_overworld_water"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 68.86949999898206,
+    "llmMs": 4553.103400001419,
+    "backendTotalMs": 4622.245400001702
+   }
+  },
+  {
+   "questionId": "qb-003",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-003/v1/s0",
+   "area": "생존",
+   "question": "물 양동이 들고 다니면 뭐가 좋음?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.6,
+   "answer": "물 양동이를 들고 다니면 물을 쉽게 운반할 수 있어요. 물 양동이로 물을 채우고, 필요할 때마다 사용할 수 있어요. 동굴이나 용암 근처에서 물을 사용해 불을 끄거나 착지할 수 있어요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "물 양동이를 들고 다니면 물을 쉽게 운반할 수 있어요.",
+      "evidence": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있다.",
+      "source": "wiki_overworld_water"
+     },
+     {
+      "sentence": "물 양동이로 물을 채우고, 필요할 때마다 사용할 수 있어요.",
+      "evidence": "흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분한다.",
+      "source": "wiki_overworld_water"
+     },
+     {
+      "sentence": "동굴이나 용암 근처에서 물을 사용해 불을 끄거나 착지할 수 있어요.",
+      "evidence": "동굴에서 물을 착지나 불 끄기에 활용할 수 있지만 실제 바닥·설치 시점·흐름을 확인해야 하며 무조건 안전하다고 보장하지 않는다.",
+      "source": "wiki_overworld_water"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 27.2703000009642,
+    "llmMs": 3331.4019000026747,
+    "backendTotalMs": 3358.9435999965644
+   }
+  },
+  {
+   "questionId": "qb-004",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-004/v0/s0",
+   "area": "생존",
+   "question": "길을 잃었을 때 집을 찾는 방법이 있어?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 28.093699998862576,
+    "llmMs": 0.05340000643627718,
+    "backendTotalMs": 28.371799999149516
+   }
+  },
+  {
+   "questionId": "qb-004",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-004/v1/s0",
+   "area": "생존",
+   "question": "집 위치 까먹었는데 어떻게 찾아",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 25.430399997276254,
+    "llmMs": 0.04980000085197389,
+    "backendTotalMs": 25.690999995276798
+   }
+  },
+  {
+   "questionId": "qb-005",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-005/v0/s0",
+   "area": "생존",
+   "question": "낚시는 어떻게 해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.0,
+   "answer": "낚시를 하려면 물이 있는 곳으로 가서 물 양동이를 사용해 물을 채우세요. 그리고 낚싯대를 만들고, 물 속에 던져서 물고기를 낚으세요.",
+   "sources": [
+    "wiki_fishing_treasure"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "물 양동이가 이미 있으니, 낚싯대를 만들어 낚시를 시작해 보세요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "물 양동이가 이미 있으니",
+      "source": "observation"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "낚시를 하려면 물이 있는 곳으로 가서 물 양동이를 사용해 물을 채우세요.",
+      "evidence": "물에서 낚시할 수 있다는 것과 보물 전리품 조건을 만족한다는 것은 다르다.",
+      "source": "wiki_fishing_treasure"
+     },
+     {
+      "sentence": "그리고 낚싯대를 만들고, 물 속에 던져서 물고기를 낚으세요.",
+      "evidence": "바다의 행운·미끼와 전리품 확률도 구분한다.",
+      "source": "wiki_fishing_treasure"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 23.06980000139447,
+    "llmMs": 2746.274299999641,
+    "backendTotalMs": 2769.6192000003066
+   }
+  },
+  {
+   "questionId": "qb-005",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-005/v1/s0",
+   "area": "생존",
+   "question": "낚싯대로 뭐 낚을 수 있어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.4,
+   "answer": "낚싯대로는 물속에 있는 물고기를 낚을 수 있어요. 보물 낚시는 특정 조건이 있어야 하며, 지금은 오버월드에서 낚시를 할 수 있어요. 물고기는 낚싯대로 낚을 수 있지만, 보물은 다른 조건이 있어야 해요.",
+   "sources": [
+    "wiki_fishing_treasure"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "낚싯대로는 물속에 있는 물고기를 낚을 수 있어요.",
+      "evidence": "물에서 낚시할 수 있다는 것과 보물 전리품 조건을 만족한다는 것은 다르다.",
+      "source": "wiki_fishing_treasure"
+     },
+     {
+      "sentence": "보물 낚시는 특정 조건이 있어야 하며, 지금은 오버월드에서 낚시를 할 수 있어요.",
+      "evidence": "Java Edition의 보물 낚시에는 열린 물 조건 등이 관계하므로 좁게 막힌 장치가 모든 보물을 주는 것은 아니다.",
+      "source": "wiki_fishing_treasure"
+     },
+     {
+      "sentence": "물고기는 낚싯대로 낚을 수 있지만, 보물은 다른 조건이 있어야 해요.",
+      "evidence": "바다의 행운·미끼와 전리품 확률도 구분한다.",
+      "source": "wiki_fishing_treasure"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 23.897799997939728,
+    "llmMs": 3127.6773999998113,
+    "backendTotalMs": 3151.9260999994003
+   }
+  },
+  {
+   "questionId": "qb-007",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-007/v0/s0",
+   "area": "생존",
+   "question": "사다리는 어떻게 설치해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "사다리는 벽에 붙여 오르내리고, 웅크리면 사다리에 매달려 멈출 수 있어요. 벽을 따라 사다리를 설치하려면 돌 곡괭이로 벽을 파내고, 조약돌로 단단하게 고정해 주세요. 벽이 안정적이면 사다리를 설치해도 무너지지 않으니, 안전하게 작업할 수 있어요.",
+   "sources": [
+    "wiki_ladder_scaffold"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "사다리는 벽에 붙여 오르내리고, 웅크리면 사다리에 매달려 멈출 수 있어요.",
+      "evidence": "사다리는 벽에 붙여 오르내리고, 웅크리면 사다리에 매달려 멈출 수 있다.",
+      "source": "wiki_ladder_scaffold"
+     },
+     {
+      "sentence": "벽을 따라 사다리를 설치하려면 돌 곡괭이로 벽을 파내고, 조약돌로 단단하게 고정해 주세요.",
+      "evidence": "비계는 대나무로 만들며 위에 서서 점프로 오르고 웅크려 내려간다.",
+      "source": "wiki_ladder_scaffold"
+     },
+     {
+      "sentence": "벽이 안정적이면 사다리를 설치해도 무너지지 않으니, 안전하게 작업할 수 있어요.",
+      "evidence": "비계는 옆으로 일정 거리까지만 받침 없이 이어지고, 맨 아래를 부수면 위쪽이 한꺼번에 무너져 높은 곳 작업에 편하다.",
+      "source": "wiki_ladder_scaffold"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 21.86970000184374,
+    "llmMs": 3871.1916000029305,
+    "backendTotalMs": 3893.2944999978645
+   }
+  },
+  {
+   "questionId": "qb-007",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-007/v1/s0",
+   "area": "생존",
+   "question": "사다리 벽에 붙이는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.6,
+   "answer": "사다리를 벽에 붙이는 방법은 사다리 블록을 벽에 붙여서 오르내리는 거예요. 사다리 블록은 조약돌이나 나무로 만들 수 있어요. 벽에 붙이려면 사다리 블록을 벽에 붙여야 해요. 사다리 블록을 붙이려면 조약돌이나 나무를 사용해야 해요. 벽에 붙인 사다리는 위로 오를 수 있어요. 사다리 블록을 붙이면 웅크리면 매달릴 수 있어요.",
+   "sources": [
+    "wiki_ladder_scaffold"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "사다리를 벽에 붙이는 방법은 사다리 블록을 벽에 붙여서 오르내리는 거예요. 사다리 블록은 조약돌이나 나무로 만들 수 있어요.",
+      "evidence": "사다리는 벽에 붙여 오르내리고, 웅크리면 사다리에 매달려 멈출 수 있다.",
+      "source": "wiki_ladder_scaffold"
+     },
+     {
+      "sentence": "벽에 붙이려면 사다리 블록을 벽에 붙여야 해요. 사다리 블록을 붙이려면 조약돌이나 나무를 사용해야 해요.",
+      "evidence": "비계는 대나무로 만들며 위에 서서 점프로 오르고 웅크려 내려간다.",
+      "source": "wiki_ladder_scaffold"
+     },
+     {
+      "sentence": "벽에 붙인 사다리는 위로 오를 수 있어요. 사다리 블록을 붙이면 웅크리면 매달릴 수 있어요.",
+      "evidence": "사다리는 벽에 붙여 오르내리고, 웅크리면 사다리에 매달려 멈출 수 있다.",
+      "source": "wiki_ladder_scaffold"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 22.162900000694208,
+    "llmMs": 4389.509499997075,
+    "backendTotalMs": 4411.914199998137
+   }
+  },
+  {
+   "questionId": "qb-009",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-009/v0/s0",
+   "area": "생존",
+   "question": "추운 곳에서 물이 어는 걸 막을 수 있어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.1,
+   "answer": "물 양동이로 물을 담아 추운 곳에서 얼어붙는 걸 막을 수 있어요. 물 양동이를 사용하면 물을 저장하거나 흐르는 물을 만들 수 있어요. 하지만 용암과 물의 상호작용은 결과가 달라질 수 있으니 주의해 주세요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "물 양동이로 물을 담아 추운 곳에서 얼어붙는 걸 막을 수 있어요.",
+      "evidence": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있다.",
+      "source": "wiki_overworld_water"
+     },
+     {
+      "sentence": "물 양동이를 사용하면 물을 저장하거나 흐르는 물을 만들 수 있어요.",
+      "evidence": "흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분한다.",
+      "source": "wiki_overworld_water"
+     },
+     {
+      "sentence": "하지만 용암과 물의 상호작용은 결과가 달라질 수 있으니 주의해 주세요.",
+      "evidence": "용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 다르다.",
+      "source": "wiki_overworld_water"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030999945010989904,
+    "retrievalMs": 27.795800000603776,
+    "llmMs": 3087.8421000015805,
+    "backendTotalMs": 3116.054300000542
+   }
+  },
+  {
+   "questionId": "qb-009",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-009/v1/s0",
+   "area": "생존",
+   "question": "눈 오는 데서 물 얼어버림 어떡함",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.8,
+   "answer": "눈 오는 데서 물이 얼어버렸다면, 물 양동이로 물을 담아 다른 곳으로 옮겨 주세요. 물 양동이를 사용해 얼어붙은 물을 녹이거나, 다른 곳에 이동시켜 주세요. 용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 다르지만, 물 양동이로 이동시키는 것은 안전해요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "눈 오는 데서 물이 얼어버렸다면, 물 양동이로 물을 담아 다른 곳으로 옮겨 주세요.",
+      "evidence": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있다.",
+      "source": "observation"
+     },
+     {
+      "sentence": "물 양동이를 사용해 얼어붙은 물을 녹이거나, 다른 곳에 이동시켜 주세요.",
+      "evidence": "흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분한다.",
+      "source": "observation"
+     },
+     {
+      "sentence": "용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 다르지만, 물 양동이로 이동시키는 것은 안전합니다.",
+      "evidence": "동굴에서 물을 착지나 불 끄기에 활용할 수 있지만 실제 바닥·설치 시점·흐름을 확인해야 하며 무조건 안전하다고 보장하지 않는다.",
+      "source": "observation"
+     }
+    ],
+    "tone": {
+     "converted": 1,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 27.412199997343123,
+    "llmMs": 3600.4220000031637,
+    "backendTotalMs": 3628.099299996393
+   }
+  },
+  {
+   "questionId": "qb-010",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-010/v0/s0",
+   "area": "생존",
+   "question": "모래를 쌓으면 왜 무너져?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 22.8927999996813,
+    "llmMs": 0.04489999992074445,
+    "backendTotalMs": 23.136099996918347
+   }
+  },
+  {
+   "questionId": "qb-010",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-010/v1/s0",
+   "area": "생존",
+   "question": "모래 블록 떨어지는 이유",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 27.73170000000391,
+    "llmMs": 0.04629999602911994,
+    "backendTotalMs": 27.98859999893466
+   }
+  },
+  {
+   "questionId": "qb-013",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-013/v0/s0",
+   "area": "생존",
+   "question": "화살은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "화살은 3×3 제작대에서 만들 수 있어요. 위 줄에는 부싯돌 1개, 중간 줄에는 막대기 1개, 아래 줄에는 깃털 1개를 놓아야 해요. 이렇게 하면 화살 4개가 만들어져요.",
+   "sources": [
+    "game_recipe_arrow"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "화살은 3×3 제작대에서 만들 수 있어요. 위 줄에는 부싯돌 1개, 중간 줄에는 막대기 1개, 아래 줄에는 깃털 1개를 놓아야 해요. 이렇게 하면 화살 4개가 만들어져요.",
+      "evidence": "Minecraft Java 1.21.10 원본 제작법 arrow. 유형: 패턴 제작. 결과: 화살 (minecraft:arrow) 4개. 패턴(위에서 아래, ·는 빈 칸): X / # / Y. 기호별 재료: X=부싯돌 1개; #=막대기 1개; Y=깃털 1개.",
+      "source": "game_recipe_arrow"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 189.94010000460548,
+    "llmMs": 2970.8605999985593,
+    "backendTotalMs": 3161.7155999992974
+   }
+  },
+  {
+   "questionId": "qb-013",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-013/v1/s0",
+   "area": "생존",
+   "question": "화살 재료 뭐임",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0006999980541877449,
+    "rulesMs": 0.004599998646881431,
+    "retrievalMs": 74.38790000014706,
+    "llmMs": 0.05099999543745071,
+    "backendTotalMs": 74.71880000230158
+   }
+  },
+  {
+   "questionId": "qb-014",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-014/v0/s0",
+   "area": "생존",
+   "question": "양털은 어떻게 얻어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.7,
+   "answer": "양털은 가위로 양의 몸에서 수확할 수 있어요. 양은 풀을 먹으면 양털이 다시 자라요. 양을 키우려면 밀을 주면 되고, 다른 동물에게는 같은 먹이를 주지 않아요. 지금은 오버월드에 있어요. 주변에 풀이 있으면 양을 키우고 양털을 얻을 수 있어요.",
+   "sources": [
+    "wiki_sheep_wool"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "양털은 가위로 양의 몸에서 수확할 수 있어요. 양은 풀을 먹으면 양털이 다시 자라요.",
+      "evidence": "양은 가위로 양털을 수확할 수 있고 풀을 먹어 양털을 다시 자라게 한다.",
+      "source": "wiki_sheep_wool"
+     },
+     {
+      "sentence": "양을 키우려면 밀을 주면 되고, 다른 동물에게는 같은 먹이를 주지 않아요.",
+      "evidence": "양 번식에는 밀을 사용하며 모든 동물에게 같은 먹이를 주는 것은 아니다.",
+      "source": "wiki_sheep_wool"
+     },
+     {
+      "sentence": "지금은 오버월드에 있어요. 주변에 풀이 있으면 양을 키우고 양털을 얻을 수 있어요.",
+      "evidence": "현재 있는 곳은 오버월드예요.",
+      "source": "observation"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 29.456099997332785,
+    "llmMs": 3600.9993000043323,
+    "backendTotalMs": 3630.7029999952647
+   }
+  },
+  {
+   "questionId": "qb-014",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-014/v1/s0",
+   "area": "생존",
+   "question": "양한테서 털 얻는 법",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 217.80929999658838,
+    "llmMs": 0.053499999921768904,
+    "backendTotalMs": 218.38640000351006
+   }
+  },
+  {
+   "questionId": "qb-017",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-017/v0/s0",
+   "area": "생존",
+   "question": "가죽은 어디서 얻어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.4,
+   "answer": "가죽은 고대 도시, 보루 잔해 같은 장소에서 몬스터를 물리쳐서 전리품으로 얻을 수 있어요. 보루 잔해의 특정 구역에서는 가죽이 드롭될 수 있어요. 가죽은 전리품으로 얻는 것이고, 직접 채굴하거나 만들 수 없어요.",
+   "sources": [
+    "game_loot_condition_chests_ancient_city_0_8",
+    "game_loot_condition_chests_bastion_bridge_2_1",
+    "game_loot_condition_chests_bastion_hoglin_stable_1_7"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "가죽은 고대 도시, 보루 잔해 같은 장소에서 몬스터를 물리쳐서 전리품으로 얻을 수 있어요.",
+      "evidence": "Java 1.21.10 전리품 조건 chests/ancient_city, pool 0, entry 8.",
+      "source": "game_loot_condition_chests_ancient_city_0_8"
+     },
+     {
+      "sentence": "보루 잔해의 특정 구역에서는 가죽이 드롭될 수 있어요.",
+      "evidence": "Java 1.21.10 전리품 조건 chests/bastion_bridge, pool 2, entry 1.",
+      "source": "game_loot_condition_chests_bastion_bridge_2_1"
+     },
+     {
+      "sentence": "가죽은 전리품으로 얻는 것이고, 직접 채굴하거나 만들 수 없어요.",
+      "evidence": "Java 1.21.10 전리품 조건 chests/bastion_hoglin_stable, pool 1, entry 7.",
+      "source": "game_loot_condition_chests_bastion_hoglin_stable_1_7"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 276.6166000001249,
+    "llmMs": 4017.5664000053075,
+    "backendTotalMs": 4294.499299998279
+   }
+  },
+  {
+   "questionId": "qb-017",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-017/v1/s0",
+   "area": "생존",
+   "question": "소 잡으면 가죽 나와?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 6.1,
+   "answer": "소를 잡으면 가죽이 나올 수 있어요. 하지만 전리품은 확률이 있어서 항상 드롭되는 건 아니에요.",
+   "sources": [
+    "game_loot_condition_entities_cow_0_0",
+    "game_loot_condition_chests_ancient_city_0_8",
+    "game_loot_condition_chests_bastion_bridge_2_1"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 2개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "가죽은 소를 잡아죽인 후, 체력이 0이 되면 드롭될 수 있어요. 하지만 확률이 있으니 여러 번 시도해 보세요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 조건 entities/cow, pool 0, entry 0. 추첨·함수·참조·현재 엔티티 상태를 전부 실행하지 않았으므로 최종 수량·확률·완성 아이템을 단정하지 않는다.",
+      "source": "game_loot_condition_entities_cow_0_0"
+     },
+     {
+      "sentence": "가죽을 얻으려면 소를 잡아죽이고, 체력이 0이 되도록 해야 해요. 준비물은 필요 없어요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 조건 entities/cow, pool 0, entry 0. 경험치·특수 이벤트는 별도다.",
+      "source": "game_loot_condition_entities_cow_0_0"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "소를 잡으면 가죽이 나올 수 있어요. 하지만 전리품은 확률이 있어서 항상 드롭되는 건 아닙니다.",
+      "evidence": "Java 1.21.10 전리품 조건 entities/cow, pool 0, entry 0. 다음은 원래 pool·entry 범위의 조건 필드다. 선택 후보이며 실제 드롭 보장이 아니다.",
+      "source": "game_loot_condition_entities_cow_0_0"
+     }
+    ],
+    "tone": {
+     "converted": 1,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0035000048228539526,
+    "retrievalMs": 269.9235999971279,
+    "llmMs": 5598.094400003902,
+    "backendTotalMs": 5868.319000001065
+   }
+  },
+  {
+   "questionId": "qb-023",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-023/v0/s0",
+   "area": "전투",
+   "question": "엔더맨과 눈이 마주치면 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "엔더맨과 눈이 마주치면 적대 상태가 될 수 있어요. 시선을 맞추면 바로 공격을 받을 수 있으니 주의해 주세요. 머리에 호박을 쓰면 시선으로 인한 공격은 피할 수 있어요.",
+   "sources": [
+    "wiki_enderman"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "엔더맨과 눈이 마주치면 적대 상태가 될 수 있어요.",
+      "evidence": "엔더맨은 공격받거나 플레이어가 시선을 맞추는 등의 조건으로 적대할 수 있다.",
+      "source": "wiki_enderman"
+     },
+     {
+      "sentence": "시선을 맞추면 바로 공격을 받을 수 있으니 주의해 주세요.",
+      "evidence": "플레이어가 시선을 맞추는 등의 조건으로 적대할 수 있다.",
+      "source": "wiki_enderman"
+     },
+     {
+      "sentence": "머리에 호박을 쓰면 시선으로 인한 공격은 피할 수 있어요.",
+      "evidence": "머리에 착용한 조각된 호박은 시선으로 인한 적대를 피하는 데 쓰일 수 있다.",
+      "source": "wiki_enderman"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 58.758400002261624,
+    "llmMs": 3143.8849000041955,
+    "backendTotalMs": 3202.9630999968504
+   }
+  },
+  {
+   "questionId": "qb-023",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-023/v1/s0",
+   "area": "전투",
+   "question": "엔더맨 쳐다보면 왜 화냄?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.6,
+   "answer": "엔더맨은 플레이어가 시선을 맞추면 적대 상태가 돼요. 이때엔더맨이 공격을 시도할 수 있으니 주의해 주세요. 머리에 호박을 쓰면 시선으로 인한 적대를 피할 수 있지만, 모든 공격을 막지는 않아요.",
+   "sources": [
+    "wiki_enderman"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "엔더맨은 플레이어가 시선을 맞추면 적대 상태가 됩니다.",
+      "evidence": "엔더맨은 공격받거나 플레이어가 시선을 맞추는 등의 조건으로 적대할 수 있다.",
+      "source": "wiki_enderman"
+     },
+     {
+      "sentence": "이때엔더맨이 공격을 시도할 수 있으니 주의해 주세요.",
+      "evidence": "엔더맨은 공격받거나 플레이어가 시선을 맞추는 등의 조건으로 적대할 수 있다.",
+      "source": "wiki_enderman"
+     },
+     {
+      "sentence": "머리에 호박을 쓰면 시선으로 인한 적대를 피할 수 있지만, 모든 공격을 막지는 않습니다.",
+      "evidence": "머리에 착용한 조각된 호박은 시선으로 인한 적대를 피하는 데 쓰일 수 있지만 모든 공격을 막거나 안전을 보장하지 않는다.",
+      "source": "wiki_enderman"
+     }
+    ],
+    "tone": {
+     "converted": 2,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0038000071072019637,
+    "retrievalMs": 28.93219999532448,
+    "llmMs": 3496.816500002751,
+    "backendTotalMs": 3526.007899999968
+   }
+  },
+  {
+   "questionId": "qb-024",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-024/v0/s0",
+   "area": "전투",
+   "question": "슬라임을 잡으면 뭘 줘?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.6,
+   "answer": "슬라임을 잡으면 슬라임볼이 드롭될 수 있어요. 하지만 슬라임볼이 항상 드롭되는 건 아니에요.",
+   "sources": [
+    "game_loot_candidates_entities_slime_0",
+    "game_loot_condition_entities_slime_0_0",
+    "game_loot_condition_entities_slime_0_1"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "드롭 조건은 슬라임의 크기와 공격원이 농夫인지에 따라 달라져요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 조건 entities/slime, pool 0, entry 0. 선택 후보이며 실제 드롭 보장이 아니다.",
+      "source": "game_loot_condition_entities_slime_0_0"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "슬라임을 잡으면 슬라임볼이 드롭될 수 있어요.",
+      "evidence": "Java 1.21.10 전리품 테이블 entities/slime. 직접 표기된 아이템 후보 1종 중 1번째부터의 일부: 슬라임볼 (minecraft:slime_ball).",
+      "source": "game_loot_candidates_entities_slime_0"
+     },
+     {
+      "sentence": "하지만 슬라임볼이 항상 드롭되는 건 아니에요.",
+      "evidence": "후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있다.",
+      "source": "game_loot_candidates_entities_slime_0"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.004599998646881431,
+    "retrievalMs": 219.06299999682233,
+    "llmMs": 4208.584499996505,
+    "backendTotalMs": 4427.929199999198
+   }
+  },
+  {
+   "questionId": "qb-024",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-024/v1/s0",
+   "area": "전투",
+   "question": "슬라임 드롭 뭐임",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 5.4,
+   "answer": "슬라임을 죽이면 슬라임볼이 드롭될 수 있어요.",
+   "sources": [
+    "game_loot_candidates_entities_slime_0",
+    "game_loot_condition_entities_slime_0_0",
+    "game_loot_condition_entities_slime_0_1"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 2개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "하지만 슬라임볼 드롭은 확률이 있고, 항상 드롭되는 건 아닙니다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 테이블 entities/slime. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있다.",
+      "source": "game_loot_candidates_entities_slime_0"
+     },
+     {
+      "sentence": "드롭 조건은 슬라임의 크기와 공격원이 뱀파이어인지에 따라 달라져요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 조건 entities/slime, pool 0, entry 0. {\"condition\":\"minecraft:entity_properties\",\"entity\":\"this\",\"predicate\":{\"type_specific\":{\"type\":\"minecraft:slime\",\"size\":1}}}.",
+      "source": "game_loot_condition_entities_slime_0_0"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "슬라임을 죽이면 슬라임볼이 드롭될 수 있어요.",
+      "evidence": "Java 1.21.10 전리품 테이블 entities/slime. 직접 표기된 아이템 후보 1종 중 1번째부터의 일부: 슬라임볼 (minecraft:slime_ball).",
+      "source": "game_loot_candidates_entities_slime_0"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 271.0134999942966,
+    "llmMs": 5054.074200001196,
+    "backendTotalMs": 5325.346199999331
+   }
+  },
+  {
+   "questionId": "qb-030",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-030/v0/s0",
+   "area": "전투",
+   "question": "철 골렘이 플레이어를 공격하기도 해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.6,
+   "answer": "철 골렘이 플레이어를 공격하기도 해요. 철 골렘은 마을에서 자연적으로 생기기도 해요. 철 골렘은 철 블록과 호박으로 만들어요.",
+   "sources": [
+    "wiki_iron_golem"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "철 골렘이 플레이어를 공격하기도 해요.",
+      "evidence": "적대 몹을 공격하고, 주민을 때린 플레이어도 공격한다.",
+      "source": "wiki_iron_golem"
+     },
+     {
+      "sentence": "철 골렘은 마을에서 자연적으로 생기기도 해요.",
+      "evidence": "마을에서 자연적으로 생기기도 하며, 주민이 좀비 등에 겁을 먹으면 철 골렘이 생기는 원리로 철 농장을 만든다.",
+      "source": "wiki_iron_golem"
+     },
+     {
+      "sentence": "철 골렘은 철 블록과 호박으로 만들어요.",
+      "evidence": "철 골렘은 철 블록 4개를 T자로 놓고 맨 위에 조각한 호박(또는 잭 오 랜턴)을 마지막으로 올려 만든다.",
+      "source": "wiki_iron_golem"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 54.134700003487524,
+    "llmMs": 3417.626000002201,
+    "backendTotalMs": 3471.991300000809
+   }
+  },
+  {
+   "questionId": "qb-030",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-030/v1/s0",
+   "area": "전투",
+   "question": "철골렘이 날 때림",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.5,
+   "answer": "철 골렘은 철 블록 4개를 T자로 놓고 맨 위에 조각한 호박을 올려 만드는 거예요. 호박은 가위로 조각한 호박을 만들어야 해요. 철 골렘은 적대 몹을 공격하고, 주민을 때린 플레이어도 공격해요.",
+   "sources": [
+    "wiki_iron_golem"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "철 골렘은 철 블록 4개를 T자로 놓고 맨 위에 조각한 호박을 올려 만드는 거예요.",
+      "evidence": "철 블록 4개를 T자로 놓고 맨 위에 조각한 호박(또는 잭 오 랜턴)을 마지막으로 올려 만든다.",
+      "source": "wiki_iron_golem"
+     },
+     {
+      "sentence": "호박은 가위로 조각한 호박을 만들어야 해요.",
+      "evidence": "조각한 호박은 호박에 가위를 사용해 만든다.",
+      "source": "wiki_iron_golem"
+     },
+     {
+      "sentence": "철 골렘은 적대 몹을 공격하고, 주민을 때린 플레이어도 공격해요.",
+      "evidence": "적대 몹을 공격하고, 주민을 때린 플레이어도 공격한다.",
+      "source": "wiki_iron_golem"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 21.381700003985316,
+    "llmMs": 3375.3943000047,
+    "backendTotalMs": 3396.98099999805
+   }
+  },
+  {
+   "questionId": "qb-031",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-031/v0/s0",
+   "area": "전투",
+   "question": "마을 습격은 어떻게 막아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.6,
+   "answer": "현재 마을 습격은 시작되지 않았어요. 습격은 불길한 병을 통해 흉조를 받고, 마을에 습격 징조가 나타날 때 시작돼요. 습격 징조가 끝나면 습격이 시작되지만, 징조가 끝나기 전에는 습격이 시작되지 않아요. 습격을 막으려면 습격 징조가 나타나기 전에 흉조를 제거하거나, 징조가 끝나기 전에 마을을 떠나야 해요.",
+   "sources": [
+    "wiki_raid_omen_current"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "현재 마을 습격은 시작되지 않았어요. 습격은 불길한 병을 통해 흉조를 받고, 마을에 습격 징조가 나타날 때 시작됩니다.",
+      "evidence": "Java 1.21.10에서는 불길한 병으로 얻는 흉조와 마을에서 전환되는 습격 징조를 구분한다.",
+      "source": "wiki_raid_omen_current"
+     },
+     {
+      "sentence": "습격 징조가 끝나면 습격이 시작되지만, 징조가 끝나기 전에는 습격이 시작되지 않아요.",
+      "evidence": "습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 다르다.",
+      "source": "wiki_raid_omen_current"
+     },
+     {
+      "sentence": "습격을 막으려면 습격 징조가 나타나기 전에 흉조를 제거하거나, 징조가 끝나기 전에 마을을 떠나야 해요.",
+      "evidence": "오래된 대장 처치 즉시 흉조 부여 설명을 그대로 적용하지 않는다.",
+      "source": "wiki_raid_omen_current"
+     }
+    ],
+    "tone": {
+     "converted": 1,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 39.2093999980716,
+    "llmMs": 4374.108600000909,
+    "backendTotalMs": 4413.691599998856
+   }
+  },
+  {
+   "questionId": "qb-031",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-031/v1/s0",
+   "area": "전투",
+   "question": "습격 막는 방법 알려줘",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.4,
+   "answer": "습격은 흉조가 나타나면 시작되는데, 지금은 흉조가 없어요. 방패를 들고 몹을 막으면 습격이 멈출 수 있어요. 철 검이나 방패를 들고 있으면 몹을 막을 수 있어요. 방패를 사용하면 피해를 줄일 수 있어요. 습격이 시작되면 몹이 몰려오는데, 방패를 사용해 방어하고 철 검으로 공격하면 해결할 수 있어요.",
+   "sources": [
+    "wiki_raid_omen_current"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "습격은 흉조가 나타나면 시작되는데, 지금은 흉조가 없어요. 방패를 들고 몹을 막으면 습격이 멈출 수 있어요.",
+      "evidence": "Java 1.21.10에서는 불길한 병으로 얻는 흉조와 마을에서 전환되는 습격 징조를 구분한다.",
+      "source": "wiki_raid_omen_current"
+     },
+     {
+      "sentence": "철 검이나 방패를 들고 있으면 몹을 막을 수 있어요. 방패를 사용하면 피해를 줄일 수 있어요.",
+      "evidence": "습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 다르다.",
+      "source": "wiki_raid_omen_current"
+     },
+     {
+      "sentence": "습격이 시작되면 몹이 몰려오는데, 방패를 사용해 방어하고 철 검으로 공격하면 해결할 수 있어요.",
+      "evidence": "Java 1.21.10에서는 불길한 병으로 얻는 흉조와 마을에서 전환되는 습격 징조를 구분한다.",
+      "source": "wiki_raid_omen_current"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 23.232999999891035,
+    "llmMs": 4258.33689999854,
+    "backendTotalMs": 4281.811900000321
+   }
+  },
+  {
+   "questionId": "qb-032",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-032/v0/s0",
+   "area": "전투",
+   "question": "크리퍼 폭발 피해를 줄이는 방법이 있어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "크리퍼가 접근해 폭발할 때는 뒤로 물러나 거리를 벌리세요. 활이나 방패 같은 원거리 무기로 처리하는 게 좋아요. 작은 공간에서는 탈출 방향과 낙하, 용암 위험도 함께 고려해 주세요. 현재는 체력과 허기 모두 충분해 보이지만, 항상 주의해 주세요.",
+   "sources": [
+    "wiki_cave_creeper"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "크리퍼가 접근해 폭발할 때는 뒤로 물러나 거리를 벌리세요. 활이나 방패 같은 원거리 무기로 처리하는 게 좋습니다.",
+      "evidence": "크리퍼는 접근해 폭발하는 적대적 몹이다. 쉿 소리를 내며 부풀기 시작하면 바로 뒤로 물러나 거리를 벌리면 폭발이 멈춘다.",
+      "source": "wiki_cave_creeper"
+     },
+     {
+      "sentence": "작은 공간에서는 탈출 방향과 낙하, 용암 위험도 함께 고려해 주세요.",
+      "evidence": "좁은 동굴에서는 주변 공간과 탈출 방향, 낙하·용암 위험도 함께 고려한다.",
+      "source": "wiki_cave_creeper"
+     },
+     {
+      "sentence": "현재는 체력과 허기 모두 충분해 보이지만, 항상 주의해 주세요.",
+      "evidence": "현재 체력 20/20, 허기 20/20이에요.",
+      "source": "observation"
+     }
+    ],
+    "tone": {
+     "converted": 1,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 26.07420000276761,
+    "llmMs": 3755.3287999980967,
+    "backendTotalMs": 3781.671800003096
+   }
+  },
+  {
+   "questionId": "qb-032",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-032/v1/s0",
+   "area": "전투",
+   "question": "크리퍼 터질 때 덜 아프게 하는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.3,
+   "answer": "크리퍼가 터질 때 덜 아프게 하려면 거리를 유지하고 뒤로 물러나는 게 가장 중요해요. 활이나 방패 같은 원거리 무기를 쓰거나, 짧게 공격한 뒤 빠르게 물러나는 방식으로 접근해요.",
+   "sources": [
+    "wiki_cave_creeper"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "크리퍼가 터질 때 덜 아프게 하려면 거리를 유지하고 뒤로 물러나는 게 가장 중요해요. 활이나 방패 같은 원거리 무기를 쓰거나, 짧게 공격한 뒤 빠르게 물러나는 방식으로 접근해요.",
+      "evidence": "크리퍼는 접근해 폭발하는 적대적 몹이다. 쉿 소리를 내며 부풀기 시작하면 바로 뒤로 물러나 거리를 벌리면 폭발이 멈춘다.",
+      "source": "wiki_cave_creeper"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 28.277400000661146,
+    "llmMs": 2173.1733000051463,
+    "backendTotalMs": 2201.768999999331
+   }
+  },
+  {
+   "questionId": "qb-033",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-033/v0/s0",
+   "area": "전투",
+   "question": "좀비화 피글린을 때리면 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.5,
+   "answer": "좀비화 피글린을 때리면 주변에 있는 피글린들이 화를 내서 공격할 수 있어요. 이들은 네더에만 존재하고, 오버월드로 이동하면 좀비화되어요. 금 덩이와 썩은 살점을 떨어뜨려 금 농장에 쓰일 수 있어요.",
+   "sources": [
+    "wiki_zombified_piglin"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "좀비화 피글린을 때리면 주변에 있는 피글린들이 화를 내서 공격할 수 있어요.",
+      "evidence": "좀비화 피글린은 네더에 많고 먼저 공격하지 않는다. 하나를 공격하면 주변 무리가 함께 화를 내므로 조심한다.",
+      "source": "wiki_zombified_piglin"
+     },
+     {
+      "sentence": "이들은 네더에만 존재하고, 오버월드로 이동하면 좀비화되어요.",
+      "evidence": "피글린과 호글린이 오버월드로 오면 좀비화된다.",
+      "source": "wiki_zombified_piglin"
+     },
+     {
+      "sentence": "금 덩이와 썩은 살점을 떨어뜨려 금 농장에 쓰일 수 있어요.",
+      "evidence": "금 덩이와 썩은 살점을 떨어뜨려 금 농장에 쓰인다.",
+      "source": "wiki_zombified_piglin"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 29.68719999626046,
+    "llmMs": 3416.6408000019146,
+    "backendTotalMs": 3446.658299995761
+   }
+  },
+  {
+   "questionId": "qb-033",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-033/v1/s0",
+   "area": "전투",
+   "question": "좀비 피글린 건드리면 큰일남?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "좀비화 피글린은 네더에 살고 공격하면 주변이 화를 내요. 조심해야 해요. 금 덩이와 썩은 살점을 떨어뜨리면 금 농장에 쓸 수 있어요. 현재 네더에 있으므로 위험할 수 있어요. 주변을 잘 살펴야 해요.",
+   "sources": [
+    "wiki_zombified_piglin"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "좀비화 피글린은 네더에 살고 공격하면 주변이 화를 내요. 조심해야 해요.",
+      "evidence": "좀비화 피글린은 네더에 많고 먼저 공격하지 않는다. 하나를 공격하면 주변 무리가 함께 화를 내므로 조심한다.",
+      "source": "wiki_zombified_piglin"
+     },
+     {
+      "sentence": "금 덩이와 썩은 살점을 떨어뜨리면 금 농장에 쓸 수 있어요.",
+      "evidence": "금 덩이와 썩은 살점을 떨어뜨려 금 농장에 쓰인다.",
+      "source": "wiki_zombified_piglin"
+     },
+     {
+      "sentence": "현재 네더에 있으므로 위험할 수 있어요. 주변을 잘 살펴야 해요.",
+      "evidence": "현재 있는 곳은 네더예요.",
+      "source": "observation"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 22.87609999621054,
+    "llmMs": 3143.276299997524,
+    "backendTotalMs": 3166.3917999976547
+   }
+  },
+  {
+   "questionId": "qb-044",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-044/v0/s0",
+   "area": "농사·동물",
+   "question": "뼛가루는 어떻게 얻어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.6,
+   "answer": "뼈가루는 농작물에 사용해 성장을 빠르게 할 수 있어요. 현재 오버월드에서 사용할 수 있는 농작물은 사탕수수, 선인장, 네더 사마귀예요. 이미 가지고 계신 뼈가루는 직접 만들어야 해요. 뼈가루는 뼈를 연소해 만들 수 있어요.",
+   "sources": [
+    "wiki_bone_meal_java"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "뼈를 얻으려면 죽은 몹을 처치하거나, 뼈를 드롭하는 블록을 파괴해야 해요. 현재 도구로는 철 곡괭이를 사용 중이에요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "뼈가루는 농작물에 사용해 성장을 빠르게 할 수 있어요.",
+      "source": "wiki_bone_meal_java"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "뼈가루는 농작물에 사용해 성장을 빠르게 할 수 있어요. 현재 오버월드에서 사용할 수 있는 농작물은 사탕수수, 선인장, 네더 사마귀예요.",
+      "evidence": "뼈가루는 지원되는 식물의 성장을 돕지만 모든 식물에 작동하지 않는다.",
+      "source": "wiki_bone_meal_java"
+     },
+     {
+      "sentence": "이미 가지고 계신 뼈가루는 직접 만들어야 해요. 뼈가루는 뼈를 연소해 만들 수 있어요.",
+      "evidence": "Java 1.21.10에서 사탕수수·선인장·네더 사마귀에 뼛가루를 쓰는 방법을 일반 성장법으로 안내하지 않는다.",
+      "source": "wiki_bone_meal_java"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 22.270100002060644,
+    "llmMs": 4448.087300006591,
+    "backendTotalMs": 4470.5897999956505
+   }
+  },
+  {
+   "questionId": "qb-044",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-044/v1/s0",
+   "area": "농사·동물",
+   "question": "뼛가루 만드는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.1,
+   "answer": "뼈가루는 뼈다귀 1개를 제작 칸에 넣으면 3개 만들어져요. 뼈 블록 1개를 넣으면 9개의 뼛가루가 만들어져요.",
+   "sources": [
+    "game_recipe_bone_meal",
+    "game_recipe_bone_meal_from_bone_block"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "뼈가루는 뼈다귀 1개를 제작 칸에 넣으면 3개 만들어져요.",
+      "evidence": "Minecraft Java 1.21.10 원본 제작법 bone_meal. 유형: 순서 없는 제작. 결과: 뼛가루 (minecraft:bone_meal) 3개.",
+      "source": "game_recipe_bone_meal"
+     },
+     {
+      "sentence": "뼈 블록 1개를 넣으면 9개의 뼛가루가 만들어져요.",
+      "evidence": "Minecraft Java 1.21.10 원본 제작법 bone_meal_from_bone_block. 결과: 뼛가루 (minecraft:bone_meal) 9개.",
+      "source": "game_recipe_bone_meal_from_bone_block"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 142.04009999957634,
+    "llmMs": 2820.68380000419,
+    "backendTotalMs": 2963.223899998411
+   }
+  },
+  {
+   "questionId": "qb-074",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-074/v0/s0",
+   "area": "마법·양조",
+   "question": "마법 부여에 청금석이 왜 필요해?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0026000052457675338,
+    "retrievalMs": 38.76019999734126,
+    "llmMs": 0.05489999603014439,
+    "backendTotalMs": 39.0246999959345
+   }
+  },
+  {
+   "questionId": "qb-074",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-074/v1/s0",
+   "area": "마법·양조",
+   "question": "청금석 없으면 마법부여 못 함?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 23.682599996391218,
+    "llmMs": 0.050000002374872565,
+    "backendTotalMs": 23.944200002006255
+   }
+  },
+  {
+   "questionId": "qb-075",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-075/v0/s0",
+   "area": "마법·양조",
+   "question": "날카로움과 강타는 뭐가 달라?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.2,
+   "answer": "강타는 낙하 피해를 무시하는 장비가 아니고, 낮은 위치에서 공격하는 것이 중요해요. 날카로움은 일반적으로 모든 몹에게 효과가 있어요.",
+   "sources": [
+    "wiki_mace_smash",
+    "game_enchantment_sharpness",
+    "game_enchantment_smite"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "날카로움과 강타는 마법 부여의 종류로, 각각 다른 효과를 가졌어요. 날카로움은 몹에게 추가 피해를 주고, 강타는 야만인과 같은 몹에게만 더 큰 피해를 줍니다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 마법 부여 날카로움 (minecraft:sharpness)의 선언 정보. 지원 아이템 14종 중 일부: 철 검... 같은 배타 집합의 다른 마법 부여: 강타...",
+      "source": "game_enchantment_sharpness"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "강타는 낙하 피해를 무시하는 장비가 아니고, 낮은 위치에서 공격하는 것이 중요해요. 날카로움은 일반적으로 모든 몹에게 효과가 있어요.",
+      "evidence": "철퇴는 낙하하며 공격하는 강타를 활용하는 무기다. 항상 낙하 피해를 무시하는 장비가 아니며 강타 성공 조건과 착지 위험을 구분한다.",
+      "source": "wiki_mace_smash"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 48.39289999654284,
+    "llmMs": 3916.1927000022843,
+    "backendTotalMs": 3964.8171000008006
+   }
+  },
+  {
+   "questionId": "qb-075",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-075/v1/s0",
+   "area": "마법·양조",
+   "question": "강타는 언데드한테만 셈?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.9,
+   "answer": "강타 마법은 언데드 몬스터에게만 효과가 있어요. 강타 마법은 다이아몬드 검, 철 검 등 몇 가지 도구에만 적용돼요.",
+   "sources": [
+    "wiki_mace_smash",
+    "game_enchantment_smite"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "강타 마법은 일반 몬스터에게는 피해를 주지 않아요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "강타 마법은 언데드한테만 셈.",
+      "source": "wiki_mace_smash"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "강타 마법은 언데드 몬스터에게만 효과가 있어요.",
+      "evidence": "Java 1.21.10 마법 부여 강타 (minecraft:smite)의 선언 정보.",
+      "source": "game_enchantment_smite"
+     },
+     {
+      "sentence": "강타 마법은 다이아몬드 검, 철 검 등 몇 가지 도구에만 적용돼요.",
+      "evidence": "지원 아이템 15종 중 일부: 철 검, 다이아몬드 검 등.",
+      "source": "game_enchantment_smite"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005999972927384079,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 22.052899999835063,
+    "llmMs": 2720.623600005638,
+    "backendTotalMs": 2742.902799996955
+   }
+  },
+  {
+   "questionId": "qb-097",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-097/v0/s0",
+   "area": "제작",
+   "question": "통은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 6.0,
+   "answer": "통은 3×3 제작대에서 만들 수 있어요. 위 줄부터 PSP / P·P / PSP 모양으로, P 자리에는 참나무 판자, 가문비나무 판자 등 12가지 중 하나를 6개, S 자리에는 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 하나를 2개 넣으면 만들어져요.",
+   "sources": [
+    "game_recipe_barrel"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "통은 3×3 제작대에서 만들 수 있어요. 위 줄부터 PSP / P·P / PSP 모양으로, P 자리에는 참나무 판자, 가문비나무 판자 등 12가지 중 하나를 6개, S 자리에는 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 하나를 2개 넣으면 만들어져요.",
+      "evidence": "Minecraft Java 1.21.10 원본 제작법 barrel. 유형: 패턴 제작. 결과: 통 (minecraft:barrel) 1개. 패턴(위에서 아래, ·는 빈 칸): PSP / P·P / PSP. 기호별 재료: P=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자",
+      "source": "game_recipe_barrel"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 142.17449999705423,
+    "llmMs": 5804.788800000097,
+    "backendTotalMs": 5947.6141999984975
+   }
+  },
+  {
+   "questionId": "qb-097",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-097/v1/s0",
+   "area": "제작",
+   "question": "배럴 만드는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 5.8,
+   "answer": "통은 3×3 제작대에서 만들 수 있어요. 위 줄부터 PSP / P·P / PSP 모양으로, P 자리에는 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 6개, S 자리에는 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 아무거나 2개를 넣으면 만들어져요.",
+   "sources": [
+    "game_recipe_barrel"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "통은 3×3 제작대에서 만들 수 있어요. 위 줄부터 PSP / P·P / PSP 모양으로, P 자리에는 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 6개, S 자리에는 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 아무거나 2개를 넣으면 만들어져요.",
+      "evidence": "Minecraft Java 1.21.10 원본 제작법 barrel. 유형: 패턴 제작. 결과: 통 (minecraft:barrel) 1개. 패턴(위에서 아래, ·는 빈 칸): PSP / P·P / PSP. 기호별 재료: P=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자",
+      "source": "game_recipe_barrel"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 163.66330000164453,
+    "llmMs": 5517.888000002131,
+    "backendTotalMs": 5682.197099995392
+   }
+  },
+  {
+   "questionId": "qb-103",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-103/v0/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 횃불은 신호를 어떻게 바꿔?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.9,
+   "answer": "레드스톤 횃불은 입력 신호가 들어오면 반대로 출력해요. 예를 들어, 레버가 켜져 전원이 들어오면 횃불은 꺼지고, 끌면 다시 켜져요. 이 기능은 레드스톤 신호의 상태를 반전시키는 역할을 하며, 회로 설계에서 논리적 반전을 구현하는 데 사용돼요.",
+   "sources": [
+    "redstone_observation",
+    "redstone_not"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 횃불은 입력 신호가 들어오면 반대로 출력합니다. 예를 들어, 레버가 켜져 전원이 들어오면 횃불은 꺼지고, 끌면 다시 켜집니다.",
+      "evidence": "NOT은 입력 0일 때 출력 1, 입력 1일 때 출력 0이다.",
+      "source": "redstone_not"
+     },
+     {
+      "sentence": "이 기능은 레드스톤 신호의 상태를 반전시키는 역할을 하며, 회로 설계에서 논리적 반전을 구현하는 데 사용됩니다.",
+      "evidence": "레드스톤 횃불은 부착된 블록에 전원이 들어오면 꺼지는 반전 부품이다.",
+      "source": "redstone_not"
+     }
+    ],
+    "tone": {
+     "converted": 3,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.01049999991664663,
+    "rulesMs": 0.008000002708286047,
+    "retrievalMs": 3.788499998336192,
+    "llmMs": 2835.667999999714,
+    "backendTotalMs": 2839.55390000483
+   }
+  },
+  {
+   "questionId": "qb-103",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-103/v1/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 횃불 끄는 법",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.6,
+   "answer": "레드스톤 횃불은 전원이 들어오면 꺼지는 반전 부품이에요. 레버를 끄면 횃불이 켜지고, 끈 상태에서 레버를 켜면 꺼져요. 레버와 횃불의 연결 경로를 확인해 주세요. 레버를 끄고 켜는 상태에서 횃불의 반응을 관측해야 해요. 전원 경로나 부착 방향을 확인하지 않고는 고장 원인을 판단할 수 없어요. 직접 관측해 보세요.",
+   "sources": [
+    "redstone_observation",
+    "redstone_not"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 횃불은 전원이 들어오면 꺼지는 반전 부품입니다. 레버를 끄면 횃불이 켜지고, 끈 상태에서 레버를 켜면 꺼집니다.",
+      "evidence": "NOT은 입력 0일 때 출력 1, 입력 1일 때 출력 0이다.",
+      "source": "redstone_not"
+     },
+     {
+      "sentence": "레버와 횃불의 연결 경로를 확인해 주세요. 레버를 끄고 켜는 상태에서 횃불의 반응을 관측해야 합니다.",
+      "evidence": "레버를 끄고 켜 두 조합을 측정한다.",
+      "source": "redstone_not"
+     },
+     {
+      "sentence": "전원 경로나 부착 방향을 확인하지 않고는 고장 원인을 판단할 수 없습니다. 직접 관측해 보세요.",
+      "evidence": "실제 횃불의 부착 방향과 전원 경로를 관측하지 않고 고장 위치를 확정하지 않는다.",
+      "source": "redstone_not"
+     }
+    ],
+    "tone": {
+     "converted": 4,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.009199997293762863,
+    "rulesMs": 0.007400005415547639,
+    "retrievalMs": 0.9360999974887818,
+    "llmMs": 3466.2444999994477,
+    "backendTotalMs": 3467.284500002279
+   }
+  },
+  {
+   "questionId": "qb-104",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-104/v0/s0",
+   "area": "레드스톤",
+   "question": "중계기를 잠그면 어떻게 돼?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "중계기를 잠그면 뒤에서 오는 신호가 전달되지 않아 출력이 멈춰요. 잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지되거나 멈출 수 있어요. 중계기의 잠금 상태는 측면 부품과 전원 상태를 확인해야 정확하게 알 수 있어요.",
+   "sources": [
+    "redstone_observation",
+    "wiki_redstone_repeater_direction",
+    "wiki_redstone_repeater_lock"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "중계기를 잠그면 뒤에서 오는 신호가 전달되지 않아 출력이 멈춥니다.",
+      "evidence": "중계기는 뒤에서 받은 신호를 앞으로 전달하는 방향성 부품이다.",
+      "source": "wiki_redstone_repeater_direction"
+     },
+     {
+      "sentence": "잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지되거나 멈출 수 있습니다.",
+      "evidence": "잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지될 수 있다.",
+      "source": "wiki_redstone_repeater_lock"
+     },
+     {
+      "sentence": "중계기의 잠금 상태는 측면 부품과 전원 상태를 확인해야 정확하게 알 수 있습니다.",
+      "evidence": "실제 locked 상태와 측면 부품·전원을 확인하고, 잠금을 해제한 뒤 입력별 출력을 다시 관측한다.",
+      "source": "wiki_redstone_repeater_lock"
+     }
+    ],
+    "tone": {
+     "converted": 3,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007299997378140688,
+    "rulesMs": 0.005500005499925464,
+    "retrievalMs": 0.9406999961356632,
+    "llmMs": 3090.6950999997207,
+    "backendTotalMs": 3091.7235000015353
+   }
+  },
+  {
+   "questionId": "qb-104",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-104/v1/s0",
+   "area": "레드스톤",
+   "question": "중계기 잠금 원리",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "중계기 잠금은 옆면을 향한 전원이 켜진 중계기나 비교기에 의해 현재 출력 상태로 잠길 수 있어요. 잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지되요. 잠금 상태를 확인하려면 실제 locked 상태와 측면 부품·전원을 확인해야 해요.",
+   "sources": [
+    "wiki_redstone_repeater_lock"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "중계기 잠금은 옆면을 향한 전원이 켜진 중계기나 비교기에 의해 현재 출력 상태로 잠길 수 있어요.",
+      "evidence": "중계기는 옆면을 향한 전원이 켜진 중계기나 비교기에 의해 현재 출력 상태로 잠길 수 있다.",
+      "source": "wiki_redstone_repeater_lock"
+     },
+     {
+      "sentence": "잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지되요.",
+      "evidence": "잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지될 수 있다.",
+      "source": "wiki_redstone_repeater_lock"
+     },
+     {
+      "sentence": "잠금 상태를 확인하려면 실제 locked 상태와 측면 부품·전원을 확인해야 해요.",
+      "evidence": "실제 locked 상태와 측면 부품·전원을 확인하고, 잠금을 해제한 뒤 입력별 출력을 다시 관측한다.",
+      "source": "wiki_redstone_repeater_lock"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00790000194683671,
+    "rulesMs": 0.006199996278155595,
+    "retrievalMs": 1.2405000015860423,
+    "llmMs": 3227.1475000015926,
+    "backendTotalMs": 3228.5101000015857
+   }
+  },
+  {
+   "questionId": "qb-107",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-107/v0/s0",
+   "area": "레드스톤",
+   "question": "파워 레일은 어떻게 켜?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.7,
+   "answer": "파워 레일은 전력이 공급되는 레일로, 전동 레일과 연결되어야 작동해요. 전동 레일과 파워 레일을 연결하고, 레일 아래에 블록을 설치해 주세요.",
+   "sources": [
+    "wiki_rail_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "전동 레일은 전력이 들어오면 작동해서 파워 레일에 전력을 전달해요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "전동 레일과 연결되어야 작동해요.",
+      "source": "wiki_rail_basics"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "파워 레일은 전력이 공급되는 레일로, 전동 레일과 연결되어야 작동해요.",
+      "evidence": "레일은 광산 수레가 다니는 길이다. 일반 레일은 모퉁이를 만들 수 있지만 전동·감지·활성화 레일은 곧게만 놓인다.",
+      "source": "wiki_rail_basics"
+     },
+     {
+      "sentence": "전동 레일과 파워 레일을 연결하고, 레일 아래에 블록을 설치해 주세요.",
+      "evidence": "레일 아래 블록이 사라지면 레일이 떨어진다.",
+      "source": "wiki_rail_basics"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 62.958200003777165,
+    "llmMs": 3501.2404000008246,
+    "backendTotalMs": 3564.6857999963686
+   }
+  },
+  {
+   "questionId": "qb-107",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-107/v1/s0",
+   "area": "레드스톤",
+   "question": "동력 레일 작동 안 함",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "레일을 깔기 전에, 레일 아래에 블록이 있는지 확인해 주세요. 레일이 떨어지면 작동하지 않아요.",
+   "sources": [
+    "wiki_rail_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "동력 레일은 광산 수레가 움직이는 레일로, 전동 레일은 곧게만 놓일 수 있어요. 레일 아래에 블록이 없으면 떨어지기 때문에, 레일을 깔기 전에 바닥을 확인해야 해요.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "레일은 광산 수레가 다니는 길이다. 일반 레일은 모퉁이를 만들 수 있지만 전동·감지·활성화 레일은 곧게만 놓인다. 레일 아래 블록이 사라지면 레일이 떨어진다.",
+      "source": "wiki_rail_basics"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "레일을 깔기 전에, 레일 아래에 블록이 있는지 확인해 주세요. 레일이 떨어지면 작동하지 않아요.",
+      "evidence": "레일 아래 블록이 사라지면 레일이 떨어진다.",
+      "source": "wiki_rail_basics"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030999945010989904,
+    "retrievalMs": 23.03080000274349,
+    "llmMs": 3916.773800003284,
+    "backendTotalMs": 3940.0422999970033
+   }
+  },
+  {
+   "questionId": "qb-109",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-109/v0/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 블록은 어디에 써?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "레드스톤 블록은 신호원으로 쓰이며, 항상 세기 15의 신호를 내요. 블록 자체가 신호원이라, 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켸 수 있어요. 레드스톤 블록은 레드스톤 가루 9개를 압축해 저장하는 용도로도 써요.",
+   "sources": [
+    "wiki_redstone_block"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 블록은 신호원으로 쓰이며, 항상 세기 15의 신호를 내요.",
+      "evidence": "레드스톤 블록은 항상 세기 15의 신호를 내는 블록이다.",
+      "source": "wiki_redstone_block"
+     },
+     {
+      "sentence": "블록 자체가 신호원이라, 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켸 수 있어요.",
+      "evidence": "블록 자체가 신호원이라 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켰다.",
+      "source": "wiki_redstone_block"
+     },
+     {
+      "sentence": "레드스톤 블록은 레드스톤 가루 9개를 압축해 저장하는 용도로도 써요.",
+      "evidence": "레드스톤 블록은 레드스톤 가루 9개를 압축한 저장 용도로도 쓴다.",
+      "source": "wiki_redstone_block"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.008800001523923129,
+    "rulesMs": 0.006200003554113209,
+    "retrievalMs": 4.229699996358249,
+    "llmMs": 3803.8902999978745,
+    "backendTotalMs": 3808.2251000014367
+   }
+  },
+  {
+   "questionId": "qb-109",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-109/v1/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 블록 용도",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "레드스톤 블록은 항상 세기 15의 신호를 내는 블록으로, 움직이는 신호원으로 사용할 수 있어요. 피스톤으로 밀어 옮기면 다른 장치를 켜는 데 쓸 수 있어요. 레드스톤 블록은 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켸 수 있어요. 저장 용도로도 쓰일 수 있어요.",
+   "sources": [
+    "wiki_redstone_block"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 블록은 항상 세기 15의 신호를 내는 블록으로, 움직이는 신호원으로 사용할 수 있어요. 피스톤으로 밀어 옮기면 다른 장치를 켜는 데 쓸 수 있어요.",
+      "evidence": "레드스톤 블록은 항상 세기 15의 신호를 내는 블록이다. 끌 수 없으며 피스톤으로 밀어 옮길 수 있어 움직이는 신호원으로 쓴다.",
+      "source": "wiki_redstone_block"
+     },
+     {
+      "sentence": "레드스톤 블록은 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켸 수 있어요. 저장 용도로도 쓰일 수 있어요.",
+      "evidence": "블록 자체가 신호원이라 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켠다.",
+      "source": "wiki_redstone_block"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.008600000001024455,
+    "rulesMs": 0.006499998562503606,
+    "retrievalMs": 0.9992999985115603,
+    "llmMs": 3326.2882999988506,
+    "backendTotalMs": 3327.419100001862
+   }
+  },
+  {
+   "questionId": "qb-110",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-110/v0/s0",
+   "area": "레드스톤",
+   "question": "덫 상자는 어떤 신호를 내?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.1,
+   "answer": "덫 상자는 열려 있는 동안 신호를 내요. 신호 세기는 열고 있는 플레이어 수에 따라 커져요. 비교기는 일반 상자처럼 내용물 양을 읽을 수 있어요.",
+   "sources": [
+    "wiki_trapped_chest"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "덫 상자는 열려 있는 동안 신호를 낸다.",
+      "evidence": "열려 있는 동안 신号를 낸다.",
+      "source": "wiki_trapped_chest"
+     },
+     {
+      "sentence": "신호 세기는 열고 있는 플레이어 수에 따라 커진다.",
+      "evidence": "신호 세기는 열고 있는 플레이어 수에 따라 커진다.",
+      "source": "wiki_trapped_chest"
+     },
+     {
+      "sentence": "비교기는 일반 상자처럼 내용물 양을 읽을 수 있다.",
+      "evidence": "비교기로는 일반 상자처럼 내용물 양을 읽을 수 있다.",
+      "source": "wiki_trapped_chest"
+     }
+    ],
+    "tone": {
+     "converted": 3,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.006599999323952943,
+    "rulesMs": 0.004900000931229442,
+    "retrievalMs": 0.9103999982471578,
+    "llmMs": 1935.2062999969348,
+    "backendTotalMs": 1936.1931999956141
+   }
+  },
+  {
+   "questionId": "qb-110",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-110/v1/s0",
+   "area": "레드스톤",
+   "question": "함정 상자 원리",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 64.23109999741428,
+    "llmMs": 0.04430000262800604,
+    "backendTotalMs": 64.75959999806946
+   }
+  },
+  {
+   "questionId": "qb-111",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-111/v0/s0",
+   "area": "레드스톤",
+   "question": "감지 레일은 어떻게 써?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.7,
+   "answer": "감지 레일은 광산 수레가 지나가면 신호를 내요. 수레에 화물이 있을 때는 비교기를 통해 내용물 양을 확인할 수 있어요. 감지 레일은 수레 도착 감지, 역 정차 장치, 아이템 수레 하역 장치에 사용해요.",
+   "sources": [
+    "wiki_detector_rail"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "감지 레일은 광산 수레가 지나가면 신호를 낸다.",
+      "evidence": "감지 레일은 광산 수레가 지나가면 신号를 낸다.",
+      "source": "wiki_detector_rail"
+     },
+     {
+      "sentence": "수레에 화물이 있을 때는 비교기를 통해 내용물 양을 확인할 수 있다.",
+      "evidence": "화물이 든 수레가 있을 때 비교기로 내용물 양을 읽을 수도 있다.",
+      "source": "wiki_detector_rail"
+     },
+     {
+      "sentence": "감지 레일은 수레 도착 감지, 역 정차 장치, 아이템 수레 하역 장치에 사용한다.",
+      "evidence": "수레 도착 감지, 역 정차 장치, 아이템 수레 하역 장치에 쓴다.",
+      "source": "wiki_detector_rail"
+     }
+    ],
+    "tone": {
+     "converted": 3,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007599999662488699,
+    "rulesMs": 0.006399997801054269,
+    "retrievalMs": 3.750600000785198,
+    "llmMs": 2533.5287999987486,
+    "backendTotalMs": 2537.356799999543
+   }
+  },
+  {
+   "questionId": "qb-111",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-111/v1/s0",
+   "area": "레드스톤",
+   "question": "디텍터 레일 원리",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.7,
+   "answer": "디텍터 레일은 레일 위를 지나는 광산 수레를 감지하는 레일이에요. 레일을 깔면 수레가 지나가면 레일 위에 빨간 불이 켜지면서 알림을 줘요. 디텍터 레일은 수레가 지나가면 빨간 불이 켜져 알림을 주고, 수레가 멈춰도 계속 켜져요. 수레가 지나간 뒤에도 빨간 불이 꺼지지 않아요.",
+   "sources": [
+    "wiki_rail_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "디텍터 레일은 레일 위를 지나는 광산 수레를 감지하는 레일이에요. 레일을 깔면 수레가 지나가면 레일 위에 빨간 불이 켜지면서 알림을 줍니다.",
+      "evidence": "레일은 광산 수레가 다니는 길이다. 일반 레일은 모퉁이를 만들 수 있지만 전동·감지·활성화 레일은 곧게만 놓인다.",
+      "source": "wiki_rail_basics"
+     },
+     {
+      "sentence": "디텍터 레일은 수레가 지나가면 빨간 불이 켜져 알림을 주고, 수레가 멈춰도 계속 켜져요. 수레가 지나간 뒤에도 빨간 불이 꺼지지 않아요.",
+      "evidence": "레일 아래 블록이 사라지면 레일이 떨어진다.",
+      "source": "wiki_rail_basics"
+     }
+    ],
+    "tone": {
+     "converted": 1,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 63.64279999979772,
+    "llmMs": 3584.2020999989472,
+    "backendTotalMs": 3648.2739000057336
+   }
+  },
+  {
+   "questionId": "qb-112",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-112/v0/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 램프는 어떻게 켜?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.9,
+   "answer": "레드스톤 램프는 레드스톤 신호가 들어오면 켜져요. 레버나 랜드마크 같은 장치로 신호를 보내면 램프가 켜져요.",
+   "sources": [
+    "redstone_observation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 램프는 레드스톤 신호가 들어오면 켜집니다. 레버나 랜드마크 같은 장치로 신호를 보내면 램프가 켜집니다.",
+      "evidence": "기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화한다.",
+      "source": "redstone_observation"
+     }
+    ],
+    "tone": {
+     "converted": 2,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.009700001101009548,
+    "rulesMs": 0.006599999323952943,
+    "retrievalMs": 3.881300006469246,
+    "llmMs": 1671.6226999997161,
+    "backendTotalMs": 1675.5873000001884
+   }
+  },
+  {
+   "questionId": "qb-112",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-112/v1/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 램프 안 켜짐",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.7,
+   "answer": "레드스톤 램프가 켜지지 않는 이유는 전원이 제대로 전달되지 않았거나, 주변 블록이나 배선이 잘못 연결되었을 수 있어요. 신호가 제대로 전달되지 않는 경우, 중계기나 가루의 연결 상태를 점검해 보세요. 정적 진리표만으로는 문제가 있는 회로를 확인하기 어려우니, 배선을 수정한 후 다시 관측해 보세요.",
+   "sources": [
+    "redstone_observation",
+    "wiki_redstone_lamp"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 램프가 켜지지 않는 이유는 전원이 제대로 전달되지 않았거나, 주변 블록이나 배선이 잘못 연결되었을 수 있어요.",
+      "evidence": "램프가 꺼져 있다면 실제 공급 전원·주변 블록과 배선 경로·입력 조건을 확인한다.",
+      "source": "wiki_redstone_lamp"
+     },
+     {
+      "sentence": "신호가 제대로 전달되지 않는 경우, 중계기나 가루의 연결 상태를 점검해 보세요.",
+      "evidence": "중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고",
+      "source": "redstone_observation"
+     },
+     {
+      "sentence": "정적 진리표만으로는 문제가 있는 회로를 확인하기 어려우니, 배선을 수정한 후 다시 관측해 보세요.",
+      "evidence": "수정한 배선에서는 이전 관측을 버리고 재검증한다.",
+      "source": "redstone_observation"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007000002369750291,
+    "rulesMs": 0.006000002031214535,
+    "retrievalMs": 0.9395999950356781,
+    "llmMs": 3663.855599996168,
+    "backendTotalMs": 3664.88930000196
+   }
+  },
+  {
+   "questionId": "qb-114",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-114/v0/s0",
+   "area": "레드스톤",
+   "question": "피스톤은 블록을 몇 개까지 밀 수 있어?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.3,
+   "answer": "피스톤은 한 번에 최대 12개 블록을 밀 수 있어요. 하지만 이동 중 깨지는 블록이나 움직일 수 없는 블록이 있어 성공을 보장하지 않아요.",
+   "sources": [
+    "wiki_piston_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "피스톤은 한 번에 최대 12개 블록을 밀 수 있어요.",
+      "evidence": "피스톤은 전원으로 확장하며 한 번에 최대 12개 블록을 밀 수 있다.",
+      "source": "wiki_piston_use"
+     },
+     {
+      "sentence": "하지만 이동 중 깨지는 블록이나 움직일 수 없는 블록이 있어 성공을 보장하지 않아요.",
+      "evidence": "움직일 수 없는 블록이나 이동 중 깨지는 블록 등이 있어 개수만으로 성공을 보장하지 않는다.",
+      "source": "wiki_piston_use"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.008499999239575118,
+    "rulesMs": 0.007700000423938036,
+    "retrievalMs": 1.1405999975977466,
+    "llmMs": 2260.773399997561,
+    "backendTotalMs": 2261.9974999979604
+   }
+  },
+  {
+   "questionId": "qb-114",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-114/v1/s0",
+   "area": "레드스톤",
+   "question": "피스톤 최대 몇 칸 밀어",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.9,
+   "answer": "피스톤은 한 번에 최대 12개 블록을 밀 수 있어요. 하지만 이동 중 깨지는 블록이나 움직일 수 없는 블록이 있으면 성공이 보장되지 않아요. 정확한 이동 여부는 방향·전원·밀 대상과 공간을 확인한 뒤 시험해야 해요.",
+   "sources": [
+    "wiki_piston_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "피스톤은 한 번에 최대 12개 블록을 밀 수 있어요.",
+      "evidence": "피스톤은 전원으로 확장하며 한 번에 최대 12개 블록을 밀 수 있다.",
+      "source": "wiki_piston_use"
+     },
+     {
+      "sentence": "하지만 이동 중 깨지는 블록이나 움직일 수 없는 블록이 있으면 성공이 보장되지 않아요.",
+      "evidence": "움직일 수 없는 블록이나 이동 중 깨지는 블록 등이 있어 개수만으로 성공을 보장하지 않는다.",
+      "source": "wiki_piston_use"
+     },
+     {
+      "sentence": "정확한 이동 여부는 방향·전원·밀 대상과 공간을 확인한 뒤 시험해야 해요.",
+      "evidence": "관측된 방향·전원·밀 대상과 공간을 확인한 뒤 제한된 범위에서 시험한다.",
+      "source": "wiki_piston_use"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007700000423938036,
+    "rulesMs": 0.005699999746866524,
+    "retrievalMs": 0.9205999958794564,
+    "llmMs": 2861.5167000025394,
+    "backendTotalMs": 2862.526099997922
+   }
+  },
+  {
+   "questionId": "qb-118",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-118/v0/s0",
+   "area": "레드스톤",
+   "question": "필요 없는 아이템을 없애는 장치는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "1.21.10 제작법을 찾지 못해서, 틀린 제작법을 지어내지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 176.22940000001108,
+    "llmMs": 0.015700003132224083,
+    "backendTotalMs": 176.5434999979334
+   }
+  },
+  {
+   "questionId": "qb-118",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-118/v1/s0",
+   "area": "레드스톤",
+   "question": "선인장으로 아이템 소각하는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.1,
+   "answer": "선인장은 아이템을 소각하지 않아요. 선인장 주변에 아이템이 닿으면 파괴될 수 있으니 주의해 주세요.",
+   "sources": [
+    "wiki_cactus_growth"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "선인장은 아이템을 소각하지 않아요. 선인장 주변에 아이템이 닿으면 파괴될 수 있으니 주의해 주세요.",
+      "evidence": "선인장은 적합한 모래 계열 바닥과 옆 공간을 확인한다. 사탕수수처럼 물 옆에 심어야 하는 작물이 아니다. 선인장에 닿는 아이템이 파괴될 수 있으므로 수확물 이동 경로와 직접 충돌하는지 확인한다.",
+      "source": "wiki_cactus_growth"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 62.910100001317915,
+    "llmMs": 1800.3624999983003,
+    "backendTotalMs": 1863.5224999961792
+   }
+  },
+  {
+   "questionId": "qb-120",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-120/v0/s0",
+   "area": "레드스톤",
+   "question": "스컬크 감지기 진동을 막는 방법이 있어?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.9,
+   "answer": "스컬크 감지기를 막는 방법은 진동을 일으키지 않는 활동을 하는 것이에요. 웅크려 걸거나 양털·카펫 위에서 걷는다면 진동이 생기지 않아 감지기 작동이 막혀요. 감지기의 주파수를 조정해 특정 진동만 걸러낼 수도 있어요.",
+   "sources": [
+    "wiki_sculk_sensor"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "스컬크 감지기를 막는 방법은 진동을 일으키지 않는 활동을 하는 것입니다.",
+      "evidence": "걷기, 블록 설치·파괴, 투사체, 아이템 떨어짐, 피스톤 작동 등이 진동을 만든다.",
+      "source": "wiki_sculk_sensor"
+     },
+     {
+      "sentence": "웅크려 걸거나 양털·카펫 위에서 걷는다면 진동이 생기지 않아 감지기 작동이 막힙니다.",
+      "evidence": "웅크려 걸으면 진동이 생기지 않고 양털·카펫은 진동을 막거나 만들지 않는다.",
+      "source": "wiki_sculk_sensor"
+     },
+     {
+      "sentence": "감지기의 주파수를 조정해 특정 진동만 걸러낼 수도 있습니다.",
+      "evidence": "보정된 스컬크 감지체는 특정 주파수만 걸러 낼 수 있다.",
+      "source": "wiki_sculk_sensor"
+     }
+    ],
+    "tone": {
+     "converted": 3,
+     "plainLeft": 0
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.009399998816661537,
+    "rulesMs": 0.007700000423938036,
+    "retrievalMs": 3.883799996401649,
+    "llmMs": 2807.135000002745,
+    "backendTotalMs": 2811.110099995858
+   }
+  },
+  {
+   "questionId": "qb-120",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-120/v1/s0",
+   "area": "레드스톤",
+   "question": "양털로 진동 막아짐?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.5,
+   "answer": "양털을 수확하면 양이 진동 막아지지 않아요. 양털을 수확할 때는 가위를 사용해야 해요. 양털을 수확한 후에는 양이 다시 풀을 먹으며 양털을 자라게 해요. 주변에 풀이 있어야 해요. 양털을 수확할 때는 가위를 사용해야 해요. 지금은 가위가 없으니 양털을 수확할 수 없어요.",
+   "sources": [
+    "wiki_sheep_wool"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "양털을 수확하면 양이 진동 막아지지 않아요. 양털을 수확할 때는 가위를 사용해야 해요.",
+      "evidence": "양은 가위로 양털을 수확할 수 있고 풀을 먹어 양털을 다시 자라게 한다.",
+      "source": "wiki_sheep_wool"
+     },
+     {
+      "sentence": "양털을 수확한 후에는 양이 다시 풀을 먹으며 양털을 자라게 해요. 주변에 풀이 있어야 해요.",
+      "evidence": "양은 가위로 양털을 수확할 수 있고 풀을 먹어 양털을 다시 자라게 한다.",
+      "source": "wiki_sheep_wool"
+     },
+     {
+      "sentence": "양털을 수확할 때는 가위를 사용해야 해요. 지금은 가위가 없으니 양털을 수확할 수 없어요.",
+      "evidence": "양은 가위로 양털을 수확할 수 있고 풀을 먹어 양털을 다시 자라게 한다.",
+      "source": "wiki_sheep_wool"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 61.11880000389647,
+    "llmMs": 3347.6106000016443,
+    "backendTotalMs": 3409.1744999968796
+   }
+  }
+ ]
+}

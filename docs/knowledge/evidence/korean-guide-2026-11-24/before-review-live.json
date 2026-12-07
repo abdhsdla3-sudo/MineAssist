@@ -1,0 +1,512 @@
+[
+  {
+    "question": "지금 뭐하는게 좋아?",
+    "input": {
+      "schemaVersion": 3,
+      "mode": "basic",
+      "question": "지금 뭐하는게 좋아?",
+      "player": {
+        "x": 1.5,
+        "y": 64.0,
+        "z": -2.5,
+        "dimension": "minecraft:overworld",
+        "health": 6,
+        "maxHealth": 20.0,
+        "hunger": 12,
+        "saturation": 5.0,
+        "mainHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "offHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "inventory": [
+          {
+            "section": "hotbar",
+            "slot": 0,
+            "item": {
+              "id": "minecraft:oak_log",
+              "displayName": "Oak Log",
+              "count": 8,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        ],
+        "equipment": {
+          "head": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "chest": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "legs": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "feet": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          }
+        },
+        "supplies": {
+          "consumableFoodCount": 0,
+          "usablePickaxeCount": 0,
+          "torchCount": 0,
+          "hasLowDurabilityPickaxe": false
+        }
+      }
+    },
+    "seconds": 5.79,
+    "response": {
+      "responseVersion": 1,
+      "mode": "basic",
+      "cause": "context_summary",
+      "answer": "지금 체력이 6/20으로 절반 이하예요. 출발하기 전에 먼저 체력을 회복할 방법부터 챙겨 주세요. 가방을 보니 먹을 음식 0개, 쓸 수 있는 곡괭이 0개, 횃불 0개가 있어요.\n지금은 체력이 절반 이하이니, 먼저 체력을 회복하는 음식을 먹는 게 좋아요. 가방에 음식, 곡괭이, 횃불이 없으니, 목적지에 따라 필요한 물품을 챙겨 주세요. 제작대는 2×2 제작 칸에서 만들 수 있어요. 참나무 판자 4개로 제작할 수 있어요.",
+      "targets": [],
+      "suggestions": [
+        "체력이 절반 이하예요. 움직이기 전에 먼저 회복할 방법부터 챙겨 주세요.",
+        "가방에 먹을 음식, 쓸 수 있는 곡괭이, 횃불이 보이지 않아요. 가는 곳에 맞춰 챙겨 주세요."
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "id": "game_recipe_crafting_table",
+          "title": "제작대",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "recipe_crafting_shaped",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-19",
+          "text": "Minecraft Java 1.21.10 원본 제작법 crafting_table. 유형: 패턴 제작. 결과: 제작대 (minecraft:crafting_table) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/recipe/crafting_table.json"
+        },
+        {
+          "id": "game_recipe_oak_planks",
+          "title": "참나무 판자",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "recipe_crafting_shapeless",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-19",
+          "text": "Minecraft Java 1.21.10 원본 제작법 oak_planks. 유형: 순서 없는 제작. 결과: 참나무 판자 (minecraft:oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:oak_logs (참나무 원목 또는 참나무 또는 껍질 벗긴 참나무 원목 또는 껍질 벗긴 참나무) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+          "score": 2.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/recipe/oak_planks.json"
+        },
+        {
+          "id": "basic_survival",
+          "title": "생존과 탐험 준비",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "survival",
+          "source": "https://www.minecraft.net/en-us/article/how-minecraft",
+          "verifiedOn": "2026-10-12",
+          "text": "탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다. 허기를 충분히 채우면 체력이 자연 회복될 수 있다. 광질 준비는 체력, 음식, 곡괭이와 조명 보유 상태를 함께 점검하되 안전을 보장하지 않는다.",
+          "score": 3.0,
+          "retrievalMethod": "lexical"
+        }
+      ],
+      "llmStatus": "generated",
+      "limitations": [
+        "질문하신 순간의 모습만 보고 답했어요.",
+        "음식의 부작용, 곡괭이 등급, 다른 조명과 주변 위험까지는 보지 않았어요. 개수만으로 안전하다고 말할 수는 없어요.",
+        "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+      ],
+      "timings": {
+        "graphMs": 0.00019999788491986692,
+        "rulesMs": 0.004699999408330768,
+        "retrievalMs": 403.93780000158586,
+        "llmMs": 5388.365200000408,
+        "backendTotalMs": 5793.274599996948
+      },
+      "answerChecks": {
+        "removedSentences": [],
+        "citations": [
+          {
+            "sentence": "지금은 체력이 절반 이하이니, 먼저 체력을 회복하는 음식을 먹는 게 좋아요.",
+            "evidence": "탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다.",
+            "source": "basic_survival"
+          },
+          {
+            "sentence": "가방에 음식, 곡괭이, 횃불이 없으니, 목적지에 따라 필요한 물품을 챙겨 주세요.",
+            "evidence": "가방을 보니 먹을 음식 0개, 쓸 수 있는 곡괭이 0개, 횃불 0개가 있어요.",
+            "source": "observation"
+          },
+          {
+            "sentence": "제작대는 2×2 제작 칸에서 만들 수 있어요. 참나무 판자 4개로 제작할 수 있어요.",
+            "evidence": "Minecraft Java 1.21.10 원본 제작법 crafting_table. 유형: 패턴 제작.",
+            "source": "game_recipe_crafting_table"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "question": "현재 나무를 가지고 있고 이제 무엇을 만들면 되는거야?",
+    "input": {
+      "schemaVersion": 3,
+      "mode": "basic",
+      "question": "현재 나무를 가지고 있고 이제 무엇을 만들면 되는거야?",
+      "player": {
+        "x": 1.5,
+        "y": 64.0,
+        "z": -2.5,
+        "dimension": "minecraft:overworld",
+        "health": 6,
+        "maxHealth": 20.0,
+        "hunger": 12,
+        "saturation": 5.0,
+        "mainHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "offHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "inventory": [
+          {
+            "section": "hotbar",
+            "slot": 0,
+            "item": {
+              "id": "minecraft:oak_log",
+              "displayName": "Oak Log",
+              "count": 8,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        ],
+        "equipment": {
+          "head": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "chest": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "legs": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "feet": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          }
+        },
+        "supplies": {
+          "consumableFoodCount": 0,
+          "usablePickaxeCount": 0,
+          "torchCount": 0,
+          "hasLowDurabilityPickaxe": false
+        }
+      }
+    },
+    "seconds": 6.74,
+    "response": {
+      "responseVersion": 1,
+      "mode": "basic",
+      "cause": "context_summary",
+      "answer": "지금 체력이 6/20으로 절반 이하예요. 출발하기 전에 먼저 체력을 회복할 방법부터 챙겨 주세요. 가방을 보니 먹을 음식 0개, 쓸 수 있는 곡괭이 0개, 횃불 0개가 있어요.\n제작대를 만들려면 참나무 판자 4개가 필요해요. 지금은 원목이 있으니 먼저 참나무 판자를 만들어 보세요. 참나무 원목을 4개 넣고 제작대를 만드세요. 제작대는 인벤토리의 2×2 칸에서 만들 수 있어요. 제작대를 만들고 나면 참나무 판자를 만들 수 있어요. 이후에 다른 물건도 만들 수 있게 되겠어요.",
+      "targets": [],
+      "suggestions": [
+        "체력이 절반 이하예요. 움직이기 전에 먼저 회복할 방법부터 챙겨 주세요.",
+        "가방에 먹을 음식, 쓸 수 있는 곡괭이, 횃불이 보이지 않아요. 가는 곳에 맞춰 챙겨 주세요."
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "id": "game_recipe_crafting_table",
+          "title": "제작대",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "recipe_crafting_shaped",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-19",
+          "text": "Minecraft Java 1.21.10 원본 제작법 crafting_table. 유형: 패턴 제작. 결과: 제작대 (minecraft:crafting_table) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/recipe/crafting_table.json"
+        },
+        {
+          "id": "game_recipe_oak_planks",
+          "title": "참나무 판자",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "recipe_crafting_shapeless",
+          "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+          "verifiedOn": "2026-11-19",
+          "text": "Minecraft Java 1.21.10 원본 제작법 oak_planks. 유형: 순서 없는 제작. 결과: 참나무 판자 (minecraft:oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:oak_logs (참나무 원목 또는 참나무 또는 껍질 벗긴 참나무 원목 또는 껍질 벗긴 참나무) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+          "score": 2.0,
+          "retrievalMethod": "lexical",
+          "resource": "data/minecraft/recipe/oak_planks.json"
+        },
+        {
+          "id": "basic_survival",
+          "title": "생존과 탐험 준비",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "survival",
+          "source": "https://www.minecraft.net/en-us/article/how-minecraft",
+          "verifiedOn": "2026-10-12",
+          "text": "탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다. 허기를 충분히 채우면 체력이 자연 회복될 수 있다. 광질 준비는 체력, 음식, 곡괭이와 조명 보유 상태를 함께 점검하되 안전을 보장하지 않는다.",
+          "score": 3.0,
+          "retrievalMethod": "lexical"
+        }
+      ],
+      "llmStatus": "generated",
+      "limitations": [
+        "질문하신 순간의 모습만 보고 답했어요.",
+        "음식의 부작용, 곡괭이 등급, 다른 조명과 주변 위험까지는 보지 않았어요. 개수만으로 안전하다고 말할 수는 없어요.",
+        "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+      ],
+      "timings": {
+        "graphMs": 0.0002999986463692039,
+        "rulesMs": 0.0024000000848900527,
+        "retrievalMs": 567.3266000012518,
+        "llmMs": 6170.616600000358,
+        "backendTotalMs": 6739.233599997533
+      },
+      "answerChecks": {
+        "removedSentences": [],
+        "citations": [
+          {
+            "sentence": "제작대를 만들려면 참나무 판자 4개가 필요해요. 지금은 원목이 있으니 먼저 참나무 판자를 만들어 보세요.",
+            "evidence": "태그 #minecraft:oak_logs (참나무 원목 또는 참나무 또는 껍질 벗긴 참나무 원목 또는 껍질 벗긴 참나무) 1개.",
+            "source": "game_recipe_oak_planks"
+          },
+          {
+            "sentence": "참나무 원목을 4개 넣고 제작대를 만드세요. 제작대는 인벤토리의 2×2 칸에서 만들 수 있어요.",
+            "evidence": "패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 등 12가지 중 하나) 4개.",
+            "source": "game_recipe_crafting_table"
+          },
+          {
+            "sentence": "제작대를 만들고 나면 참나무 판자를 만들 수 있어요. 이후에 다른 물건도 만들 수 있게 되겠어요.",
+            "evidence": "제작대 (minecraft:crafting_table) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 등 12가지 중 하나) 4개.",
+            "source": "game_recipe_crafting_table"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "question": "동굴안에서 지금 내가 위험한 상황이야?",
+    "input": {
+      "schemaVersion": 3,
+      "mode": "basic",
+      "question": "동굴안에서 지금 내가 위험한 상황이야?",
+      "player": {
+        "x": 1.5,
+        "y": 64.0,
+        "z": -2.5,
+        "dimension": "minecraft:overworld",
+        "health": 6,
+        "maxHealth": 20.0,
+        "hunger": 12,
+        "saturation": 5.0,
+        "mainHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "offHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "inventory": [
+          {
+            "section": "hotbar",
+            "slot": 0,
+            "item": {
+              "id": "minecraft:oak_log",
+              "displayName": "Oak Log",
+              "count": 8,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        ],
+        "equipment": {
+          "head": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "chest": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "legs": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "feet": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          }
+        },
+        "supplies": {
+          "consumableFoodCount": 0,
+          "usablePickaxeCount": 0,
+          "torchCount": 0,
+          "hasLowDurabilityPickaxe": false
+        }
+      }
+    },
+    "seconds": 4.29,
+    "response": {
+      "responseVersion": 1,
+      "mode": "basic",
+      "cause": "context_summary",
+      "answer": "지금 체력이 6/20으로 절반 이하예요. 출발하기 전에 먼저 체력을 회복할 방법부터 챙겨 주세요. 가방을 보니 먹을 음식 0개, 쓸 수 있는 곡괭이 0개, 횃불 0개가 있어요. 주변 몹·용암·밝기는 관측하지 않아 지금 안전한지는 확정할 수 없어요.\n가방에 먹을 음식, 쓸 수 있는 곡괭이, 횃불이 보이지 않아요. 가는 곳에 맞춰 챙겨 주세요. 동굴에는 어둠 속 몹, 용암, 물과 갈라진 통로 위험이 있어요. 준비가 안 되었을 수 있어요.",
+      "targets": [],
+      "suggestions": [
+        "체력이 절반 이하예요. 움직이기 전에 먼저 회복할 방법부터 챙겨 주세요.",
+        "가방에 먹을 음식, 쓸 수 있는 곡괭이, 횃불이 보이지 않아요. 가는 곳에 맞춰 챙겨 주세요."
+      ],
+      "findings": [],
+      "sources": [
+        {
+          "id": "wiki_cave_preparation",
+          "title": "동굴 탐험 준비",
+          "edition": "java",
+          "minecraftVersion": "1.21.10",
+          "category": "basic",
+          "mechanic": "cave_preparation",
+          "source": "https://minecraft.wiki/w/Cave",
+          "verifiedOn": "2026-11-20",
+          "text": "동굴에는 낙하, 어둠 속 몹, 용암, 물과 갈라진 통로 위험이 있다. 음식·조명·곡괭이·이동용 블록과 귀환 경로를 준비한다. 현재 차원이 오버월드라는 사실이나 Y좌표만으로 동굴 내부의 몹·밝기·안전한 길을 알 수 없다. 준비 질문은 실제 체력과 휴대품을 함께 확인하고 광석 채굴 질문에는 해당 광석의 도구 조건부터 답한다.",
+          "score": 1.0,
+          "retrievalMethod": "lexical",
+          "license": "CC BY-NC-SA 3.0",
+          "attribution": "Minecraft Wiki contributors",
+          "revision": 3904752
+        }
+      ],
+      "llmStatus": "generated",
+      "limitations": [
+        "질문하신 순간의 모습만 보고 답했어요.",
+        "음식의 부작용, 곡괭이 등급, 다른 조명과 주변 위험까지는 보지 않았어요. 개수만으로 안전하다고 말할 수는 없어요.",
+        "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요. 확인되지 않는 문장 1개는 뺐어요."
+      ],
+      "timings": {
+        "graphMs": 0.00019999788491986692,
+        "rulesMs": 0.0031000017770566046,
+        "retrievalMs": 3.932100000383798,
+        "llmMs": 4287.7926000001025,
+        "backendTotalMs": 4292.047099999763
+      },
+      "answerChecks": {
+        "removedSentences": [
+          {
+            "sentence": "현재 체력이 절반 이하예요. 출발하기 전에 체력을 회복할 방법부터 챙겨 주세요.",
+            "checks": [
+              "cite:quote_not_found"
+            ],
+            "evidence": "현재 체력 6/20, 허기 12/20이에요. 체력이 절반 이하예요.",
+            "source": "assessment.summary"
+          }
+        ],
+        "citations": [
+          {
+            "sentence": "가방에 먹을 음식, 쓸 수 있는 곡괭이, 횃불이 보이지 않아요. 가는 곳에 맞춰 챙겨 주세요.",
+            "evidence": "가방을 보니 먹을 음식 0개, 쓸 수 있는 곡괭이 0개, 횃불 0개가 있어요.",
+            "source": "observation"
+          },
+          {
+            "sentence": "동굴에는 어둠 속 몹, 용암, 물과 갈라진 통로 위험이 있어요. 준비가 안 되었을 수 있어요.",
+            "evidence": "동굴에는 낙하, 어둠 속 몹, 용암, 물과 갈라진 통로 위험이 있다.",
+            "source": "wiki_cave_preparation"
+          }
+        ]
+      }
+    }
+  }
+]

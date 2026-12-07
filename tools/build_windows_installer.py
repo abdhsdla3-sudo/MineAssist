@@ -33,6 +33,22 @@ def verified_download(url: str, digest: str, algorithm: str = "sha256") -> Path:
     return target
 
 
+# The fine-tuned 4B (docs/knowledge/MODEL_SIZE_2026-12-06.md) is built locally (tools/finetuning/README.md) and is
+# not in the Ollama library, so the shared ZIP carries its GGUF. MINEASSIST_TUNED_MODEL overrides the path.
+TUNED_MODEL_DEFAULT = Path("D:/AI/MineAssistTraining/qwen3-4b/gguf/pick-v4-4b-q4_K_M.gguf")
+
+
+def verified_tuned_model(settings: dict) -> Path:
+    path = Path(os.environ.get("MINEASSIST_TUNED_MODEL", TUNED_MODEL_DEFAULT))
+    tuned = settings["tunedModel"]
+    if not path.is_file() or path.stat().st_size != tuned["bytes"]:
+        raise ValueError(f"MineAssist 4B 모델 파일이 없거나 크기가 다릅니다: {path} (MINEASSIST_TUNED_MODEL로 지정)")
+    with path.open("rb") as stream:
+        if hashlib.file_digest(stream, "sha256").hexdigest() != tuned["sha256"]:
+            raise ValueError(f"MineAssist 4B 모델 파일의 SHA-256이 ai-setup.json과 다릅니다: {path}")
+    return path
+
+
 def build_installer(jar: Path) -> Path:
     props = dict(line.split("=", 1) for line in (ROOT / "gradle.properties").read_text(encoding="utf-8").splitlines()
                  if line and not line.startswith("#"))
@@ -70,6 +86,16 @@ def build_installer(jar: Path) -> Path:
 
     csc = Path(os.environ["WINDIR"]) / "Microsoft.NET" / "Framework64" / "v4.0.30319" / "csc.exe"
     target = OUTPUT / f"mineassist-{props['mod_version']}-windows-x64-setup.exe"
+    korean_patch = json.loads((ROOT / "distribution/korean-chat-patch.json").read_text(encoding="utf-8"))
+    if korean_patch["minecraftVersion"] != props["minecraft_version"]:
+        raise ValueError("한글 입력 모드의 게임 버전이 다릅니다.")
+    korean_jar = verified_download(korean_patch["url"], korean_patch["sha512"], "sha512")
+    korean_source = verified_download(korean_patch["sourceUrl"], korean_patch["sourceSha256"])
+    with zipfile.ZipFile(korean_jar) as dependency:
+        metadata = json.loads(dependency.read("fabric.mod.json"))
+        if metadata["id"] != korean_patch["modId"] or metadata["version"] != korean_patch["version"]:
+            raise ValueError("한글 입력 모드 정보가 고정된 배포본과 다릅니다.")
+        korean_license = dependency.read("LICENSE_Korean Patch")
     with tempfile.TemporaryDirectory(dir=OUTPUT) as folder:
         payload = Path(folder) / "payload.zip"
         with zipfile.ZipFile(payload, "w", zipfile.ZIP_DEFLATED) as archive, \
@@ -91,6 +117,10 @@ def build_installer(jar: Path) -> Path:
                 archive.write(library, "launcher/libraries/" + name)
             archive.write(jar, "game/mods/MineAssist.jar")
             archive.write(api, "game/mods/Fabric-API.jar")
+            archive.write(korean_jar, "game/mods/" + korean_patch["filename"])
+            archive.writestr("game/mineassist/licenses/KoreanChatPatch/LICENSE.txt", korean_license)
+            archive.write(korean_source, "game/mineassist/licenses/KoreanChatPatch/corresponding-source.zip")
+            archive.writestr("game/mineassist/licenses/KoreanChatPatch/source.json", json.dumps(korean_patch, ensure_ascii=False, indent=2))
 
         ai_payload = Path(folder) / "ai-backend.zip"
         with zipfile.ZipFile(payload) as source, zipfile.ZipFile(ai_payload, "w", zipfile.ZIP_DEFLATED) as archive:
@@ -126,9 +156,12 @@ def build_installer(jar: Path) -> Path:
         removal = Path(folder) / "removal.json"
         with zipfile.ZipFile(payload) as archive:
             files = {name[5:]: hashlib.sha256(archive.read(name)).hexdigest() for name in archive.namelist()
-                     if name.startswith("game/mineassist/backend/") or name in {"game/mods/MineAssist.jar", "game/MineAssist-AI설치및복구.exe"}}
+                     if name.startswith(("game/mineassist/backend/", "game/mineassist/licenses/KoreanChatPatch/"))
+                     or name in {"game/mods/MineAssist.jar", "game/MineAssist-AI설치및복구.exe", "game/mods/" + korean_patch["filename"]}}
         ai_settings = json.loads((ROOT / "distribution" / "ai-setup.json").read_text(encoding="utf-8"))
+        tuned_model = verified_tuned_model(ai_settings)
         files["mineassist/downloads/OllamaSetup.exe"] = ai_settings["installerSha256"]
+        files["mineassist/models/" + ai_settings["tunedModel"]["file"]] = ai_settings["tunedModel"]["sha256"]
         removal.write_text(json.dumps({"files": files, "runtime": runtime_hashes}, ensure_ascii=False), encoding="utf-8")
         uninstaller = Path(folder) / f"mineassist-{props['mod_version']}-windows-x64-uninstall.exe"
         compile_removal = [str(csc), "/nologo", "/warnaserror+", "/platform:x64", "/codepage:65001", "/utf8output",
@@ -171,6 +204,9 @@ def build_installer(jar: Path) -> Path:
             for name in contents.namelist():
                 if name.startswith("game/"):
                     archive.writestr(prefix + "수동 설치/" + name[5:], contents.read(name))
+            # Stored, not deflated: quantized weights barely compress. Installers look for it at ..\AI 모델\.
+            archive.write(tuned_model, prefix + "AI 모델/" + ai_settings["tunedModel"]["file"], compress_type=zipfile.ZIP_STORED)
+            archive.writestr(prefix + "AI 모델/LICENSE.txt", (ROOT / "distribution" / "qwen3-4b-pick-LICENSE.txt").read_text(encoding="utf-8"))
         with zipfile.ZipFile(share) as archive:
             if archive.testzip() is not None or archive.read(prefix + "사용 가이드.txt") != guide_bytes:
                 raise ValueError("공유 ZIP 검사를 통과하지 못했습니다.")

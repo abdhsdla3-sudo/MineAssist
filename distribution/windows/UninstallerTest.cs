@@ -76,6 +76,8 @@ internal static class UninstallerTest
 
         Assert(Uninstaller.SelectedModels(false, false).Length == 0, "모델 기본 미선택");
         Assert(Uninstaller.SelectedModels(false, true).SequenceEqual(new[] { "qwen3:8b-q4_K_M" }), "8B만 선택");
+        Assert(Uninstaller.SelectedModels(true, false).SequenceEqual(new[] { "mineassist-qwen3-4b:pick-v4-q4_K_M", "qwen3:4b-instruct-2507-q4_K_M" }), "4B는 미세 조정·원본 모두 선택");
+        Assert(Uninstaller.Models.SequenceEqual(SystemSpecs.Models), "설치기와 같은 모델 목록");
         string called = null;
         Uninstaller.RemoveModel("fake-ollama", "qwen3:8b-q4_K_M", (exe, model) => { called = model; });
         Assert(called == "qwen3:8b-q4_K_M", "모델 삭제 명령 선택 전달");

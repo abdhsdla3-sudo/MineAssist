@@ -28,7 +28,7 @@ internal static class AISetupLauncher
             long gpu = SystemSpecs.LargestGpuMemoryBytes();
             bool prefer8B = SystemSpecs.Recommend(ram, gpu) == SystemSpecs.Model8B;
             model.Items.Add("Qwen3 8B · 답변 정확도 높음 · 약 5.2GB · 그래픽 메모리 8GB 이상" + (prefer8B ? " · 이 PC 권장" : ""));
-            model.Items.Add("Qwen3 4B · 가벼움 · 약 2.5GB · 그래픽 메모리 8GB 미만 또는 그래픽 카드 없음" + (prefer8B ? "" : " · 이 PC 권장"));
+            model.Items.Add("MineAssist 4B (Qwen3 4B 미세 조정) · 가벼움 · 약 2.5GB · 그래픽 메모리 8GB 미만 또는 그래픽 카드 없음" + (prefer8B ? "" : " · 이 PC 권장"));
             model.SelectedIndex = prefer8B ? 0 : 1;
             var repair = new Button { Left = 20, Top = 255, Width = 270, Height = 38, Text = "Backend만 설치·복구 및 검사" };
             var ai = new Button { Left = 310, Top = 255, Width = 340, Height = 38, Text = "Backend 준비 + Ollama·모델 설치" };
@@ -50,7 +50,9 @@ internal static class AISetupLauncher
                             Installer.CheckLauncherClosed();
                             string game = Path.GetFullPath(folder.Text);
                             Repair(game, Installer.CheckLauncherClosed);
-                            var start = Command(game, installAI, model.SelectedIndex == 0 ? SystemSpecs.Model8B : SystemSpecs.Model4B);
+                            string selected = model.SelectedIndex == 0 ? SystemSpecs.Model8B : SystemSpecs.Model4B;
+                            string modelFile = selected == SystemSpecs.Model4B ? SystemSpecs.BundledModelFile(AppDomain.CurrentDomain.BaseDirectory) : null;
+                            var start = Command(game, installAI, selected, modelFile);
                             if (!installAI) { start.RedirectStandardOutput = true; start.RedirectStandardError = true; start.CreateNoWindow = true; }
                             using (var process = Process.Start(start))
                             {
@@ -125,12 +127,12 @@ internal static class AISetupLauncher
         finally { foreach (var change in changes) { change.Cleanup(committed); } }
     }
 
-    internal static ProcessStartInfo Command(string game, bool installAI, string model)
+    internal static ProcessStartInfo Command(string game, bool installAI, string model, string modelFile = null)
     {
-        if (model != "qwen3:8b-q4_K_M" && model != "qwen3:4b-instruct-2507-q4_K_M") { throw new IOException("지원하지 않는 모델입니다."); }
+        string modelArguments = SystemSpecs.ModelArguments(model, modelFile);
         string bundle = Installer.ChildPath(game, "mineassist/backend/" + Version);
         string script = Path.Combine(bundle, installAI ? "ai-setup.py" : "bundle.py");
-        string args = "-I -B -X utf8 \"" + script + "\"" + (installAI ? " --game-directory \"" + game + "\" --model " + model : " --check");
+        string args = "-I -B -X utf8 \"" + script + "\"" + (installAI ? " --game-directory \"" + game + "\"" + modelArguments : " --check");
         var start = new ProcessStartInfo(Path.Combine(bundle, "runtime", "python.exe"), args) { WorkingDirectory = bundle, UseShellExecute = false };
         start.EnvironmentVariables["MINEASSIST_LLM_PROVIDER"] = "disabled";
         start.EnvironmentVariables["MINEASSIST_EMBEDDING_MODEL"] = "";

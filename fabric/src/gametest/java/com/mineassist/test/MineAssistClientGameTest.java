@@ -49,6 +49,10 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 		context.waitFor(client -> reload.isDone(), 600);
 		reload.join();
 		context.waitFor(client -> client.getOverlay() == null, 600);
+		if (Boolean.getBoolean("mineassist.test.korean")) {
+			KoreanUiGameTest.run(context);
+			return;
+		}
 		if (Boolean.getBoolean("mineassist.test.model")) {
 			if (Boolean.getBoolean("mineassist.test.faults")) { RedstoneLearningGameTest.run(context); RedstoneFaultGameTest.run(context); return; }
 			if (Boolean.getBoolean("mineassist.test.reasoning")) { RedstoneLearningGameTest.run(context); }
@@ -165,7 +169,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				}
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 나 지금 광질 가도 돼?");
 			});
-			context.waitFor(client -> current() != null && current().answer().contains("소모형 음식 3개") && current().answer().contains("횃불 21개"), 600);
+			context.waitFor(client -> current() != null && current().answer().contains("먹을 음식 3개") && current().answer().contains("횃불 21개"), 600);
 			context.takeScreenshot("mineassist-observed-supplies");
 
 			BlockPos hopper = new BlockPos(0, 4, 3);
@@ -248,7 +252,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 통으로 아이템이 안 들어가");
 			});
 			context.waitFor(client -> current() != null && current() != chestResponse && current().targets().contains(destination)
-				&& current().answer().contains("가득 찼습니다"), 600);
+				&& current().answer().contains("가득 찼어요"), 600);
 			context.waitTicks(20);
 			context.takeScreenshot("mineassist-barrel-output-blocked");
 			ShulkerContainerGameTest.run(context, singleplayer, hopper, destination, MineAssistClientGameTest::current);
@@ -283,7 +287,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				}
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 화로 입력이 왜 안 구워져?");
 			});
-			context.waitFor(client -> current() != null && current().answer().contains("등록된 가열 제작법이 없습니다") && !current().answer().contains("연료가 없고"), 600);
+			context.waitFor(client -> current() != null && current().answer().contains("구울 수 있는 제작법이 없어요") && !current().answer().contains("연료가 없어"), 600);
 			context.takeScreenshot("mineassist-invalid-smelting-input");
 			BlockPos blastFurnace = new BlockPos(-2, 4, 3);
 			BlockPos smoker = new BlockPos(-1, 4, 3);
@@ -307,7 +311,7 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 용광로와 훈연기가 왜 안 돌아가?");
 			});
 			context.waitFor(client -> current() != null && current() != previousCookingResponse && current().targets().contains(blastFurnace)
-				&& current().targets().contains(smoker) && current().answer().contains("연료가 없고"), 600);
+				&& current().targets().contains(smoker) && current().answer().contains("연료가 없어"), 600);
 			context.takeScreenshot("mineassist-cooking-no-fuel");
 			var validCookingResponse = context.computeOnClient(client -> current());
 			singleplayer.getServer().runOnServer(server -> {
@@ -325,8 +329,8 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "eng 용광로와 훈연기 입력 점검");
 			});
 			context.waitFor(client -> current() != null && current() != validCookingResponse && current().targets().contains(blastFurnace)
-				&& current().targets().contains(smoker) && current().answer().contains("등록된 가열 제작법이 없습니다")
-				&& !current().answer().contains("연료가 없고"), 600);
+				&& current().targets().contains(smoker) && current().answer().contains("구울 수 있는 제작법이 없어요")
+				&& !current().answer().contains("연료가 없어"), 600);
 			context.takeScreenshot("mineassist-cooking-invalid-input");
 			var previousLargeResponse = context.computeOnClient(client -> current());
 			singleplayer.getServer().runOnServer(server -> {

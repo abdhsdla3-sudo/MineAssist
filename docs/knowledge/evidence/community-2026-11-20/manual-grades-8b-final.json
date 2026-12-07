@@ -1,0 +1,108 @@
+{
+  "method": "Claude read every answer against knowledge/wiki_community.json and the wiki source",
+  "model": "qwen3:8b-q4_K_M",
+  "run": "8b-final.json",
+  "cases": {
+    "comm-iron-farm": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-iron-no-golem": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-gold-farm": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-mob-farm": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-xp-lava": {
+      "grade": "partial",
+      "note": "규칙은 맞음. '끌림' 오타, 마지막 문장 '현재 상태에서는 조건이 충족되지 않았다'는 의미 없음"
+    },
+    "comm-zero-tick": {
+      "grade": "partial",
+      "note": "농장이 안 된다는 결론은 맞음. '0틱 펄스 기능이 제거'는 틀린 세부(막힌 것은 성장 버그)"
+    },
+    "comm-sugar-cane": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-kelp-fuel": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-cobble-obsidian": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-trading-hall": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-reroll": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-cure-discount": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-raid-farm": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-enderman-farm": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-best-fuel": {
+      "grade": "partial",
+      "note": "순위는 맞음. 보유하지 않은 용암 양동이를 '현재 보유한 연료'라고 함"
+    },
+    "comm-shulker": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-gunpowder": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-nether-highway": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-dig-down": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-bed-respawn": {
+      "grade": "partial",
+      "note": "원인은 맞음. '2x2 영역'은 근거 없는 수치"
+    },
+    "comm-spawn-proof": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-cramming": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-hopper-speed": {
+      "grade": "correct",
+      "note": ""
+    },
+    "comm-auto-smelter": {
+      "grade": "correct",
+      "note": ""
+    }
+  },
+  "counts": {
+    "correct": 20,
+    "partial": 4,
+    "wrong": 0
+  }
+}

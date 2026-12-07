@@ -1,0 +1,207 @@
+{
+ "grader": "Claude(AI 평가), 사람 검토 아님",
+ "round": "r3-2026-11-21",
+ "phrasing": "표준 말투(variant 0), temperature 0",
+ "methods": {
+  "cited_guide": "근거 인용 형식 + 길잡이 역할·해요체(최종 코드)",
+  "none": "LLM 없음: 검색된 지식을 길잡이 말투로 표시"
+ },
+ "grades": "correct / partial / evasive(틀린 말은 없지만 질문에 답하지 못함) / wrong(사실 오류 하나 이상) / no_answer",
+ "summary": {
+  "cited_guide": {
+   "no_answer": 7,
+   "wrong": 9,
+   "correct": 9,
+   "evasive": 1,
+   "partial": 4
+  },
+  "none": {
+   "no_answer": 7,
+   "correct": 11,
+   "evasive": 8,
+   "partial": 4
+  }
+ },
+ "rows": [
+  {
+   "question": "qb-006",
+   "cited_guide": "no_answer",
+   "none": "no_answer",
+   "note": "상자 연결 지식 없음"
+  },
+  {
+   "question": "qb-011",
+   "cited_guide": "wrong",
+   "none": "correct",
+   "note": "C: '다이아몬드 곡괭이로만'(네더라이트 빠짐, '만'이 틀림). N: 다이아·네더라이트 후보를 맞게 나열(원문이 딱딱함)"
+  },
+  {
+   "question": "qb-015",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "사탕수수 3개, ### 모양"
+  },
+  {
+   "question": "qb-018",
+   "cited_guide": "evasive",
+   "none": "evasive",
+   "note": "횃불 문서만 검색돼 다른 조명을 답하지 못함. C는 '횃불이 충분한 수량'이라고 덧붙임"
+  },
+  {
+   "question": "qb-021",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "방패·근접 공격. C는 같은 말을 반복"
+  },
+  {
+   "question": "qb-027",
+   "cited_guide": "partial",
+   "none": "evasive",
+   "note": "C: '벌레 먹은 돌'일 가능성은 맞음, 좀벌레 이름 없음. N: 돌 전리품 표"
+  },
+  {
+   "question": "qb-029",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "당기기·치명타, 장전·폭죽"
+  },
+  {
+   "question": "qb-034",
+   "cited_guide": "partial",
+   "none": "partial",
+   "note": "뒤틀린 균 회피·밀어 올림. 싸우는 방법은 거의 없음"
+  },
+  {
+   "question": "qb-038",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "물 옆 바닥, 물 4칸 규칙 아님, 뼛가루 불가"
+  },
+  {
+   "question": "qb-041",
+   "cited_guide": "partial",
+   "none": "partial",
+   "note": "줄기 옆 공간·빛. 씨앗·경작지 설명 없음"
+  },
+  {
+   "question": "qb-045",
+   "cited_guide": "no_answer",
+   "none": "no_answer",
+   "note": "당나귀 상자 지식 없음"
+  },
+  {
+   "question": "qb-048",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "새끼 거북이 자랄 때 인갑, 5개로 등딱지"
+  },
+  {
+   "question": "qb-049",
+   "cited_guide": "no_answer",
+   "none": "no_answer",
+   "note": "여우 지식 없음"
+  },
+  {
+   "question": "qb-050",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "압력판·TNT"
+  },
+  {
+   "question": "qb-053",
+   "cited_guide": "wrong",
+   "none": "evasive",
+   "note": "C: 보물 지도를 일반 지도처럼 '탐색한 지역을 기록'한다고 설명. N: 일반 지도 한계 문서"
+  },
+  {
+   "question": "qb-055",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "워든·스컬크 비명체·양털"
+  },
+  {
+   "question": "qb-057",
+   "cited_guide": "wrong",
+   "none": "evasive",
+   "note": "C: '몹을 모두 처치하거나 생성기를 파괴해야 금고를 열 수 있다' — 원문은 바로 이 설명을 하지 말라고 함(부정 뒤집힘). N: 열쇠 설명 없음"
+  },
+  {
+   "question": "qb-066",
+   "cited_guide": "wrong",
+   "none": "partial",
+   "note": "C: '도구에 가루로 바꾸는 조건이 있다'(지어냄). N: 발광석·가루 전리품 후보"
+  },
+  {
+   "question": "qb-076",
+   "cited_guide": "wrong",
+   "none": "evasive",
+   "note": "C: 'V레벨이면 돌을 즉시 캘 수 있다' — 원문의 '성급함 II와 함께' 조건이 빠짐. N: 선언 정보(효과 설명 없음)"
+  },
+  {
+   "question": "qb-077",
+   "cited_guide": "wrong",
+   "none": "evasive",
+   "note": "C: '내구도가 떨어지기 전에 수리할 수 있도록 도와준다'(틀림). N: 선언 정보"
+  },
+  {
+   "question": "qb-079",
+   "cited_guide": "no_answer",
+   "none": "no_answer",
+   "note": "물갈퀴 지식 없음"
+  },
+  {
+   "question": "qb-084",
+   "cited_guide": "wrong",
+   "none": "evasive",
+   "note": "C: '다른 마법과 함께 사용할 수 없다'(원문에 없음, 틀림). 벗을 수 없다는 핵심 없음"
+  },
+  {
+   "question": "qb-094",
+   "cited_guide": "no_answer",
+   "none": "no_answer",
+   "note": "쇠사슬 제작법 검색 실패"
+  },
+  {
+   "question": "qb-098",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "블레이즈 막대기 1 + 조약돌류 3"
+  },
+  {
+   "question": "qb-099",
+   "cited_guide": "no_answer",
+   "none": "no_answer",
+   "note": "표지판 제작법 검색 실패"
+  },
+  {
+   "question": "qb-100",
+   "cited_guide": "correct",
+   "none": "correct",
+   "note": "철 블록 3 + 철 주괴 4"
+  },
+  {
+   "question": "qb-101",
+   "cited_guide": "wrong",
+   "none": "evasive",
+   "note": "C: '레버는 블록 위, 버튼은 블록 옆', '버튼은 단일 틱'(틀림). N: 논리 학습 내부 문서가 검색됨"
+  },
+  {
+   "question": "qb-102",
+   "cited_guide": "no_answer",
+   "none": "no_answer",
+   "note": "압력판 종류 지식 없음"
+  },
+  {
+   "question": "qb-105",
+   "cited_guide": "partial",
+   "none": "partial",
+   "note": "핵심 차이(공급기는 그냥 내보냄)가 흐림"
+  },
+  {
+   "question": "qb-119",
+   "cited_guide": "wrong",
+   "none": "correct",
+   "note": "C: 영혼 모래는 맞지만 '물이 흐르는 상태를 유지해야'로 원문(근원이어야 함)과 모순. N: 원문 그대로 정답"
+  }
+ ]
+}

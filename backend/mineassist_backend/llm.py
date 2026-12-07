@@ -44,6 +44,8 @@ class LLMConfig:
     model: str = ""
     base_url: str = "http://127.0.0.1:11434"
     timeout_seconds: float = 20.0
+    # Product default 0. Evaluations raise it to see how much answers vary (tools/eval_rounds.py).
+    temperature: float = 0.0
 
     @classmethod
     def from_environment(cls, environment: Mapping[str, str] | None = None) -> LLMConfig:
@@ -53,6 +55,7 @@ class LLMConfig:
             values.get("MINEASSIST_LLM_MODEL", "").strip(),
             values.get("MINEASSIST_LLM_URL", "http://127.0.0.1:11434").strip(),
             float(values.get("MINEASSIST_LLM_TIMEOUT", "20")),
+            float(values.get("MINEASSIST_LLM_TEMPERATURE", "0")),
         )
 
     def validate(self) -> None:
@@ -60,6 +63,8 @@ class LLMConfig:
             raise ValueError("LLM provider must be disabled or ollama")
         if not math.isfinite(self.timeout_seconds) or not 1 <= self.timeout_seconds <= 60:
             raise ValueError("LLM timeout must be between 1 and 60 seconds")
+        if not math.isfinite(self.temperature) or not 0 <= self.temperature <= 1.5:
+            raise ValueError("LLM temperature must be between 0 and 1.5")
         if self.provider == "disabled":
             return
         if not self.model or len(self.model) > 200:
@@ -156,16 +161,25 @@ class OllamaProvider:
             "model": self.config.model,
             "stream": False,
             "keep_alive": "2m",
+            # Ollama silently drops the start of a prompt longer than num_ctx; fail instead (400) so a cut-off
+            # context never reaches an answer.
+            "truncate": False,
             "messages": [
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            "options": {"temperature": 0, "num_predict": 512 if schema is None else 1024, "num_ctx": 8192},
+            # Measured 2026-12-06 over 216 questions: prompts up to 2,042 tokens, outputs up to 224, so 8,192 leaves 4x room.
+            # A longer context only costs VRAM (4B: 3.9GB at 8k, 5.0GB at 16k, 7.6GB at 32k). The output cap costs nothing,
+            # so it is the same 1,024 for text and JSON (1,024 tokens is about 2,500 Korean characters, under MAX_ANSWER_CHARACTERS).
+            "options": {"temperature": self.config.temperature, "num_predict": 1024, "num_ctx": 8192},
         }
         if schema is not None:
             payload["format"] = schema
-        if self.config.model in {"qwen3:8b", "qwen3:8b-q4_K_M"} or self.config.model.startswith("qwen3.5:"):
-            # Qwen3.5 thinks by default too; thinking would consume the 512-token answer budget.
+        model = self.config.model.lower()
+        # Hybrid-thinking Qwen3 8B under any tag (qwen3:8b-q4_K_M, hf.co/unsloth/Qwen3-8B-GGUF:Q3_K_M)
+        # and Qwen3.5; the 2507 instruct models have no thinking switch.
+        if model.startswith(("qwen3:8b", "qwen3.5:")) or "qwen3-8b" in model:
+            # Qwen3.5 thinks by default too; thinking would consume the answer budget.
             # Keep the output budget for the user-visible plan and JSON fields.
             payload["think"] = False
         request = Request(
@@ -195,6 +209,8 @@ class OllamaProvider:
         model = result.get("model")
         if not isinstance(model, str) or _canonical_model_name(model) != _canonical_model_name(self.config.model):
             raise LLMUnavailableError("LLM model does not match configuration")
+        # Token counts of the last call, for measuring how much of the context window prompts use.
+        self.last_usage = {"promptTokens": result.get("prompt_eval_count"), "outputTokens": result.get("eval_count")}
         if result.get("done_reason") == "length":
             raise LLMUnavailableError("LLM explanation was truncated")
         message = result.get("message")

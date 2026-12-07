@@ -47,6 +47,9 @@ public final class BasicCommand {
 
 	private static int run(CommandSourceStack source, String question, boolean accepted) throws CommandSyntaxException {
 		var player = source.getPlayerOrException();
+		if (!accepted && com.mineassist.ui.ControlHelp.matches(question)) {
+			return com.mineassist.ui.ControlHelp.show(source);
+		}
 		if (!accepted && !BackendCommandSupport.beginRequest(source, question)) {
 			return 0;
 		}

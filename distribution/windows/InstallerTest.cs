@@ -13,7 +13,22 @@ internal static class InstallerTest
     private static void Main(string[] args)
     {
         Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.Yes) == "qwen3:8b-q4_K_M", "기본 AI 모델 8B 선택");
-        Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.No) == "qwen3:4b-instruct-2507-q4_K_M", "4B 선택 유지");
+        Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.No) == "mineassist-qwen3-4b:pick-v4-q4_K_M", "가벼운 선택은 미세 조정 4B");
+        Assert(SystemSpecs.ModelArguments(SystemSpecs.Model8B, null) == " --model qwen3:8b-q4_K_M", "8B는 모델 파일 없이 다운로드");
+        Assert(SystemSpecs.ModelArguments(SystemSpecs.Model4B, @"C:\공유\AI 모델\" + SystemSpecs.Model4BFile)
+            == " --model mineassist-qwen3-4b:pick-v4-q4_K_M --model-file \"C:\\공유\\AI 모델\\" + SystemSpecs.Model4BFile + "\"", "4B 모델 파일 경로 전달");
+        foreach (var bad in new[] { new[] { SystemSpecs.Model8B, @"C:\a.gguf" }, new[] { SystemSpecs.Model4B, "C:\\a\" --x" }, new[] { "other:model", null } })
+        {
+            try { SystemSpecs.ModelArguments(bad[0], bad[1]); throw new Exception("잘못된 모델 인자 허용: " + bad[0]); }
+            catch (IOException) { }
+        }
+        string share = Path.Combine(Path.GetTempPath(), "MineAssist 공유 " + Guid.NewGuid().ToString("N"));
+        Directory.CreateDirectory(Path.Combine(share, "간편 설치"));
+        Assert(SystemSpecs.BundledModelFile(Path.Combine(share, "간편 설치")) == null, "모델 파일이 없으면 경로 없음");
+        Directory.CreateDirectory(Path.Combine(share, "AI 모델"));
+        File.WriteAllText(Path.Combine(share, "AI 모델", SystemSpecs.Model4BFile), "gguf");
+        Assert(SystemSpecs.BundledModelFile(Path.Combine(share, "간편 설치")) == Path.Combine(share, "AI 모델", SystemSpecs.Model4BFile), "공유 ZIP의 AI 모델 폴더 찾기");
+        Directory.Delete(share, true);
         Assert(Installer.ModelForChoice(System.Windows.Forms.DialogResult.Cancel) == null, "AI 설치 생략");
         const long GiB = 1024L * 1024 * 1024;
         Assert(SystemSpecs.Recommend(32 * GiB, 12 * GiB) == SystemSpecs.Model8B, "12GB 그래픽 메모리는 8B 권장");
@@ -42,6 +57,20 @@ internal static class InstallerTest
         File.WriteAllText(storeProfile, original);
 
         Assert(Install(minecraft, game, () => { }) == "MineAssist 1.21.10", "프로필 표시명");
+        string options = Path.Combine(game, "options.txt");
+        Assert(File.ReadAllText(options) == "lang:ko_kr\n", "첫 실행은 한국어로 설정");
+        string koreanPatch = Directory.GetFiles(Path.Combine(game, "mods"), "koreanpatch-fabric-*.jar").Single();
+        using (var input = File.OpenRead(koreanPatch))
+        using (var archive = new ZipArchive(input, ZipArchiveMode.Read))
+        using (var reader = new StreamReader(archive.GetEntry("fabric.mod.json").Open(), Encoding.UTF8))
+        {
+            var metadata = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(reader.ReadToEnd());
+            Assert((string)metadata["id"] == "koreanpatch", "한글 채팅 입력 모드 설치");
+        }
+        Assert(File.Exists(Path.Combine(game, "mineassist", "licenses", "KoreanChatPatch", "LICENSE.txt"))
+            && File.Exists(Path.Combine(game, "mineassist", "licenses", "KoreanChatPatch", "corresponding-source.zip")), "한글 모드 라이선스와 대응 소스 배포");
+        const string customOptions = "lang:en_us\nkey_key.inventory:key.keyboard.r\nguiScale:3\n";
+        File.WriteAllText(options, customOptions, new UTF8Encoding(false));
         foreach (string path in new[] { profile, storeProfile })
         {
             var data = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(File.ReadAllText(path));
@@ -73,6 +102,7 @@ internal static class InstallerTest
         File.WriteAllText(jar, "손상 파일");
         Assert(Install(minecraft, game, () => { }) == "MineAssist 1.21.10", "재설치");
         Assert(File.ReadAllText(profile) == installedProfile && new FileInfo(jar).Length > 10000, "재설치 시 프로필 유지 및 JAR 복구");
+        Assert(File.ReadAllText(options) == customOptions, "재설치 시 기존 언어·키·화면 설정 보존");
 
         int attempts = 0;
         File.WriteAllText(jar, "복구할 내용");

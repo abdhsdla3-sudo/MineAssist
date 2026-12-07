@@ -80,7 +80,7 @@ class ResponseTest(unittest.TestCase):
         provider = BadProvider()
         result = generate_response(request, self.retriever, provider, llm_enabled=True)
         self.assertEqual("unavailable", result.llm_status)
-        self.assertNotIn("AI 설명:", result.answer)
+        self.assertNotIn("관측기의 방향", result.answer)
         self.assertIn("현재 관측", result.answer)
 
     def test_nearby_lever_does_not_turn_hopper_diagnosis_into_redstone_lesson(self) -> None:
@@ -93,7 +93,7 @@ class ResponseTest(unittest.TestCase):
     def test_barrel_full_answer_keeps_rule_coordinate(self) -> None:
         response = generate_response(parse_request(barrel_flow_request()), self.retriever, DisabledProvider())
         self.assertEqual("output_blocked", response.cause)
-        self.assertIn("가득 찼습니다", response.answer)
+        self.assertIn("가득 찼어요", response.answer)
         self.assertEqual(63, response.targets[0].y)
 
     def request(self, locked: bool = False):
@@ -115,7 +115,7 @@ class ResponseTest(unittest.TestCase):
         result = generate_response(self.request(), self.retriever, DisabledProvider())
         self.assertEqual("no_confirmed_issue", result.cause)
         self.assertEqual((), result.targets)
-        self.assertIn("정상이라는 뜻은 아닙니다", result.answer)
+        self.assertIn("정상이라는 뜻은 아니에요", result.answer)
 
     def test_unavailable_llm_falls_back_without_losing_findings(self) -> None:
         result = generate_response(self.request(True), self.retriever, DisabledProvider(), llm_enabled=True)
@@ -127,8 +127,8 @@ class ResponseTest(unittest.TestCase):
         provider = FakeProvider()
         result = generate_response(self.request(True), self.retriever, provider, llm_enabled=True)
         self.assertEqual("generated", result.llm_status)
-        self.assertTrue(result.answer.startswith("확인: 레드스톤 신호를 받는 잠긴 호퍼를 발견했습니다."))
-        self.assertTrue(result.answer.endswith("AI 설명: 호퍼 신호를 확인하세요."))
+        self.assertTrue(result.answer.startswith("레드스톤 신호를 받아 잠긴 호퍼가 있어요."))
+        self.assertTrue(result.answer.endswith("\n호퍼 신호를 확인하세요."))
         self.assertIn("잠긴 호퍼", provider.prompt["assessment"]["summary"])
         self.assertTrue(provider.prompt["assessment"]["limitations"])
         self.assertEqual(1, len(result.targets))
@@ -156,7 +156,7 @@ class ResponseTest(unittest.TestCase):
                 return "§호퍼\x00 신호\t 확인\n다음 줄"
 
         response = generate_response(self.request(True), self.retriever, FormattingProvider(), llm_enabled=True)
-        self.assertTrue(response.answer.endswith("AI 설명: 호퍼 신호 확인\n다음 줄"))
+        self.assertTrue(response.answer.endswith("\n호퍼 신호 확인\n다음 줄"))
         self.assertEqual("generated", response.llm_status)
 
     def test_incorrect_model_cannot_replace_confirmed_diagnosis_or_no_issue_limit(self) -> None:
@@ -168,8 +168,8 @@ class ResponseTest(unittest.TestCase):
             with self.subTest(locked=locked):
                 result = generate_response(self.request(locked), self.retriever, IncorrectProvider(), llm_enabled=True)
                 first_line = result.answer.splitlines()[0]
-                self.assertIn("잠긴 호퍼" if locked else "정상이라는 뜻은 아닙니다", first_line)
-                self.assertIn("AI 설명: 모든 장치가 정상입니다.", result.answer)
+                self.assertIn("잠긴 호퍼" if locked else "정상이라는 뜻은 아니에요", first_line)
+                self.assertIn("\n모든 장치가 정상이에요.", result.answer)
                 self.assertEqual(1 if locked else 0, len(result.targets))
 
     def test_basic_uses_observed_health_and_knowledge(self) -> None:
@@ -181,23 +181,32 @@ class ResponseTest(unittest.TestCase):
         self.assertIn("안전을 보장하지", result.answer)
         self.assertEqual((), result.targets)
 
-    def test_unmatched_knowledge_does_not_prevent_model_generation(self) -> None:
+    def test_unmatched_knowledge_skips_model_generation(self) -> None:
+        # Without any knowledge 8B answered from memory and was wrong on held-out questions.
         request = engineering_request()
         request.update(mode="basic", question="찾을 자료 없음 xyzzy", structure=None)
         provider = FakeProvider()
         response = generate_response(parse_request(request), self.retriever, provider, llm_enabled=True)
         self.assertEqual((), response.sources)
+        self.assertEqual("unavailable", response.llm_status)
+        self.assertIn("아직 제가 잘 몰라요", response.answer)
+        self.assertFalse(hasattr(provider, "prompt"))
+        self.assertTrue(any("추측으로 답하지 않도록" in message for message in response.limitations))
+
+    def test_preparation_question_without_knowledge_still_uses_model(self) -> None:
+        request = engineering_request()
+        request.update(mode="basic", question="xyzzy 탐험 준비 됐어?", structure=None)
+        provider = FakeProvider()
+        response = generate_response(parse_request(request), self.retriever, provider, llm_enabled=True)
         self.assertEqual("generated", response.llm_status)
-        self.assertIn("AI 설명:", response.answer)
-        self.assertEqual([], provider.prompt["knowledge"])
 
     def test_new_pc_explains_disabled_model_separately_from_no_knowledge(self) -> None:
         request = engineering_request()
         request.update(mode="basic", question="찾을 자료 없음 xyzzy", structure=None)
         response = generate_response(parse_request(request), self.retriever, DisabledProvider())
-        self.assertIn("내장 자료", response.answer)
-        self.assertTrue(any("생성형 AI는 설정되지" in message for message in response.limitations))
-        self.assertTrue(any("인터넷 연결 상태와는 별개" in message for message in response.limitations))
+        self.assertIn("아직 제가 잘 몰라요", response.answer)
+        self.assertTrue(any("AI 설명 기능이 꺼져" in message for message in response.limitations))
+        self.assertTrue(any("인터넷 연결 문제는 아니에요" in message for message in response.limitations))
 
     def test_prompt_does_not_send_raw_world_or_display_names(self) -> None:
         request = self.request(True)

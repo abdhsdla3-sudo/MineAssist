@@ -86,7 +86,7 @@
     "mechanic": "poison_limit",
     "source": "https://minecraft.wiki/w/Poison",
     "verified_on": "2026-11-20",
-    "text": "일반적인 독 효과만으로는 체력이 반 칸 아래로 내려가지 않지만 다른 공격이나 낙하 피해로 죽을 수 있다. 시듦은 독과 다른 효과이며 독의 생존 하한을 그대로 적용하지 않는다. 안전 지대로 이동한 뒤 우유나 꿀병 같은 해제 수단을 검토한다.",
+    "text": "독에 걸리면 효과가 끝날 때까지 체력이 일정 간격으로 계속 줄어든다. 일반적인 독 효과만으로는 체력이 반 칸 아래로 내려가지 않지만, 그 상태에서 다른 공격이나 낙하 피해를 받으면 죽을 수 있다. 시듦은 독과 다른 효과이며 독의 생존 하한을 그대로 적용하지 않는다. 안전 지대로 이동한 뒤 우유나 꿀병 같은 해제 수단을 검토한다.",
     "keywords": [
       "독",
       "중독",
@@ -111,7 +111,11 @@
       "경험치 수리",
       "mending",
       "수선 얻",
-      "수선 책"
+      "수선 책",
+      "수선+들고",
+      "수선+손에",
+      "수선+바꿔",
+      "수선+입고"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -247,7 +251,12 @@
       "가루눈",
       "동결",
       "가죽 장화",
-      "powder snow"
+      "powder snow",
+      "눈+빠지",
+      "눈+빠져",
+      "눈+빠졌",
+      "얼음하트",
+      "얼음 하트"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -261,11 +270,14 @@
     "category": "basic",
     "mechanic": "witch_combat",
     "source": "https://minecraft.wiki/w/Witch",
-    "verified_on": "2026-11-20",
-    "text": "마녀는 해로운 투척용 물약을 사용하고 자신을 회복하거나 보호할 수 있다. 단순히 방어구만으로 독 같은 상태 효과가 전부 막힌다고 안내하지 않는다. 거리를 유지할 경로, 음식과 효과 해제 수단을 준비하고 현재 효과는 따로 확인한다.",
+    "verified_on": "2026-11-21",
+    "text": "마녀는 거리에 따라 투척용 물약을 던진다. 8~10칸 떨어지면 느림, 체력이 8 이상이면 독, 가까이 붙으면 나약함, 그 밖에는 즉시 피해(고통) 물약이다. 다치면 회복 물약 등을 마셔 스스로 회복한다. 마녀는 독·즉시 피해 같은 마법 피해를 85% 덜 받으므로 칼이나 활로 빠르게 처치한다. 독은 우유로 풀 수 있고 방어구로는 막을 수 없다.",
     "keywords": [
       "마녀",
-      "witch"
+      "witch",
+      "마녀 물약",
+      "마녀가 던지",
+      "마녀 공격"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -278,18 +290,23 @@
     "minecraft_version": "1.21.10",
     "category": "basic",
     "mechanic": "drowned_trident",
-    "source": "https://minecraft.wiki/w/Drowned",
-    "verified_on": "2026-11-20",
-    "text": "드라운드는 물속 전투와 삼지창 공격을 주의해야 하는 몹이다. 모든 드라운드가 삼지창을 주는 것은 아니며 Java Edition의 장비 보유·처치·드롭 조건을 구분한다. 좀비를 물에 넣기만 하면 반드시 삼지창을 얻는다고 안내하지 않는다.",
+    "source": "https://minecraft.wiki/w/Trident",
+    "verified_on": "2026-11-21",
+    "text": "삼지창은 만들 수 없다. 삼지창을 든 드라운드(물속 좀비)를 플레이어가 처치하면 Java에서 8.5% 확률로 떨어뜨린다(약탈 1레벨마다 1%p 증가). 자연 생성된 드라운드의 6.25%만 삼지창을 들고 나오며 좀비가 물에 빠져 변한 드라운드는 삼지창을 들지 않는다. 시련의 회당 금고·보상 상자에서도 드물게 나온다. 삼지창 든 드라운드는 멀리서 던지므로 주의한다.",
     "keywords": [
       "드라운드",
       "드라운",
       "삼지창 드롭",
-      "drowned"
+      "drowned",
+      "삼지창 어디",
+      "삼지창 얻",
+      "삼지창 구하",
+      "삼지창은 어디",
+      "trident"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
-    "revision": 3902748
+    "revision": 3899904
   },
   {
     "id": "wiki_phantom_rest",
@@ -299,12 +316,18 @@
     "category": "basic",
     "mechanic": "phantom_rest",
     "source": "https://minecraft.wiki/w/Phantom",
-    "verified_on": "2026-11-20",
-    "text": "팬텀 출현은 휴식하지 않은 기간과 밤·하늘 등 조건에 관계한다. 현재 위치만 보고 반드시 출현한다고 단정하지 않는다. 오버월드에서 안전하게 침대를 사용해 휴식을 관리하며 네더나 엔드에서 침대를 사용하라고 안내하지 않는다.",
+    "verified_on": "2026-11-21",
+    "text": "팬텀은 오버월드에서 플레이어가 3일(72,000게임 틱, 실제 1시간) 넘게 침대에서 자지 않으면 밤에 하늘에서 나타나 공격한다. 침대에 눕거나 죽으면 이 기간이 초기화되며 밤을 넘길 필요는 없다. 머리 위가 빛을 막는 블록으로 덮여 있으면 그 위에서는 생기지 않는다. 고양이는 팬텀이 피한다. 네더·엔드에서는 침대가 폭발하므로 오버월드에서 잔다.",
     "keywords": [
       "팬텀",
       "잠 안 자",
-      "phantom"
+      "phantom",
+      "안 자면",
+      "잠을 안",
+      "며칠",
+      "안 잤",
+      "불면",
+      "밤에 날아다니"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -739,25 +762,6 @@
     "revision": 3903119
   },
   {
-    "id": "wiki_villager_breeding",
-    "title": "주민 번식과 침대",
-    "edition": "java",
-    "minecraft_version": "1.21.10",
-    "category": "basic",
-    "mechanic": "villager_breeding",
-    "source": "https://minecraft.wiki/w/Village",
-    "verified_on": "2026-11-20",
-    "text": "주민 번식에는 번식 의사와 먹이, 아기를 위한 유효한 침대 및 접근 공간 같은 조건이 관계한다. 직업 작업대를 놓기만 하면 주민이 자동으로 늘어나는 것은 아니다. 침대 위 공간·여분 침대·주민 상태를 확인하며 현재 관측하지 않은 침대 수를 지어내지 않는다.",
-    "keywords": [
-      "주민 번식",
-      "주민 늘리",
-      "village breeding"
-    ],
-    "license": "CC BY-NC-SA 3.0",
-    "attribution": "Minecraft Wiki contributors",
-    "revision": 3896088
-  },
-  {
     "id": "wiki_zombie_villager_cure",
     "title": "좀비 주민 치료",
     "edition": "java",
@@ -828,6 +832,8 @@
     "text": "시련의 회당은 시련 생성기와 금고가 있는 지하 구조물이다. 일반 몹 생성기와 시련 생성기의 활성·보상·재사용 조건을 구분한다. 방 안 몹이 모두 같거나 생성기를 부수면 금고 보상을 모두 얻는다고 설명하지 않는다. 장비와 회복 수단을 준비한다.",
     "keywords": [
       "시련의 회당",
+      "구리던전",
+      "구리 던전",
       "시련 생성기",
       "trial chambers"
     ],
@@ -979,7 +985,8 @@
     "keywords": [
       "삼림 대저택",
       "삼림대저택",
-      "woodland mansion"
+      "woodland mansion",
+      "대저택"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -992,17 +999,23 @@
     "minecraft_version": "1.21.10",
     "category": "basic",
     "mechanic": "outpost_captain",
-    "source": "https://minecraft.wiki/w/Pillager_Outpost",
-    "verified_on": "2026-11-20",
-    "text": "약탈자 전초기지는 반복 출현과 원거리 공격을 주의한다. 현재 Java 버전의 대장 관련 불길한 병과 징조 메커니즘을 오래된 처치 즉시 흉조 공략과 구분한다. 전초기지 상자 전리품은 후보 목록이며 확정 보상이 아니다.",
+    "source": "https://minecraft.wiki/w/Ominous_Bottle",
+    "verified_on": "2026-11-21",
+    "text": "약탈자 전초기지에는 약탈자가 계속 생기며 원거리로 공격한다. 머리에 불길한 현수막(깃발)을 쓴 약탈자 대장을 습격 중이 아닐 때 처치하면 불길한 병(레벨 I~V)을 반드시 떨어뜨린다. 1.21 이후 대장을 잡는다고 바로 흉조가 걸리지 않고, 이 병을 마셔야 흉조가 생긴다. 흉조 상태로 마을에 들어가면 습격 징조로 바뀌고 30초 뒤 습격이 시작된다. 우유를 마시면 흉조를 없앨 수 있다.",
     "keywords": [
       "약탈자 전초기지",
       "약탈자 대장",
-      "pillager outpost"
+      "pillager outpost",
+      "깃발 든",
+      "깃발",
+      "현수막",
+      "대장 잡",
+      "대장을 잡",
+      "약탈자 깃발"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
-    "revision": 3885818
+    "revision": 3873155
   },
   {
     "id": "wiki_totem_held",

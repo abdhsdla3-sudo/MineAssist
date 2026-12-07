@@ -59,7 +59,7 @@ final class ShulkerContainerGameTest {
 			server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 셜커 상자가 가득 찼어");
 		});
 		context.waitFor(client -> current.get() != null && current.get() != previous
-			&& current.get().targets().contains(destination) && current.get().answer().contains("가득 찼습니다"), 600);
+			&& current.get().targets().contains(destination) && current.get().answer().contains("가득 찼어요"), 600);
 		context.takeScreenshot("mineassist-shulker-output-blocked");
 		var fullResponse = context.computeOnClient(client -> current.get());
 		singleplayer.getServer().runOnServer(server -> {
@@ -72,7 +72,7 @@ final class ShulkerContainerGameTest {
 			server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), "ai 셜커 상자에 왜 안 들어가?");
 		});
 		context.waitFor(client -> current.get() != null && current.get() != fullResponse
-			&& current.get().targets().contains(destination) && current.get().answer().contains("해당 아이템은 삽입할 수 없습니다"), 600);
+			&& current.get().targets().contains(destination) && current.get().answer().contains("다른 셜커 상자 안에 들어가지 않아요"), 600);
 		context.takeScreenshot("mineassist-shulker-nesting-rejected");
 		var nestingResponse = context.computeOnClient(client -> current.get());
 		BlockPos supply = hopper.above();

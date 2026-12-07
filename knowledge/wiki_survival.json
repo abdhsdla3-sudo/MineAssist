@@ -121,7 +121,9 @@
       "cave lava",
       "용암을 만나",
       "용암 만나",
-      "용암이 있"
+      "용암이 있",
+      "용암에 빠",
+      "용암에 떨어"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -376,12 +378,16 @@
     "category": "basic",
     "mechanic": "nether_strider",
     "source": "https://minecraft.wiki/w/Strider",
-    "verified_on": "2026-11-20",
+    "verified_on": "2026-11-21",
     "text": "스트라이더는 용암 위를 이동할 수 있는 네더 몹이다. 안장을 장착해 타고 뒤틀린 균 낚싯대로 유도할 수 있다. 타고 있다는 사실만으로 주변 지형·몹·하차 위치가 안전한 것은 아니며, 실제로 스트라이더와 장비가 있는지 관측이나 사용자 확인이 필요하다.",
     "keywords": [
       "스트라이더",
       "용암 건너",
-      "strider"
+      "strider",
+      "용암 바다",
+      "용암 위",
+      "용암을 건너",
+      "용암 호수 건너"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -404,7 +410,10 @@
       "ender dragon",
       "엔드 크리스탈",
       "엔드 수정",
-      "크리스탈"
+      "크리스탈",
+      "드래곤 잡",
+      "드래곤 처치",
+      "드래곤 공략"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",
@@ -622,12 +631,18 @@
     "category": "basic",
     "mechanic": "overworld_bed",
     "source": "https://minecraft.wiki/w/Bed",
-    "verified_on": "2026-11-20",
-    "text": "오버월드에서 침대는 수면과 리스폰 지점 설정에 사용한다. 잠을 잘 수 있는 시간·날씨, 근처 적대적 몹, 침대 접근 거리나 공간 등 수면 조건을 확인한다. 침대에 리스폰 지점을 설정하는 것과 실제 수면에 성공하는 것은 구분한다. 현재 주변 몹과 침대 공간을 읽지 않았다면 어떤 조건 때문에 막혔는지 단정하지 말고 게임의 오류 문구를 확인한다.",
+    "verified_on": "2026-11-21",
+    "text": "오버월드에서 침대는 밤이나 뇌우 때 잘 수 있고 리스폰 지점도 정한다. 침대 머리 기준 가로 8칸, 세로 5칸 안에 몬스터가 있으면 '지금은 쉴 수 없습니다. 근처에 몬스터가 있습니다'가 뜨고 잘 수 없다. 그 몬스터를 처치하거나 멀어질 때까지 기다리거나, 침대 주변을 벽으로 막고 밝혀서 몬스터가 다가오지 못하게 한다. 침대에서 3칸(Java) 안에 있어야 잘 수 있다. 불이 붙었거나 독·굶주림으로 피해를 받으면 잠이 깬다.",
     "keywords": [
       "오버월드 침대",
       "오버월드 잠",
-      "침대 수면 조건"
+      "침대 수면 조건",
+      "잠을 못",
+      "잘 수 없",
+      "쉴 수 없",
+      "몬스터가 근처",
+      "근처에 몬스터",
+      "잠이 안"
     ],
     "license": "CC BY-NC-SA 3.0",
     "attribution": "Minecraft Wiki contributors",

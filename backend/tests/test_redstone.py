@@ -78,4 +78,4 @@ class RedstoneLearningTest(unittest.TestCase):
         self.assertEqual("unavailable", response.llm_status)
         self.assertIn("예상 1, 실제 0", response.answer)
         self.assertEqual((request.redstone.output,), response.targets)
-        self.assertTrue(any("근거 검사" in text for text in response.limitations))
+        self.assertTrue(any("확인 검사" in text for text in response.limitations))

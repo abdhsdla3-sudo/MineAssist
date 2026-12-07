@@ -46,6 +46,9 @@ internal static class AISetupLauncherTest
         }
         var install = AISetupLauncher.Command(game, true, "qwen3:8b-q4_K_M");
         Assert(install.Arguments.Contains("--model qwen3:8b-q4_K_M") && install.Arguments.Contains("--game-directory \"" + game + "\""), "선택 모델과 실제 게임 경로 전달");
+        var small = AISetupLauncher.Command(game, true, SystemSpecs.Model4B, @"D:\공유\AI 모델\" + SystemSpecs.Model4BFile);
+        Assert(small.Arguments.EndsWith("--model " + SystemSpecs.Model4B + " --model-file \"D:\\공유\\AI 모델\\" + SystemSpecs.Model4BFile + "\""), "미세 조정 4B 모델 파일 전달");
+        Assert(AISetupLauncher.Command(game, false, SystemSpecs.Model4B).Arguments.EndsWith(" --check"), "검사만 할 때는 모델 인자 없음");
         Assert(!Directory.Exists(Path.Combine(game, "config")), "검사만으로 AI 설정 변경 안 함");
         File.WriteAllText(Path.Combine(bundle, "bundle.py"), "손상 파일");
         int checks = 0;

@@ -331,7 +331,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 sugar_from_honey_bottle. 유형: 순서 없는 제작. 결과: 설탕 (minecraft:sugar) 3개. 재료(배치 순서 무관): 꿀이 든 병 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 sugar_from_honey_bottle. 유형: 순서 없는 제작. 결과: 설탕 (minecraft:sugar) 3개. 재료(배치 순서 무관): 꿀이 든 병 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "설탕",
       "Sugar",
@@ -350,7 +350,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 sugar_from_sugar_cane. 유형: 순서 없는 제작. 결과: 설탕 (minecraft:sugar) 1개. 재료(배치 순서 무관): 사탕수수 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 sugar_from_sugar_cane. 유형: 순서 없는 제작. 결과: 설탕 (minecraft:sugar) 1개. 재료(배치 순서 무관): 사탕수수 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "설탕",
       "Sugar",
@@ -369,7 +369,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_allium. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 알리움 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_allium. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 알리움 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -388,7 +388,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_azure_bluet. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 선애기별꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_azure_bluet. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 선애기별꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -407,7 +407,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_blue_orchid. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 파란색 난초 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_blue_orchid. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 파란색 난초 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -426,7 +426,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_closed_eyeblossom. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 감은 눈망울꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_closed_eyeblossom. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 감은 눈망울꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -445,7 +445,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_cornflower. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 수레국화 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_cornflower. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 수레국화 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -464,7 +464,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_dandelion. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 민들레 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_dandelion. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 민들레 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -483,7 +483,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_lily_of_the_valley. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 은방울꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_lily_of_the_valley. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 은방울꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -502,7 +502,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_open_eyeblossom. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 뜬 눈망울꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_open_eyeblossom. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 뜬 눈망울꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -521,7 +521,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_orange_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 주황색 튤립 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_orange_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 주황색 튤립 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -540,7 +540,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_oxeye_daisy. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 데이지 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_oxeye_daisy. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 데이지 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -559,7 +559,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_pink_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 분홍색 튤립 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_pink_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 분홍색 튤립 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -578,7 +578,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_poppy. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 양귀비 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_poppy. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 양귀비 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -597,7 +597,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_red_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 빨간색 튤립 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_red_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 빨간색 튤립 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -616,7 +616,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_torchflower. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 횃불꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_torchflower. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 횃불꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -635,7 +635,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_white_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 하얀색 튤립 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_white_tulip. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 하얀색 튤립 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -654,7 +654,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_wither_rose. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 위더 장미 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 suspicious_stew_from_wither_rose. 유형: 순서 없는 제작. 결과: 수상한 스튜 (minecraft:suspicious_stew) 1개. 재료(배치 순서 무관): 그릇 1개; 갈색 버섯 1개; 빨간색 버섯 1개; 위더 장미 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "수상한 스튜",
       "Suspicious Stew",
@@ -806,7 +806,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 tnt_minecart. 유형: 순서 없는 제작. 결과: TNT가 실린 광산 수레 (minecraft:tnt_minecart) 1개. 재료(배치 순서 무관): TNT 1개; 광산 수레 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 tnt_minecart. 유형: 순서 없는 제작. 결과: TNT가 실린 광산 수레 (minecraft:tnt_minecart) 1개. 재료(배치 순서 무관): TNT 1개; 광산 수레 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "TNT가 실린 광산 수레",
       "Minecart with TNT",
@@ -844,7 +844,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 trapped_chest. 유형: 순서 없는 제작. 결과: 덫 상자 (minecraft:trapped_chest) 1개. 재료(배치 순서 무관): 상자 1개; 철사 덫 갈고리 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 trapped_chest. 유형: 순서 없는 제작. 결과: 덫 상자 (minecraft:trapped_chest) 1개. 재료(배치 순서 무관): 상자 1개; 철사 덫 갈고리 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "덫 상자",
       "Trapped Chest",
@@ -1378,7 +1378,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 warped_button. 유형: 순서 없는 제작. 결과: 뒤틀린 버튼 (minecraft:warped_button) 1개. 재료(배치 순서 무관): 뒤틀린 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 warped_button. 유형: 순서 없는 제작. 결과: 뒤틀린 버튼 (minecraft:warped_button) 1개. 재료(배치 순서 무관): 뒤틀린 판자 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "뒤틀린 버튼",
       "Warped Button",
@@ -1511,7 +1511,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 warped_planks. 유형: 순서 없는 제작. 결과: 뒤틀린 판자 (minecraft:warped_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:warped_stems (뒤틀린 자루 또는 껍질 벗긴 뒤틀린 자루 또는 뒤틀린 균사 또는 껍질 벗긴 뒤틀린 균사) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 warped_planks. 유형: 순서 없는 제작. 결과: 뒤틀린 판자 (minecraft:warped_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:warped_stems (뒤틀린 자루 또는 껍질 벗긴 뒤틀린 자루 또는 뒤틀린 균사 또는 껍질 벗긴 뒤틀린 균사) 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "뒤틀린 판자",
       "Warped Planks",
@@ -1665,7 +1665,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 조각된 구리 (minecraft:waxed_chiseled_copper) 1개. 재료(배치 순서 무관): 조각된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 조각된 구리 (minecraft:waxed_chiseled_copper) 1개. 재료(배치 순서 무관): 조각된 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 조각된 구리",
       "Waxed Chiseled Copper",
@@ -1722,7 +1722,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 창살 (minecraft:waxed_copper_bars) 1개. 재료(배치 순서 무관): 구리 창살 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 창살 (minecraft:waxed_copper_bars) 1개. 재료(배치 순서 무관): 구리 창살 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 창살",
       "Waxed Copper Bars",
@@ -1741,7 +1741,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_block_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 블록 (minecraft:waxed_copper_block) 1개. 재료(배치 순서 무관): 구리 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_block_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 블록 (minecraft:waxed_copper_block) 1개. 재료(배치 순서 무관): 구리 블록 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 블록",
       "Waxed Block of Copper",
@@ -1779,7 +1779,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 전구 (minecraft:waxed_copper_bulb) 1개. 재료(배치 순서 무관): 구리 전구 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 전구 (minecraft:waxed_copper_bulb) 1개. 재료(배치 순서 무관): 구리 전구 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 전구",
       "Waxed Copper Bulb",
@@ -1798,7 +1798,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 사슬 (minecraft:waxed_copper_chain) 1개. 재료(배치 순서 무관): 구리 사슬 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 사슬 (minecraft:waxed_copper_chain) 1개. 재료(배치 순서 무관): 구리 사슬 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 사슬",
       "Waxed Copper Chain",
@@ -1817,7 +1817,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 상자 (minecraft:waxed_copper_chest) 1개. 재료(배치 순서 무관): 구리 상자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 상자 (minecraft:waxed_copper_chest) 1개. 재료(배치 순서 무관): 구리 상자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 상자",
       "Waxed Copper Chest",
@@ -1836,7 +1836,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 문 (minecraft:waxed_copper_door) 1개. 재료(배치 순서 무관): 구리 문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 문 (minecraft:waxed_copper_door) 1개. 재료(배치 순서 무관): 구리 문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 문",
       "Waxed Copper Door",
@@ -1855,7 +1855,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 골렘 동상 (minecraft:waxed_copper_golem_statue) 1개. 재료(배치 순서 무관): 구리 골렘 동상 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 골렘 동상 (minecraft:waxed_copper_golem_statue) 1개. 재료(배치 순서 무관): 구리 골렘 동상 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 골렘 동상",
       "Waxed Copper Golem Statue",
@@ -1893,7 +1893,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 격자 (minecraft:waxed_copper_grate) 1개. 재료(배치 순서 무관): 구리 격자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 격자 (minecraft:waxed_copper_grate) 1개. 재료(배치 순서 무관): 구리 격자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 격자",
       "Waxed Copper Grate",

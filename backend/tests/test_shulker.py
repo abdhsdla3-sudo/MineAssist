@@ -103,6 +103,6 @@ class ShulkerTest(unittest.TestCase):
         raw["structure"]["structureBlocks"][0]["blockEntity"]["inventory"]["occupiedSlots"][0]["item"] = item("minecraft:blue_shulker_box", max_stack_size=1)
         response = generate_response(parse_request(raw), KnowledgeRetriever(load_documents()), DisabledProvider())
         self.assertEqual("shulker_nesting_rejected", response.cause)
-        self.assertIn("해당 아이템은 삽입할 수 없습니다", response.answer)
+        self.assertIn("다른 셜커 상자 안에 들어가지 않아요", response.answer)
         self.assertIn("다른 아이템", response.suggestions[0])
         self.assertEqual(63, response.targets[0].y)

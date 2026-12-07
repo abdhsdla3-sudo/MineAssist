@@ -1,0 +1,1893 @@
+{
+ "round": "r4-2026-11-25",
+ "model": "qwen3:8b-q4_K_M",
+ "answerFormat": "none",
+ "queryRewrite": "off",
+ "temperature": 0.0,
+ "repeat": 1,
+ "variants": 2,
+ "results": [
+  {
+   "questionId": "qb-001",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-001/v0/s0",
+   "area": "생존",
+   "question": "숯은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "숯은 화로에 짙은 참나무 원목, 짙은 참나무 등 36가지 중 아무거나를 넣고 연료를 채워 구우면 1개 나와요. 하나 굽는 데 10초쯤 걸려요.",
+   "sources": [
+    "game_recipe_charcoal"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.004899993655271828,
+    "retrievalMs": 160.17550000105985,
+    "llmMs": 0.0,
+    "backendTotalMs": 161.88440000405535
+   }
+  },
+  {
+   "questionId": "qb-001",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-001/v1/s0",
+   "area": "생존",
+   "question": "석탄 없을 때 숯 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "석탄은 석탄 블록 1개를 제작 칸에 아무 자리에나 놓으면 9개 만들어져요.",
+   "sources": [
+    "game_recipe_coal",
+    "game_recipe_coal_from_blasting_coal_ore",
+    "game_recipe_coal_from_blasting_deepslate_coal_ore"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 167.40670000581304,
+    "llmMs": 0.0,
+    "backendTotalMs": 167.9805000021588
+   }
+  },
+  {
+   "questionId": "qb-003",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-003/v0/s0",
+   "area": "생존",
+   "question": "물 양동이는 어디에 쓰면 좋아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있어요. 흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분해요. 용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 달라요. 동굴에서 물을 착지나 불 끄기에 활용할 수 있지만 실제 바닥·설치 시점·흐름을 확인해야 하며 무조건 안전하다고 보장하지 않아요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.002700006007216871,
+    "retrievalMs": 67.56250000034925,
+    "llmMs": 0.0,
+    "backendTotalMs": 67.8492999941227
+   }
+  },
+  {
+   "questionId": "qb-003",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-003/v1/s0",
+   "area": "생존",
+   "question": "물 양동이 들고 다니면 뭐가 좋음?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있어요. 흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분해요. 용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 달라요. 동굴에서 물을 착지나 불 끄기에 활용할 수 있지만 실제 바닥·설치 시점·흐름을 확인해야 하며 무조건 안전하다고 보장하지 않아요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0023000029614195228,
+    "retrievalMs": 25.290199999290053,
+    "llmMs": 0.0,
+    "backendTotalMs": 25.575500003469642
+   }
+  },
+  {
+   "questionId": "qb-004",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-004/v0/s0",
+   "area": "생존",
+   "question": "길을 잃었을 때 집을 찾는 방법이 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0026999987312592566,
+    "retrievalMs": 25.30020000267541,
+    "llmMs": 0.0,
+    "backendTotalMs": 25.57119999983115
+   }
+  },
+  {
+   "questionId": "qb-004",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-004/v1/s0",
+   "area": "생존",
+   "question": "집 위치 까먹었는데 어떻게 찾아",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 9.999348549172282e-05,
+    "rulesMs": 0.0026000052457675338,
+    "retrievalMs": 23.373099997115787,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.6220999940997
+   }
+  },
+  {
+   "questionId": "qb-005",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-005/v0/s0",
+   "area": "생존",
+   "question": "낚시는 어떻게 해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "물에서 낚시할 수 있다는 것과 보물 전리품 조건을 만족한다는 것은 달라요. Java Edition의 보물 낚시에는 열린 물 조건 등이 관계하므로 좁게 막힌 장치가 모든 보물을 주는 것은 아니다. 바다의 행운·미끼와 전리품 확률도 구분해요.",
+   "sources": [
+    "wiki_fishing_treasure"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.004499997885432094,
+    "retrievalMs": 20.954699997673742,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.19430000311695
+   }
+  },
+  {
+   "questionId": "qb-005",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-005/v1/s0",
+   "area": "생존",
+   "question": "낚싯대로 뭐 낚을 수 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "물에서 낚시할 수 있다는 것과 보물 전리품 조건을 만족한다는 것은 달라요. Java Edition의 보물 낚시에는 열린 물 조건 등이 관계하므로 좁게 막힌 장치가 모든 보물을 주는 것은 아니다. 바다의 행운·미끼와 전리품 확률도 구분해요.",
+   "sources": [
+    "wiki_fishing_treasure"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.004800000169780105,
+    "retrievalMs": 22.872100002132356,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.13259999937145
+   }
+  },
+  {
+   "questionId": "qb-007",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-007/v0/s0",
+   "area": "생존",
+   "question": "사다리는 어떻게 설치해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "사다리는 벽에 붙여 오르내리고, 웅크리면 사다리에 매달려 멈출 수 있어요. 비계는 대나무로 만들며 위에 서서 점프로 오르고 웅크려 내려가요. 비계는 옆으로 일정 거리까지만 받침 없이 이어지고, 맨 아래를 부수면 위쪽이 한꺼번에 무너져 높은 곳 작업에 편해요.",
+   "sources": [
+    "wiki_ladder_scaffold"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0024000037228688598,
+    "retrievalMs": 24.80150000337744,
+    "llmMs": 0.0,
+    "backendTotalMs": 25.149199995212257
+   }
+  },
+  {
+   "questionId": "qb-007",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-007/v1/s0",
+   "area": "생존",
+   "question": "사다리 벽에 붙이는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "사다리는 벽에 붙여 오르내리고, 웅크리면 사다리에 매달려 멈출 수 있어요. 비계는 대나무로 만들며 위에 서서 점프로 오르고 웅크려 내려가요. 비계는 옆으로 일정 거리까지만 받침 없이 이어지고, 맨 아래를 부수면 위쪽이 한꺼번에 무너져 높은 곳 작업에 편해요.",
+   "sources": [
+    "wiki_ladder_scaffold"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.002700006007216871,
+    "retrievalMs": 21.711299996240996,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.957999997539446
+   }
+  },
+  {
+   "questionId": "qb-009",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-009/v0/s0",
+   "area": "생존",
+   "question": "추운 곳에서 물이 어는 걸 막을 수 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있어요. 흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분해요. 용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 달라요. 동굴에서 물을 착지나 불 끄기에 활용할 수 있지만 실제 바닥·설치 시점·흐름을 확인해야 하며 무조건 안전하다고 보장하지 않아요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0023999964469112456,
+    "retrievalMs": 26.76179999980377,
+    "llmMs": 0.0,
+    "backendTotalMs": 27.060200001869816
+   }
+  },
+  {
+   "questionId": "qb-009",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-009/v1/s0",
+   "area": "생존",
+   "question": "눈 오는 데서 물 얼어버림 어떡함",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있어요. 흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분해요. 용암과 물의 상호작용은 원천·흐름과 접촉 조건에 따라 결과가 달라요. 동굴에서 물을 착지나 불 끄기에 활용할 수 있지만 실제 바닥·설치 시점·흐름을 확인해야 하며 무조건 안전하다고 보장하지 않아요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0026999987312592566,
+    "retrievalMs": 25.829300000623334,
+    "llmMs": 0.0,
+    "backendTotalMs": 26.121800001419615
+   }
+  },
+  {
+   "questionId": "qb-010",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-010/v0/s0",
+   "area": "생존",
+   "question": "모래를 쌓으면 왜 무너져?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 22.515299999213312,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.761100000934675
+   }
+  },
+  {
+   "questionId": "qb-010",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-010/v1/s0",
+   "area": "생존",
+   "question": "모래 블록 떨어지는 이유",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 22.08270000119228,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.32709999952931
+   }
+  },
+  {
+   "questionId": "qb-013",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-013/v0/s0",
+   "area": "생존",
+   "question": "화살은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "화살은 제작대(3×3)에서 만들 수 있어요. 모두 부싯돌 1개, 막대기 1개, 깃털 1개가 필요해요. 위 줄부터 X / # / Y 모양으로(·는 빈칸) X 자리에 부싯돌, # 자리에 막대기, Y 자리에 깃털을 놓으면 화살 4개가 나와요.",
+   "sources": [
+    "game_recipe_arrow"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 146.1060000001453,
+    "llmMs": 0.0,
+    "backendTotalMs": 146.75229999556905
+   }
+  },
+  {
+   "questionId": "qb-013",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-013/v1/s0",
+   "area": "생존",
+   "question": "화살 재료 뭐임",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 60.262800005148165,
+    "llmMs": 0.0,
+    "backendTotalMs": 60.483300003397744
+   }
+  },
+  {
+   "questionId": "qb-014",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-014/v0/s0",
+   "area": "생존",
+   "question": "양털은 어떻게 얻어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "양은 가위로 양털을 수확할 수 있고 풀을 먹어 양털을 다시 자라게 해요. 주변 풀과 먹을 수 있는 환경을 확인해요. 양 번식에는 밀을 사용하며 모든 동물에게 같은 먹이를 주는 것은 아니다.",
+   "sources": [
+    "wiki_sheep_wool"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 21.57269999588607,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.806199998536613
+   }
+  },
+  {
+   "questionId": "qb-014",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-014/v1/s0",
+   "area": "생존",
+   "question": "양한테서 털 얻는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 170.57799999747658,
+    "llmMs": 0.0,
+    "backendTotalMs": 171.0497999956715
+   }
+  },
+  {
+   "questionId": "qb-017",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-017/v0/s0",
+   "area": "생존",
+   "question": "가죽은 어디서 얻어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "Java 1.21.10 전리품 조건 chests/ancient_city, pool 0, entry 8. 다음은 원래 pool·entry 범위의 조건 필드예요. 선택 후보이며 실제 드롭 보장이 아니다. weight를 백분율로 읽지 않아요. 추첨·함수·참조·현재 엔티티 상태를 전부 실행하지 않았으므로 최종 수량·확률·완성 아이템을 단정하지 않아요. 경험치·특수 이벤트는 별도예요. {\"poolIndex\":0,\"poolRolls\":{\"type\":\"minecraft:uniform\",\"max\":10.0,\"min\":5.0},\"poolConditions\":[],\"poolFunctions\":[],\"entry\":{\"type\":\"minecraft:item\",\"functions\":[{\"add\":false,\"count\":{\"type\":\"minecraft:uniform\",\"max\":5.0,\"min\":1.0},\"function\":\"minecraft:set_count\"}],\"name\":\"가죽\",\"weight\":2},\"tableFunctions\":[]}",
+   "sources": [
+    "game_loot_condition_chests_ancient_city_0_8",
+    "game_loot_condition_chests_bastion_bridge_2_1",
+    "game_loot_condition_chests_bastion_hoglin_stable_1_7"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 227.30820000288077,
+    "llmMs": 0.0,
+    "backendTotalMs": 227.70080000191228
+   }
+  },
+  {
+   "questionId": "qb-017",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-017/v1/s0",
+   "area": "생존",
+   "question": "소 잡으면 가죽 나와?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "Java 1.21.10 전리품 조건 entities/cow, pool 0, entry 0. 다음은 원래 pool·entry 범위의 조건 필드예요. 선택 후보이며 실제 드롭 보장이 아니다. weight를 백분율로 읽지 않아요. 추첨·함수·참조·현재 엔티티 상태를 전부 실행하지 않았으므로 최종 수량·확률·완성 아이템을 단정하지 않아요. 경험치·특수 이벤트는 별도예요. {\"poolIndex\":0,\"poolRolls\":1.0,\"poolConditions\":[],\"poolFunctions\":[],\"entry\":{\"type\":\"minecraft:item\",\"functions\":[{\"add\":false,\"count\":{\"type\":\"minecraft:uniform\",\"max\":2.0,\"min\":0.0},\"function\":\"minecraft:set_count\"},{\"count\":{\"type\":\"minecraft:uniform\",\"max\":1.0,\"min\":0.0},\"enchantment\":\"minecraft:looting\",\"function\":\"minecraft:enchanted_count_increase\"}],\"name\":\"가죽\"},\"tableFunctions\":[]}",
+   "sources": [
+    "game_loot_condition_entities_cow_0_0",
+    "game_loot_condition_chests_ancient_city_0_8",
+    "game_loot_condition_chests_bastion_bridge_2_1"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 222.10120000090683,
+    "llmMs": 0.0,
+    "backendTotalMs": 222.52859999571228
+   }
+  },
+  {
+   "questionId": "qb-023",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-023/v0/s0",
+   "area": "전투",
+   "question": "엔더맨과 눈이 마주치면 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "엔더맨은 공격받거나 플레이어가 시선을 맞추는 등의 조건으로 적대할 수 있어요. 머리에 착용한 조각된 호박은 시선으로 인한 적대를 피하는 데 쓰일 수 있지만 모든 공격을 막거나 안전을 보장하지 않아요. 현재 몹이 적대 상태인지와 실제 장비 착용 여부는 관측 없이 단정하지 않아요.",
+   "sources": [
+    "wiki_enderman"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 57.9682999959914,
+    "llmMs": 0.0,
+    "backendTotalMs": 58.23870000313036
+   }
+  },
+  {
+   "questionId": "qb-023",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-023/v1/s0",
+   "area": "전투",
+   "question": "엔더맨 쳐다보면 왜 화냄?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "엔더맨은 공격받거나 플레이어가 시선을 맞추는 등의 조건으로 적대할 수 있어요. 머리에 착용한 조각된 호박은 시선으로 인한 적대를 피하는 데 쓰일 수 있지만 모든 공격을 막거나 안전을 보장하지 않아요. 현재 몹이 적대 상태인지와 실제 장비 착용 여부는 관측 없이 단정하지 않아요.",
+   "sources": [
+    "wiki_enderman"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 22.451699995144736,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.703300004650373
+   }
+  },
+  {
+   "questionId": "qb-024",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-024/v0/s0",
+   "area": "전투",
+   "question": "슬라임을 잡으면 뭘 줘?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "Java 1.21.10 전리품 테이블 entities/slime. 직접 표기된 아이템 후보 1종 중 1번째부터의 일부: 슬라임볼 (슬라임볼). 참조 태그·테이블: 없음. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있어요. 참조의 전체 아이템, 모든 조건의 실행과 확률은 계산하지 않았어요. 경험치·특수 이벤트는 별도예요.",
+   "sources": [
+    "game_loot_candidates_entities_slime_0",
+    "game_loot_condition_entities_slime_0_0",
+    "game_loot_condition_entities_slime_0_1"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 197.10449999547563,
+    "llmMs": 0.0,
+    "backendTotalMs": 197.68090000434313
+   }
+  },
+  {
+   "questionId": "qb-024",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-024/v1/s0",
+   "area": "전투",
+   "question": "슬라임 드롭 뭐임",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "Java 1.21.10 전리품 테이블 entities/slime. 직접 표기된 아이템 후보 1종 중 1번째부터의 일부: 슬라임볼 (슬라임볼). 참조 태그·테이블: 없음. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있어요. 참조의 전체 아이템, 모든 조건의 실행과 확률은 계산하지 않았어요. 경험치·특수 이벤트는 별도예요.",
+   "sources": [
+    "game_loot_candidates_entities_slime_0",
+    "game_loot_condition_entities_slime_0_0",
+    "game_loot_condition_entities_slime_0_1"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 211.09249999426538,
+    "llmMs": 0.0,
+    "backendTotalMs": 211.42500000132713
+   }
+  },
+  {
+   "questionId": "qb-030",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-030/v0/s0",
+   "area": "전투",
+   "question": "철 골렘이 플레이어를 공격하기도 해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "철 골렘은 철 블록 4개를 T자로 놓고 맨 위에 조각한 호박(또는 잭 오 랜턴)을 마지막으로 올려 만들어요. 조각한 호박은 호박에 가위를 사용해 만들어요. 몸통 아래 다리 블록 양옆 칸은 비어 있어야 해요. 마을에서 자연적으로 생기기도 하며, 주민이 좀비 등에 겁을 먹으면 철 골렘이 생기는 원리로 철 농장을 만들어요. 적대 몹을 공격하고, 주민을 때린 플레이어도 공격해요. 철 주괴와 양귀비를 떨어뜨려요.",
+   "sources": [
+    "wiki_iron_golem"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 56.02770000405144,
+    "llmMs": 0.0,
+    "backendTotalMs": 56.30920000112383
+   }
+  },
+  {
+   "questionId": "qb-030",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-030/v1/s0",
+   "area": "전투",
+   "question": "철골렘이 날 때림",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "철 골렘은 철 블록 4개를 T자로 놓고 맨 위에 조각한 호박(또는 잭 오 랜턴)을 마지막으로 올려 만들어요. 조각한 호박은 호박에 가위를 사용해 만들어요. 몸통 아래 다리 블록 양옆 칸은 비어 있어야 해요. 마을에서 자연적으로 생기기도 하며, 주민이 좀비 등에 겁을 먹으면 철 골렘이 생기는 원리로 철 농장을 만들어요. 적대 몹을 공격하고, 주민을 때린 플레이어도 공격해요. 철 주괴와 양귀비를 떨어뜨려요.",
+   "sources": [
+    "wiki_iron_golem"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 20.82949999748962,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.06640000420157
+   }
+  },
+  {
+   "questionId": "qb-031",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-031/v0/s0",
+   "area": "전투",
+   "question": "마을 습격은 어떻게 막아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "Java 1.21.10에서는 불길한 병으로 얻는 흉조와 마을에서 전환되는 습격 징조를 구분해요. 오래된 대장 처치 즉시 흉조 부여 설명을 그대로 적용하지 않아요. 습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 달라요.",
+   "sources": [
+    "wiki_raid_omen_current"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 22.45059999404475,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.702999995090067
+   }
+  },
+  {
+   "questionId": "qb-031",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-031/v1/s0",
+   "area": "전투",
+   "question": "습격 막는 방법 알려줘",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "Java 1.21.10에서는 불길한 병으로 얻는 흉조와 마을에서 전환되는 습격 징조를 구분해요. 오래된 대장 처치 즉시 흉조 부여 설명을 그대로 적용하지 않아요. 습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 달라요.",
+   "sources": [
+    "wiki_raid_omen_current"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 22.594800000661053,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.85470000060741
+   }
+  },
+  {
+   "questionId": "qb-032",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-032/v0/s0",
+   "area": "전투",
+   "question": "크리퍼 폭발 피해를 줄이는 방법이 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "크리퍼는 접근해 폭발하는 적대적 몹이에요. 쉿 소리를 내며 부풀기 시작하면 바로 뒤로 물러나 거리를 벌리면 폭발이 멈춰요. 활 같은 원거리 무기로 처치하거나, 짧게 치고 물러나기를 반복해요. 좁은 동굴에서는 주변 공간과 탈출 방향, 낙하·용암 위험도 함께 고려해요. 조명은 일부 일반 몹의 생성 위험을 줄이는 데 쓰이지만 이미 있는 몹을 없애거나 안전을 보장하지 않아요. 현재 크리퍼 위치·폭발 준비 상태는 몹 관측 없이 알 수 없어요.",
+   "sources": [
+    "wiki_cave_creeper"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 25.623699999414384,
+    "llmMs": 0.0,
+    "backendTotalMs": 25.94200000021374
+   }
+  },
+  {
+   "questionId": "qb-032",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-032/v1/s0",
+   "area": "전투",
+   "question": "크리퍼 터질 때 덜 아프게 하는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "크리퍼는 접근해 폭발하는 적대적 몹이에요. 쉿 소리를 내며 부풀기 시작하면 바로 뒤로 물러나 거리를 벌리면 폭발이 멈춰요. 활 같은 원거리 무기로 처치하거나, 짧게 치고 물러나기를 반복해요. 좁은 동굴에서는 주변 공간과 탈출 방향, 낙하·용암 위험도 함께 고려해요. 조명은 일부 일반 몹의 생성 위험을 줄이는 데 쓰이지만 이미 있는 몹을 없애거나 안전을 보장하지 않아요. 현재 크리퍼 위치·폭발 준비 상태는 몹 관측 없이 알 수 없어요.",
+   "sources": [
+    "wiki_cave_creeper"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 25.705699998070486,
+    "llmMs": 0.0,
+    "backendTotalMs": 26.034300004539546
+   }
+  },
+  {
+   "questionId": "qb-033",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-033/v0/s0",
+   "area": "전투",
+   "question": "좀비화 피글린을 때리면 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "좀비화 피글린은 네더에 많고 먼저 공격하지 않아요. 하나를 공격하면 주변 무리가 함께 화를 내므로 조심해요. 피글린과 호글린이 오버월드로 오면 좀비화돼요. 금 덩이와 썩은 살점을 떨어뜨려 금 농장에 쓰여요.",
+   "sources": [
+    "wiki_zombified_piglin"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 24.439500004518777,
+    "llmMs": 0.0,
+    "backendTotalMs": 24.708899996767286
+   }
+  },
+  {
+   "questionId": "qb-033",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-033/v1/s0",
+   "area": "전투",
+   "question": "좀비 피글린 건드리면 큰일남?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "좀비화 피글린은 네더에 많고 먼저 공격하지 않아요. 하나를 공격하면 주변 무리가 함께 화를 내므로 조심해요. 피글린과 호글린이 오버월드로 오면 좀비화돼요. 금 덩이와 썩은 살점을 떨어뜨려 금 농장에 쓰여요.",
+   "sources": [
+    "wiki_zombified_piglin"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 22.483000000647735,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.735200000170153
+   }
+  },
+  {
+   "questionId": "qb-044",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-044/v0/s0",
+   "area": "농사·동물",
+   "question": "뼛가루는 어떻게 얻어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "뼛가루는 지원되는 식물의 성장을 돕지만 모든 식물에 작동하지 않아요. Java 1.21.10에서 사탕수수·선인장·네더 사마귀에 뼛가루를 쓰는 방법을 일반 성장법으로 안내하지 않아요. Bedrock 공략과 섞지 말고 작물별 조건을 확인해요.",
+   "sources": [
+    "wiki_bone_meal_java"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 21.571299999777693,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.82159999938449
+   }
+  },
+  {
+   "questionId": "qb-044",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-044/v1/s0",
+   "area": "농사·동물",
+   "question": "뼛가루 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "뼛가루는 뼈다귀 1개를 제작 칸에 아무 자리에나 놓으면 3개 만들어져요.",
+   "sources": [
+    "game_recipe_bone_meal",
+    "game_recipe_bone_meal_from_bone_block"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 131.73240000469377,
+    "llmMs": 0.0,
+    "backendTotalMs": 132.25199999578763
+   }
+  },
+  {
+   "questionId": "qb-074",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-074/v0/s0",
+   "area": "마법·양조",
+   "question": "마법 부여에 청금석이 왜 필요해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030999945010989904,
+    "retrievalMs": 38.19140000268817,
+    "llmMs": 0.0,
+    "backendTotalMs": 38.45510000246577
+   }
+  },
+  {
+   "questionId": "qb-074",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-074/v1/s0",
+   "area": "마법·양조",
+   "question": "청금석 없으면 마법부여 못 함?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0022000021999701858,
+    "retrievalMs": 24.612299996078946,
+    "llmMs": 0.0,
+    "backendTotalMs": 24.861400001100264
+   }
+  },
+  {
+   "questionId": "qb-075",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-075/v0/s0",
+   "area": "마법·양조",
+   "question": "날카로움과 강타는 뭐가 달라?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "철퇴는 낙하하며 공격하는 강타를 활용하는 무기예요. 항상 낙하 피해를 무시하는 장비가 아니며 강타 성공 조건과 착지 위험을 구분해요. 높은 곳에서 무작정 뛰어내리는 실험보다 낮고 안전한 위치에서 공격 성공 여부를 확인해요.",
+   "sources": [
+    "wiki_mace_smash",
+    "game_enchantment_sharpness",
+    "game_enchantment_smite"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 51.68989999947371,
+    "llmMs": 0.0,
+    "backendTotalMs": 51.94859999755863
+   }
+  },
+  {
+   "questionId": "qb-075",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-075/v1/s0",
+   "area": "마법·양조",
+   "question": "강타는 언데드한테만 셈?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "철퇴는 낙하하며 공격하는 강타를 활용하는 무기예요. 항상 낙하 피해를 무시하는 장비가 아니며 강타 성공 조건과 착지 위험을 구분해요. 높은 곳에서 무작정 뛰어내리는 실험보다 낮고 안전한 위치에서 공격 성공 여부를 확인해요.",
+   "sources": [
+    "wiki_mace_smash",
+    "game_enchantment_smite"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 33.19980000378564,
+    "llmMs": 0.0,
+    "backendTotalMs": 33.6061999987578
+   }
+  },
+  {
+   "questionId": "qb-097",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-097/v0/s0",
+   "area": "제작",
+   "question": "통은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "통은 제작대(3×3)에서 만들 수 있어요. 모두 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 6개, 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 아무거나 2개가 필요해요. 위 줄부터 PSP / P·P / PSP 모양으로(·는 빈칸) P 자리에 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나, S 자리에 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 아무거나를 놓으면 통 1개가 나와요.",
+   "sources": [
+    "game_recipe_barrel"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 139.81449999846518,
+    "llmMs": 0.0,
+    "backendTotalMs": 140.8512000052724
+   }
+  },
+  {
+   "questionId": "qb-097",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-097/v1/s0",
+   "area": "제작",
+   "question": "배럴 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "통은 제작대(3×3)에서 만들 수 있어요. 모두 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 6개, 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 아무거나 2개가 필요해요. 위 줄부터 PSP / P·P / PSP 모양으로(·는 빈칸) P 자리에 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나, S 자리에 참나무 반 블록, 가문비나무 반 블록 등 12가지 중 아무거나를 놓으면 통 1개가 나와요.",
+   "sources": [
+    "game_recipe_barrel"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 169.11160000017844,
+    "llmMs": 0.0,
+    "backendTotalMs": 169.8376999993343
+   }
+  },
+  {
+   "questionId": "qb-103",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-103/v0/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 횃불은 신호를 어떻게 바꿔?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화해요. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측해요. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없어요. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증해요.",
+   "sources": [
+    "redstone_observation",
+    "redstone_not"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.011000003723893315,
+    "rulesMs": 0.00839999847812578,
+    "retrievalMs": 3.7020000017946586,
+    "llmMs": 0.0,
+    "backendTotalMs": 3.820900004939176
+   }
+  },
+  {
+   "questionId": "qb-103",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-103/v1/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 횃불 끄는 법",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화해요. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측해요. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없어요. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증해요.",
+   "sources": [
+    "redstone_observation",
+    "redstone_not"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.010100004146806896,
+    "rulesMs": 0.007700000423938036,
+    "retrievalMs": 0.9071999957086518,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.047000005200971
+   }
+  },
+  {
+   "questionId": "qb-104",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-104/v0/s0",
+   "area": "레드스톤",
+   "question": "중계기를 잠그면 어떻게 돼?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화해요. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측해요. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없어요. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증해요.",
+   "sources": [
+    "redstone_observation",
+    "wiki_redstone_repeater_direction",
+    "wiki_redstone_repeater_lock"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.008300004992634058,
+    "rulesMs": 0.005799993232358247,
+    "retrievalMs": 0.8962000065366738,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.012300002912525
+   }
+  },
+  {
+   "questionId": "qb-104",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-104/v1/s0",
+   "area": "레드스톤",
+   "question": "중계기 잠금 원리",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 중계기는 옆면을 향한 전원이 켜진 중계기나 비교기에 의해 현재 출력 상태로 잠길 수 있어요. 잠금 상태에서는 뒤쪽 입력이 바뀌어도 출력이 유지될 수 있어요. 실제 locked 상태와 측면 부품·전원을 확인하고, 잠금을 해제한 뒤 입력별 출력을 다시 관측해요. 측면 부품을 관측하지 않았다면 존재를 단정하지 않아요.",
+   "sources": [
+    "wiki_redstone_repeater_lock"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007899994670879096,
+    "rulesMs": 0.005599998985417187,
+    "retrievalMs": 0.9011000001919456,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.0083999950438738
+   }
+  },
+  {
+   "questionId": "qb-107",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-107/v0/s0",
+   "area": "레드스톤",
+   "question": "파워 레일은 어떻게 켜?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "레일은 광산 수레가 다니는 길이에요. 일반 레일은 모퉁이를 만들 수 있지만 전동·감지·활성화 레일은 곧게만 놓여요. 평지에서는 전동 레일을 일정 간격으로 두고 경사로에서는 더 촘촘히 둬요. 레일 아래 블록이 사라지면 레일이 떨어져요.",
+   "sources": [
+    "wiki_rail_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0041000021155923605,
+    "retrievalMs": 70.83049999346258,
+    "llmMs": 0.0,
+    "backendTotalMs": 71.4293999990332
+   }
+  },
+  {
+   "questionId": "qb-107",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-107/v1/s0",
+   "area": "레드스톤",
+   "question": "동력 레일 작동 안 함",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "레일은 광산 수레가 다니는 길이에요. 일반 레일은 모퉁이를 만들 수 있지만 전동·감지·활성화 레일은 곧게만 놓여요. 평지에서는 전동 레일을 일정 간격으로 두고 경사로에서는 더 촘촘히 둬요. 레일 아래 블록이 사라지면 레일이 떨어져요.",
+   "sources": [
+    "wiki_rail_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 23.00989999639569,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.276600004464854
+   }
+  },
+  {
+   "questionId": "qb-109",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-109/v0/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 블록은 어디에 써?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 레드스톤 블록은 항상 세기 15의 신호를 내는 블록이에요. 끌 수 없으며 피스톤으로 밀어 옮길 수 있어 움직이는 신호원으로 써요. 블록 자체가 신호원이라 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켜요. 레드스톤 가루 9개를 압축한 저장 용도로도 써요.",
+   "sources": [
+    "wiki_redstone_block"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00839999847812578,
+    "rulesMs": 0.006200003554113209,
+    "retrievalMs": 3.8816000014776364,
+    "llmMs": 0.0,
+    "backendTotalMs": 3.9850000030128285
+   }
+  },
+  {
+   "questionId": "qb-109",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-109/v1/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 블록 용도",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 레드스톤 블록은 항상 세기 15의 신호를 내는 블록이에요. 끌 수 없으며 피스톤으로 밀어 옮길 수 있어 움직이는 신호원으로 써요. 블록 자체가 신호원이라 다른 블록을 충전하지 않고 바로 옆의 가루·장치·피스톤을 켜요. 레드스톤 가루 9개를 압축한 저장 용도로도 써요.",
+   "sources": [
+    "wiki_redstone_block"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.010399999155197293,
+    "rulesMs": 0.007999995432328433,
+    "retrievalMs": 0.9151000049314462,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.029200000630226
+   }
+  },
+  {
+   "questionId": "qb-110",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-110/v0/s0",
+   "area": "레드스톤",
+   "question": "덫 상자는 어떤 신호를 내?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 덫 상자는 일반 상자처럼 아이템을 담지만 열려 있는 동안 신호를 내요. 신호 세기는 열고 있는 플레이어 수에 따라 커져요. 비교기로는 일반 상자처럼 내용물 양을 읽을 수 있어요. 일반 상자 바로 옆에 놓아도 큰 상자로 합쳐지지 않아요.",
+   "sources": [
+    "wiki_trapped_chest"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007499998901039362,
+    "rulesMs": 0.006399997801054269,
+    "retrievalMs": 0.9199000051012263,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.0188000014750287
+   }
+  },
+  {
+   "questionId": "qb-110",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-110/v1/s0",
+   "area": "레드스톤",
+   "question": "함정 상자 원리",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 63.23970000084955,
+    "llmMs": 0.0,
+    "backendTotalMs": 63.704000000143424
+   }
+  },
+  {
+   "questionId": "qb-111",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-111/v0/s0",
+   "area": "레드스톤",
+   "question": "감지 레일은 어떻게 써?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 감지 레일은 광산 수레가 지나가면 신호를 내요. 화물이 든 수레가 있을 때 비교기로 내용물 양을 읽을 수도 있어요. 수레 도착 감지, 역 정차 장치, 아이템 수레 하역 장치에 써요.",
+   "sources": [
+    "wiki_detector_rail"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.008000002708286047,
+    "rulesMs": 0.00549999822396785,
+    "retrievalMs": 3.6085000028833747,
+    "llmMs": 0.0,
+    "backendTotalMs": 3.689400000439491
+   }
+  },
+  {
+   "questionId": "qb-111",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-111/v1/s0",
+   "area": "레드스톤",
+   "question": "디텍터 레일 원리",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "레일은 광산 수레가 다니는 길이에요. 일반 레일은 모퉁이를 만들 수 있지만 전동·감지·활성화 레일은 곧게만 놓여요. 평지에서는 전동 레일을 일정 간격으로 두고 경사로에서는 더 촘촘히 둬요. 레일 아래 블록이 사라지면 레일이 떨어져요.",
+   "sources": [
+    "wiki_rail_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0028999929782003164,
+    "retrievalMs": 60.967400000663474,
+    "llmMs": 0.0,
+    "backendTotalMs": 61.93229999917094
+   }
+  },
+  {
+   "questionId": "qb-112",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-112/v0/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 램프는 어떻게 켜?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화해요. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측해요. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없어요. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증해요.",
+   "sources": [
+    "redstone_observation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00839999847812578,
+    "rulesMs": 0.006199996278155595,
+    "retrievalMs": 3.5809000037261285,
+    "llmMs": 0.0,
+    "backendTotalMs": 3.6932000002707355
+   }
+  },
+  {
+   "questionId": "qb-112",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-112/v1/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 램프 안 켜짐",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화해요. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측해요. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없어요. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증해요.",
+   "sources": [
+    "redstone_observation",
+    "wiki_redstone_lamp"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007399998139590025,
+    "rulesMs": 0.00530000397702679,
+    "retrievalMs": 0.8785000027273782,
+    "llmMs": 0.0,
+    "backendTotalMs": 0.9858999983407557
+   }
+  },
+  {
+   "questionId": "qb-114",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-114/v0/s0",
+   "area": "레드스톤",
+   "question": "피스톤은 블록을 몇 개까지 밀 수 있어?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 피스톤은 전원으로 확장하며 한 번에 최대 12개 블록을 밀 수 있어요. 움직일 수 없는 블록이나 이동 중 깨지는 블록 등이 있어 개수만으로 성공을 보장하지 않아요. Java의 준연결성은 직접 전원과 다른 갱신 조건을 만들 수 있어요. 관측된 방향·전원·밀 대상과 공간을 확인한 뒤 제한된 범위에서 시험해요.",
+   "sources": [
+    "wiki_piston_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.010199997632298619,
+    "rulesMs": 0.007300004654098302,
+    "retrievalMs": 0.9673000022303313,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.077699998859316
+   }
+  },
+  {
+   "questionId": "qb-114",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-114/v1/s0",
+   "area": "레드스톤",
+   "question": "피스톤 최대 몇 칸 밀어",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 피스톤은 전원으로 확장하며 한 번에 최대 12개 블록을 밀 수 있어요. 움직일 수 없는 블록이나 이동 중 깨지는 블록 등이 있어 개수만으로 성공을 보장하지 않아요. Java의 준연결성은 직접 전원과 다른 갱신 조건을 만들 수 있어요. 관측된 방향·전원·밀 대상과 공간을 확인한 뒤 제한된 범위에서 시험해요.",
+   "sources": [
+    "wiki_piston_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.010299998393747956,
+    "rulesMs": 0.006900001608300954,
+    "retrievalMs": 0.9652000007918105,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.0733000017353334
+   }
+  },
+  {
+   "questionId": "qb-118",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-118/v0/s0",
+   "area": "레드스톤",
+   "question": "필요 없는 아이템을 없애는 장치는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 177.81169999943813,
+    "llmMs": 0.0,
+    "backendTotalMs": 178.12409999896772
+   }
+  },
+  {
+   "questionId": "qb-118",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-118/v1/s0",
+   "area": "레드스톤",
+   "question": "선인장으로 아이템 소각하는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "선인장은 적합한 모래 계열 바닥과 옆 공간을 확인해요. 사탕수수처럼 물 옆에 심어야 하는 작물이 아니다. 선인장에 닿는 아이템이 파괴될 수 있으므로 수확물 이동 경로와 직접 충돌하는지 확인해요.",
+   "sources": [
+    "wiki_cactus_growth"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 67.26809999963734,
+    "llmMs": 0.0,
+    "backendTotalMs": 67.54539999383269
+   }
+  },
+  {
+   "questionId": "qb-120",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-120/v0/s0",
+   "area": "레드스톤",
+   "question": "스컬크 감지기 진동을 막는 방법이 있어?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 스컬크 감지체는 주변 진동을 감지해 신호를 내요. 걷기, 블록 설치·파괴, 투사체, 아이템 떨어짐, 피스톤 작동 등이 진동을 만들어요. 웅크려 걸으면 진동이 생기지 않고 양털·카펫은 진동을 막거나 만들지 않아요. 감지 후 잠시 쉬는 시간이 있어요. 진동 종류마다 주파수가 있어 비교기로 읽을 수 있고, 보정된 스컬크 감지체는 특정 주파수만 걸러 낼 수 있어요.",
+   "sources": [
+    "wiki_sculk_sensor"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.009699993825051934,
+    "rulesMs": 0.004900000931229442,
+    "retrievalMs": 4.209600003378,
+    "llmMs": 0.0,
+    "backendTotalMs": 4.344699998910073
+   }
+  },
+  {
+   "questionId": "qb-120",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-120/v1/s0",
+   "area": "레드스톤",
+   "question": "양털로 진동 막아짐?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "양은 가위로 양털을 수확할 수 있고 풀을 먹어 양털을 다시 자라게 해요. 주변 풀과 먹을 수 있는 환경을 확인해요. 양 번식에는 밀을 사용하며 모든 동물에게 같은 먹이를 주는 것은 아니다.",
+   "sources": [
+    "wiki_sheep_wool"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 61.755700000503566,
+    "llmMs": 0.0,
+    "backendTotalMs": 62.23150000005262
+   }
+  }
+ ]
+}

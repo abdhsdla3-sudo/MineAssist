@@ -27,7 +27,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 coal. 유형: 순서 없는 제작. 결과: 석탄 (minecraft:coal) 9개. 재료(배치 순서 무관): 석탄 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 coal. 유형: 순서 없는 제작. 결과: 석탄 (minecraft:coal) 9개. 재료(배치 순서 무관): 석탄 블록 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "석탄",
       "Coal",
@@ -1169,7 +1169,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot. 유형: 순서 없는 제작. 결과: 구리 주괴 (minecraft:copper_ingot) 9개. 재료(배치 순서 무관): 구리 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot. 유형: 순서 없는 제작. 결과: 구리 주괴 (minecraft:copper_ingot) 9개. 재료(배치 순서 무관): 구리 블록 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "구리 주괴",
       "Copper Ingot",
@@ -1321,7 +1321,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_waxed_copper_block. 유형: 순서 없는 제작. 결과: 구리 주괴 (minecraft:copper_ingot) 9개. 재료(배치 순서 무관): 밀랍칠한 구리 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_ingot_from_waxed_copper_block. 유형: 순서 없는 제작. 결과: 구리 주괴 (minecraft:copper_ingot) 9개. 재료(배치 순서 무관): 밀랍칠한 구리 블록 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "구리 주괴",
       "Copper Ingot",
@@ -1378,7 +1378,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 copper_nugget. 유형: 순서 없는 제작. 결과: 구리 조각 (minecraft:copper_nugget) 9개. 재료(배치 순서 무관): 구리 주괴 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 copper_nugget. 유형: 순서 없는 제작. 결과: 구리 조각 (minecraft:copper_nugget) 9개. 재료(배치 순서 무관): 구리 주괴 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "구리 조각",
       "Copper Nugget",
@@ -1683,7 +1683,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 creeper_banner_pattern. 유형: 순서 없는 제작. 결과: 현수막 무늬 (minecraft:creeper_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 크리퍼 머리 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 creeper_banner_pattern. 유형: 순서 없는 제작. 결과: 현수막 무늬 (minecraft:creeper_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 크리퍼 머리 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "현수막 무늬",
       "Banner Pattern",
@@ -1702,7 +1702,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_button. 유형: 순서 없는 제작. 결과: 진홍빛 버튼 (minecraft:crimson_button) 1개. 재료(배치 순서 무관): 진홍빛 판자 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_button. 유형: 순서 없는 제작. 결과: 진홍빛 버튼 (minecraft:crimson_button) 1개. 재료(배치 순서 무관): 진홍빛 판자 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "진홍빛 버튼",
       "Crimson Button",
@@ -1816,7 +1816,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_planks. 유형: 순서 없는 제작. 결과: 진홍빛 판자 (minecraft:crimson_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:crimson_stems (진홍빛 자루 또는 껍질 벗긴 진홍빛 자루 또는 진홍빛 균사 또는 껍질 벗긴 진홍빛 균사) 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_planks. 유형: 순서 없는 제작. 결과: 진홍빛 판자 (minecraft:crimson_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:crimson_stems (진홍빛 자루 또는 껍질 벗긴 진홍빛 자루 또는 진홍빛 균사 또는 껍질 벗긴 진홍빛 균사) 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "진홍빛 판자",
       "Crimson Planks",

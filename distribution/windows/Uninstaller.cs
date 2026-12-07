@@ -18,7 +18,8 @@ internal static class Uninstaller
     private const string Title = "MineAssist 간편 삭제";
     private static readonly JavaScriptSerializer Json = new JavaScriptSerializer { MaxJsonLength = 8 * 1024 * 1024 };
     private static readonly UTF8Encoding Utf8 = new UTF8Encoding(false, true);
-    internal static readonly string[] Models = { "qwen3:4b-instruct-2507-q4_K_M", "qwen3:8b-q4_K_M" };
+    // Both 4B models (MineAssist fine-tuned, stock Qwen3) go with the 4B box; same names as SystemSpecs in Installer.cs.
+    internal static readonly string[] Models = { "mineassist-qwen3-4b:pick-v4-q4_K_M", "qwen3:4b-instruct-2507-q4_K_M", "qwen3:8b-q4_K_M" };
 
     [STAThread]
     private static void Main()
@@ -31,7 +32,7 @@ internal static class Uninstaller
             var browse = new Button { Left = 520, Top = 46, Width = 90, Text = "폴더 선택" };
             browse.Click += (sender, args) => { using (var dialog = new FolderBrowserDialog()) { if (dialog.ShowDialog() == DialogResult.OK) { folder.Text = dialog.SelectedPath; } } };
             var mod = new CheckBox { Left = 20, Top = 90, Width = 580, Text = "이 게임 폴더의 MineAssist·전용 Backend·Python 제거", Checked = true };
-            var small = new CheckBox { Left = 20, Top = 125, Width = 580, Text = "공유 Ollama의 Qwen3 4B 모델 제거 (다른 앱에서도 사용 불가)" };
+            var small = new CheckBox { Left = 20, Top = 125, Width = 580, Text = "공유 Ollama의 4B 모델 제거 (MineAssist 4B·Qwen3 4B, 다른 앱에서도 사용 불가)" };
             var large = new CheckBox { Left = 20, Top = 160, Width = 580, Text = "공유 Ollama의 Qwen3 8B 모델 제거 (다른 앱에서도 사용 불가)" };
             var app = new CheckBox { Left = 20, Top = 195, Width = 580, Text = "Ollama 공식 제거 프로그램 열기 (다른 AI 앱에도 영향)" };
             var remove = new Button { Left = 475, Top = 285, Width = 135, Height = 36, Text = "선택 항목 삭제" };
@@ -83,7 +84,7 @@ internal static class Uninstaller
 
     internal static string[] SelectedModels(bool small, bool large)
     {
-        return Models.Where((model, index) => index == 0 ? small : large).ToArray();
+        return Models.Where((model, index) => index < 2 ? small : large).ToArray();
     }
 
     internal static void RemoveModel(string executable, string model, Action<string, string> run)

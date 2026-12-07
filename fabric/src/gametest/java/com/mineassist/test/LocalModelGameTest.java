@@ -52,7 +52,7 @@ public final class LocalModelGameTest {
 			context.waitFor(client -> current() != null, 1800);
 			context.runOnClient(client -> {
 				requireGenerated(current(), "basic");
-				if (!current().answer().startsWith("확인: 현재 체력 7/20") || !current().answer().split("\n", 2)[0].contains("체력이 절반 이하")) {
+				if (!current().answer().startsWith("지금 체력이 7/20") || !current().answer().split("\n", 2)[0].contains("절반 이하")) {
 					throw new AssertionError("The observed low-health warning must precede model wording");
 				}
 			});
@@ -73,7 +73,7 @@ public final class LocalModelGameTest {
 			context.waitFor(client -> current() != null && current() != previous, 1800);
 			context.runOnClient(client -> {
 				requireGenerated(current(), "engineering");
-				if (!current().answer().startsWith("확인: 레드스톤 신호를 받는 잠긴 호퍼를 발견했습니다.")) {
+				if (!current().answer().startsWith("레드스톤 신호를 받아 잠긴 호퍼가 있어요.")) {
 					throw new AssertionError("Confirmed diagnosis must precede the model explanation");
 				}
 				if (!current().targets().equals(List.of(hopper))) {
@@ -94,7 +94,7 @@ public final class LocalModelGameTest {
 			context.waitFor(client -> current() != null && current() != lockedResponse, 1800);
 			context.runOnClient(client -> {
 				requireGenerated(current(), "engineering");
-				if (!current().targets().equals(List.of(box)) || !current().answer().startsWith("확인: 셜커 상자 안에 다른 셜커 상자")) {
+				if (!current().targets().equals(List.of(box)) || !current().answer().startsWith("셜커 상자 안에 다른 셜커 상자")) {
 					throw new AssertionError("Real model must retain the shulker nesting diagnosis and target");
 				}
 			});

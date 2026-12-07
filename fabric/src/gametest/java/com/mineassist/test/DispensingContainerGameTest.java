@@ -45,7 +45,7 @@ final class DispensingContainerGameTest {
 				server.getCommands().performPrefixedCommand(player.createCommandSourceStack(), question);
 			});
 			context.waitFor(client -> current.get() != null && current.get() != previous
-				&& current.get().targets().contains(destination) && current.get().answer().contains("가득 찼습니다"), 600);
+				&& current.get().targets().contains(destination) && current.get().answer().contains("가득 찼어요"), 600);
 			context.takeScreenshot("mineassist-" + role.toLowerCase(java.util.Locale.ROOT) + "-full");
 			var pushResponse = context.computeOnClient(client -> current.get());
 			singleplayer.getServer().runOnServer(server -> {

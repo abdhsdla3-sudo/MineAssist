@@ -15,9 +15,7 @@ import time
 import urllib.request
 from pathlib import Path
 
-PROJECT = Path(sys.argv[1])
-OUT = Path(sys.argv[2])
-ONLY = sys.argv[3] if len(sys.argv) > 3 else None
+PROJECT = OUT = ONLY = None  # set from argv when run as a script; STATES and cases are importable
 PORT = 8799
 MODEL = os.environ.get("MINEASSIST_EVAL_MODEL", "qwen3:8b-q4_K_M")
 BASE = f"http://127.0.0.1:{PORT}"
@@ -149,6 +147,28 @@ s("tip-death", "플레이 팁", "fresh", "죽었는데 아이템 어떻게 찾�
 s("tip-wolf", "플레이 팁", "iron_kit", "늑대 길들이는 법")
 s("tip-phantom", "플레이 팁", "iron_kit", "밤마다 팬텀이 계속 나와")
 s("tip-despawn", "플레이 팁", "iron_kit", "땅에 떨어진 아이템은 언제 사라져?")
+s("comm-iron-farm", "커뮤니티 상식", "iron_kit", "철팜 어떻게 만들어?")
+s("comm-iron-no-golem", "커뮤니티 상식", "iron_kit", "철 농장 만들었는데 골렘이 안 생겨")
+s("comm-gold-farm", "커뮤니티 상식", "iron_kit", "금팜은 어디에 지어야 돼?")
+s("comm-mob-farm", "커뮤니티 상식", "iron_kit", "몹팜 효율이 너무 안 나와")
+s("comm-xp-lava", "커뮤니티 상식", "iron_kit", "몹을 용암으로 죽이면 경험치 안 나와?")
+s("comm-zero-tick", "커뮤니티 상식", "iron_kit", "0틱 농장 아직 돼?")
+s("comm-sugar-cane", "커뮤니티 상식", "iron_kit", "사탕수수 자동 농장 만드는 법")
+s("comm-kelp-fuel", "커뮤니티 상식", "iron_kit", "켈프로 연료 자급 가능해?")
+s("comm-cobble-obsidian", "커뮤니티 상식", "iron_kit", "조약돌 생성기 만들었는데 흑요석이 생겨")
+s("comm-trading-hall", "커뮤니티 상식", "iron_kit", "주민 교역소 만드는 법")
+s("comm-reroll", "커뮤니티 상식", "iron_kit", "사서 리롤 어떻게 해?")
+s("comm-cure-discount", "커뮤니티 상식", "iron_kit", "주민 할인 받는 법")
+s("comm-raid-farm", "커뮤니티 상식", "iron_kit", "레이드팜 만드는 법")
+s("comm-enderman-farm", "커뮤니티 상식", "iron_kit", "엔더맨 농장은 어디에 지어?")
+s("comm-best-fuel", "커뮤니티 상식", "iron_kit", "가장 좋은 연료가 뭐야?")
+s("comm-shulker", "커뮤니티 상식", "iron_kit", "셜커 껍데기 무한으로 얻을 수 있어?")
+s("comm-gunpowder", "커뮤니티 상식", "iron_kit", "화약 많이 얻는 법")
+s("comm-nether-highway", "커뮤니티 상식", "iron_kit", "네더 고속도로 만드는 법")
+s("comm-dig-down", "커뮤니티 상식", "iron_kit", "바로 아래로 파도 돼?")
+s("comm-bed-respawn", "커뮤니티 상식", "iron_kit", "침대에서 부활이 안 돼")
+s("comm-spawn-proof", "커뮤니티 상식", "iron_kit", "몹이 안 생기게 하려면?")
+s("comm-cramming", "커뮤니티 상식", "iron_kit", "소를 한 칸에 많이 넣었더니 죽어")
 
 R = []  # (case_id, area, question, redstone-or-None, structure-blocks)
 def r(cid, area, question, redstone=None, blocks=None):
@@ -177,6 +197,79 @@ for goal, outputs, label in (("OR", (False, True, True, True), "정상 OR"), ("O
       f"레드스톤 목표 {goal}인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.", redstone, blocks)
 
 s("prep-iron-armor2", "시작 준비", "stone_kit", "다이아 갑옷 제작법")
+r("comm-hopper-speed", "커뮤니티 상식", "호퍼 속도가 몇이야?")
+r("comm-auto-smelter", "커뮤니티 상식", "자동 화로 만드는 법")
+
+# hold-*: the first held-out set, written 2026-11-20 before their answers were seen. Its 8B result
+# (5/8/16, docs/knowledge/FACT_CHECK_2026-11-20.md) was then used to fix knowledge and retrieval, so it
+# is now a development set ("보강 1차"), not a held-out set.
+H = "보강 1차 질문"
+s("hold-sleep-monsters", H, "stone_kit", "근처에 몬스터가 있어서 잠을 못 자")
+s("hold-drown", H, "iron_kit", "물속에서 숨이 부족하면 어떻게 해?")
+s("hold-fall", H, "iron_kit", "높은 데서 떨어질 때 피해 줄이는 방법 있어?")
+s("hold-golden-apple", H, "iron_kit", "황금 사과는 어떻게 만들어?")
+s("hold-shield", H, "day1", "방패는 뭐로 만들어?")
+s("hold-lava-bucket", H, "iron_kit", "용암 양동이는 어떻게 떠?")
+s("hold-witch", H, "iron_kit", "마녀가 던지는 물약 조심해야 해?")
+s("hold-trident", H, "iron_kit", "삼지창은 어디서 얻어?")
+s("hold-raid-captain", H, "iron_kit", "깃발 든 약탈자를 잡으면 어떻게 돼?")
+s("hold-slime", H, "iron_kit", "슬라임은 어디서 나와?")
+s("hold-nether-gold", H, "nether", "네더에서 금 광석 캐면 피글린이 화내?")
+s("hold-lava-sea", H, "nether", "네더 용암 바다는 어떻게 건너?")
+s("hold-end-void", H, "in_end", "엔드에서 섬 밖으로 떨어지면 어떻게 돼?")
+s("hold-shulker-box", H, "end_ready", "셜커 상자는 어떻게 얻어?")
+s("hold-villager-job", H, "iron_kit", "주민이 직업을 안 가져")
+s("hold-breeding", H, "day1", "소는 뭘로 번식시켜?")
+s("hold-fishing", H, "iron_kit", "낚시하면 뭐가 나와?")
+s("hold-anvil-cost", H, "worn_pick", "모루로 계속 고치면 비용이 올라가?")
+s("hold-bookshelf", H, "iron_kit", "마법 부여대에 책장 몇 개 놓아야 해?")
+s("hold-anchor", H, "nether", "네더에서 부활 지점 정하려면 어떻게 해?")
+s("hold-snow-golem", H, "iron_kit", "눈 골렘은 어떻게 만들어?")
+s("hold-deepslate", H, "iron_kit", "심층암은 왜 캐는 게 느려?")
+s("hold-creeper-cat", H, "iron_kit", "크리퍼가 무서워하는 동물 있어?")
+s("hold-phantom", H, "iron_kit", "며칠 동안 안 자면 무슨 일이 생겨?")
+s("hold-copper", H, "iron_kit", "구리는 어디에 써?")
+r("hold-pumpkin-farm", H, "관측기로 호박 자동 수확하는 원리 알려줘")
+r("hold-piston-door", H, "피스톤 문은 어떤 원리로 움직여?")
+r("hold-comparator-subtract", H, "비교기 뺄셈 모드가 뭐야?")
+r("hold-hopper-lock", H, "호퍼에 레드스톤 신호를 주면 어떻게 돼?")
+r("hold-daylight", H, "일광 감지기로 밤에만 불 켜지게 하려면?")
+
+# fresh-*: the second held-out set, written 2026-11-21 BEFORE the fixes made from the hold-* answers.
+# Do NOT edit knowledge, retrieval or prompts because of these answers and keep them out of
+# sources/live-qa-rubric.json. After they are used for fixes, write a new set.
+F = "처음 보는 질문 2"
+s("fresh-honey", F, "iron_kit", "꿀은 어떻게 모아?")
+s("fresh-ice", F, "iron_kit", "얼음은 어떻게 캐?")
+s("fresh-map", F, "iron_kit", "지도는 어떻게 만들고 써?")
+s("fresh-compass", F, "iron_kit", "나침반은 어디를 가리켜?")
+s("fresh-armor-trim", F, "iron_kit", "갑옷 장식은 어떻게 해?")
+s("fresh-horse", F, "iron_kit", "말은 어떻게 길들여?")
+s("fresh-drowned", F, "iron_kit", "물속 좀비가 무서운데 어떻게 상대해?")
+s("fresh-pillager-outpost", F, "iron_kit", "약탈자 전초기지는 위험해?")
+s("fresh-mushroom", F, "day1", "버섯 수프는 어떻게 만들어?")
+s("fresh-cake", F, "iron_kit", "케이크 만들려면 뭐가 필요해?")
+s("fresh-grindstone", F, "iron_kit", "숫돌은 어디에 써?")
+s("fresh-smithing", F, "end_ready", "네더라이트 장비는 어떻게 만들어?")
+s("fresh-ghast-tear", F, "nether", "가스트 눈물은 어떻게 얻어?")
+s("fresh-nether-star", F, "end_ready", "위더는 어떻게 소환해?")
+s("fresh-end-city", F, "in_end", "엔드 시티는 어떻게 찾아?")
+s("fresh-dragon-egg", F, "in_end", "드래곤 알은 어떻게 가져가?")
+s("fresh-totem", F, "iron_kit", "불사의 토템은 어디서 얻어?")
+s("fresh-campfire", F, "day1", "모닥불은 어디에 쓰여?")
+s("fresh-sniffer", F, "iron_kit", "스니퍼는 뭐야?")
+s("fresh-axolotl", F, "iron_kit", "아홀로틀은 어떻게 데려가?")
+s("fresh-bee-angry", F, "iron_kit", "벌집 건드렸더니 벌이 공격해")
+s("fresh-hunger-fast", F, "hungry_hurt", "썩은 살점 먹어도 돼?")
+s("fresh-night-vision", F, "iron_kit", "야간 투시 물약은 어떻게 만들어?")
+s("fresh-silk-touch", F, "iron_kit", "섬세한 손길은 어디에 좋아?")
+s("fresh-fortune", F, "iron_kit", "행운 곡괭이로 다이아 캐면 더 나와?")
+r("fresh-tnt-cannon", F, "TNT는 어떻게 터뜨려?")
+r("fresh-target-block", F, "과녁 블록은 레드스톤에서 어떻게 써?")
+r("fresh-note-block", F, "소리 블록 음 바꾸는 법")
+r("fresh-dropper-elevator", F, "공급기로 아이템을 위로 올리는 원리")
+r("fresh-sticky-piston", F, "끈끈이 피스톤은 일반 피스톤이랑 뭐가 달라?")
+
 INTENTS = [("intent-or", "두 레버 중 하나만 켜도 램프가 켜지게 하고 싶어", "OR"),
            ("intent-and", "레버 두 개를 다 켜야만 불이 들어오게 하고 싶어", "AND"),
            ("intent-not", "레버를 켜면 램프가 꺼지게 만들고 싶어", "NOT")]
@@ -217,7 +310,7 @@ def run_case(cid, area, question, build_request):
             "client_timeout_65s": elapsed > 65, "seconds": elapsed, "answer": response["answer"],
             "sources": [source["id"] for source in response.get("sources", [])],
             "limitations": response.get("limitations", []), "reasoning": response.get("reasoning"),
-            "timings": response.get("timings")}
+            "answerChecks": response.get("answerChecks"), "queryRewrite": response.get("queryRewrite"), "timings": response.get("timings")}
 
 def main():
     env = dict(os.environ, MINEASSIST_LLM_PROVIDER="ollama", MINEASSIST_LLM_MODEL=MODEL,
@@ -271,4 +364,7 @@ def main():
         server.terminate()
         server.wait(timeout=10)
 
-main()
+if __name__ == "__main__":
+    PROJECT, OUT = Path(sys.argv[1]), Path(sys.argv[2])
+    ONLY = sys.argv[3] if len(sys.argv) > 3 else None
+    main()

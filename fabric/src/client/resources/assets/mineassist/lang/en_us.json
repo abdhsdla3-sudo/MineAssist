@@ -121,5 +121,13 @@
   "command.mineassist.help.dev.engineering": "/eng <question> — Diagnose the looked-at structure within bounded scan limits",
   "command.mineassist.help.dev.metrics": "Enable timing logs at startup with -Dmineassist.debug=true. Development Gradle: -PdebugMetrics",
   "command.mineassist.ai.usage": "Usage: /ai <question> | /ai ask <question> | /ai help [dev] | /ai status | /ai context [inventory [page]] | /ai cancel",
-  "command.mineassist.help.logic": "/ai logic — NOT/AND/OR goals, input/output observations and repair retests"
+  "command.mineassist.help.logic": "/ai logic — NOT/AND/OR goals, input/output observations and repair retests",
+  "command.mineassist.controls.header": "Your current controls are shown below. Remapped keys are reflected here.",
+  "command.mineassist.controls.move": "Move: forward %s · left %s · back %s · right %s",
+  "command.mineassist.controls.motion": "Jump %s · sprint %s · sneak %s",
+  "command.mineassist.controls.mouse": "Attack/mine %s · use/place %s",
+  "command.mineassist.controls.items": "Inventory %s · drop item %s · swap offhand %s",
+  "command.mineassist.controls.chat": "Chat %s · command %s · MineAssist %s",
+  "command.mineassist.controls.settings": "Change bindings: Esc → Options → Controls → Key Binds",
+  "command.mineassist.help.controls": "/ai controls — Show your current key bindings"
 }

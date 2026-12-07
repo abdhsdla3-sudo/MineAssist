@@ -27,7 +27,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 랜턴 (minecraft:waxed_copper_lantern) 1개. 재료(배치 순서 무관): 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 랜턴 (minecraft:waxed_copper_lantern) 1개. 재료(배치 순서 무관): 구리 랜턴 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 랜턴",
       "Waxed Copper Lantern",
@@ -46,7 +46,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 다락문 (minecraft:waxed_copper_trapdoor) 1개. 재료(배치 순서 무관): 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 구리 다락문 (minecraft:waxed_copper_trapdoor) 1개. 재료(배치 순서 무관): 구리 다락문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 구리 다락문",
       "Waxed Copper Trapdoor",
@@ -84,7 +84,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 (minecraft:waxed_cut_copper) 1개. 재료(배치 순서 무관): 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 (minecraft:waxed_cut_copper) 1개. 재료(배치 순서 무관): 깎인 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 깎인 구리",
       "Waxed Cut Copper",
@@ -141,7 +141,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 반 블록 (minecraft:waxed_cut_copper_slab) 1개. 재료(배치 순서 무관): 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 반 블록 (minecraft:waxed_cut_copper_slab) 1개. 재료(배치 순서 무관): 깎인 구리 반 블록 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 깎인 구리 반 블록",
       "Waxed Cut Copper Slab",
@@ -217,7 +217,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 계단 (minecraft:waxed_cut_copper_stairs) 1개. 재료(배치 순서 무관): 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 깎인 구리 계단 (minecraft:waxed_cut_copper_stairs) 1개. 재료(배치 순서 무관): 깎인 구리 계단 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 깎인 구리 계단",
       "Waxed Cut Copper Stairs",
@@ -293,7 +293,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 조각된 구리 (minecraft:waxed_exposed_chiseled_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 조각된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 조각된 구리 (minecraft:waxed_exposed_chiseled_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 조각된 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 조각된 구리",
       "Waxed Exposed Chiseled Copper",
@@ -350,7 +350,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 창살 (minecraft:waxed_exposed_copper_bars) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 창살 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 창살 (minecraft:waxed_exposed_copper_bars) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 창살 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 창살",
       "Waxed Exposed Copper Bars",
@@ -388,7 +388,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 전구 (minecraft:waxed_exposed_copper_bulb) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 전구 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 전구 (minecraft:waxed_exposed_copper_bulb) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 전구 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 전구",
       "Waxed Exposed Copper Bulb",
@@ -407,7 +407,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 사슬 (minecraft:waxed_exposed_copper_chain) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 사슬 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 사슬 (minecraft:waxed_exposed_copper_chain) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 사슬 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 사슬",
       "Waxed Exposed Copper Chain",
@@ -426,7 +426,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 상자 (minecraft:waxed_exposed_copper_chest) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 상자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 상자 (minecraft:waxed_exposed_copper_chest) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 상자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 상자",
       "Waxed Exposed Copper Chest",
@@ -445,7 +445,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 문 (minecraft:waxed_exposed_copper_door) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 문 (minecraft:waxed_exposed_copper_door) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 문",
       "Waxed Exposed Copper Door",
@@ -464,7 +464,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 (minecraft:waxed_exposed_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 (minecraft:waxed_exposed_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리",
       "Waxed Exposed Copper",
@@ -483,7 +483,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 골렘 동상 (minecraft:waxed_exposed_copper_golem_statue) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 골렘 동상 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 골렘 동상 (minecraft:waxed_exposed_copper_golem_statue) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 골렘 동상 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 골렘 동상",
       "Waxed Exposed Copper Golem Statue",
@@ -521,7 +521,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 격자 (minecraft:waxed_exposed_copper_grate) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 격자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 격자 (minecraft:waxed_exposed_copper_grate) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 격자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 격자",
       "Waxed Exposed Copper Grate",
@@ -559,7 +559,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 랜턴 (minecraft:waxed_exposed_copper_lantern) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 랜턴 (minecraft:waxed_exposed_copper_lantern) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 랜턴 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 랜턴",
       "Waxed Exposed Copper Lantern",
@@ -578,7 +578,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 다락문 (minecraft:waxed_exposed_copper_trapdoor) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 구리 다락문 (minecraft:waxed_exposed_copper_trapdoor) 1개. 재료(배치 순서 무관): 약간 녹슨 구리 다락문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 구리 다락문",
       "Waxed Exposed Copper Trapdoor",
@@ -616,7 +616,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 (minecraft:waxed_exposed_cut_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 (minecraft:waxed_exposed_cut_copper) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 깎인 구리",
       "Waxed Exposed Cut Copper",
@@ -673,7 +673,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 반 블록 (minecraft:waxed_exposed_cut_copper_slab) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 반 블록 (minecraft:waxed_exposed_cut_copper_slab) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 반 블록 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
       "Waxed Exposed Cut Copper Slab",
@@ -749,7 +749,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 계단 (minecraft:waxed_exposed_cut_copper_stairs) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 깎인 구리 계단 (minecraft:waxed_exposed_cut_copper_stairs) 1개. 재료(배치 순서 무관): 약간 녹슨 깎인 구리 계단 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 깎인 구리 계단",
       "Waxed Exposed Cut Copper Stairs",
@@ -806,7 +806,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 피뢰침 (minecraft:waxed_exposed_lightning_rod) 1개. 재료(배치 순서 무관): 약간 녹슨 피뢰침 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_exposed_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 약간 녹슨 피뢰침 (minecraft:waxed_exposed_lightning_rod) 1개. 재료(배치 순서 무관): 약간 녹슨 피뢰침 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 약간 녹슨 피뢰침",
       "Waxed Exposed Lightning Rod",
@@ -825,7 +825,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 피뢰침 (minecraft:waxed_lightning_rod) 1개. 재료(배치 순서 무관): 피뢰침 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 피뢰침 (minecraft:waxed_lightning_rod) 1개. 재료(배치 순서 무관): 피뢰침 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 피뢰침",
       "Waxed Lightning Rod",
@@ -863,7 +863,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 조각된 구리 (minecraft:waxed_oxidized_chiseled_copper) 1개. 재료(배치 순서 무관): 산화된 조각된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 조각된 구리 (minecraft:waxed_oxidized_chiseled_copper) 1개. 재료(배치 순서 무관): 산화된 조각된 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 조각된 구리",
       "Waxed Oxidized Chiseled Copper",
@@ -920,7 +920,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 창살 (minecraft:waxed_oxidized_copper_bars) 1개. 재료(배치 순서 무관): 산화된 구리 창살 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 창살 (minecraft:waxed_oxidized_copper_bars) 1개. 재료(배치 순서 무관): 산화된 구리 창살 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 창살",
       "Waxed Oxidized Copper Bars",
@@ -958,7 +958,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 전구 (minecraft:waxed_oxidized_copper_bulb) 1개. 재료(배치 순서 무관): 산화된 구리 전구 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 전구 (minecraft:waxed_oxidized_copper_bulb) 1개. 재료(배치 순서 무관): 산화된 구리 전구 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 전구",
       "Waxed Oxidized Copper Bulb",
@@ -977,7 +977,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 사슬 (minecraft:waxed_oxidized_copper_chain) 1개. 재료(배치 순서 무관): 산화된 구리 사슬 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 사슬 (minecraft:waxed_oxidized_copper_chain) 1개. 재료(배치 순서 무관): 산화된 구리 사슬 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 사슬",
       "Waxed Oxidized Copper Chain",
@@ -996,7 +996,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 상자 (minecraft:waxed_oxidized_copper_chest) 1개. 재료(배치 순서 무관): 산화된 구리 상자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 상자 (minecraft:waxed_oxidized_copper_chest) 1개. 재료(배치 순서 무관): 산화된 구리 상자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 상자",
       "Waxed Oxidized Copper Chest",
@@ -1015,7 +1015,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 문 (minecraft:waxed_oxidized_copper_door) 1개. 재료(배치 순서 무관): 산화된 구리 문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 문 (minecraft:waxed_oxidized_copper_door) 1개. 재료(배치 순서 무관): 산화된 구리 문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 문",
       "Waxed Oxidized Copper Door",
@@ -1034,7 +1034,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 (minecraft:waxed_oxidized_copper) 1개. 재료(배치 순서 무관): 산화된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 (minecraft:waxed_oxidized_copper) 1개. 재료(배치 순서 무관): 산화된 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리",
       "Waxed Oxidized Copper",
@@ -1053,7 +1053,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 골렘 동상 (minecraft:waxed_oxidized_copper_golem_statue) 1개. 재료(배치 순서 무관): 산화된 구리 골렘 동상 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 골렘 동상 (minecraft:waxed_oxidized_copper_golem_statue) 1개. 재료(배치 순서 무관): 산화된 구리 골렘 동상 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 골렘 동상",
       "Waxed Oxidized Copper Golem Statue",
@@ -1091,7 +1091,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 격자 (minecraft:waxed_oxidized_copper_grate) 1개. 재료(배치 순서 무관): 산화된 구리 격자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 격자 (minecraft:waxed_oxidized_copper_grate) 1개. 재료(배치 순서 무관): 산화된 구리 격자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 격자",
       "Waxed Oxidized Copper Grate",
@@ -1129,7 +1129,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 랜턴 (minecraft:waxed_oxidized_copper_lantern) 1개. 재료(배치 순서 무관): 산화된 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 랜턴 (minecraft:waxed_oxidized_copper_lantern) 1개. 재료(배치 순서 무관): 산화된 구리 랜턴 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 랜턴",
       "Waxed Oxidized Copper Lantern",
@@ -1148,7 +1148,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 다락문 (minecraft:waxed_oxidized_copper_trapdoor) 1개. 재료(배치 순서 무관): 산화된 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 구리 다락문 (minecraft:waxed_oxidized_copper_trapdoor) 1개. 재료(배치 순서 무관): 산화된 구리 다락문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 구리 다락문",
       "Waxed Oxidized Copper Trapdoor",
@@ -1186,7 +1186,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 (minecraft:waxed_oxidized_cut_copper) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 (minecraft:waxed_oxidized_cut_copper) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 깎인 구리",
       "Waxed Oxidized Cut Copper",
@@ -1243,7 +1243,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 반 블록 (minecraft:waxed_oxidized_cut_copper_slab) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 반 블록 (minecraft:waxed_oxidized_cut_copper_slab) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 반 블록 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 깎인 구리 반 블록",
       "Waxed Oxidized Cut Copper Slab",
@@ -1319,7 +1319,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 계단 (minecraft:waxed_oxidized_cut_copper_stairs) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 깎인 구리 계단 (minecraft:waxed_oxidized_cut_copper_stairs) 1개. 재료(배치 순서 무관): 산화된 깎인 구리 계단 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 깎인 구리 계단",
       "Waxed Oxidized Cut Copper Stairs",
@@ -1376,7 +1376,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 피뢰침 (minecraft:waxed_oxidized_lightning_rod) 1개. 재료(배치 순서 무관): 산화된 피뢰침 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_oxidized_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 산화된 피뢰침 (minecraft:waxed_oxidized_lightning_rod) 1개. 재료(배치 순서 무관): 산화된 피뢰침 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 산화된 피뢰침",
       "Waxed Oxidized Lightning Rod",
@@ -1414,7 +1414,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 조각된 구리 (minecraft:waxed_weathered_chiseled_copper) 1개. 재료(배치 순서 무관): 녹슨 조각된 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_chiseled_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 조각된 구리 (minecraft:waxed_weathered_chiseled_copper) 1개. 재료(배치 순서 무관): 녹슨 조각된 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 조각된 구리",
       "Waxed Weathered Chiseled Copper",
@@ -1471,7 +1471,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 창살 (minecraft:waxed_weathered_copper_bars) 1개. 재료(배치 순서 무관): 녹슨 구리 창살 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_bars_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 창살 (minecraft:waxed_weathered_copper_bars) 1개. 재료(배치 순서 무관): 녹슨 구리 창살 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 창살",
       "Waxed Weathered Copper Bars",
@@ -1509,7 +1509,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 전구 (minecraft:waxed_weathered_copper_bulb) 1개. 재료(배치 순서 무관): 녹슨 구리 전구 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_bulb_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 전구 (minecraft:waxed_weathered_copper_bulb) 1개. 재료(배치 순서 무관): 녹슨 구리 전구 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 전구",
       "Waxed Weathered Copper Bulb",
@@ -1528,7 +1528,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 사슬 (minecraft:waxed_weathered_copper_chain) 1개. 재료(배치 순서 무관): 녹슨 구리 사슬 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_chain_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 사슬 (minecraft:waxed_weathered_copper_chain) 1개. 재료(배치 순서 무관): 녹슨 구리 사슬 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 사슬",
       "Waxed Weathered Copper Chain",
@@ -1547,7 +1547,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 상자 (minecraft:waxed_weathered_copper_chest) 1개. 재료(배치 순서 무관): 녹슨 구리 상자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_chest_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 상자 (minecraft:waxed_weathered_copper_chest) 1개. 재료(배치 순서 무관): 녹슨 구리 상자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 상자",
       "Waxed Weathered Copper Chest",
@@ -1566,7 +1566,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 문 (minecraft:waxed_weathered_copper_door) 1개. 재료(배치 순서 무관): 녹슨 구리 문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_door_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 문 (minecraft:waxed_weathered_copper_door) 1개. 재료(배치 순서 무관): 녹슨 구리 문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 문",
       "Waxed Weathered Copper Door",
@@ -1585,7 +1585,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 (minecraft:waxed_weathered_copper) 1개. 재료(배치 순서 무관): 녹슨 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 (minecraft:waxed_weathered_copper) 1개. 재료(배치 순서 무관): 녹슨 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리",
       "Waxed Weathered Copper",
@@ -1604,7 +1604,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 골렘 동상 (minecraft:waxed_weathered_copper_golem_statue) 1개. 재료(배치 순서 무관): 녹슨 구리 골렘 동상 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_golem_statue_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 골렘 동상 (minecraft:waxed_weathered_copper_golem_statue) 1개. 재료(배치 순서 무관): 녹슨 구리 골렘 동상 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 골렘 동상",
       "Waxed Weathered Copper Golem Statue",
@@ -1642,7 +1642,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 격자 (minecraft:waxed_weathered_copper_grate) 1개. 재료(배치 순서 무관): 녹슨 구리 격자 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_grate_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 격자 (minecraft:waxed_weathered_copper_grate) 1개. 재료(배치 순서 무관): 녹슨 구리 격자 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 격자",
       "Waxed Weathered Copper Grate",
@@ -1680,7 +1680,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 랜턴 (minecraft:waxed_weathered_copper_lantern) 1개. 재료(배치 순서 무관): 녹슨 구리 랜턴 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_lantern_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 랜턴 (minecraft:waxed_weathered_copper_lantern) 1개. 재료(배치 순서 무관): 녹슨 구리 랜턴 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 랜턴",
       "Waxed Weathered Copper Lantern",
@@ -1699,7 +1699,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 다락문 (minecraft:waxed_weathered_copper_trapdoor) 1개. 재료(배치 순서 무관): 녹슨 구리 다락문 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_copper_trapdoor_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 구리 다락문 (minecraft:waxed_weathered_copper_trapdoor) 1개. 재료(배치 순서 무관): 녹슨 구리 다락문 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 구리 다락문",
       "Waxed Weathered Copper Trapdoor",
@@ -1737,7 +1737,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 (minecraft:waxed_weathered_cut_copper) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 (minecraft:waxed_weathered_cut_copper) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 깎인 구리",
       "Waxed Weathered Cut Copper",
@@ -1794,7 +1794,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 반 블록 (minecraft:waxed_weathered_cut_copper_slab) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 반 블록 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_slab_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 반 블록 (minecraft:waxed_weathered_cut_copper_slab) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 반 블록 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 깎인 구리 반 블록",
       "Waxed Weathered Cut Copper Slab",
@@ -1870,7 +1870,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 계단 (minecraft:waxed_weathered_cut_copper_stairs) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 계단 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_cut_copper_stairs_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 깎인 구리 계단 (minecraft:waxed_weathered_cut_copper_stairs) 1개. 재료(배치 순서 무관): 녹슨 깎인 구리 계단 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 깎인 구리 계단",
       "Waxed Weathered Cut Copper Stairs",

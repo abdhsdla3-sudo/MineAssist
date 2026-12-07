@@ -255,7 +255,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 ender_eye. 유형: 순서 없는 제작. 결과: 엔더의 눈 (minecraft:ender_eye) 1개. 재료(배치 순서 무관): 엔더 진주 1개; 블레이즈 가루 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 ender_eye. 유형: 순서 없는 제작. 결과: 엔더의 눈 (minecraft:ender_eye) 1개. 재료(배치 순서 무관): 엔더 진주 1개; 블레이즈 가루 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "엔더의 눈",
       "Eye of Ender",
@@ -579,7 +579,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 fermented_spider_eye. 유형: 순서 없는 제작. 결과: 발효된 거미 눈 (minecraft:fermented_spider_eye) 1개. 재료(배치 순서 무관): 거미 눈 1개; 갈색 버섯 1개; 설탕 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 fermented_spider_eye. 유형: 순서 없는 제작. 결과: 발효된 거미 눈 (minecraft:fermented_spider_eye) 1개. 재료(배치 순서 무관): 거미 눈 1개; 갈색 버섯 1개; 설탕 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "발효된 거미 눈",
       "Fermented Spider Eye",
@@ -598,7 +598,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 field_masoned_banner_pattern. 유형: 순서 없는 제작. 결과: 벽돌 현수막 무늬 (minecraft:field_masoned_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 벽돌 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 field_masoned_banner_pattern. 유형: 순서 없는 제작. 결과: 벽돌 현수막 무늬 (minecraft:field_masoned_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 벽돌 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "벽돌 현수막 무늬",
       "Field Masoned Banner Pattern",
@@ -617,7 +617,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 fire_charge. 유형: 순서 없는 제작. 결과: 화염구 (minecraft:fire_charge) 3개. 재료(배치 순서 무관): 화약 1개; 블레이즈 가루 1개; 석탄 또는 숯 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 fire_charge. 유형: 순서 없는 제작. 결과: 화염구 (minecraft:fire_charge) 3개. 재료(배치 순서 무관): 화약 1개; 블레이즈 가루 1개; 석탄 또는 숯 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "화염구",
       "Fire Charge",
@@ -656,7 +656,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 firework_rocket_simple. 유형: 순서 없는 제작. 결과: 폭죽 로켓 (minecraft:firework_rocket) 3개. 재료(배치 순서 무관): 화약 1개; 종이 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 firework_rocket_simple. 유형: 순서 없는 제작. 결과: 폭죽 로켓 (minecraft:firework_rocket) 3개. 재료(배치 순서 무관): 화약 1개; 종이 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "폭죽 로켓",
       "Firework Rocket",
@@ -751,7 +751,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 flint_and_steel. 유형: 순서 없는 제작. 결과: 부싯돌과 부시 (minecraft:flint_and_steel) 1개. 재료(배치 순서 무관): 철 주괴 1개; 부싯돌 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 flint_and_steel. 유형: 순서 없는 제작. 결과: 부싯돌과 부시 (minecraft:flint_and_steel) 1개. 재료(배치 순서 무관): 철 주괴 1개; 부싯돌 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "부싯돌과 부시",
       "Flint and Steel",
@@ -809,7 +809,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 flower_banner_pattern. 유형: 순서 없는 제작. 결과: 현수막 무늬 (minecraft:flower_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 데이지 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 flower_banner_pattern. 유형: 순서 없는 제작. 결과: 현수막 무늬 (minecraft:flower_banner_pattern) 1개. 재료(배치 순서 무관): 종이 1개; 데이지 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "현수막 무늬",
       "Banner Pattern",
@@ -866,7 +866,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 furnace_minecart. 유형: 순서 없는 제작. 결과: 화로가 실린 광산 수레 (minecraft:furnace_minecart) 1개. 재료(배치 순서 무관): 화로 1개; 광산 수레 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 furnace_minecart. 유형: 순서 없는 제작. 결과: 화로가 실린 광산 수레 (minecraft:furnace_minecart) 1개. 재료(배치 순서 무관): 화로 1개; 광산 수레 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "화로가 실린 광산 수레",
       "Minecart with Furnace",
@@ -961,7 +961,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 glow_item_frame. 유형: 순서 없는 제작. 결과: 발광 아이템 액자 (minecraft:glow_item_frame) 1개. 재료(배치 순서 무관): 아이템 액자 1개; 발광 먹물 주머니 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 glow_item_frame. 유형: 순서 없는 제작. 결과: 발광 아이템 액자 (minecraft:glow_item_frame) 1개. 재료(배치 순서 무관): 아이템 액자 1개; 발광 먹물 주머니 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "발광 아이템 액자",
       "Glow Item Frame",
@@ -1094,7 +1094,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 gold_ingot_from_gold_block. 유형: 순서 없는 제작. 결과: 금 주괴 (minecraft:gold_ingot) 9개. 재료(배치 순서 무관): 금 블록 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 gold_ingot_from_gold_block. 유형: 순서 없는 제작. 결과: 금 주괴 (minecraft:gold_ingot) 9개. 재료(배치 순서 무관): 금 블록 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "금 주괴",
       "Gold Ingot",
@@ -1208,7 +1208,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 gold_nugget. 유형: 순서 없는 제작. 결과: 금 조각 (minecraft:gold_nugget) 9개. 재료(배치 순서 무관): 금 주괴 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 gold_nugget. 유형: 순서 없는 제작. 결과: 금 조각 (minecraft:gold_nugget) 9개. 재료(배치 순서 무관): 금 주괴 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "금 조각",
       "Gold Nugget",
@@ -1474,7 +1474,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 granite. 유형: 순서 없는 제작. 결과: 화강암 (minecraft:granite) 1개. 재료(배치 순서 무관): 섬록암 1개; 네더 석영 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 granite. 유형: 순서 없는 제작. 결과: 화강암 (minecraft:granite) 1개. 재료(배치 순서 무관): 섬록암 1개; 네더 석영 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "화강암",
       "Granite",
@@ -1666,7 +1666,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 gray_candle. 유형: 순서 없는 제작. 결과: 회색 초 (minecraft:gray_candle) 1개. 재료(배치 순서 무관): 초 1개; 회색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 gray_candle. 유형: 순서 없는 제작. 결과: 회색 초 (minecraft:gray_candle) 1개. 재료(배치 순서 무관): 초 1개; 회색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "회색 초",
       "Gray Candle",
@@ -1725,7 +1725,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 gray_dye. 유형: 순서 없는 제작. 결과: 회색 염료 (minecraft:gray_dye) 2개. 재료(배치 순서 무관): 검은색 염료 1개; 하얀색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 gray_dye. 유형: 순서 없는 제작. 결과: 회색 염료 (minecraft:gray_dye) 2개. 재료(배치 순서 무관): 검은색 염료 1개; 하얀색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "회색 염료",
       "Gray Dye",
@@ -1744,7 +1744,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 gray_dye_from_closed_eyeblossom. 유형: 순서 없는 제작. 결과: 회색 염료 (minecraft:gray_dye) 1개. 재료(배치 순서 무관): 감은 눈망울꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 gray_dye_from_closed_eyeblossom. 유형: 순서 없는 제작. 결과: 회색 염료 (minecraft:gray_dye) 1개. 재료(배치 순서 무관): 감은 눈망울꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "회색 염료",
       "Gray Dye",

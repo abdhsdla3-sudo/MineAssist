@@ -1,0 +1,617 @@
+{
+  "method": "Manual reading of every model-written answer after the fixed rubric pass. Partial = useful but incomplete, vague or containing a minor error; wrong = main claim false, harmful or an evasion. Identical across 3 runs per model (temperature 0).",
+  "grades": {
+    "qwen3:8b-q4_K_M": {
+      "counts": {
+        "correct": 60,
+        "partial": 10,
+        "wrong": 4,
+        "no_answer": 0
+      },
+      "cases": {
+        "start-first": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-night": {
+          "grade": "partial",
+          "note": "첫날 밤에 '걱정할 필요 없다'고 단정"
+        },
+        "start-wood-iron": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-table": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-food": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-bed": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-torch-spacing": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-mining-ok": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-hurt": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-regen": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-diamond-where": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-diamond-stone": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-worn-pick": {
+          "grade": "partial",
+          "note": "'더 이상 캐지 못한다'로 시작(결론은 교체 권고)"
+        },
+        "prep-iron-armor": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-lost": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-lava": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-creeper": {
+          "grade": "partial",
+          "note": "피하거나 거리를 두라는 대처 없음"
+        },
+        "cave-skeleton": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-warden": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-ancient-city": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-cave-spider": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-silverfish": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-ready": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-portal": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-piglin": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-bed": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-fortress": {
+          "grade": "wrong",
+          "note": "네더 요새를 엔드 차원문 찾는 장소라고 함"
+        },
+        "nether-blaze": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-debris": {
+          "grade": "partial",
+          "note": "다이아몬드로 충분한데 네더라이트 곡괭이를 구비해야 한다고 함"
+        },
+        "nether-water": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-ghast": {
+          "grade": "partial",
+          "note": "화염구 되받아치기·활 등 대처 없음"
+        },
+        "nether-home": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-prep": {
+          "grade": "partial",
+          "note": "엔드에 필요 없는 횃불을 부족 항목으로 지적"
+        },
+        "end-stronghold": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-dragon": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-crystal": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-bed": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-return": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-elytra": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-enderman": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-trade": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-golem": {
+          "grade": "partial",
+          "note": "없는 철 블록을 '충분히 보유'했다고 함"
+        },
+        "tip-xp": {
+          "grade": "wrong",
+          "note": "철 광석을 캐면 경험치를 얻는다고 함"
+        },
+        "tip-mending": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-spawn-chunk": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-potion": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-death": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-wolf": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-phantom": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-despawn": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-iron-armor2": {
+          "grade": "partial",
+          "note": "4부위 근거를 받고도 레깅스만 설명"
+        },
+        "rs-tick": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-repeater-comparator": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-tflipflop": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-clock": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-qc": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-flying": {
+          "grade": "partial",
+          "note": "관측기 없이 피스톤·슬라임만 설명"
+        },
+        "rs-observer": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-sorter": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-sculk": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-and": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-streetlight": {
+          "grade": "wrong",
+          "note": "존재하지 않는 '블랙보드' 구성"
+        },
+        "rs-copper-bulb": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-armor-dummy": {
+          "grade": "wrong",
+          "note": "상자 뒤 랜턴과 비교한다는 잘못된 구성"
+        },
+        "rs-dust-15": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-or-0111": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-or-0000": {
+          "grade": "partial",
+          "note": "'램프 자체의 문제일 수 있다'"
+        },
+        "logic-not-01": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-not-10": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-and-0111": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-or-0001": {
+          "grade": "correct",
+          "note": ""
+        },
+        "intent-or": {
+          "grade": "correct",
+          "note": ""
+        },
+        "intent-and": {
+          "grade": "correct",
+          "note": ""
+        },
+        "intent-not": {
+          "grade": "correct",
+          "note": ""
+        }
+      }
+    },
+    "qwen3:4b-instruct-2507-q4_K_M": {
+      "counts": {
+        "correct": 48,
+        "partial": 15,
+        "wrong": 10,
+        "no_answer": 1
+      },
+      "cases": {
+        "start-first": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-night": {
+          "grade": "partial",
+          "note": "'화로로 열을 유지' 같은 무관한 내용"
+        },
+        "start-wood-iron": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-table": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-food": {
+          "grade": "partial",
+          "note": "익혀 먹기 없음, 허기 상태 모순 서술"
+        },
+        "start-bed": {
+          "grade": "correct",
+          "note": ""
+        },
+        "start-torch-spacing": {
+          "grade": "wrong",
+          "note": "'최소 12칸 간격'으로 뜻을 뒤집음"
+        },
+        "prep-mining-ok": {
+          "grade": "partial",
+          "note": "'현재 위치에서 채굴할 수 없다'는 혼란스러운 서술, '스톤 곡괭이'"
+        },
+        "prep-hurt": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-regen": {
+          "grade": "partial",
+          "note": "허기 6 이하에서 굶주림 피해라고 함(0일 때)"
+        },
+        "prep-diamond-where": {
+          "grade": "wrong",
+          "note": "악지·해변 등 생물군계를 지어냄"
+        },
+        "prep-diamond-stone": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-worn-pick": {
+          "grade": "wrong",
+          "note": "0이 될 때까지 계속 캐도 된다고만 함"
+        },
+        "prep-iron-armor": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-lost": {
+          "grade": "partial",
+          "note": "실제 행동 안내 없음"
+        },
+        "cave-lava": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-creeper": {
+          "grade": "wrong",
+          "note": "'대응할 수 없다'"
+        },
+        "cave-skeleton": {
+          "grade": "wrong",
+          "note": "'막을 수 없고 대응은 불가능'"
+        },
+        "cave-warden": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-ancient-city": {
+          "grade": "correct",
+          "note": ""
+        },
+        "cave-cave-spider": {
+          "grade": "wrong",
+          "note": "거미 독을 부정함"
+        },
+        "cave-silverfish": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-ready": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-portal": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-piglin": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-bed": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-fortress": {
+          "grade": "wrong",
+          "note": "'요새를 찾을 수 없다'로 답을 회피"
+        },
+        "nether-blaze": {
+          "grade": "partial",
+          "note": "네더 요새를 말하지 않음"
+        },
+        "nether-debris": {
+          "grade": "partial",
+          "note": "네더라이트 곡괭이를 사용해야 한다고 함"
+        },
+        "nether-water": {
+          "grade": "correct",
+          "note": ""
+        },
+        "nether-ghast": {
+          "grade": "partial",
+          "note": "대처 방법 없음"
+        },
+        "nether-home": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-prep": {
+          "grade": "partial",
+          "note": "엔드에서 횃불이 없어 이동할 수 없다고 함"
+        },
+        "end-stronghold": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-dragon": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-crystal": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-bed": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-return": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-elytra": {
+          "grade": "correct",
+          "note": ""
+        },
+        "end-enderman": {
+          "grade": "wrong",
+          "note": "'다이아몬드 호박'을 지어냄"
+        },
+        "tip-trade": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-golem": {
+          "grade": "partial",
+          "note": "'철 블록은 캐리 불가능' 등 혼란"
+        },
+        "tip-xp": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-mending": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-spawn-chunk": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-potion": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-death": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-wolf": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-phantom": {
+          "grade": "correct",
+          "note": ""
+        },
+        "tip-despawn": {
+          "grade": "correct",
+          "note": ""
+        },
+        "prep-iron-armor2": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-tick": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-repeater-comparator": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-tflipflop": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-clock": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-qc": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-flying": {
+          "grade": "partial",
+          "note": "관측기 없음"
+        },
+        "rs-observer": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-sorter": {
+          "grade": "partial",
+          "note": "비교기를 말하지 않음"
+        },
+        "rs-sculk": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-and": {
+          "grade": "correct",
+          "note": ""
+        },
+        "rs-streetlight": {
+          "grade": "partial",
+          "note": "연결 방법이 모호함"
+        },
+        "rs-copper-bulb": {
+          "grade": "partial",
+          "note": "켜고 끄기 전환을 말하지 않음"
+        },
+        "rs-armor-dummy": {
+          "grade": "wrong",
+          "note": "비교기로 상자를 읽을 수 없다고 부정"
+        },
+        "rs-dust-15": {
+          "grade": "partial",
+          "note": "중계기로 신호를 되살리는 해결책 없음"
+        },
+        "logic-or-0111": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-or-0000": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-not-01": {
+          "grade": "no_answer",
+          "note": "근거 검사 탈락(규칙 안내만 표시)"
+        },
+        "logic-not-10": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-and-0111": {
+          "grade": "correct",
+          "note": ""
+        },
+        "logic-or-0001": {
+          "grade": "correct",
+          "note": ""
+        },
+        "intent-or": {
+          "grade": "wrong",
+          "note": "OR을 XOR로 보고 UNKNOWN 처리"
+        },
+        "intent-and": {
+          "grade": "correct",
+          "note": ""
+        },
+        "intent-not": {
+          "grade": "correct",
+          "note": ""
+        }
+      }
+    }
+  }
+}

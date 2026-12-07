@@ -55,6 +55,14 @@ class RecipeKnowledgeTest(unittest.TestCase):
         self.assertEqual("dynamic_notice", special["result_kind"])
         self.assertIn("확정하지", special["text"])
 
+    def test_shapeless_recipes_state_whether_inventory_grid_fits(self):
+        for count in (1, 4, 5):
+            row = builder.recipe_document("data/minecraft/recipe/example.json", {
+                "type": "minecraft:crafting_shapeless", "ingredients": ["minecraft:oak_log"] * count,
+                "result": {"id": "minecraft:oak_planks", "count": 4}}, {}, {})
+            self.assertIn("2×2" if count <= 4 else "3×3", row["text"])
+            self.assertNotIn("3×3" if count <= 4 else "2×2", row["text"])
+
     def test_nested_item_tags_use_actual_members_and_reject_cycles(self):
         tags = builder.resolve_item_tags({"minecraft:material": {"values": ["#minecraft:metal"]},
                                           "minecraft:metal": {"values": ["minecraft:copper_ingot"]}})
@@ -81,12 +89,13 @@ class RecipeKnowledgeTest(unittest.TestCase):
         missing = generate_response(request("네더라이트 창 제작법"), retriever, provider, llm_enabled=True)
         self.assertEqual(0, provider.calls)
         self.assertEqual("unavailable", missing.llm_status)
-        self.assertTrue(any("제작법 근거" in text for text in missing.limitations))
+        self.assertTrue(any("제작법을 찾지 못해서" in text for text in missing.limitations))
         known = generate_response(request("호퍼 제작법"), retriever, provider, llm_enabled=True)
         self.assertEqual(1, provider.calls)
         self.assertIn("채굴·제련하는 과정", provider.system)
         self.assertIn("철 주괴 5개", provider.prompt["assessment"]["summary"])
-        self.assertIn("결과: 호퍼", known.answer.split("AI 설명:")[0])
+        self.assertEqual("generated", known.llm_status)
+        self.assertIn("호퍼는 제작대(3×3)에서", provider.prompt["assessment"]["summary"])
 
     def test_version_or_language_hash_mismatch_cannot_write_output(self):
         with TemporaryDirectory() as temporary:

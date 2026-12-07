@@ -74,6 +74,8 @@ def recipe_document(resource: str, recipe: dict, korean: dict, english: dict, ta
             parts.append("재료(배치 순서 무관): " + "; ".join(f"{name} {count}개" for name, count in counts.items()) + ".")
             if len(recipe["ingredients"]) > 4:
                 parts.append("재료 칸 수 때문에 3×3 작업대가 필요합니다.")
+            else:
+                parts.append("인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다.")
         elif kind == "crafting_transmute":
             parts.append("입력: " + ingredient(recipe["input"], korean, tags) + "; 추가 재료: " + ingredient(recipe["material"], korean, tags) + ". 부가 데이터 보존은 게임 제작 판정을 따릅니다.")
         elif kind == "smithing_transform":

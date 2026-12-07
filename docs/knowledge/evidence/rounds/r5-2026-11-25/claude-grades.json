@@ -1,0 +1,355 @@
+{
+ "grader": "Claude 채점(AI 평가)",
+ "round": "r5-2026-11-25",
+ "codes": {
+  "O": "정답",
+  "P": "부분",
+  "X": "오답",
+  "M": "모름(검색 실패 또는 고르지 못함)"
+ },
+ "grades": {
+  "qb-121/v0": {
+   "pick": "O",
+   "cited": "P",
+   "none": "O"
+  },
+  "qb-121/v1": {
+   "pick": "O",
+   "cited": "P",
+   "none": "O"
+  },
+  "qb-122/v0": {
+   "pick": "P",
+   "cited": "P",
+   "none": "P"
+  },
+  "qb-122/v1": {
+   "pick": "P",
+   "cited": "P",
+   "none": "P"
+  },
+  "qb-123/v0": {
+   "pick": "P",
+   "cited": "X",
+   "none": "P"
+  },
+  "qb-123/v1": {
+   "pick": "M",
+   "cited": "X",
+   "none": "X"
+  },
+  "qb-124/v0": {
+   "pick": "M",
+   "cited": "M",
+   "none": "M"
+  },
+  "qb-124/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-125/v0": {
+   "pick": "O",
+   "cited": "P",
+   "none": "O"
+  },
+  "qb-125/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-126/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-126/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-127/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-127/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-128/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-128/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-129/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-129/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-130/v0": {
+   "pick": "M",
+   "cited": "M",
+   "none": "M"
+  },
+  "qb-130/v1": {
+   "pick": "O",
+   "cited": "P",
+   "none": "O"
+  },
+  "qb-131/v0": {
+   "pick": "O",
+   "cited": "P",
+   "none": "P"
+  },
+  "qb-131/v1": {
+   "pick": "P",
+   "cited": "X",
+   "none": "P"
+  },
+  "qb-132/v0": {
+   "pick": "O",
+   "cited": "P",
+   "none": "X"
+  },
+  "qb-132/v1": {
+   "pick": "O",
+   "cited": "P",
+   "none": "O"
+  },
+  "qb-133/v0": {
+   "pick": "M",
+   "cited": "M",
+   "none": "M"
+  },
+  "qb-133/v1": {
+   "pick": "O",
+   "cited": "X",
+   "none": "O"
+  },
+  "qb-134/v0": {
+   "pick": "P",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-134/v1": {
+   "pick": "O",
+   "cited": "X",
+   "none": "O"
+  },
+  "qb-135/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-135/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-136/v0": {
+   "pick": "P",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-136/v1": {
+   "pick": "O",
+   "cited": "X",
+   "none": "O"
+  },
+  "qb-137/v0": {
+   "pick": "M",
+   "cited": "M",
+   "none": "M"
+  },
+  "qb-137/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-138/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "P"
+  },
+  "qb-138/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "P"
+  },
+  "qb-139/v0": {
+   "pick": "P",
+   "cited": "X",
+   "none": "P"
+  },
+  "qb-139/v1": {
+   "pick": "M",
+   "cited": "X",
+   "none": "P"
+  },
+  "qb-140/v0": {
+   "pick": "O",
+   "cited": "P",
+   "none": "O"
+  },
+  "qb-140/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "P"
+  },
+  "qb-141/v0": {
+   "pick": "M",
+   "cited": "X",
+   "none": "P"
+  },
+  "qb-141/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "P"
+  },
+  "qb-142/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-142/v1": {
+   "pick": "M",
+   "cited": "M",
+   "none": "M"
+  },
+  "qb-143/v0": {
+   "pick": "O",
+   "cited": "P",
+   "none": "O"
+  },
+  "qb-143/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-144/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-144/v1": {
+   "pick": "O",
+   "cited": "X",
+   "none": "O"
+  },
+  "qb-145/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-145/v1": {
+   "pick": "O",
+   "cited": "X",
+   "none": "O"
+  },
+  "qb-146/v0": {
+   "pick": "O",
+   "cited": "P",
+   "none": "P"
+  },
+  "qb-146/v1": {
+   "pick": "P",
+   "cited": "X",
+   "none": "P"
+  },
+  "qb-147/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-147/v1": {
+   "pick": "M",
+   "cited": "M",
+   "none": "M"
+  },
+  "qb-148/v0": {
+   "pick": "P",
+   "cited": "O",
+   "none": "P"
+  },
+  "qb-148/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "P"
+  },
+  "qb-149/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-149/v1": {
+   "pick": "O",
+   "cited": "X",
+   "none": "O"
+  },
+  "qb-150/v0": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  },
+  "qb-150/v1": {
+   "pick": "O",
+   "cited": "O",
+   "none": "O"
+  }
+ },
+ "totals": {
+  "pick": {
+   "O": 42,
+   "P": 9,
+   "X": 0,
+   "M": 9
+  },
+  "cited": {
+   "O": 29,
+   "P": 12,
+   "X": 13,
+   "M": 6
+  },
+  "none": {
+   "O": 36,
+   "P": 16,
+   "X": 2,
+   "M": 6
+  }
+ },
+ "excluded": {
+  "qb-143/v0": "측정 뒤 158개 회귀 질문과 같은 문장임을 알아 처음 보는 질문에서 뺌"
+ },
+ "totals_fresh": {
+  "pick": {
+   "O": 41,
+   "P": 9,
+   "X": 0,
+   "M": 9
+  },
+  "cited": {
+   "O": 28,
+   "P": 12,
+   "X": 13,
+   "M": 6
+  },
+  "none": {
+   "O": 35,
+   "P": 16,
+   "X": 2,
+   "M": 6
+  }
+ }
+}

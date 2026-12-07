@@ -9,25 +9,25 @@ def describe_supplies(player: PlayerSnapshot, question: str = "") -> tuple[str, 
     supplies = player.supplies
     suggestions = []
     if player.health <= player.max_health / 2:
-        suggestions.append("현재 체력이 절반 이하입니다. 이동 전에 회복 가능 여부부터 확인하세요.")
+        suggestions.append("체력이 절반 이하예요. 움직이기 전에 먼저 회복할 방법부터 챙겨 주세요.")
     if supplies is None:
-        return "", tuple(suggestions) + ("탐험 전 음식, 도구와 조명 보유 상태를 확인하세요.",), "이전 스냅샷에는 휴대품 속성 정보가 없어 음식·도구 보유 여부를 판정하지 않았습니다."
+        return "", tuple(suggestions) + ("탐험 전에 음식, 도구, 조명을 챙겼는지 확인해 주세요.",), "이전 버전 모드에서 보낸 정보라 음식·도구를 갖고 있는지는 확인하지 못했어요."
     summary = (
-        f" 소모형 음식 {supplies.consumable_food_count}개, 사용 가능한 곡괭이 {supplies.usable_pickaxe_count}개, "
-        f"횃불·영혼 횃불 {supplies.torch_count}개를 확인했습니다."
+        f" 가방을 보니 먹을 음식 {supplies.consumable_food_count}개, 쓸 수 있는 곡괭이 {supplies.usable_pickaxe_count}개, "
+        f"횃불 {supplies.torch_count}개가 있어요."
     )
     missing = []
     if supplies.consumable_food_count == 0:
-        missing.append("소모형 음식")
+        missing.append("먹을 음식")
     if supplies.usable_pickaxe_count == 0:
-        missing.append("사용 가능한 곡괭이")
+        missing.append("쓸 수 있는 곡괭이")
     # Torches are an Overworld/cave need; in an End trip the missing-torch notice misled models
     # into saying torches protect against endermen.
     if supplies.torch_count == 0 and not re.search(r"엔드|엔더 ?드래곤|end", question.casefold()):
         missing.append("횃불")
     if missing:
-        suggestions.append("이번 휴대품 확인에서 " + ", ".join(missing) + "을 찾지 못했습니다. 필요에 맞춰 준비하세요.")
+        suggestions.append("가방에 " + ", ".join(missing) + "이 보이지 않아요. 가는 곳에 맞춰 챙겨 주세요.")
     if supplies.has_low_durability_pickaxe:
-        suggestions.append("내구도가 10% 이하인 곡괭이가 있습니다. 수리나 예비 도구를 검토하세요.")
-    limitation = "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다."
+        suggestions.append("내구도가 10% 이하인 곡괭이가 있어요. 수리하거나 예비 곡괭이를 챙겨 주세요.")
+    limitation = "음식의 부작용, 곡괭이 등급, 다른 조명과 주변 위험까지는 보지 않았어요. 개수만으로 안전하다고 말할 수는 없어요."
     return summary, tuple(suggestions), limitation

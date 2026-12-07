@@ -27,7 +27,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 피뢰침 (minecraft:waxed_weathered_lightning_rod) 1개. 재료(배치 순서 무관): 녹슨 피뢰침 1개; 벌집 조각 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 waxed_weathered_lightning_rod_from_honeycomb. 유형: 순서 없는 제작. 결과: 밀랍칠한 녹슨 피뢰침 (minecraft:waxed_weathered_lightning_rod) 1개. 재료(배치 순서 무관): 녹슨 피뢰침 1개; 벌집 조각 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀랍칠한 녹슨 피뢰침",
       "Waxed Weathered Lightning Rod",
@@ -351,7 +351,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 wheat. 유형: 순서 없는 제작. 결과: 밀 (minecraft:wheat) 9개. 재료(배치 순서 무관): 건초 더미 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 wheat. 유형: 순서 없는 제작. 결과: 밀 (minecraft:wheat) 9개. 재료(배치 순서 무관): 건초 더미 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "밀",
       "Wheat",
@@ -429,7 +429,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 white_candle. 유형: 순서 없는 제작. 결과: 하얀색 초 (minecraft:white_candle) 1개. 재료(배치 순서 무관): 초 1개; 하얀색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 white_candle. 유형: 순서 없는 제작. 결과: 하얀색 초 (minecraft:white_candle) 1개. 재료(배치 순서 무관): 초 1개; 하얀색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "하얀색 초",
       "White Candle",
@@ -488,7 +488,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 white_dye. 유형: 순서 없는 제작. 결과: 하얀색 염료 (minecraft:white_dye) 1개. 재료(배치 순서 무관): 뼛가루 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 white_dye. 유형: 순서 없는 제작. 결과: 하얀색 염료 (minecraft:white_dye) 1개. 재료(배치 순서 무관): 뼛가루 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "하얀색 염료",
       "White Dye",
@@ -507,7 +507,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 white_dye_from_lily_of_the_valley. 유형: 순서 없는 제작. 결과: 하얀색 염료 (minecraft:white_dye) 1개. 재료(배치 순서 무관): 은방울꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 white_dye_from_lily_of_the_valley. 유형: 순서 없는 제작. 결과: 하얀색 염료 (minecraft:white_dye) 1개. 재료(배치 순서 무관): 은방울꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "하얀색 염료",
       "White Dye",
@@ -719,7 +719,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 wind_charge. 유형: 순서 없는 제작. 결과: 돌풍구 (minecraft:wind_charge) 4개. 재료(배치 순서 무관): 브리즈 막대기 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 wind_charge. 유형: 순서 없는 제작. 결과: 돌풍구 (minecraft:wind_charge) 4개. 재료(배치 순서 무관): 브리즈 막대기 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "돌풍구",
       "Wind Charge",
@@ -852,7 +852,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 writable_book. 유형: 순서 없는 제작. 결과: 책과 깃펜 (minecraft:writable_book) 1개. 재료(배치 순서 무관): 책 1개; 먹물 주머니 1개; 깃털 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 writable_book. 유형: 순서 없는 제작. 결과: 책과 깃펜 (minecraft:writable_book) 1개. 재료(배치 순서 무관): 책 1개; 먹물 주머니 1개; 깃털 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "책과 깃펜",
       "Book and Quill",
@@ -930,7 +930,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_candle. 유형: 순서 없는 제작. 결과: 노란색 초 (minecraft:yellow_candle) 1개. 재료(배치 순서 무관): 초 1개; 노란색 염료 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_candle. 유형: 순서 없는 제작. 결과: 노란색 초 (minecraft:yellow_candle) 1개. 재료(배치 순서 무관): 초 1개; 노란색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "노란색 초",
       "Yellow Candle",
@@ -989,7 +989,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_dye_from_dandelion. 유형: 순서 없는 제작. 결과: 노란색 염료 (minecraft:yellow_dye) 1개. 재료(배치 순서 무관): 민들레 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_dye_from_dandelion. 유형: 순서 없는 제작. 결과: 노란색 염료 (minecraft:yellow_dye) 1개. 재료(배치 순서 무관): 민들레 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "노란색 염료",
       "Yellow Dye",
@@ -1008,7 +1008,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_dye_from_sunflower. 유형: 순서 없는 제작. 결과: 노란색 염료 (minecraft:yellow_dye) 2개. 재료(배치 순서 무관): 해바라기 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_dye_from_sunflower. 유형: 순서 없는 제작. 결과: 노란색 염료 (minecraft:yellow_dye) 2개. 재료(배치 순서 무관): 해바라기 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "노란색 염료",
       "Yellow Dye",
@@ -1027,7 +1027,7 @@
     "mechanic": "recipe_crafting_shapeless",
     "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
     "verified_on": "2026-11-19",
-    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_dye_from_wildflowers. 유형: 순서 없는 제작. 결과: 노란색 염료 (minecraft:yellow_dye) 1개. 재료(배치 순서 무관): 들꽃 1개. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "text": "Minecraft Java 1.21.10 원본 제작법 yellow_dye_from_wildflowers. 유형: 순서 없는 제작. 결과: 노란색 염료 (minecraft:yellow_dye) 1개. 재료(배치 순서 무관): 들꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
     "keywords": [
       "노란색 염료",
       "Yellow Dye",

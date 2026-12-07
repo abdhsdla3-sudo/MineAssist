@@ -1,0 +1,1894 @@
+{
+ "round": "r5-2026-11-25",
+ "model": "qwen3:8b-q4_K_M",
+ "answerFormat": "none",
+ "queryRewrite": "off",
+ "temperature": 0.0,
+ "repeat": 1,
+ "variants": 2,
+ "results": [
+  {
+   "questionId": "qb-121",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-121/v0/s0",
+   "area": "생존",
+   "question": "첫날 밤은 어떻게 넘기는 게 좋아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "첫날에는 나무를 베어 작업대·나무 곡괭이를 만들고, 돌을 캐서 돌 도구와 화로를 만들어요. 횃불은 막대기와 석탄(또는 숯)으로 만들어요. 나무만으로는 만들 수 없으므로 석탄을 캐거나 원목을 화로에 구워 숯을 만들어요. 밤이 되기 전에 쉼터를 만들거나 양털 3개로 침대를 만들어요. 동물을 잡아 고기를 익혀 먹어요. 밤에는 동굴이나 어두운 곳을 피하고, 첫 철을 얻으면 철 곡괭이와 방패를 만들어요. 실제 인벤토리를 기준으로 부족한 것부터 준비해요.",
+   "sources": [
+    "wiki_first_day"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.00429999636253342,
+    "retrievalMs": 67.15529999928549,
+    "llmMs": 0.0,
+    "backendTotalMs": 68.70129999879282
+   }
+  },
+  {
+   "questionId": "qb-121",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-121/v1/s0",
+   "area": "생존",
+   "question": "첫날밤 뭐 해야 됨",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "첫날에는 나무를 베어 작업대·나무 곡괭이를 만들고, 돌을 캐서 돌 도구와 화로를 만들어요. 횃불은 막대기와 석탄(또는 숯)으로 만들어요. 나무만으로는 만들 수 없으므로 석탄을 캐거나 원목을 화로에 구워 숯을 만들어요. 밤이 되기 전에 쉼터를 만들거나 양털 3개로 침대를 만들어요. 동물을 잡아 고기를 익혀 먹어요. 밤에는 동굴이나 어두운 곳을 피하고, 첫 철을 얻으면 철 곡괭이와 방패를 만들어요. 실제 인벤토리를 기준으로 부족한 것부터 준비해요.",
+   "sources": [
+    "wiki_first_day"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0006999980541877449,
+    "rulesMs": 0.005400004738476127,
+    "retrievalMs": 21.293399993737694,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.634199998516124
+   }
+  },
+  {
+   "questionId": "qb-122",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-122/v0/s0",
+   "area": "생존",
+   "question": "침대는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "검은색 침대는 제작대(3×3)에서 만들 수 있어요. 모두 검은색 양털 3개, 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 3개가 필요해요. 위 줄부터 ### / XXX 모양으로(·는 빈칸) # 자리에 검은색 양털, X 자리에 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나를 놓으면 검은색 침대 1개가 나와요.",
+   "sources": [
+    "game_recipe_black_bed",
+    "game_recipe_blue_bed",
+    "game_recipe_brown_bed"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.0038000071072019637,
+    "retrievalMs": 138.7170999951195,
+    "llmMs": 0.0,
+    "backendTotalMs": 139.43470000231173
+   }
+  },
+  {
+   "questionId": "qb-122",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-122/v1/s0",
+   "area": "생존",
+   "question": "침대 레시피 알려줘",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "검은색 침대는 제작대(3×3)에서 만들 수 있어요. 모두 검은색 양털 3개, 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 3개가 필요해요. 위 줄부터 ### / XXX 모양으로(·는 빈칸) # 자리에 검은색 양털, X 자리에 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나를 놓으면 검은색 침대 1개가 나와요.",
+   "sources": [
+    "game_recipe_black_bed",
+    "game_recipe_blue_bed",
+    "game_recipe_brown_bed"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 165.7556000063778,
+    "llmMs": 0.0,
+    "backendTotalMs": 166.25020000356017
+   }
+  },
+  {
+   "questionId": "qb-123",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-123/v0/s0",
+   "area": "생존",
+   "question": "배고픔이 빨리 줄어드는 이유가 뭐야?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "허기와 포만감은 서로 다른 값이며 음식은 두 값의 회복에 영향을 줘요. 초반에는 소·돼지·닭·양을 잡아 고기를 얻고 화로나 모닥불에 익혀 먹는 것이 기본이에요. 빵은 밀 3개로 만들어요. 밀은 씨앗을 심어 키워서 얻고, 밀 씨앗은 풀을 부수면 나와요. 나무를 부숴서는 씨앗이 나오지 않아요. 사과는 참나무·짙은 참나무 잎에서 떨어지며 그대로 먹는 음식이에요. 달리기와 자연 회복 등은 허기 소모와 관계가 있어요. 체력이 낮다고 무조건 음식만 먹으면 즉시 회복되는 것은 아니므로 허기, 난이도, 자연 회복 게임 규칙을 함께 확인해요.",
+   "sources": [
+    "wiki_hunger_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 64.13800000154879,
+    "llmMs": 0.0,
+    "backendTotalMs": 64.47610000032
+   }
+  },
+  {
+   "questionId": "qb-123",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-123/v1/s0",
+   "area": "생존",
+   "question": "왜 이렇게 배가 빨리 고파",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "보트는 물 위를 빠르게 이동하고 얼음 위에서는 매우 빨라져요. 몹을 태워 옮기는 데도 쓰며 상자 보트는 짐을 싣어요. 광산 수레는 레일 위를 달리고 전동 레일로 가속해요. 호퍼 수레·상자 수레·TNT 수레 등 변형이 있어요.",
+   "sources": [
+    "wiki_boat_minecart"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0026000052457675338,
+    "retrievalMs": 23.407000000588596,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.67499999672873
+   }
+  },
+  {
+   "questionId": "qb-124",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-124/v0/s0",
+   "area": "생존",
+   "question": "용암에 빠지면 어떻게 해야 해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 26.75730000191834,
+    "llmMs": 0.0,
+    "backendTotalMs": 27.198399999178946
+   }
+  },
+  {
+   "questionId": "qb-124",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-124/v1/s0",
+   "area": "생존",
+   "question": "용암 빠졌을 때 살려면",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "동굴이나 광석 주변에는 보이지 않는 용암·낙하 공간이 있을 수 있어요. 바로 발밑이나 머리 위를 무작정 파기보다 발판과 인접 칸을 확인하며 채굴해요. 용암을 만나면 흐르는 쪽 칸을 블록으로 막아 차단하고, 오버월드에서는 물 양동이로 물을 부어 용암 원천을 흑요석으로, 흐르는 용암을 조약돌이나 돌로 굳힐 수 있어요. 몸에 불이 붙으면 물에 들어가면 꺼져요. 네더에서는 일반 물을 놓을 수 없어요. 현재 용암 위치나 채굴 후 아이템의 낙하 경로를 실제로 읽지 않았다면 단정하지 않아요.",
+   "sources": [
+    "wiki_cave_lava"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0023999964469112456,
+    "retrievalMs": 22.685700001602527,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.990700002992526
+   }
+  },
+  {
+   "questionId": "qb-125",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-125/v0/s0",
+   "area": "생존",
+   "question": "철 광석은 어떤 곡괭이로 캐?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "철 광석의 원시 철을 얻으려면 돌·구리·철·다이아몬드·네더라이트 곡괭이처럼 철 광석을 수확할 수 있는 도구를 사용해요. 나무·금 곡괭이는 철 광석의 수확 도구 조건을 충족하지 못해요. 다이아몬드 광석은 철 이상이라는 별도 도구 조건을 확인해요. 원시 철은 화로나 용광로의 지원 제작법으로 철 주괴를 얻는 데 사용해요. 실제 보유 재료·연료는 따로 확인해요.",
+   "sources": [
+    "wiki_iron_mining",
+    "game_harvest_iron_ore",
+    "game_loot_candidates_blocks_iron_ore_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 226.6786999971373,
+    "llmMs": 0.0,
+    "backendTotalMs": 227.008100002422
+   }
+  },
+  {
+   "questionId": "qb-125",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-125/v1/s0",
+   "area": "생존",
+   "question": "철 캐려면 무슨 곡괭이",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.5,
+   "answer": "철 광석의 원시 철을 얻으려면 돌·구리·철·다이아몬드·네더라이트 곡괭이처럼 철 광석을 수확할 수 있는 도구를 사용해요. 나무·금 곡괭이는 철 광석의 수확 도구 조건을 충족하지 못해요. 다이아몬드 광석은 철 이상이라는 별도 도구 조건을 확인해요. 원시 철은 화로나 용광로의 지원 제작법으로 철 주괴를 얻는 데 사용해요. 실제 보유 재료·연료는 따로 확인해요.",
+   "sources": [
+    "wiki_iron_mining",
+    "wiki_hoe_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0023000029614195228,
+    "retrievalMs": 239.01359999581473,
+    "llmMs": 0.0,
+    "backendTotalMs": 239.29480000515468
+   }
+  },
+  {
+   "questionId": "qb-126",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-126/v0/s0",
+   "area": "제작",
+   "question": "방패는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "방패는 제작대(3×3)에서 만들 수 있어요. 모두 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 6개, 철 주괴 1개가 필요해요. 위 줄부터 WoW / WWW / ·W· 모양으로(·는 빈칸) W 자리에 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나, o 자리에 철 주괴를 놓으면 방패 1개가 나와요.",
+   "sources": [
+    "game_recipe_shield"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 185.79850000242004,
+    "llmMs": 0.0,
+    "backendTotalMs": 186.5040999982739
+   }
+  },
+  {
+   "questionId": "qb-126",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-126/v1/s0",
+   "area": "제작",
+   "question": "방패 조합법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "방패는 제작대(3×3)에서 만들 수 있어요. 모두 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나 6개, 철 주괴 1개가 필요해요. 위 줄부터 WoW / WWW / ·W· 모양으로(·는 빈칸) W 자리에 참나무 판자, 가문비나무 판자 등 12가지 중 아무거나, o 자리에 철 주괴를 놓으면 방패 1개가 나와요.",
+   "sources": [
+    "game_recipe_shield"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 174.62569999770494,
+    "llmMs": 0.0,
+    "backendTotalMs": 175.2658000041265
+   }
+  },
+  {
+   "questionId": "qb-127",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-127/v0/s0",
+   "area": "제작",
+   "question": "양동이는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "양동이는 제작대(3×3)에서 만들 수 있어요. 모두 철 주괴 3개가 필요해요. 위 줄부터 #·# / ·#· 모양으로(·는 빈칸) # 자리에 철 주괴를 놓으면 양동이 1개가 나와요.",
+   "sources": [
+    "game_recipe_bucket"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0035000048228539526,
+    "retrievalMs": 174.95549999875948,
+    "llmMs": 0.0,
+    "backendTotalMs": 175.59349999646656
+   }
+  },
+  {
+   "questionId": "qb-127",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-127/v1/s0",
+   "area": "제작",
+   "question": "양동이 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "양동이는 제작대(3×3)에서 만들 수 있어요. 모두 철 주괴 3개가 필요해요. 위 줄부터 #·# / ·#· 모양으로(·는 빈칸) # 자리에 철 주괴를 놓으면 양동이 1개가 나와요.",
+   "sources": [
+    "game_recipe_bucket"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 167.6385000027949,
+    "llmMs": 0.0,
+    "backendTotalMs": 168.4781000003568
+   }
+  },
+  {
+   "questionId": "qb-128",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-128/v0/s0",
+   "area": "제작",
+   "question": "나침반은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "나침반은 제작대(3×3)에서 만들 수 있어요. 모두 철 주괴 4개, 레드스톤 가루 1개가 필요해요. 위 줄부터 ·#· / #X# / ·#· 모양으로(·는 빈칸) # 자리에 철 주괴, X 자리에 레드스톤 가루를 놓으면 나침반 1개가 나와요.",
+   "sources": [
+    "game_recipe_compass"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 200.68870000250172,
+    "llmMs": 0.0,
+    "backendTotalMs": 201.3777999964077
+   }
+  },
+  {
+   "questionId": "qb-128",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-128/v1/s0",
+   "area": "제작",
+   "question": "나침반 레시피",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "나침반은 제작대(3×3)에서 만들 수 있어요. 모두 철 주괴 4개, 레드스톤 가루 1개가 필요해요. 위 줄부터 ·#· / #X# / ·#· 모양으로(·는 빈칸) # 자리에 철 주괴, X 자리에 레드스톤 가루를 놓으면 나침반 1개가 나와요.",
+   "sources": [
+    "game_recipe_compass"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 169.7418000039761,
+    "llmMs": 0.0,
+    "backendTotalMs": 170.19209999853047
+   }
+  },
+  {
+   "questionId": "qb-129",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-129/v0/s0",
+   "area": "전투",
+   "question": "스켈레톤 화살은 어떻게 막아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "스켈레톤은 활로 원거리 공격해요. 동굴에서는 모퉁이나 블록 뒤에 숨어 화살을 피하고, 스켈레톤이 다가오면 근접 공격하거나 엄폐물 사이로 빠르게 접근해요. 방패를 들고 공격 방향을 향하면 화살을 막을 수 있지만, 방패를 보유한 것과 실제로 들고 올바른 방향에서 방어하는 것은 달라요. 현재 몹·화살을 관측하지 않았다면 어디에 숨어 있다고 단정하지 않아요.",
+   "sources": [
+    "wiki_cave_skeleton"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 62.954099994385615,
+    "llmMs": 0.0,
+    "backendTotalMs": 63.27720000263071
+   }
+  },
+  {
+   "questionId": "qb-129",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-129/v1/s0",
+   "area": "전투",
+   "question": "스켈레톤 화살 막는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "스켈레톤은 활로 원거리 공격해요. 동굴에서는 모퉁이나 블록 뒤에 숨어 화살을 피하고, 스켈레톤이 다가오면 근접 공격하거나 엄폐물 사이로 빠르게 접근해요. 방패를 들고 공격 방향을 향하면 화살을 막을 수 있지만, 방패를 보유한 것과 실제로 들고 올바른 방향에서 방어하는 것은 달라요. 현재 몹·화살을 관측하지 않았다면 어디에 숨어 있다고 단정하지 않아요.",
+   "sources": [
+    "wiki_cave_skeleton"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 22.173299999849405,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.45279999624472
+   }
+  },
+  {
+   "questionId": "qb-130",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-130/v0/s0",
+   "area": "전투",
+   "question": "위치는 어떻게 상대해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 21.981899997626897,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.284799997578375
+   }
+  },
+  {
+   "questionId": "qb-130",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-130/v1/s0",
+   "area": "전투",
+   "question": "마녀 잡는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "마녀는 거리에 따라 투척용 물약을 던져요. 8~10칸 떨어지면 느림, 체력이 8 이상이면 독, 가까이 붙으면 나약함, 그 밖에는 즉시 피해(고통) 물약이에요. 다치면 회복 물약 등을 마셔 스스로 회복해요. 마녀는 독·즉시 피해 같은 마법 피해를 85% 덜 받으므로 칼이나 활로 빠르게 처치해요. 독은 우유로 풀 수 있고 방어구로는 막을 수 없어요.",
+   "sources": [
+    "wiki_witch_combat"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000700005330145359,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 27.064099995186552,
+    "llmMs": 0.0,
+    "backendTotalMs": 27.338600004441105
+   }
+  },
+  {
+   "questionId": "qb-131",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-131/v0/s0",
+   "area": "전투",
+   "question": "드라운드는 왜 위험해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "삼지창은 만들 수 없어요. 삼지창을 든 드라운드(물속 좀비)를 플레이어가 처치하면 Java에서 8.5% 확률로 떨어뜨린다(약탈 1레벨마다 1%p 증가). 자연 생성된 드라운드의 6.25%만 삼지창을 들고 나오며 좀비가 물에 빠져 변한 드라운드는 삼지창을 들지 않아요. 시련의 회당 금고·보상 상자에서도 드물게 나와요. 삼지창 든 드라운드는 멀리서 던지므로 주의해요.",
+   "sources": [
+    "wiki_drowned_trident"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 22.08200000313809,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.380500005965587
+   }
+  },
+  {
+   "questionId": "qb-131",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-131/v1/s0",
+   "area": "전투",
+   "question": "물속 좀비 왜 무서움",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불탄다(투구를 쓰면 타지 않음). 어려움 난이도에서는 나무 문을 부술 수 있어요. 주민을 공격해 좀비 주민으로 만들 수 있어요. 물속에 오래 있으면 드라운드가 돼요. 썩은 살점과 가끔 철 주괴·당근·감자를 떨어뜨려요.",
+   "sources": [
+    "wiki_zombie_basic"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 26.961899995512795,
+    "llmMs": 0.0,
+    "backendTotalMs": 27.237099995545577
+   }
+  },
+  {
+   "questionId": "qb-132",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-132/v0/s0",
+   "area": "전투",
+   "question": "팬텀이 안 나오게 하려면 어떻게 해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "팬텀을 잡으면 팬텀 막이 나올 수 있어요. 항상 나오는 건 아니에요.",
+   "sources": [
+    "game_loot_candidates_entities_phantom_0",
+    "game_loot_condition_entities_phantom_0_0",
+    "wiki_phantom_rest"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0038999933167360723,
+    "retrievalMs": 192.13239999953657,
+    "llmMs": 0.0,
+    "backendTotalMs": 192.74009999935515
+   }
+  },
+  {
+   "questionId": "qb-132",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-132/v1/s0",
+   "area": "전투",
+   "question": "팬텀 안 생기게 하는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "팬텀은 오버월드에서 플레이어가 3일(72,000게임 틱, 실제 1시간) 넘게 침대에서 자지 않으면 밤에 하늘에서 나타나 공격해요. 침대에 눕거나 죽으면 이 기간이 초기화되며 밤을 넘길 필요는 없어요. 머리 위가 빛을 막는 블록으로 덮여 있으면 그 위에서는 생기지 않아요. 고양이는 팬텀이 피해요. 네더·엔드에서는 침대가 폭발하므로 오버월드에서 자요.",
+   "sources": [
+    "wiki_phantom_rest"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 52.995199999713805,
+    "llmMs": 0.0,
+    "backendTotalMs": 53.276099999493454
+   }
+  },
+  {
+   "questionId": "qb-133",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-133/v0/s0",
+   "area": "농사·동물",
+   "question": "당근은 어떻게 심어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 21.238900000753347,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.474100001796614
+   }
+  },
+  {
+   "questionId": "qb-133",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-133/v1/s0",
+   "area": "농사·동물",
+   "question": "당근 농사 방법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "괭이로 흙을 경작지로 만들고 씨앗·당근·감자를 심어요. 물에서 가로세로 4칸 안의 경작지는 젖어서 작물이 더 빨리 자라요. 경작지 위에서 점프하거나 몹이 밟으면 흙으로 되돌아가므로 울타리를 치고, 물 웅덩이는 반 블록이나 연잎으로 덮어요. 작물은 밝기 9 이상이 필요하고 무작위 틱으로 자라므로 플레이어가 근처에 있어야 해요. 다 자라기 전에 수확하면 씨앗만 나와요. 뼛가루로 성장을 앞당길 수 있어요.",
+   "sources": [
+    "wiki_crop_farming"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 20.810599999094848,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.08040000166511
+   }
+  },
+  {
+   "questionId": "qb-134",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-134/v0/s0",
+   "area": "농사·동물",
+   "question": "소는 무엇으로 번식시켜?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳아요. 번식한 어른 동물은 5분 동안 다시 번식할 수 없어요. 대부분의 새끼는 20분이 지나야 어른이 되고 스니퍼 새끼는 40분이 걸려요. 새끼에게 먹이를 주면 성장이 빨라져요. 먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 줘요.",
+   "sources": [
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 21.668000001227483,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.95630000642268
+   }
+  },
+  {
+   "questionId": "qb-134",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-134/v1/s0",
+   "area": "농사·동물",
+   "question": "소 번식 먹이 뭐야",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "소는 밀을 이용해 번식시키고 성체 소에 양동이를 사용해 우유를 얻어요. 번식 가능한 성체 두 마리와 재번식 대기 여부를 확인해요. 밀을 바닥에 던지기만 하면 모든 소가 자동 번식하는 것은 아니다.",
+   "sources": [
+    "wiki_cow_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 21.393300005001947,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.635500001139008
+   }
+  },
+  {
+   "questionId": "qb-135",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-135/v0/s0",
+   "area": "농사·동물",
+   "question": "늑대는 어떻게 길들여?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "늑대에게 뼈를 주면 확률적으로 길들여지며, 머리 위에 하트가 뜨고 목줄이 생기면 성공이에요. 길들인 늑대는 플레이어를 따라오고 공격한 대상을 함께 공격해요. 고기를 먹여 회복시키고, 클릭하면 앉아요. 늑대 갑옷은 아르마딜로 인갑 6개로 만들며 이미 길들인 늑대에게만 입힐 수 있고, 길들이는 데 쓰는 아이템이 아니다. 1.20.5부터 생물군계에 따라 털 모양이 다른 변종이 있어요.",
+   "sources": [
+    "wiki_wolf_taming"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005999972927384079,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 21.877600003790576,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.14819999790052
+   }
+  },
+  {
+   "questionId": "qb-135",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-135/v1/s0",
+   "area": "농사·동물",
+   "question": "개 길들이는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "늑대에게 뼈를 주면 확률적으로 길들여지며, 머리 위에 하트가 뜨고 목줄이 생기면 성공이에요. 길들인 늑대는 플레이어를 따라오고 공격한 대상을 함께 공격해요. 고기를 먹여 회복시키고, 클릭하면 앉아요. 늑대 갑옷은 아르마딜로 인갑 6개로 만들며 이미 길들인 늑대에게만 입힐 수 있고, 길들이는 데 쓰는 아이템이 아니다. 1.20.5부터 생물군계에 따라 털 모양이 다른 변종이 있어요.",
+   "sources": [
+    "wiki_wolf_taming"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 20.05040000221925,
+    "llmMs": 0.0,
+    "backendTotalMs": 20.314900000812486
+   }
+  },
+  {
+   "questionId": "qb-136",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-136/v0/s0",
+   "area": "농사·동물",
+   "question": "닭은 어떻게 번식시켜?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳아요. 번식한 어른 동물은 5분 동안 다시 번식할 수 없어요. 대부분의 새끼는 20분이 지나야 어른이 되고 스니퍼 새끼는 40분이 걸려요. 새끼에게 먹이를 주면 성장이 빨라져요. 먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 줘요.",
+   "sources": [
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0037000063457526267,
+    "retrievalMs": 22.16249999764841,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.424999995564576
+   }
+  },
+  {
+   "questionId": "qb-136",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-136/v1/s0",
+   "area": "농사·동물",
+   "question": "닭 번식 뭐로 함",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "닭 번식에는 지원되는 씨앗을 사용해요. 달걀을 던져 닭이 태어날 수 있지만 항상 부화하는 것은 아니다. 달걀 획득, 던지기, 번식을 서로 다른 과정으로 설명해요.",
+   "sources": [
+    "wiki_chicken_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 22.129999997559935,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.3757999992813
+   }
+  },
+  {
+   "questionId": "qb-137",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-137/v0/s0",
+   "area": "마법·양조",
+   "question": "인챈트 테이블은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 138.069100001303,
+    "llmMs": 0.0,
+    "backendTotalMs": 138.3743000042159
+   }
+  },
+  {
+   "questionId": "qb-137",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-137/v1/s0",
+   "area": "마법·양조",
+   "question": "마법 부여대 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "마법 부여대는 제작대(3×3)에서 만들 수 있어요. 모두 책 1개, 다이아몬드 2개, 흑요석 4개가 필요해요. 위 줄부터 ·B· / D#D / ### 모양으로(·는 빈칸) B 자리에 책, D 자리에 다이아몬드, # 자리에 흑요석을 놓으면 마법 부여대 1개가 나와요.",
+   "sources": [
+    "game_recipe_enchanting_table"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 137.39219999843044,
+    "llmMs": 0.0,
+    "backendTotalMs": 138.0321999968146
+   }
+  },
+  {
+   "questionId": "qb-138",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-138/v0/s0",
+   "area": "마법·양조",
+   "question": "수선 마법 부여는 어떻게 작동해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "수선은 최대 1레벨까지 붙는 마법 부여예요. 가죽 장화, 구리 부츠, 사슬 부츠, 금 부츠 등에 붙일 수 있어요.",
+   "sources": [
+    "game_enchantment_mending",
+    "wiki_mending_equipped"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 38.02749999886146,
+    "llmMs": 0.0,
+    "backendTotalMs": 38.330899995344225
+   }
+  },
+  {
+   "questionId": "qb-138",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-138/v1/s0",
+   "area": "마법·양조",
+   "question": "수선 인챈트 원리",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "수선은 최대 1레벨까지 붙는 마법 부여예요. 가죽 장화, 구리 부츠, 사슬 부츠, 금 부츠 등에 붙일 수 있어요.",
+   "sources": [
+    "game_enchantment_mending",
+    "wiki_mending_equipped"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.002700006007216871,
+    "retrievalMs": 21.549099998082966,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.77030000166269
+   }
+  },
+  {
+   "questionId": "qb-139",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-139/v0/s0",
+   "area": "마법·양조",
+   "question": "신속의 물약은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "양조기는 블레이즈 가루를 연료로 사용하며 물병과 재료를 넣어 물약을 만들어요. 네더 사마귀로 만드는 어색한 물약은 다수의 물약에 쓰는 바탕이지만 모든 물약이 같은 순서를 따르는 것은 아니다. 목표 효과에 맞는 단계와 현재 병의 종류를 확인해요. 투척용·잔류형 전환도 별도 단계예요.",
+   "sources": [
+    "wiki_brewing_use",
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.004499997885432094,
+    "retrievalMs": 50.48030000034487,
+    "llmMs": 0.0,
+    "backendTotalMs": 50.725699999020435
+   }
+  },
+  {
+   "questionId": "qb-139",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-139/v1/s0",
+   "area": "마법·양조",
+   "question": "속도 포션 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "물약은 양조기에서 물병에 네더 사마귀를 넣어 어색한 물약을 만든 뒤 효과 재료를 넣어 만들어요. 레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올려요. 화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 돼요. 발효된 거미 눈은 효과를 반대로 바꿔요. 양조기 연료는 블레이즈 가루예요.",
+   "sources": [
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 21.870300006412435,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.212999996554572
+   }
+  },
+  {
+   "questionId": "qb-140",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-140/v0/s0",
+   "area": "마법·양조",
+   "question": "행운 마법 부여는 어디에 좋아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "행운은 지원되는 블록의 드롭 수량이나 확률에 영향을 줘요. 모든 블록에서 아이템이 무조건 증가하는 것은 아니며 철이나 다이아몬드 블록 자체를 증식시키는 효과가 아니다. 해당 광석의 도구 등급 조건과 섬세한 손길의 배타 조건도 확인해요.",
+   "sources": [
+    "wiki_fortune_limits",
+    "game_enchantment_fortune"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000600004568696022,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 30.363500001840293,
+    "llmMs": 0.0,
+    "backendTotalMs": 30.64760000415845
+   }
+  },
+  {
+   "questionId": "qb-140",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-140/v1/s0",
+   "area": "마법·양조",
+   "question": "행운 인챈 쓸모",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "행운은 최대 3레벨까지 붙는 마법 부여예요. 다이아몬드 도끼, 돌 도끼, 금 도끼, 네더라이트 도끼 등에 붙일 수 있어요.",
+   "sources": [
+    "game_enchantment_fortune",
+    "wiki_fortune_limits"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 20.106200005102437,
+    "llmMs": 0.0,
+    "backendTotalMs": 20.361100003356114
+   }
+  },
+  {
+   "questionId": "qb-141",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-141/v0/s0",
+   "area": "탐험",
+   "question": "해저 유적에서는 뭘 얻을 수 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바다 유적 탐험에는 호흡·이동·전투 준비가 필요해요. 엘더 가디언의 채굴 피로로 블록 파괴가 느려질 수 있어요. 우유로 효과를 제거해도 근처 엘더 가디언에 의해 다시 걸릴 수 있어 영구 해결로 보장하지 않아요. 물속이라고 모든 빈 공간에 공기가 있다고 가정하지 않아요.",
+   "sources": [
+    "wiki_monument_fatigue"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.002700006007216871,
+    "retrievalMs": 26.045099999464583,
+    "llmMs": 0.0,
+    "backendTotalMs": 26.346200000261888
+   }
+  },
+  {
+   "questionId": "qb-141",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-141/v1/s0",
+   "area": "탐험",
+   "question": "바다 유적 보상 뭐 있음",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바다 유적 탐험에는 호흡·이동·전투 준비가 필요해요. 엘더 가디언의 채굴 피로로 블록 파괴가 느려질 수 있어요. 우유로 효과를 제거해도 근처 엘더 가디언에 의해 다시 걸릴 수 있어 영구 해결로 보장하지 않아요. 물속이라고 모든 빈 공간에 공기가 있다고 가정하지 않아요.",
+   "sources": [
+    "wiki_monument_fatigue",
+    "game_loot_candidates_chests_underwater_ruin_big_0",
+    "game_loot_candidates_chests_underwater_ruin_small_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 203.15629999822704,
+    "llmMs": 0.0,
+    "backendTotalMs": 203.5044000003836
+   }
+  },
+  {
+   "questionId": "qb-142",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-142/v0/s0",
+   "area": "탐험",
+   "question": "삼림 대저택은 왜 위험해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "삼림 대저택에는 우민과 여러 방이 있어 전투·조명·귀환 준비가 필요해요. 모든 대저택에 특정 방이나 전리품이 반드시 존재한다고 가정하지 않아요. 실제로 보지 않은 방 위치나 적의 좌표를 만들어 안내하지 않아요.",
+   "sources": [
+    "wiki_mansion_exploration"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 55.35299999610288,
+    "llmMs": 0.0,
+    "backendTotalMs": 55.60459999833256
+   }
+  },
+  {
+   "questionId": "qb-142",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-142/v1/s0",
+   "area": "탐험",
+   "question": "대저택 위험한 이유",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 22.290700006124098,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.59030000277562
+   }
+  },
+  {
+   "questionId": "qb-143",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-143/v0/s0",
+   "area": "탐험",
+   "question": "요새는 어떻게 찾아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "요새는 오버월드 지하에 있고 엔드 차원문 방이 있어요. 엔더의 눈을 던지면 가까운 요새 방향으로 날아가고, 가까워지면 땅으로 떨어져요. 엔더의 눈은 가끔 부서지므로 여유 있게 준비해요. 차원문 방에는 좀벌레 생성기가 있어요.",
+   "sources": [
+    "wiki_stronghold_find"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 21.352600000682287,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.596999999019317
+   }
+  },
+  {
+   "questionId": "qb-143",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-143/v1/s0",
+   "area": "탐험",
+   "question": "엔드 포탈 있는 요새 찾는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "요새는 오버월드 지하에 있고 엔드 차원문 방이 있어요. 엔더의 눈을 던지면 가까운 요새 방향으로 날아가고, 가까워지면 땅으로 떨어져요. 엔더의 눈은 가끔 부서지므로 여유 있게 준비해요. 차원문 방에는 좀벌레 생성기가 있어요.",
+   "sources": [
+    "wiki_stronghold_find",
+    "wiki_end_portal",
+    "wiki_end_eye"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 23.707300002570264,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.942599997099023
+   }
+  },
+  {
+   "questionId": "qb-144",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-144/v0/s0",
+   "area": "네더",
+   "question": "네더라이트 주괴는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "네더라이트 주괴는 네더라이트 파편 4개, 금 주괴 4개를 제작대(3×3)에 아무 자리에나 놓으면 1개 만들어져요.",
+   "sources": [
+    "game_recipe_netherite_ingot",
+    "game_recipe_netherite_ingot_from_netherite_block"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030999945010989904,
+    "retrievalMs": 138.5543000069447,
+    "llmMs": 0.0,
+    "backendTotalMs": 139.10549999854993
+   }
+  },
+  {
+   "questionId": "qb-144",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-144/v1/s0",
+   "area": "네더",
+   "question": "네더라이트 주괴 조합",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "네더라이트 주괴는 네더라이트 파편 4개와 금 주괴 4개로 만들어요. 다이아몬드 장비를 네더라이트로 올리려면 대장장이 작업대에서 네더라이트 강화 형판, 다이아몬드 장비, 네더라이트 주괴가 필요해요. 형판은 보루 잔해 상자에서 얻고, 다이아몬드 7개·네더랙 1개와 함께 복제할 수 있어요. 네더라이트 아이템은 용암에 타지 않아요.",
+   "sources": [
+    "wiki_netherite_upgrade"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 63.45609999698354,
+    "llmMs": 0.0,
+    "backendTotalMs": 63.73949999397155
+   }
+  },
+  {
+   "questionId": "qb-145",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-145/v0/s0",
+   "area": "네더",
+   "question": "가스트는 어떻게 잡아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "가스트는 화염구를 쏘며 폭발이 발판·차원문 주변에 영향을 줄 수 있어요. 날아오는 화염구는 칼이나 활로 쳐서 되받아칠 수 있고, 가스트 자체는 활로 공격하는 것이 기본이에요. 화염구 폭발에 강한 조약돌 등으로 엄폐물을 만들고 발판을 확보하며, 꺼진 차원문을 다시 켤 부싯돌과 부시를 준비해요. 주변 추락·용암 위험을 함께 확인해요. 현재 가스트 위치나 화염구의 진행 방향은 관측 없이 알 수 없어요.",
+   "sources": [
+    "wiki_nether_ghast"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 1.1529999974300154,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.408200005243998
+   }
+  },
+  {
+   "questionId": "qb-145",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-145/v1/s0",
+   "area": "네더",
+   "question": "가스트 처치 방법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "가스트는 화염구를 쏘며 폭발이 발판·차원문 주변에 영향을 줄 수 있어요. 날아오는 화염구는 칼이나 활로 쳐서 되받아칠 수 있고, 가스트 자체는 활로 공격하는 것이 기본이에요. 화염구 폭발에 강한 조약돌 등으로 엄폐물을 만들고 발판을 확보하며, 꺼진 차원문을 다시 켤 부싯돌과 부시를 준비해요. 주변 추락·용암 위험을 함께 확인해요. 현재 가스트 위치나 화염구의 진행 방향은 관측 없이 알 수 없어요.",
+   "sources": [
+    "wiki_nether_ghast"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 1.5662000005249865,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.8363000053795986
+   }
+  },
+  {
+   "questionId": "qb-146",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-146/v0/s0",
+   "area": "네더",
+   "question": "블레이즈 막대기는 어디서 얻어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "블레이즈는 네더 요새에서 만나는 몹이며 블레이즈 막대는 블레이즈 가루·양조·엔더의 눈 준비와 연결돼요. 원거리 화염 공격과 근접 공격을 구분하고 엄폐·음식·장비를 준비해요. 화염 저항이 있더라도 모든 공격이나 낙하 피해를 막는다고 안내하지 않아요. 현재 효과 보유나 몹 위치는 별도 확인해요.",
+   "sources": [
+    "wiki_nether_blaze",
+    "game_loot_condition_entities_blaze_0_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 196.76609999442007,
+    "llmMs": 0.0,
+    "backendTotalMs": 197.45859999966342
+   }
+  },
+  {
+   "questionId": "qb-146",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-146/v1/s0",
+   "area": "네더",
+   "question": "블레이즈 막대 구하는 곳",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "블레이즈는 네더 요새에서 만나는 몹이며 블레이즈 막대는 블레이즈 가루·양조·엔더의 눈 준비와 연결돼요. 원거리 화염 공격과 근접 공격을 구분하고 엄폐·음식·장비를 준비해요. 화염 저항이 있더라도 모든 공격이나 낙하 피해를 막는다고 안내하지 않아요. 현재 효과 보유나 몹 위치는 별도 확인해요.",
+   "sources": [
+    "wiki_nether_blaze"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 1.8389000033494085,
+    "llmMs": 0.0,
+    "backendTotalMs": 2.101900005072821
+   }
+  },
+  {
+   "questionId": "qb-147",
+   "variant": 0,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-147/v0/s0",
+   "area": "엔드",
+   "question": "엔더 드래곤은 어떻게 잡아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "엔더 드래곤은 엔드 중앙 섬에서 싸울어요. 섬의 흑요석 기둥 꼭대기에 엔드 수정이 있고, 수정은 가까이 있는 드래곤의 체력을 회복시키므로 먼저 부숴요. 수정은 활·화살·눈덩이 같은 투사체로 맞히거나 기둥을 올라가 직접 쳐서 부수며, 일부 수정은 철창으로 둘러싸여 있어요. 수정은 부서질 때 폭발하므로 가까이에서 부술 때 피해를 주의해요. 그 뒤 활과 근접 공격으로 드래곤을 공격하고, 밀쳐내기에 따른 추락과 공허 낙하에 대비해 이동용 블록과 음식을 준비해요. 드래곤을 처치하면 중앙 섬 가운데에 출구 차원문이 열리고, 들어가면 오버월드의 개인 스폰 지점(설정한 침대 등) 또는 월드 스폰으로 돌아가요. 현재 드래곤 생존 여부·체력·수정 상태는 차원 정보만으로 알 수 없어요.",
+   "sources": [
+    "wiki_end_dragon"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0040000013541430235,
+    "retrievalMs": 1.259800003026612,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.5802999987499788
+   }
+  },
+  {
+   "questionId": "qb-147",
+   "variant": 1,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-147/v1/s0",
+   "area": "엔드",
+   "question": "드래곤 잡는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 49.22199999418808,
+    "llmMs": 0.0,
+    "backendTotalMs": 49.46589999599382
+   }
+  },
+  {
+   "questionId": "qb-148",
+   "variant": 0,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-148/v0/s0",
+   "area": "엔드",
+   "question": "엔드 시티에는 뭐가 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "겉날개는 가슴 장비 칸에 착용하고 공중에서 점프 동작으로 펼쳐 활공해요. 엔드 시티 옆에 생기는 엔드 함선 안의 아이템 액자에 걸려 있으며, 액자를 쳐서 얻어요. 엔드 시티는 엔드 바깥 섬에 있으므로 드래곤 처치 후 생기는 엔드 관문에 엔더 진주를 던져 바깥 섬으로 이동한 뒤 찾아요. 폭죽 로켓은 활공 중 추진에 사용할 수 있어요. 고도·방향·장애물과 내구도를 확인하고 추락과 충돌에 대비해요. 착용만 하면 자동으로 안전하게 비행하는 장비는 아니다.",
+   "sources": [
+    "wiki_elytra_use",
+    "wiki_end_city_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 22.776699996029492,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.082899999280926
+   }
+  },
+  {
+   "questionId": "qb-148",
+   "variant": 1,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-148/v1/s0",
+   "area": "엔드",
+   "question": "엔드 시티 보상",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "겉날개는 가슴 장비 칸에 착용하고 공중에서 점프 동작으로 펼쳐 활공해요. 엔드 시티 옆에 생기는 엔드 함선 안의 아이템 액자에 걸려 있으며, 액자를 쳐서 얻어요. 엔드 시티는 엔드 바깥 섬에 있으므로 드래곤 처치 후 생기는 엔드 관문에 엔더 진주를 던져 바깥 섬으로 이동한 뒤 찾아요. 폭죽 로켓은 활공 중 추진에 사용할 수 있어요. 고도·방향·장애물과 내구도를 확인하고 추락과 충돌에 대비해요. 착용만 하면 자동으로 안전하게 비행하는 장비는 아니다.",
+   "sources": [
+    "wiki_elytra_use",
+    "game_loot_candidates_chests_end_city_treasure_0",
+    "game_loot_candidates_chests_end_city_treasure_16"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 188.09860000328626,
+    "llmMs": 0.0,
+    "backendTotalMs": 188.45210000290535
+   }
+  },
+  {
+   "questionId": "qb-149",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-149/v0/s0",
+   "area": "주민",
+   "question": "주민 직업은 어떻게 정해져?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래해요. 거래할수록 경험이 쌓여 수습생부터 달인까지 등급이 오르고 새 거래가 열려요. 한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있어요. 좀비 주민을 치료하면 큰 할인을 받아요. 거래는 주민이 작업 블록에서 일하면 다시 채워져요.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 51.47460000443971,
+    "llmMs": 0.0,
+    "backendTotalMs": 51.736900000832975
+   }
+  },
+  {
+   "questionId": "qb-149",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-149/v1/s0",
+   "area": "주민",
+   "question": "주민 직업 바꾸는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래해요. 거래할수록 경험이 쌓여 수습생부터 달인까지 등급이 오르고 새 거래가 열려요. 한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있어요. 좀비 주민을 치료하면 큰 할인을 받아요. 거래는 주민이 작업 블록에서 일하면 다시 채워져요.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0026999987312592566,
+    "retrievalMs": 24.058000002696645,
+    "llmMs": 0.0,
+    "backendTotalMs": 24.319300006027333
+   }
+  },
+  {
+   "questionId": "qb-150",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-150/v0/s0",
+   "area": "레드스톤",
+   "question": "관측기는 무엇을 감지해?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 관측기는 눈 모양 감지면 바로 앞의 블록 상태 변화 등을 감지하고 반대편 빨간 점 출력면으로 짧은 펄스를 내요. Java의 출력은 신호 세기 15, 2게임 틱 길이의 펄스예요. 지속 전원과 다르므로 한 스냅샷에서 꺼져 있다고 고장을 확정하지 않아요. 감지면·출력면과 실제 변경 순간을 확인해요.",
+   "sources": [
+    "wiki_observer_use",
+    "wiki_slime_honey"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.010200004908256233,
+    "rulesMs": 0.007700000423938036,
+    "retrievalMs": 3.7486000001081266,
+    "llmMs": 0.0,
+    "backendTotalMs": 3.8607000024057925
+   }
+  },
+  {
+   "questionId": "qb-150",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-150/v1/s0",
+   "area": "레드스톤",
+   "question": "옵저버 뭐 감지함",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 살펴볼 레드스톤·운반 장치는 못 찾았어요. 원리부터 설명해 드릴게요. 관측기는 눈 모양 감지면 바로 앞의 블록 상태 변화 등을 감지하고 반대편 빨간 점 출력면으로 짧은 펄스를 내요. Java의 출력은 신호 세기 15, 2게임 틱 길이의 펄스예요. 지속 전원과 다르므로 한 스냅샷에서 꺼져 있다고 고장을 확정하지 않아요. 감지면·출력면과 실제 변경 순간을 확인해요.",
+   "sources": [
+    "wiki_observer_use",
+    "wiki_slime_honey"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI 설명 기능이 꺼져 있어요. 'AI 연결 설정.cmd'에서 이 PC의 Ollama와 모델을 준비할 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.01170000177808106,
+    "rulesMs": 0.009800001862458885,
+    "retrievalMs": 0.9395999950356781,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.0652999990270473
+   }
+  }
+ ]
+}

@@ -1,0 +1,1587 @@
+{
+ "description": "2026-12-05 개발셋(18개 + 37개)을 보고 고친 뒤 처음 쓰는 held-out 실제 질문. 한마포 질문 게시판 싱글플레이 분류 16~45쪽과 디시 마인크래프트 갤러리 141~320쪽(이전 수집 때 훑지 않은 페이지)에서 사람이 올린 글을 본문 그대로 옮겼다. AI가 질문을 만들거나 고쳐 쓰지 않았다. MineAssist 답변을 보기 전에 목록·기준 답·범위 규칙을 확정했다.",
+ "collected_on": "2026-12-06",
+ "collected_by": "Claude (사용자 요청으로 수집)",
+ "selection_rule": "MineAssist의 의도(바닐라 Java 야생 중 게임 지식·진행 질문)에 맞는 글만 고름. 다음은 제외: 버그·크래시·런처·설정·성능, 모드·플러그인·서버·쉐이더·리소스팩, 명령어·NBT·세이브 복구, 방송인·설정(로어)·잡담·의견 투표, 베드락·모바일 전용, 1.21.10에 없는 기능(1.21.11 창 돌진 등), 사진 없이는 무엇을 묻는지 알 수 없는 글, 본문이 없고 제목도 질문이 아닌 글. 이전 개발셋과 겹치는 글 없음(이전 id 55개 대조).",
+ "questions": [
+  {
+   "id": "hmp-3451489",
+   "url": "https://www.koreaminecraft.net/qna/3451489",
+   "posted": "2023-03-13",
+   "source": "한마포",
+   "topic": "인챈트·낚시",
+   "question": "낚시로 낚는 마법책에서 행운3도 나오나요? 행운2까지만 나오는거 같은데제가 운이 없는건지..ㅋㅋㅋ아님 원래 행운3은 바로 안나오는지.... 궁금합니다",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19.3",
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "hmp-3434393",
+   "url": "https://www.koreaminecraft.net/qna/3434393",
+   "posted": "2023-02-20",
+   "source": "한마포",
+   "topic": "벌",
+   "question": "이번에 벌통을 만들어서 야생에 돌아다니는 벌들을 여기에 넣고 집으로 데려가고 싶은데 들어갔을때 캐니까 벌통이랑 벌이 분리가 되더라구요. 혹시 야생 벌집처럼 섬세한 손길이 있어야 벌통도 벌을 든채로 캘수있는건가요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hmp-3421538",
+   "url": "https://www.koreaminecraft.net/qna/3421538",
+   "posted": "2023-02-08",
+   "source": "한마포",
+   "topic": "인챈트",
+   "question": "내구성이나 가시 같은 경우에 1레벨, 2레벨 이런식으로 있는데 혹시 1레벨 짜리를 부여하면 2,3의 레벨로는 못 가는것인지아니면 중첩을 통해 레벨업이 가능한지 궁금합니다!!",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19.3"
+  },
+  {
+   "id": "hmp-3411713",
+   "url": "https://www.koreaminecraft.net/qna/3411713",
+   "posted": "2023-01-31",
+   "source": "한마포",
+   "topic": "농사",
+   "question": "싱글로 힐링 마크 중 이상감지(?)벼 및 감자 당근 등등 농작물들이 멀리 이동해있으면 자라지 않던데 이거 싱글만 그런건가여 아니면 따로 설정 세팅을 해야되는건가요집근처에 농장 및 낚시터가 있어서내구회복이나 잠깐 비와서 낚시할때는 농작물이 잘자라는데지옥이나 배타고 조금이라도 멀리나갔다가 오면 농작물이...그대롭니다 이거 해결이 되려나여?ㅠㅠ",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19.2"
+  },
+  {
+   "id": "hmp-3392486",
+   "url": "https://www.koreaminecraft.net/qna/3392486",
+   "posted": "2023-01-13",
+   "source": "한마포",
+   "topic": "인챈트",
+   "question": "야생에서 갑옷 인첸트를 하는데 갑옷 4개 다 보호 4를 붙이면 보호가 중첩이 되나요?찾아봤는데 옛날 자료밖에 없어 질문해봅니다",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19.2"
+  },
+  {
+   "id": "hmp-3381128",
+   "url": "https://www.koreaminecraft.net/qna/3381128",
+   "posted": "2023-01-01",
+   "source": "한마포",
+   "topic": "몹 스폰",
+   "question": "아래와 같은 몹들은 자연스폰 되나요 아님 안되나요 1.삼지창을 든 아기 드라운드2.풀갑옷 피글린3.갈색 새끼 판다알려주세요",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.18.2",
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "hmp-3364186",
+   "url": "https://www.koreaminecraft.net/qna/3364186",
+   "posted": "2022-12-11",
+   "source": "한마포",
+   "topic": "길들이기",
+   "question": "앵무새를 데려오던중 크리퍼에 사망했는데 다시 돌아가면 리젠될까요?? 리젠되면 거리라던지 조건이 좀 궁금합니다.앵무새 길들이고 바다건너면 따라오지 못하던데 따로 방법이 없을까요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19.2"
+  },
+  {
+   "id": "hmp-3359925",
+   "url": "https://www.koreaminecraft.net/qna/3359925",
+   "posted": "2022-12-05",
+   "source": "한마포",
+   "topic": "수중 몹",
+   "question": "아쿠아리움 만드는데 둘이 합사해도 ㄱㅊ??돌고래 집까지 데려오는 꿀팁 있나용??거북이도 같이 키워도 될까요??",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목: 아홀로틀이랑 돌고래 합사요."
+  },
+  {
+   "id": "hmp-3273693",
+   "url": "https://www.koreaminecraft.net/qna/3273693",
+   "posted": "2022-07-27",
+   "source": "한마포",
+   "topic": "주민·마을",
+   "question": "주민좀비 치료해서 거래하려고 하는데 거래가 안되요 어케ㅜ해야되나요",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19"
+  },
+  {
+   "id": "hmp-3254104",
+   "url": "https://www.koreaminecraft.net/qna/3254104",
+   "posted": "2022-06-27",
+   "source": "한마포",
+   "topic": "탐험·위험",
+   "question": "어떤 눈 덮인 언덕? 산?을 지나는데 갑자기 아래로 물질을 통과해서 빠지더니 아파하면서 피통이 얼음하트로 바뀌고 계속해서 데미지가 들어오면서 밖으로 못 나가더라구요...위에 사진처럼요. 평화로움 모드라 다행이었지 진짜ㅠ저건 도대체 뭐고, 어떻게 해야 안 빠지나요??혹시나 설피같은 아이템이 있을까싶어 찾아봤는데 없는거 같구요..저때 경험때문에 아직도 저 산을 못 가고 있습니다ㅠ어떻게 안 빠지고 다닐수있는지 궁금해요.",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19"
+  },
+  {
+   "id": "hmp-3248735",
+   "url": "https://www.koreaminecraft.net/qna/3248735",
+   "posted": "2022-06-20",
+   "source": "한마포",
+   "topic": "보관",
+   "question": "상자를 만들어서 땅 위에 올려놓고 이것저것 넣었는데요. 이제 인벤토리에 그거 째로 넣으려고하는데 어떻게 하나요?? 곡괭이로 긁으면 안에 있는 물품들이 공중에서 터져요....인벤이 작아서 상자를 만든건데 이동을 못 시키네요ㅠ",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19"
+  },
+  {
+   "id": "hmp-3008811",
+   "url": "https://www.koreaminecraft.net/qna/3008811",
+   "posted": "2021-12-27",
+   "source": "한마포",
+   "topic": "몹 드롭",
+   "question": "삼지창 얻을려고 하는데 몹타워 떨어지는 부분을 물로 채워서 좀비들을 드라운드로 변하게 할려 합니다드라운드로 변한 좀비도 삼지창을 드랍하나요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.18.1"
+  },
+  {
+   "id": "hmp-2811158",
+   "url": "https://www.koreaminecraft.net/qna/2811158",
+   "posted": "2021-09-18",
+   "source": "한마포",
+   "topic": "주민·거래",
+   "question": "1단계 주민 거래때 확정을 짓지 않으면 주민 거래 품목이 계속 바뀌는 건 알고 있었는데2단계 3단계 넘어가서도 계속 바뀌는지 궁금하네요.",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.17.1"
+  },
+  {
+   "id": "hmp-2793737",
+   "url": "https://www.koreaminecraft.net/qna/2793737",
+   "posted": "2021-09-10",
+   "source": "한마포",
+   "topic": "네더 구조물",
+   "question": "스포너 찾으려고 네더 유적에서 한참 돌아다녔는데 못 찾았네요...혹시 스포너가 없는 네더 유적도 있나요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.17.1",
+   "stateNote": "'네더 유적'은 네더 요새를 뜻한다."
+  },
+  {
+   "id": "hmp-2774716",
+   "url": "https://www.koreaminecraft.net/qna/2774716",
+   "posted": "2021-09-01",
+   "source": "한마포",
+   "topic": "인챈트·경험치",
+   "question": "경험치 작을 하려는데 수선 도구가 자꾸 경험치를 뺏어먹네요...수선 도구로는 경험치 작을 할 수 없나요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.17.1"
+  },
+  {
+   "id": "hmp-2771676",
+   "url": "https://www.koreaminecraft.net/qna/2771676",
+   "posted": "2021-09-04",
+   "source": "한마포",
+   "topic": "주민·마을",
+   "question": "주민마을에 있다가 4~5번 습격받고 주민들은 다죽고 저도 파괴수한테 죽고 아이템도 잃다보니 멘탈이 너덜너덜해졌네요..이런일이 재발생되지 않게 하려고 철골렘을 소환하려고하는데철골렘은 소환하고 끈으로 묶어두지 않으면 다른곳으로 이동을 한다고 하네요근데 주민마을에 있는 철골렘은 끈으로 묶여있지도 않은데 이동하지 않고 주민마을을 지키던데요 ( 자연적으로 스폰이 되서 그런건지.. )제가 만든 철골렘도 자연적으로 스폰된 철골렘처럼 마을을 지킬까요???",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hmp-2761398",
+   "url": "https://www.koreaminecraft.net/qna/2761398",
+   "posted": "2021-08-26",
+   "source": "한마포",
+   "topic": "주민·번식",
+   "question": "주민은 자신의 인벤토리에 식량이 12개 이상 있지 않으면 번식을 하지 않는다 들었는데요,혹시 주민이 자체적으로 음식을 소모하기도 하나요?농사꾼 주민이 다른 주민에게 음식 나눠주는 것 빼고요.",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hmp-2709353",
+   "url": "https://www.koreaminecraft.net/qna/2709353",
+   "posted": "2021-08-05",
+   "source": "한마포",
+   "topic": "주민·마을",
+   "question": "초록색 옷을 입은 주민은 직업을 가질 수 없나요??? 아 추가로 번식도 불가능 한가요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "질문자가 첫 답글에 덧붙인 질문을 본문 뒤에 붙였다."
+  },
+  {
+   "id": "hmp-2681887",
+   "url": "https://www.koreaminecraft.net/qna/2681887",
+   "posted": "2021-07-27",
+   "source": "한마포",
+   "topic": "주민·마을",
+   "question": "사진처럼 주민이 직업을 안가지는데 어떻게 해야하나여?퇴비통도 부숴보고 해봤는데안되요 ㅠㅠ",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "사진 없이 본문만 사용."
+  },
+  {
+   "id": "hmp-2558200",
+   "url": "https://www.koreaminecraft.net/qna/2558200",
+   "posted": "2021-05-30",
+   "source": "한마포",
+   "topic": "엔드",
+   "question": "겉날개는 한개밖에 못구하나요??친구랑 같이 겉날개를 찾았는데나머지 한개는 어디서 더 구할수있나요??",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hmp-2535514",
+   "url": "https://www.koreaminecraft.net/qna/2535514",
+   "posted": "2021-05-17",
+   "source": "한마포",
+   "topic": "블록 설치",
+   "question": "문 블럭 바로 위에 똑같은 모양으로 문을 겹쳐서 설치할 순 없나요? 겹쳐서 설치한 걸 본 적 있는거 같은데 지금 옵티파인도 없이 순정으로 사용해서 그런지 모드 같은 게 필요한 지 궁금합니다.",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "hmp-3426885",
+   "url": "https://www.koreaminecraft.net/qna/3426885",
+   "posted": "2023-02-13",
+   "source": "한마포",
+   "topic": "자동화",
+   "question": "이제막 철 캐내기 시작해서 제가 재료를 넣으면 감자와 닭고기 같은걸 구워주는 장치를 만드려고 하는데상자>후퍼>모닥불>후퍼>상자 순으로 배치를 했는데상자에서 후퍼로는 넘어가는데 모닥불로는 안넘어가서 해당기능이 동작을 안하는건지 궁금하네요..훈연기의 경우 위쪽에 후퍼와 재료가 들어간 상자옆쪽이나 뒤쪽에 후퍼를 연결해서 연료를 넣으면 되는걸까요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19.3",
+   "stateNote": "본문 끝 배치 메모 한 줄은 뺐다."
+  },
+  {
+   "id": "hmp-3272182",
+   "url": "https://www.koreaminecraft.net/qna/3272182",
+   "posted": "2022-07-25",
+   "source": "한마포",
+   "topic": "조작",
+   "question": "궁금한 건 유튜브보면 서바이벌모드처럼 체력도 다 보이는데 건물 지을때 공중에 떠서 하더라고여..크리에이티브 모드에서는 모든게 한방에 부셔져서 싫은데.. 다른 모드에서 공중에 뜰 수 있나요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19",
+   "stateNote": "설치 환경을 말한 첫 문장은 뺐다."
+  },
+  {
+   "id": "hmp-3269267",
+   "url": "https://www.koreaminecraft.net/qna/3269267",
+   "posted": "2022-07-22",
+   "source": "한마포",
+   "topic": "무기",
+   "question": "활이랑 석궁 그리고 삼지창 중에서 누가제일 사거리가 긴가요? 저는 활을 많이 사용해요~!",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "hmp-3344527",
+   "url": "https://www.koreaminecraft.net/qna/3344527",
+   "posted": "2022-11-15",
+   "source": "한마포",
+   "topic": "주민·번식",
+   "question": "주민이 교배를 하다가 마지막에 느낌표가 나오더니 실패를 합니다.현재 주민2마리를 농부로 해놓은 상태이며 당근을 2세트이상 가지고있는걸로 알고있습니다 근데 왜 안되는지 궁금합니다.빵도 줘서 해봤는데 결과는 똑같았습니다.",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "postVersion": "1.19"
+  },
+  {
+   "id": "hmp-3439713",
+   "url": "https://www.koreaminecraft.net/qna/3439713",
+   "posted": "2023-02-27",
+   "source": "한마포",
+   "topic": "장비",
+   "question": "마인크래프트 철 장비와 다이아 장비들의 내구도가 몇인지 궁금합니다 ㅠㅠ 알려주세용",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-219295",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=219295",
+   "posted": "2026-08-30",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "아홀로틀",
+   "question": "친구랑 야생하다가 파란 아홀로트가 물 웅덩이에 담겨져있는거 구했는데 이거 야생에서 교배 안하고 얻기 힘듦?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-218982",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218982",
+   "posted": "2026-08-28",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "수중",
+   "question": "물 속에서 마그마 블록에 닿으면 왜 공기방울 늘어남? 마크 과학적인 게임 아님?어째서 왜 숨 오래 쉴 수 있는거지?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-218944",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218944",
+   "posted": "2026-08-27",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "진행",
+   "question": "야생하면 뭐뭐부터 순서대로 해야됨? 오랜만에 하니까 뭘 할지 몰라서 못하겠어",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-218739",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218739",
+   "posted": "2026-08-25",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "네더",
+   "question": "마크 지옥에도 닭 스폰됨? 여기 블래이즈 유적인데 닭이 왜 있냐",
+   "state": {
+    "dimension": "minecraft:the_nether",
+    "y": 70,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다. 네더 요새 안으로 가정."
+  },
+  {
+   "id": "dc-218704",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218704",
+   "posted": "2026-08-25",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·마을",
+   "question": "철공장 옆에 주민 교배소 지어도되나요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-218538",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218538",
+   "posted": "2026-08-23",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·마을",
+   "question": "마크고수들아 주민거래소는 공중에다 지어놓는게 낫냐? 땅에다 지어놓으니 afk할때마다 존나 신경쓰임몹스폰해서 주민죽일까봐",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다. 앱 서명만 뺌."
+  },
+  {
+   "id": "dc-218013",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218013",
+   "posted": "2026-08-19",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·번식",
+   "question": "브리더 옆에 주민타워만들면 안됨? 아기가 생성이 안되는데",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-217960",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217960",
+   "posted": "2026-08-19",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "인챈트·경험치",
+   "question": "수선곡괭이는 들고있어야 내구도 회복댐? 교배나 화로아이템으로 경험치수령할때 수선장비로 바꿔줘야대?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-217437",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217437",
+   "posted": "2026-08-15",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·거래",
+   "question": "이거 대장장이들 철주괴 요구갯수 왜 자꾸 늘어나는거임? 4 였는데 22까지 오른건 대체 뭐야??왜자꾸 올라가는거임..저것만 계속사서 그런가???다시 원상태로 못돌려??",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다. 개발셋(dc-222704 막대기 가격)과 같은 주제."
+  },
+  {
+   "id": "dc-217367",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217367",
+   "posted": "2026-08-15",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "몹",
+   "question": "몹들이 익사를 할까요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "본문 없음, 제목만."
+  },
+  {
+   "id": "dc-217358",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217358",
+   "posted": "2026-08-15",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "자동화",
+   "question": "호퍼카트 어떻게 쓰는 건가요 화로에 넣은 걸 안빨아먹고카트에 넣은것도 배출을 안하는데ㅠ",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-216369",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=216369",
+   "posted": "2026-08-09",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "철 농장",
+   "question": "철공장 좀비 없이도 가능한거아님? 왜 좀비 씀",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다. 앱 서명만 뺌."
+  },
+  {
+   "id": "dc-216363",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=216363",
+   "posted": "2026-08-09",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "인챈트",
+   "question": "마크인챈트 어캄? 인챈트했는데 효과가 중첩될수잇음?내꺼는 하나만 뜨던데",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-216322",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=216322",
+   "posted": "2026-08-09",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "동물",
+   "question": "동물들 평생 애기로 못해? 그런건 없어 ㅜㅜ?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다. 기준 답의 황금 민들레는 26.1 기능이라 1.21.10에는 없다."
+  },
+  {
+   "id": "dc-215922",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215922",
+   "posted": "2026-08-07",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "광물",
+   "question": "구리 많이 나오는 y좌표 있음? 있으면 알려주셈",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-215523",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215523",
+   "posted": "2026-08-04",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·거래",
+   "question": "마인크래프트 에메랄드 어케 벌음?? 실농장이랑 갈고리농장 다 막혔우...",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "'막혔우'는 서버 규칙으로 막혔다는 뜻으로 보임."
+  },
+  {
+   "id": "dc-215172",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215172",
+   "posted": "2026-08-02",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "거래",
+   "question": "떠돌이 상인한테 우유 담긴 양동이 팔면 양동이도 같이 없어짐??",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-215155",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215155",
+   "posted": "2026-08-02",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "몹 드롭",
+   "question": "마크 고수들아 화약 얻는거 몹타워가 제일 낫냐? 직접구하려니까 존나 힘드네",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "앱 서명만 뺌."
+  },
+  {
+   "id": "dc-214604",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=214604",
+   "posted": "2026-07-30",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "진행",
+   "question": "엔더드래곤잡고 겉날개얻고나면 머함?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-214329",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=214329",
+   "posted": "2026-07-28",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·거래",
+   "question": "주민거래로 수선 뜨는거 맞음? 그냥 내가 운홀쭉이인가 한시간동안 행운이랑 수선 둘다 구경도 못해봄;;",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "앱 서명만 뺌."
+  },
+  {
+   "id": "dc-214018",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=214018",
+   "posted": "2026-07-26",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "몹 스폰",
+   "question": "서바이벌하는데 크리퍼가 집 부수는게 짜증나서 집 근처 반디불이 덤불로 도배하려는데 그럼 집근처에 좀비 생성 안되나요??",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-213151",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=213151",
+   "posted": "2026-07-21",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·번식",
+   "question": "주민이 번식을 안함 왜이러는지 알려주실분 유튜브 보고 똑같이 만들었음 침대 위 천장은 높게 해놨고. 근데 3일전에 지은 공장인데 아직도 한마리도 번식을 안함 음식은 충분히 줌",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다. 사진 없이 본문만."
+  },
+  {
+   "id": "dc-213077",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=213077",
+   "posted": "2026-07-20",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "인챈트",
+   "question": "인챈트 최대 몇 개까지 붙일 수 있음? 모루 박으면 ㅇㅇ",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-212487",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=212487",
+   "posted": "2026-07-16",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·거래",
+   "question": "수선 주민작 어케 하나요? 늪주민 한테 거래해야 한다고 듣긴 했는데이거에요 아니면그냥 아무 바이옴에서나 수선 뜰때 까지 해야해요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-210778",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210778",
+   "posted": "2026-07-03",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "구리 골렘",
+   "question": "이런식으로 배치 해놨는데빨간 선 방향으로 템 정리를 하게끔 뒀는데흙을 둔 초록 원 상자 놔두고 노란 원 상자에 흙을 넣어요어케 해결 할 수 있는 방법이 없나요?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목: 구리골렘 질문. 사진 속 배치는 알 수 없음."
+  },
+  {
+   "id": "dc-210381",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210381",
+   "posted": "2026-06-30",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "소리",
+   "question": "광질하는 데 근처에서 흙파는? 소리 들리는데 이건 뭔 소리임? 혼자서 야생 중인데 갑자기 어디서 흙블록 부수는 소리가 들리길려서 주변 둘러봤는데 아무것도 없던데 뭐임? 내 소린가 해서 가만히 있었는데 계속 나네 무슨 몹이 내는 소리임?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-210244",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210244",
+   "posted": "2026-06-28",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "주민·마을",
+   "question": "마크 뉴비인데 주민 이렇게 가둬나도 되는거임? 이렇게 해놓고 횃불만 잘 켜놓으면 주민들 안죽는거 맞냐",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다. 사진 속 구조는 알 수 없음."
+  },
+  {
+   "id": "dc-210185",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210185",
+   "posted": "2026-06-28",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "광물",
+   "question": "처음 마크 할 때는 다이아 은근 잘 나오길래 익숙해지면 금방 파밍하겠구나 했는데요그 후로 2번째, 3번째, 4번째 새 월드를 만들어봐도 다이아를 한개도 구경을 못해봤어요.다이아 캐는건 주로 Y축 -50~ 60에서 시도하고 있습니다.다이아 위치는 오로지 운인가요? 아니면 혹시 땅 속이라도 어떤 지형에서는 다이아가 안나온다거나 하는 조건이 있나요?",
+   "state": {
+    "y": -55,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "인사 한 줄만 뺌. y -55로 가정."
+  },
+  {
+   "id": "dc-210082",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210082",
+   "posted": "2026-06-27",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "화재",
+   "question": "한 11?12?년전에 내가 좆고딩이던 시절인데마크 나무집을 지어놓고 내가 어디 나갔다 돌아왔는데집이 막 불타고있었음죄다 타버려서 탬만 겨우 건졋던기억이있는데아직도 왜집이 타버렷는지 모르겟음..",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목: 나무집이 자연발화도 함?"
+  },
+  {
+   "id": "dc-209880",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=209880",
+   "posted": "2026-06-27",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "경험치",
+   "question": "마크 경험치 팜 뭐가 제일 좋아요? 엔더맨팜, 좀피팜, 좀벌레팜이 젤 유명하던데",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dc-209432",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=209432",
+   "posted": "2026-06-22",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "인챈트",
+   "question": "폭죽 없이 창으로 날아다니는거 어캐하는거? 창에 뭔 인챈트 해야하냐",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "'창'이 삼지창인지 1.21.11의 창(spear)인지 불분명."
+  },
+  {
+   "id": "dc-209371",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=209371",
+   "posted": "2026-06-22",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "무기",
+   "question": "마크 뉴비인데 도끼랑 검 뭐가 더 강력함? 혹시 도끼가 좀더 쎄고 1인타겟이고검은 휩쓸기? 그걸로 범위타격 할수있어서 조금더 약하고 그런건가 ?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목과 본문을 합쳤다."
+  },
+  {
+   "id": "dc-208828",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=208828",
+   "posted": "2026-06-17",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "진행",
+   "question": "첫 시작에서 엔더까지 절차가 어떻게 되는지 궁금합니다.그리고 뉴비가 엔더까지 가려면 얼마나 걸릴까요",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "제목: 엔더드래곤까지 과정이 어땋게 되나요?"
+  },
+  {
+   "id": "dc-208579",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=208579",
+   "posted": "2026-06-15",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "구조물",
+   "question": "구리던전에 통이랑 호퍼는 왜 있는거임? 대체 무슨 용도임?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "'구리던전'은 시련의 회당."
+  },
+  {
+   "id": "dc-206650",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=206650",
+   "posted": "2026-05-30",
+   "source": "디시 마인크래프트 갤러리",
+   "topic": "차원",
+   "question": "스컬크 포탈 여는 방법?",
+   "state": {
+    "y": 64,
+    "items": [
+     [
+      "pick",
+      "iron"
+     ],
+     [
+      "minecraft:torch",
+      16
+     ],
+     [
+      "minecraft:bread",
+      8
+     ]
+    ]
+   },
+   "stateNote": "본문 없음, 제목만."
+  }
+ ]
+}

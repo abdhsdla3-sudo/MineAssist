@@ -76,7 +76,10 @@ class LLMTest(unittest.TestCase):
         self.assertEqual("호퍼 신호를 확인하세요.", self.provider.generate("근거만 사용", "왜 멈췄어?"))
         self.assertEqual("test-model", FakeOllamaHandler.received["model"])
         self.assertFalse(FakeOllamaHandler.received["stream"])
+        self.assertIs(False, FakeOllamaHandler.received["truncate"])
+        self.assertEqual(1024, FakeOllamaHandler.received["options"]["num_predict"])
         self.assertEqual(8192, FakeOllamaHandler.received["options"]["num_ctx"])
+        self.assertEqual(0, FakeOllamaHandler.received["options"]["temperature"])
         self.assertEqual("2m", FakeOllamaHandler.received["keep_alive"])
         self.assertEqual("왜 멈췄어?", FakeOllamaHandler.received["messages"][1]["content"])
 
@@ -84,7 +87,7 @@ class LLMTest(unittest.TestCase):
         url = f"http://127.0.0.1:{self.server.server_port}"
         self.provider.generate("근거만 사용", "왜 멈췄어?")
         self.assertNotIn("think", FakeOllamaHandler.received)
-        for model in ("qwen3:8b-q4_K_M", "qwen3.5:9b"):
+        for model in ("qwen3:8b-q4_K_M", "qwen3.5:9b", "hf.co/unsloth/Qwen3-8B-GGUF:Q3_K_M"):
             FakeOllamaHandler.result = {**FakeOllamaHandler.result, "model": model}
             OllamaProvider(LLMConfig("ollama", model, url, 1)).generate("근거만 사용", "왜 멈췄어?")
             self.assertIs(False, FakeOllamaHandler.received["think"], model)
@@ -161,8 +164,13 @@ class LLMTest(unittest.TestCase):
             with self.subTest(url=url), self.assertRaises(ValueError):
                 LLMConfig("ollama", "test", url).validate()
 
+    def test_evaluation_temperature_comes_from_the_environment(self) -> None:
+        self.assertEqual(0.0, LLMConfig.from_environment({}).temperature)
+        self.assertEqual(0.7, LLMConfig.from_environment({"MINEASSIST_LLM_TEMPERATURE": "0.7"}).temperature)
+
     def test_config_rejects_missing_model_and_invalid_timeout(self) -> None:
-        for config in (LLMConfig("ollama"), LLMConfig("other"), LLMConfig(timeout_seconds=float("nan")), LLMConfig(timeout_seconds=0)):
+        for config in (LLMConfig("ollama"), LLMConfig("other"), LLMConfig(timeout_seconds=float("nan")), LLMConfig(timeout_seconds=0),
+                       LLMConfig(temperature=-0.1), LLMConfig(temperature=2.0), LLMConfig(temperature=float("nan"))):
             with self.subTest(config=config), self.assertRaises(ValueError):
                 create_provider(config)
 

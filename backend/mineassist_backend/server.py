@@ -27,6 +27,7 @@ from .managed import ManagedLifecycle
 from .designs import DesignCatalog, valid_reference
 from .intent import infer_goal
 from .redstone_evidence import retrieval_hints
+from .play_log import PlayLog
 
 API_VERSION = 1
 DEFAULT_HOST = "127.0.0.1"
@@ -63,6 +64,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 "apiVersion": API_VERSION,
                 "llm": None if urlsplit(self.path).query == "readiness=1" else self.server.llm_provider.status(),
                 "retrieval": self.server.retriever.status(),
+                "playLog": self.server.play_log is not None,
                 "capabilities": ["build.catalog.v1"],
                 "buildSchemaVersions": [1],
                 "catalog": {"available": len(self.server.design_catalog.summaries()), "rejected": self.server.design_catalog.rejected_count},
@@ -89,7 +91,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 self._send_error(HTTPStatus.UNPROCESSABLE_ENTITY, "invalid_request", str(error))
                 return
             self._assistant_job(lambda: infer_goal(request["question"], self.server.llm_provider,
-                                                  enabled=self.server.llm_config.provider != "disabled"))
+                                                  enabled=self.server.llm_config.provider != "disabled"), log_request=request)
             return
 
         if path == "/build/resolve":
@@ -141,7 +143,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
         if path == "/assist":
             self._assistant_job(lambda: {"status": "ok", "response": generate_response(parsed, self.server.retriever,
-                self.server.llm_provider, llm_enabled=self.server.llm_config.provider != "disabled").to_dict()})
+                self.server.llm_provider, llm_enabled=self.server.llm_config.provider != "disabled").to_dict()}, log_request=request)
             return
 
         if path == "/retrieve":
@@ -173,7 +175,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
         graph = build_structure_graph(parsed.structure)
         self._send_json(HTTPStatus.OK, {"status": "ok", "graph": graph.summary()})
 
-    def _assistant_job(self, operation) -> None:
+    def _assistant_job(self, operation, log_request: dict[str, Any] | None = None) -> None:
         if not self.server.assistant_slots.acquire(blocking=False):
             self._send_error(HTTPStatus.TOO_MANY_REQUESTS, "assistant_busy", "Assistant is busy; retry later")
             return
@@ -184,6 +186,7 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 if not managed_job:
                     self._send_error(HTTPStatus.SERVICE_UNAVAILABLE, "managed_stopping", "Managed Backend is stopping")
                     return
+            started = monotonic()
             try:
                 # Closing the game connection (/ai cancel, disconnect) stops model work and frees the slot.
                 with cancellation.watch_client(self.connection):
@@ -195,13 +198,20 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
                 # A bug in analysis must still answer the game instead of dropping the connection.
                 # The traceback goes to the console only; the response never carries details or context.
                 self.log_error("assistant job failed:\n%s", traceback.format_exc())
+                self._record_play(log_request, None, monotonic() - started, "internal_error")
                 self._send_error(HTTPStatus.INTERNAL_SERVER_ERROR, "internal_error", "Assistant failed to process the request")
                 return
+            self._record_play(log_request, result, monotonic() - started)
             self._send_json(HTTPStatus.OK, result)
         finally:
             if managed_job:
                 self.server.managed.end_job()
             self.server.assistant_slots.release()
+
+    def _record_play(self, request: dict[str, Any] | None, result: dict[str, Any] | None, elapsed: float, error: str | None = None) -> None:
+        # Opt-in real-play evaluation log (start-play-log.cmd). Cancelled requests are not recorded.
+        if self.server.play_log is not None and request is not None:
+            self.server.play_log.record(self._path(), request, result, elapsed, error)
 
     def log_message(self, format: str, *args: Any) -> None:
         # Avoid logging request bodies or player context. Keep only standard metadata.
@@ -299,7 +309,8 @@ class MineAssistRequestHandler(BaseHTTPRequestHandler):
 
 
 class MineAssistServer(ThreadingHTTPServer):
-    def __init__(self, host: str, port: int, llm_config: LLMConfig, embedding_config: LLMConfig | None = None, managed_instance: str | None = None) -> None:
+    def __init__(self, host: str, port: int, llm_config: LLMConfig, embedding_config: LLMConfig | None = None, managed_instance: str | None = None,
+                 play_log: PlayLog | None = None) -> None:
         if not _is_loopback_host(host):
             raise ValueError("MineAssist Backend must bind to a loopback host")
         # Load once at startup, never read files on every game request.
@@ -310,6 +321,7 @@ class MineAssistServer(ThreadingHTTPServer):
         self.assistant_slots = threading.BoundedSemaphore(2)
         self.connection_slots = threading.BoundedSemaphore(8)
         self.managed = ManagedLifecycle(managed_instance) if managed_instance is not None else None
+        self.play_log = play_log
         super().__init__((host, port), MineAssistRequestHandler)
 
     def service_actions(self) -> None:
@@ -386,8 +398,9 @@ def _check_json_depth(value: Any) -> None:
             pending.extend((child, depth + 1) for child in current)
 
 
-def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None, embedding_config: LLMConfig | None = None, managed_instance: str | None = None) -> MineAssistServer:
-    return MineAssistServer(host, port, LLMConfig.from_environment() if llm_config is None else llm_config, embedding_config, managed_instance)
+def create_server(host: str = DEFAULT_HOST, port: int = DEFAULT_PORT, *, llm_config: LLMConfig | None = None, embedding_config: LLMConfig | None = None, managed_instance: str | None = None,
+                  play_log: PlayLog | None = None) -> MineAssistServer:
+    return MineAssistServer(host, port, LLMConfig.from_environment() if llm_config is None else llm_config, embedding_config, managed_instance, play_log)
 
 
 def main() -> None:
@@ -399,8 +412,13 @@ def main() -> None:
 
     embedding_model = os.environ.get("MINEASSIST_EMBEDDING_MODEL", "").strip()
     embedding_config = None if not embedding_model else LLMConfig("ollama", embedding_model, os.environ.get("MINEASSIST_EMBEDDING_URL", "http://127.0.0.1:11434"))
-    server = create_server(args.host, args.port, embedding_config=embedding_config, managed_instance=args.managed_instance)
+    llm_config = LLMConfig.from_environment()
+    play_log = PlayLog.from_environment({"provider": llm_config.provider, "model": llm_config.model, "temperature": llm_config.temperature})
+    server = create_server(args.host, args.port, llm_config=llm_config, embedding_config=embedding_config,
+                           managed_instance=args.managed_instance, play_log=play_log)
     print(f"MineAssist Backend {__version__} listening on http://{args.host}:{server.server_port}", flush=True)
+    if play_log is not None:
+        print(f"실제 플레이 기록을 저장합니다: {play_log.directory}", flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:

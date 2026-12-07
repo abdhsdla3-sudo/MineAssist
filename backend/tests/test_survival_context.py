@@ -29,7 +29,7 @@ class SurvivalContextTest(unittest.TestCase):
             response = generate_response(self.request("우유 마시면 좋은 효과도 없어져?"), self.retriever, Provider(), llm_enabled=True)
             self.assertEqual("unavailable", response.llm_status)
             self.assertIn("이로운 상태 효과도 제거", response.answer)
-            self.assertNotIn("AI 설명:", response.answer)
+            self.assertNotIn(answer, response.answer)
         self.assertTrue(explanation_is_grounded("우유는 상태 효과를 제거합니다. 효과 목록은 확인하지 못했습니다."))
 
     def request(self, question, dimension="minecraft:overworld", tool=None):
@@ -47,8 +47,8 @@ class SurvivalContextTest(unittest.TestCase):
                 self.assertIs(expected, checks["mainHandCanHarvestDiamondOre"])
                 response = generate_response(request, self.retriever, DisabledProvider())
                 self.assertEqual("diamond_mining", response.sources[0].document.mechanic)
-                self.assertIn("다이아몬드 광석을 말한다면", response.answer)
-                self.assertIn("충족하지 못" if not expected else "조건에 맞", response.answer)
+                self.assertIn("다이아몬드 광석이라면", response.answer)
+                self.assertIn("나오지 않아요" if not expected else "조건에 맞", response.answer)
                 prompt = json.loads(build_prompt(request, (), response.sources))
                 self.assertEqual(checks, prompt["miningChecks"])
                 self.assertIn("targetedBlock", prompt["survivalContext"]["unobserved"])
@@ -72,7 +72,7 @@ class SurvivalContextTest(unittest.TestCase):
         self.assertEqual("unavailable", response.llm_status)
         self.assertIn("돌 곡괭이", response.answer)
         self.assertTrue(response.sources)
-        self.assertTrue(any("응답 제한 시간" in value for value in response.limitations))
+        self.assertTrue(any("제한 시간" in value for value in response.limitations))
         self.assertFalse(any("설정.cmd" in value for value in response.limitations))
 
     def test_same_bed_and_water_question_selects_current_dimension(self):
@@ -98,7 +98,7 @@ class SurvivalContextTest(unittest.TestCase):
             response = generate_response(request, self.retriever, DisabledProvider())
             prompt = json.loads(build_prompt(request, (), response.sources))
             self.assertIn("playerChecks", prompt)
-            self.assertTrue(any("보유" in suggestion for suggestion in response.suggestions))
+            self.assertTrue(any("챙" in suggestion for suggestion in response.suggestions))
         hits = retrieve_for_player(self.retriever, "워든은 횃불로 막아?", "minecraft:overworld")
         self.assertEqual("cave_warden", hits[0].document.mechanic)
         self.assertEqual("end_return", retrieve_for_player(self.retriever, "엔드에서 어떻게 돌아가?", "minecraft:the_end")[0].document.mechanic)
@@ -133,6 +133,20 @@ class UnverifiedSufficiencyTest(unittest.TestCase):
         answer = "철 블록 4개를 T자로 놓습니다. 현재 보유한 제작 재료가 충분하므로, 즉시 제작할 수 있습니다."
         self.assertEqual("철 블록 4개를 T자로 놓습니다.", drop_unverified_sufficiency(answer))
         general = "침대는 양털 3개와 판자 3개로 바로 만들 수 있습니다."
+        self.assertEqual(general, drop_unverified_sufficiency(general))
+
+    def test_unverified_readiness_is_dropped(self) -> None:
+        from mineassist_backend.survival import drop_unverified_sufficiency
+        # 8B answer to "네더 가도 돼?" (docs/knowledge/evidence/community-2026-11-20/8b-all-cases.json)
+        answer = "네더 탐험을 시작할 수 있습니다. 현재 체력과 허기, 조명 및 도구가 충분합니다. 포털 위치를 기록하세요."
+        self.assertEqual("포털 위치를 기록하세요.", drop_unverified_sufficiency(answer))
+        cautious = "준비가 충분하다고 단정할 수 없습니다. 음식과 블록을 챙기세요."
+        self.assertEqual(cautious, drop_unverified_sufficiency(cautious))
+        reassured = "횃불을 따라 왔던 길로 돌아가세요. 현재 체력과 허기가 가득해 안전합니다."
+        self.assertEqual("횃불을 따라 왔던 길로 돌아가세요.", drop_unverified_sufficiency(reassured))
+        self.assertEqual("우유로 독을 해제하세요.", drop_unverified_sufficiency("현재 체력이 20/20이므로 위험은 아닙니다. 우유로 독을 해제하세요."))
+        self.assertEqual("W는 판자입니다.", drop_unverified_sufficiency("W는 판자입니다. 재료는 모두 소유 중이므로 방패를 만들 수 있습니다."))
+        general = "물 양동이를 쓰면 용암 위에서도 비교적 안전합니다."
         self.assertEqual(general, drop_unverified_sufficiency(general))
 
 

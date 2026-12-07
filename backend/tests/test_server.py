@@ -58,7 +58,7 @@ class ServerTest(unittest.TestCase):
                 result = payload["response"]
                 self.assertEqual("invalid_smelting_input", result["cause"])
                 self.assertEqual([{"x": 0, "y": 0, "z": 0}], result["targets"])
-                self.assertIn("등록된 가열 제작법이 없습니다", result["answer"])
+                self.assertIn("구울 수 있는 제작법이 없어요", result["answer"])
                 self.assertNotIn("연료가 없고", result["answer"])
 
     def test_echo_preserves_utf8_json(self) -> None:

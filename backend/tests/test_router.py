@@ -15,6 +15,14 @@ class RouterTest(unittest.TestCase):
             with self.subTest(question=question):
                 self.assertEqual("basic", route_question(question).mode)
 
+    def test_obtaining_an_item_is_not_a_device_question(self) -> None:
+        for question in ("셜커 상자는 어떻게 얻어?", "셜커 상자 어디서 구해?", "비교기는 어디서 얻어?"):
+            with self.subTest(question=question):
+                self.assertEqual("basic", route_question(question).mode)
+        for question in ("셜커 상자가 가득 찼어", "호퍼에서 아이템을 못 얻어", "레드스톤 신호를 어디서 얻어?"):
+            with self.subTest(question=question):
+                self.assertEqual("engineering", route_question(question).mode)
+
     def test_basic_questions_only_need_player(self) -> None:
         for question in ("나 지금 광질 가도 돼?", "횃불을 어떻게 만들어?", "네더 준비", "정체를 모르는 질문"):
             with self.subTest(question=question):
@@ -40,9 +48,14 @@ class RouterTest(unittest.TestCase):
 
     def test_building_brewing_and_constructions_are_not_crafting_recipes(self) -> None:
         for question in ("철 골렘 만드는 법", "눈 골렘 만드는 법", "야간 투시 물약 만드는 법", "물 엘리베이터 만드는 법", "삽으로 흙길 만드는 법",
-                         "네더 차원문 만드는 법", "호퍼로 아이템 분류기 만드는 법"):
+                         "네더 차원문 만드는 법", "호퍼로 아이템 분류기 만드는 법", "철팜 어떻게 만들어?", "조약돌 생성기 만드는 법",
+                         "주민 교역소 만드는 법", "네더 고속도로 만드는 법", "닭 자동 농장 만드는 법"):
             with self.subTest(question=question):
                 self.assertNotEqual("recipe_question", route_question(question).reason)
+        # Community farm words must not swallow ordinary item recipes.
+        for question in ("횃불 만드는 법", "철 곡괭이 만들어", "엔더의 눈 만드는 법"):
+            with self.subTest(question=question):
+                self.assertEqual("recipe_question", route_question(question).reason)
         for question in ("횃불을 어떻게 만들어?", "호퍼 만드는 법", "철 골렘 제작법"):
             with self.subTest(question=question):
                 self.assertEqual("recipe_question", route_question(question).reason)

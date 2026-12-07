@@ -55,8 +55,9 @@ internal static class Installer
                     if (selectedModel != null)
                     {
                         string backend = Path.Combine(game, "mineassist", "backend", BackendInfo.Version);
+                        string modelFile = selectedModel == SystemSpecs.Model4B ? SystemSpecs.BundledModelFile(AppDomain.CurrentDomain.BaseDirectory) : null;
                         var start = new ProcessStartInfo(Path.Combine(backend, "runtime", "python.exe"),
-                            "-I -B -X utf8 \"" + Path.Combine(backend, "ai-setup.py") + "\" --game-directory \"" + game + "\" --model " + selectedModel)
+                            "-I -B -X utf8 \"" + Path.Combine(backend, "ai-setup.py") + "\" --game-directory \"" + game + "\"" + SystemSpecs.ModelArguments(selectedModel, modelFile))
                         { UseShellExecute = false, WorkingDirectory = backend };
                         using (var process = Process.Start(start))
                         {
@@ -87,7 +88,7 @@ internal static class Installer
         bool prefer8B = SystemSpecs.Recommend(ram, gpu) == SystemSpecs.Model8B;
         return MessageBox.Show("AI 모델을 선택하세요.\n\n" + SystemSpecs.Describe(ram, gpu) + " → " + (prefer8B ? "8B" : "4B") + " 권장\n\n"
             + "예: Qwen3 8B · 답변 정확도 높음 · 약 5.2GB" + (prefer8B ? "  ← 권장" : "") + "\n"
-            + "아니요: Qwen3 4B · 가벼움 · 약 2.5GB" + (prefer8B ? "" : "  ← 권장") + "\n"
+            + "아니요: MineAssist 4B (Qwen3 4B 미세 조정) · 가벼움 · 약 2.5GB" + (prefer8B ? "" : "  ← 권장") + "\n"
             + "취소: AI 설치 생략 (기본 규칙·지식 답변만 사용)\n\n"
             + "그래픽 메모리 8GB 이상이면 8B, 그보다 작거나\n그래픽 카드가 없으면 4B를 권장합니다.\n\nOllama가 없으면 공식 앱도 내려받습니다. 인터넷과 약 15~20GB 여유 공간이 필요합니다. 실제 답변 생성 후 설정을 저장합니다.", Title,
             MessageBoxButtons.YesNoCancel, MessageBoxIcon.Question, prefer8B ? MessageBoxDefaultButton.Button1 : MessageBoxDefaultButton.Button2);
@@ -154,6 +155,14 @@ internal static class Installer
                     profileCount++;
                 }
                 if (profileCount == 0) { throw new IOException("공식 런처의 Java Edition 화면을 한 번 연 뒤 닫아 주세요."); }
+
+                // Only seed the dedicated profile's first-run language. Never replace
+                // an existing options.txt (key bindings, graphics and language choices).
+                string options = ChildPath(game, "options.txt");
+                if (!File.Exists(options))
+                {
+                    changes.Add(new FileChange(options, Utf8.GetBytes("lang:ko_kr\n")));
+                }
 
                 foreach (var change in changes) { change.Stage(); }
                 checkLauncherClosed();
@@ -307,7 +316,27 @@ internal static class Installer
 internal static class SystemSpecs
 {
     internal const string Model8B = "qwen3:8b-q4_K_M";
-    internal const string Model4B = "qwen3:4b-instruct-2507-q4_K_M";
+    // The light choice: Qwen3 4B fine-tuned for MineAssist (docs/knowledge/MODEL_SIZE_2026-12-06.md). Its GGUF ships
+    // in the shared ZIP's 'AI 모델' folder (kept in step with distribution/ai-setup.json by test_distribution).
+    internal const string Model4B = "mineassist-qwen3-4b:pick-v4-q4_K_M";
+    internal const string Model4BFile = "MineAssist-Qwen3-4B-pick-v4-Q4_K_M.gguf";
+    // Stock 4B: still accepted for configurations saved before the fine-tuned model.
+    internal const string Model4BBase = "qwen3:4b-instruct-2507-q4_K_M";
+    internal static readonly string[] Models = { Model4B, Model4BBase, Model8B };
+
+    /// <summary>The 4B GGUF beside a helper started from the extracted shared ZIP ('간편 설치' or '수동 설치').</summary>
+    internal static string BundledModelFile(string helperDirectory)
+    {
+        string path = Path.GetFullPath(Path.Combine(helperDirectory, "..", "AI 모델", Model4BFile));
+        return File.Exists(path) ? path : null;
+    }
+
+    internal static string ModelArguments(string model, string modelFile)
+    {
+        if (!Models.Contains(model)) { throw new IOException("지원하지 않는 모델입니다."); }
+        if (modelFile != null && (model != Model4B || modelFile.IndexOf('"') >= 0)) { throw new IOException("모델 파일 경로가 잘못되었습니다."); }
+        return " --model " + model + (modelFile != null ? " --model-file \"" + modelFile + "\"" : "");
+    }
     private const long GiB = 1024L * 1024 * 1024;
     // Measured with an 8,192-token context (docs/knowledge/MODEL_COMPARISON_2026-11-20.md): 8B used 6.3GB of
     // GPU memory and 4B 3.9GB at similar speed, and 8B answered clearly better. Cards sold as 8GB can report

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -98,6 +99,75 @@ class AISetupTest(unittest.TestCase):
                 download.assert_not_called()
                 provider.return_value.generate.assert_not_called()
                 save.assert_not_called()
+
+    def _tuned_case(self, game: Path, gguf: bytes, *, model_file: Path | None):
+        archive = builder.build_bundle(ROOT, game / "output")
+        with zipfile.ZipFile(archive) as source:
+            source.extractall(game)
+        bundle = game / "0.19.2"
+        settings = json.loads((bundle / "ai-setup.json").read_text(encoding="utf-8"))
+        settings["tunedModel"].update(sha256=hashlib.sha256(gguf).hexdigest(), bytes=len(gguf))
+        raw = json.dumps(settings).encode("utf-8")
+        (bundle / "ai-setup.json").write_bytes(raw)
+        manifest = json.loads((bundle / "manifest.json").read_text(encoding="utf-8"))
+        manifest["files"]["ai-setup.json"] = hashlib.sha256(raw).hexdigest()
+        (bundle / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+        executable = game / "ollama.exe"
+        executable.write_bytes(b"test-only")
+        written = {}
+        with patch.object(setup_tool, "__file__", str(bundle / "ai-setup.py")), \
+                patch("mineassist_backend.llm.OllamaProvider") as provider, \
+                patch.object(setup_tool.shutil, "which", return_value=str(executable)), \
+                patch.dict(os.environ, {"LOCALAPPDATA": str(game)}), \
+                patch.object(setup_tool, "download_installer") as download, \
+                patch.object(setup_tool.subprocess, "run") as run, \
+                patch.object(setup_tool, "save_model") as save, \
+                patch("builtins.input", return_value=""):
+            run.side_effect = lambda command, **kwargs: written.update(modelfile=Path(command[-1]).read_text(encoding="utf-8"))
+            provider.return_value.status.return_value = {"availability": "model_missing"}
+            provider.return_value.generate.return_value = "준비됐습니다."
+            try:
+                setup_tool.setup(game, check_only=False, model=setup_tool.TUNED_4B, model_file=model_file)
+            finally:
+                download.assert_not_called()
+            return run, save, written, executable
+
+    def test_tuned_4b_is_created_from_the_verified_shared_file_not_pulled(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            game = Path(folder)
+            gguf = game / "공유 폴더" / "AI 모델" / "model.gguf"
+            gguf.parent.mkdir(parents=True)
+            gguf.write_bytes(b"GGUF test weights")
+            run, save, written, executable = self._tuned_case(game, gguf.read_bytes(), model_file=gguf)
+            self.assertEqual([str(executable), "create", setup_tool.TUNED_4B, "-f"], run.call_args.args[0][:4])
+            self.assertTrue(written["modelfile"].startswith(f'FROM "{gguf.resolve()}"\n'))
+            self.assertIn("TEMPLATE", written["modelfile"])
+            save.assert_called_once_with(game, setup_tool.TUNED_4B)
+
+    def test_tuned_4b_falls_back_to_game_models_folder_and_rejects_a_changed_file(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            game = Path(folder)
+            copied = game / "mineassist" / "models" / "MineAssist-Qwen3-4B-pick-v4-Q4_K_M.gguf"
+            copied.parent.mkdir(parents=True)
+            copied.write_bytes(b"GGUF test weights")
+            run, save, _, _ = self._tuned_case(game, b"GGUF test weights", model_file=None)
+            self.assertEqual("create", run.call_args.args[0][1])
+            copied.write_bytes(b"GGUF test weightz")
+            with self.assertRaisesRegex(ValueError, "손상되었거나"):
+                self._tuned_case(game, b"GGUF test weights", model_file=None)
+            copied.unlink()
+            with self.assertRaisesRegex(ValueError, "AI 모델"):
+                self._tuned_case(game, b"GGUF test weights", model_file=None)
+
+    def test_tuned_4b_names_match_the_windows_helpers(self) -> None:
+        settings = json.loads((ROOT / "distribution" / "ai-setup.json").read_text(encoding="utf-8"))
+        tuned = settings["tunedModel"]
+        self.assertEqual(setup_tool.TUNED_4B, tuned["name"])
+        installer = (ROOT / "distribution" / "windows" / "Installer.cs").read_text(encoding="utf-8")
+        self.assertIn(f'Model4B = "{tuned["name"]}"', installer)
+        self.assertIn(f'Model4BFile = "{tuned["file"]}"', installer)
+        uninstaller = (ROOT / "distribution" / "windows" / "Uninstaller.cs").read_text(encoding="utf-8")
+        self.assertIn('{ "' + '", "'.join(setup_tool.MODELS) + '" }', uninstaller)
 
     def test_installed_model_with_failed_generation_does_not_save_success(self) -> None:
         with tempfile.TemporaryDirectory() as folder:

@@ -113,7 +113,7 @@ class LocalRedstoneEvidenceTest(unittest.TestCase):
             "state": {"blockId": "minecraft:repeater", "properties": {"facing": "west", "powered": "false", "locked": "false", "delay": "1"}}, "blockEntity": None})
         raw["redstone"]["probes"] = [probe((-1, 4, 2))]
         result = generate_response(parse_request(raw), KnowledgeRetriever(load_documents()), DisabledProvider())
-        self.assertIn("입력 인접 칸 (-1, 4, 2)은 minecraft:air", result.answer)
+        self.assertIn("입력 인접 칸 (-1, 4, 2)은 공기", result.answer)
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 MineAssist
 제작자: abdhs3
 프로젝트 라이선스 식별자: All-Rights-Reserved
-비공개 프로젝트의 Backend 배포 묶음입니다.
+MineAssist의 Backend 배포 묶음입니다.
 이 안내문은 별도의 사용 또는 재배포 허가를 부여하지 않습니다.
 
 위 프로젝트 코드의 권리 표시와 별개로, wiki_*.json의 Minecraft Wiki 기반 지식은
@@ -9,7 +9,9 @@ Minecraft Wiki 기여자들의 문서를 한국어로 요약·편집한 자료�
 해당 자료에는 CC BY-NC-SA 3.0이 적용됩니다.
 https://creativecommons.org/licenses/by-nc-sa/3.0/
 문서별 원문·수정 번호·기여자 이력 링크와 변경 사항은 sources/wiki-attribution.md 및
-sources/wiki-import.json에 보관합니다. 이 자료를 모델 가중치 학습에 사용하지 않았습니다.
+sources/wiki-import.json에 보관합니다. 이 지식은 답변 시 검색 근거로 사용합니다.
+배포하는 미세 조정 4B 모델의 학습 입력에도 후보 문장으로 포함했으며,
+8B 교사 모델이 선택한 문장 ID를 학습 목표로 사용했습니다.
 
 game_recipes_*.json, game_dimensions.json, game_mining.json, game_conditions_*.json은
 Minecraft Java Edition 1.21.10 게임 리소스에서 제작법·차원 유형·채굴 도구의

@@ -2,6 +2,8 @@
 
 **최신 설치 파일:** [GitHub Releases에서 다운로드](https://github.com/abdhsdla3-sudo/MineAssist/releases/latest)
 
+**최종 보고서:** [PDF](docs/report/MineAssist-최종보고서.pdf) · [Word](docs/report/MineAssist-최종보고서.docx) · [개발 환경과 실행 방법](docs/DEVELOPMENT_ENVIRONMENT.md)
+
 Minecraft Java Edition **1.21.10**용입니다. 처음 사용하는 분은 Release의 설치 안내를 따라 주세요. 4B 모델 포함 전체 묶음은 용량 제한으로 두 파일로 나뉘어 있으며, 함께 제공하는 `Join-MineAssist.cmd`로 합칠 수 있습니다. `Source code` ZIP은 설치 파일이 아닙니다.
 
 MineAssist는 Minecraft Java Edition의 실제 플레이어 및 월드 상태를 활용하는 Context-Aware AI Assistant 프로젝트입니다.
@@ -124,7 +126,7 @@ Backend 바인드는 loopback 주소만 허용합니다. HTTP 요청은 loopback
 
 선택한 `qwen3:8b-q4_K_M`이 설치돼 있다면 프로젝트 폴더의 `start-ai-backend.cmd`로 실행할 수 있습니다. 기본 실행기와 동시에 실행하지 마세요. 이 프로필은 로컬 Ollama 주소와 60초 timeout만 해당 CMD 프로세스에 설정합니다. `start-ai-backend.cmd --check`는 설정 검사만 수행합니다. 모델 저장 위치는 Ollama의 `OLLAMA_MODELS` 설정을 따르며 모드 JAR에 모델을 포함하지 않습니다.
 
-생성 요청은 context 8192, 최대 생성 토큰 512, temperature 0을 사용하고 유휴 2분 후 모델을 내리도록 요청합니다. 한국어 3~5문장/600자 이내를 지시하지만 모델 준수는 보장하지 않습니다. 다른 모델명·잘못된 message role·토큰 한도로 잘린 응답은 정상 생성으로 표시하지 않고 규칙 답변으로 대체합니다. 이 설정은 GPU 메모리 사용량이나 게임 FPS를 보장하지 않습니다.
+생성 요청은 context 8192, 최대 생성 토큰 1024, temperature 0을 사용하고(문맥보다 긴 입력은 잘라내지 않고 실패로 처리: `truncate: false`) 유휴 2분 후 모델을 내리도록 요청합니다. 한국어 3~5문장/600자 이내를 지시하지만 모델 준수는 보장하지 않습니다. 다른 모델명·잘못된 message role·토큰 한도로 잘린 응답은 정상 생성으로 표시하지 않고 규칙 답변으로 대체합니다. 이 설정은 GPU 메모리 사용량이나 게임 FPS를 보장하지 않습니다.
 
 답변은 함께 모험하는 길잡이처럼 해요체로 말합니다(모든 답변 프롬프트에 같은 길잡이 역할 적용, 남은 `~다.` 문장은 코드가 해요체로 바꿈). 코드가 직접 확인한 내용이 있으면 첫 줄에 먼저 말하고, 그다음 줄에 AI 설명을 붙입니다. 기본·원리 질문의 AI 설명은 모델이 검토한 지식 문장을 고르기만 하고 코드가 그 문장을 그대로 보여 주는 고르기 형식입니다(`MINEASSIST_ANSWER_FORMAT=pick` 기본, `cited`·`free`로 이전 방식, [고르기 답변 형식](docs/knowledge/PICK_2026-11-25.md)). Basic은 준비 질문의 체력·휴대품 점검과 곡괭이 판정, Engineering은 규칙 진단 또는 미확인 한계가 첫 줄입니다. AI가 쓴 부분은 채팅 머리글의 모델 상태(AI 설명)와 `참고:` 줄로 알립니다. 생존 질문에서 체력이 절반 이하이면 앞부분에 회복 점검 문구를 고정 표시해 모델이 지울 수 없게 합니다. 이 진단·제안·한계를 `assessment`로 prompt에도 전달합니다. 모델 문장 자체의 모든 사실·모순을 자동 검증하는 장치는 아니므로 AI의 출발 권고를 안전 판정으로 해석하지 마세요. 답변 제한은 게임과 동일한 UTF-16 4000단위이며 고정 문구를 더한 뒤에도 검사합니다.
 
@@ -248,4 +250,4 @@ py -3 -X utf8 -m mineassist_backend
 
 [Ollama `/api/embed`](https://docs.ollama.com/api/embed)의 배열 입력과 `truncate=false`를 사용합니다. 설정했을 때만 시작 시 일반·환경 요약 286개를 임베딩하고 메모리에 보관합니다. 대량 제작법·게임 조건 자료는 키워드 검색을 사용합니다. 질문 시에는 질문/규칙 코드만 임베딩하며 원시 월드·좌표·인벤토리를 보내지 않습니다. Edition/버전/모드 필터는 유지하고 키워드 점수에 cosine 유사도를 더합니다. 키워드가 없는 문서는 cosine 0.6 이상만 후보로 사용하되 이 초기 임계값은 실제 한국어 모델로 조정/평가되지 않았습니다. 인덱싱 실패는 재시작 전까지 키워드 검색으로, 질문 임베딩 오류는 해당 요청만 키워드 검색으로 대체합니다. 문서 batch 소켓 송수신 마감 시간은 10초, 질문은 2초이며 응답 최대 1MiB/벡터 최대 4096차원입니다. 채팅/상태와 같은 transport를 사용해 조금씩 오는 헤더·본문·chunked 응답도 마감 시간을 연장하지 않습니다. 외부 Vector DB나 새 dependency는 없습니다. `/health.retrieval`은 설정/인덱스 준비 상태를, `/retrieve`의 결과는 해당 요청의 검색 방식을 표시합니다. 설치된 모델도 임베딩 호출 시 메모리에 로드될 수 있으므로 나중에 모델을 선택하기 전에는 이 설정을 활성화하지 않습니다.
 
-2026-11-20의 8B 기본 설치와 동굴·네더·엔드 질문 개선은 [생존·차원 맥락 보고서](docs/knowledge/SURVIVAL_CONTEXT_2026-11-20.md)를 참고하세요. 모델 가중치는 공유 ZIP에 포함하지 않으며 설치 시 다운로드합니다.
+2026-11-20의 8B 기본 설치와 동굴·네더·엔드 질문 개선은 [생존·차원 맥락 보고서](docs/knowledge/SURVIVAL_CONTEXT_2026-11-20.md)를 참고하세요. 8B 모델은 설치 시 Ollama로 다운로드하고, 직접 미세 조정한 4B 모델은 공유 ZIP의 `AI 모델` 폴더에 들어 있습니다([모델 크기·미세 조정](docs/knowledge/MODEL_SIZE_2026-12-06.md)).

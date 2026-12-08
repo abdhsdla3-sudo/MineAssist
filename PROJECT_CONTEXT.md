@@ -16,7 +16,7 @@ MineAssist는 Minecraft Java Edition의 실제 플레이어·월드 상태와 �
 | --- | --- |
 | 대상 게임 | Minecraft Java Edition 1.21.10, Fabric Loader 0.17.3, Fabric API 0.136.0+1.21.10, Java 21 |
 | 버전 | 모드 0.28.3, Python Backend 0.19.2 |
-| 기본 LLM | Ollama `qwen3:8b-q4_K_M` (생각 모드 끔, temperature 0, 문맥 8,192). 그래픽 메모리 8GB 미만 PC는 `qwen3:4b-instruct-2507-q4_K_M` |
+| 기본 LLM | Ollama `qwen3:8b-q4_K_M` (생각 모드 끔, temperature 0, 문맥 8,192). 그래픽 메모리 7.5GB 미만 PC는 직접 미세 조정한 `mineassist-qwen3-4b:pick-v4-q4_K_M` ([모델 크기·미세 조정](docs/knowledge/MODEL_SIZE_2026-12-06.md)) |
 | 모델 선택 근거 | [로컬 모델 비교](docs/knowledge/MODEL_COMPARISON_2026-11-20.md), [답변 성능 평가](docs/knowledge/PERFORMANCE_2026-11-20.md) |
 | 커뮤니티 상식 | 농장·레드스톤·흔한 오해 30개 요약을 위키로 검증해 추가 ([커뮤니티 상식 학습](docs/knowledge/COMMUNITY_KNOWLEDGE_2026-11-20.md)) |
 | 답변 사실 검사 | Backend가 AI 설명에서 알려진 오개념·없는 보유품·근거 없는 크기·근거 없는 안심 문장을 빼고 표시. 평가는 Claude가 한 AI 평가이며 사람 검토가 아님 ([사실 오류 검사](docs/knowledge/FACT_CHECK_2026-11-20.md), [보강과 새 질문 재측정](docs/knowledge/GAP_FILL_2026-11-21.md)) |

@@ -1,6 +1,6 @@
 [
  {
-  "file": "C:\\Users\\abdhs\\AppData\\Local\\Temp\\claude\\12040df69b1d5feb\\be7aa75d-305b-445a-87eb-95660e266752\\scratchpad\\bench-8b-1.json",
+  "file": "<임시 작업 폴더>\\bench-8b-1.json",
   "model": "qwen3:8b-q4_K_M",
   "cases": 74,
   "totals": {
@@ -771,7 +771,7 @@
   ]
  },
  {
-  "file": "C:\\Users\\abdhs\\AppData\\Local\\Temp\\claude\\12040df69b1d5feb\\be7aa75d-305b-445a-87eb-95660e266752\\scratchpad\\bench-8b-2.json",
+  "file": "<임시 작업 폴더>\\bench-8b-2.json",
   "model": "qwen3:8b-q4_K_M",
   "cases": 74,
   "totals": {
@@ -1542,7 +1542,7 @@
   ]
  },
  {
-  "file": "C:\\Users\\abdhs\\AppData\\Local\\Temp\\claude\\12040df69b1d5feb\\be7aa75d-305b-445a-87eb-95660e266752\\scratchpad\\bench-8b-3.json",
+  "file": "<임시 작업 폴더>\\bench-8b-3.json",
   "model": "qwen3:8b-q4_K_M",
   "cases": 74,
   "totals": {

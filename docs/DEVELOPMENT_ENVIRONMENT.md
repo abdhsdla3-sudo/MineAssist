@@ -81,7 +81,7 @@ gradlew.bat -PclientGameTests :fabric:runClientGameTest --no-daemon --console=pl
 1. Ollama를 설치하고 모델을 받는다: `ollama pull qwen3:8b-q4_K_M`
 2. AI Backend를 켠다: 프로젝트 폴더의 `start-ai-backend.cmd` (AI 없이 규칙·지식 답변만 쓰려면 `start-backend.cmd`)
 3. 개발 클라이언트를 켠다: `gradlew.bat :fabric:runClient --no-daemon --console=plain`
-4. 월드에서 `/ai status`로 연결을 확인하고, `K` 키 또는 `/ai <질문>`으로 질문한다. 레드스톤은 `/ai logic`.
+4. 월드에서 `/ai status`로 연결을 확인하고, `K` 키 또는 `/ai <질문>`으로 질문한다. 회로 질문은 회로를 바라보고 그대로 물으면 주변 부품 배치를 읽어 답한다(예: "레버를 켰는데 왜 램프가 안 켜져?"). 실제 플레이 기록을 남기려면 `start-ai-backend.cmd` 대신 `start-play-log.cmd`를 쓴다.
 
 Backend 주소는 `http://127.0.0.1:8765`, Ollama는 `http://127.0.0.1:11434`로 모두 이 PC 안에서만 통신한다.
 

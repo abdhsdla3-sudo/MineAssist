@@ -1,5 +1,7 @@
 # 최종 보고서 (LLM 과목, 2026-12-10)
 
+GitHub 첫 화면에서 기획·구현·시연·모델 실험을 먼저 보려면 [프로젝트 소개](../../README.md)를 확인하세요. 보고서에 사용한 그림은 [시연·발표 이미지 목록](figures/README.md)에서 확인할 수 있습니다.
+
 - [MineAssist-최종보고서.pdf](MineAssist-최종보고서.pdf) — 제출용 PDF
 - [MineAssist-최종보고서.docx](MineAssist-최종보고서.docx) — Word 원본
 - [개발 환경과 실행 방법](../DEVELOPMENT_ENVIRONMENT.md)

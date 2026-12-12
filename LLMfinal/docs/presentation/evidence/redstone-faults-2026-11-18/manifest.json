@@ -1,0 +1,115 @@
+{
+  "date": "2026-11-18",
+  "versions": {
+    "minecraft": "1.21.10",
+    "mod": "0.28.3",
+    "backend": "0.19.2"
+  },
+  "model": "qwen3:8b-q4_K_M",
+  "nativeTest": "BUILD SUCCESSFUL in 1m 36s",
+  "checks": "218 Python tests; Java/check/build/windowsInstaller passed",
+  "sourceSha256LF": {
+    "backend/mineassist_backend/models.py": "861ec2a5bbc32d9aa957aea10301073a5f513b2a3fd7b1b2d5b95935ece181e9",
+    "backend/mineassist_backend/parser.py": "2948ec2cd634f193954e30f4aafb0155016d1986aed598f46a1ca1c48172bec5",
+    "backend/mineassist_backend/reasoning.py": "c81a689223eddf95836ec108399e6e9ec4a76180dc9f00362e76320208e28ee0",
+    "backend/mineassist_backend/redstone.py": "b1e94232145777c979e524f0a198ece23f2ec123f4446cc7a014c9c3fb17c5fc",
+    "backend/mineassist_backend/redstone_evidence.py": "0e701a577daa943637045fceb032f6411cb2459cd5558dcd1407a7a9ac08bf67",
+    "backend/mineassist_backend/response.py": "ce511151f7c6d01370d6a203119ef3c668705b962741752c88df9fe0dcc970c6",
+    "backend/mineassist_backend/server.py": "a659c5d2cf1954a3ff435a7919b2ca4310b790e931a0a7444d34f242a01295ab",
+    "fabric/src/main/java/com/mineassist/context/RedstoneProbeCollector.java": "41b9a7a49e0e196ded76243278457d81b1ea4287fe95d6f3059aebf8727b1f01",
+    "fabric/src/main/java/com/mineassist/command/RedstoneLessonCommand.java": "df12a5cd497aa1c19a3f0cb99f82631d7dee25b4541f67d6222e88e417a66348",
+    "fabric/src/main/java/com/mineassist/dto/RedstoneLessonDto.java": "3eab0f3ce649e5e4ff911a3ab41c9f810689262541765230833b6492c03bc1f1"
+  },
+  "screenshots": [
+    {
+      "file": "0000_mineassist-redstone-not-measurement.png",
+      "width": 854,
+      "height": 480,
+      "sha256": "ea5924f441f28b0eaabdfccd77e834841aa02c31f0e838fed6d9de945f00a0a8"
+    },
+    {
+      "file": "0001_mineassist-redstone-not-mismatch.png",
+      "width": 854,
+      "height": 480,
+      "sha256": "d1df04ffcec276d1bc5c7a939052473722e2d8e71ff4a6672f3d6da11e3a530d"
+    },
+    {
+      "file": "0002_mineassist-redstone-not-repaired.png",
+      "width": 854,
+      "height": 480,
+      "sha256": "31c444103ae73054bb645496e66de9f128a6ca9b2871eb5438b3d64e78e0a67b"
+    },
+    {
+      "file": "0003_mineassist-repeater-reversed-latest.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "5d2c6f514fafc4a8ce52163c8c6bfed0248b8166f31cb1cc29729f5ea7c8b331"
+    },
+    {
+      "file": "0004_mineassist-repeater-reversed-earlier.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0e38f209576ab04861fd7c1c6016727d4ed53ea56a0761523131b06c6d921530"
+    },
+    {
+      "file": "0005_mineassist-repeater-reversed-start.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "640fc35c5813eaafa7bdf6ca41ff5f513c681684ef9522a9f0b44d22443ab8f6"
+    },
+    {
+      "file": "0006_mineassist-repeater-repaired-latest.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "baaeeefc7a7eb1ffb77777c175420f5e58469d0e0749cc0c0a3442fa0fcf5def"
+    },
+    {
+      "file": "0007_mineassist-repeater-repaired-earlier.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "037210f842db88fe2e3991ebe870e23c6f69b5fd736ce7b822aa16bf4ac8fb8f"
+    },
+    {
+      "file": "0008_mineassist-repeater-repaired-start.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "37dd6bef3c3d39167b76de5631989166c743e7086a10c249fc3a559b1c6a8cd5"
+    },
+    {
+      "file": "0009_mineassist-wire-missing-latest.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d68bd1bb8560c09b667a805a7655e109970183b5c7d9ab2fdbb16c18e1d51337"
+    },
+    {
+      "file": "0010_mineassist-wire-missing-earlier.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "df9ecb9323a9862dbdd5c65135115776eb15b1d9be6c082f3da7bbc8d04692fb"
+    },
+    {
+      "file": "0011_mineassist-wire-missing-start.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "04f3ca9a3a31e244240624d070146cdf78c69a93a96db7bfd3c008c0560f4e40"
+    },
+    {
+      "file": "0012_mineassist-wire-repaired-latest.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "fd968261e76d0af54dabb7df18df4e9e0c6b30e22233b90dbfb56145bbbcc1f5"
+    },
+    {
+      "file": "0013_mineassist-wire-repaired-earlier.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "4fb01f7f16c35488024398ea7057565f3961a281630f63f44d04059a30fffddd"
+    },
+    {
+      "file": "0014_mineassist-wire-repaired-start.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d70aa52e48a448fd20c39b0304eb9ec35b05852413005a55486e797f03302b4a"
+    }
+  ]
+}

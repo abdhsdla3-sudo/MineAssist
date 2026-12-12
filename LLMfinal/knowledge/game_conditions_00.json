@@ -1,0 +1,1918 @@
+[
+  {
+    "id": "game_harvest_ancient_debris",
+    "title": "고대 잔해 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 고대 잔해 (minecraft:ancient_debris)의 도구 조건 자료. 포함 태그: needs_diamond_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "고대 잔해",
+      "고대잔해",
+      "Ancient Debris",
+      "AncientDebris",
+      "minecraft:ancient_debris"
+    ],
+    "resource": "data/minecraft/tags/block/needs_diamond_tool.json"
+  },
+  {
+    "id": "game_harvest_chiseled_copper",
+    "title": "조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 조각된 구리 (minecraft:chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "조각된 구리",
+      "조각된구리",
+      "Chiseled Copper",
+      "ChiseledCopper",
+      "minecraft:chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_copper_block",
+    "title": "구리 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 구리 블록 (minecraft:copper_block)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "구리 블록",
+      "구리블록",
+      "Block of Copper",
+      "BlockofCopper",
+      "minecraft:copper_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_copper_bulb",
+    "title": "구리 전구 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 구리 전구 (minecraft:copper_bulb)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "구리 전구",
+      "구리전구",
+      "Copper Bulb",
+      "CopperBulb",
+      "minecraft:copper_bulb"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_copper_chest",
+    "title": "구리 상자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 구리 상자 (minecraft:copper_chest)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "구리 상자",
+      "구리상자",
+      "Copper Chest",
+      "CopperChest",
+      "minecraft:copper_chest"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_copper_grate",
+    "title": "구리 격자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 구리 격자 (minecraft:copper_grate)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "구리 격자",
+      "구리격자",
+      "Copper Grate",
+      "CopperGrate",
+      "minecraft:copper_grate"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_copper_ore",
+    "title": "구리 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 구리 광석 (minecraft:copper_ore)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "구리 광석",
+      "구리광석",
+      "구리",
+      "Copper Ore",
+      "CopperOre",
+      "minecraft:copper_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_copper_trapdoor",
+    "title": "구리 다락문 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 구리 다락문 (minecraft:copper_trapdoor)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "구리 다락문",
+      "구리다락문",
+      "Copper Trapdoor",
+      "CopperTrapdoor",
+      "minecraft:copper_trapdoor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_crafter",
+    "title": "제작기 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 제작기 (minecraft:crafter)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "제작기",
+      "Crafter",
+      "minecraft:crafter"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_crying_obsidian",
+    "title": "우는 흑요석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 우는 흑요석 (minecraft:crying_obsidian)의 도구 조건 자료. 포함 태그: needs_diamond_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "우는 흑요석",
+      "우는흑요석",
+      "Crying Obsidian",
+      "CryingObsidian",
+      "minecraft:crying_obsidian"
+    ],
+    "resource": "data/minecraft/tags/block/needs_diamond_tool.json"
+  },
+  {
+    "id": "game_harvest_cut_copper",
+    "title": "깎인 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 깎인 구리 (minecraft:cut_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "깎인 구리",
+      "깎인구리",
+      "Cut Copper",
+      "CutCopper",
+      "minecraft:cut_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_cut_copper_slab",
+    "title": "깎인 구리 반 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 깎인 구리 반 블록 (minecraft:cut_copper_slab)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "깎인 구리 반 블록",
+      "깎인구리반블록",
+      "Cut Copper Slab",
+      "CutCopperSlab",
+      "minecraft:cut_copper_slab"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_cut_copper_stairs",
+    "title": "깎인 구리 계단 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 깎인 구리 계단 (minecraft:cut_copper_stairs)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "깎인 구리 계단",
+      "깎인구리계단",
+      "Cut Copper Stairs",
+      "CutCopperStairs",
+      "minecraft:cut_copper_stairs"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_deepslate_copper_ore",
+    "title": "심층암 구리 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 심층암 구리 광석 (minecraft:deepslate_copper_ore)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "심층암 구리 광석",
+      "심층암구리광석",
+      "구리",
+      "Deepslate Copper Ore",
+      "DeepslateCopperOre",
+      "minecraft:deepslate_copper_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_deepslate_diamond_ore",
+    "title": "심층암 다이아몬드 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 심층암 다이아몬드 광석 (minecraft:deepslate_diamond_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "심층암 다이아몬드 광석",
+      "심층암다이아몬드광석",
+      "다이아몬드",
+      "Deepslate Diamond Ore",
+      "DeepslateDiamondOre",
+      "minecraft:deepslate_diamond_ore",
+      "심층암 다이아",
+      "심층암다이아",
+      "심층암 다이아 광석",
+      "심층암다이아광석"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_deepslate_emerald_ore",
+    "title": "심층암 에메랄드 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 심층암 에메랄드 광석 (minecraft:deepslate_emerald_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "심층암 에메랄드 광석",
+      "심층암에메랄드광석",
+      "에메랄드",
+      "Deepslate Emerald Ore",
+      "DeepslateEmeraldOre",
+      "minecraft:deepslate_emerald_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_deepslate_gold_ore",
+    "title": "심층암 금 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 심층암 금 광석 (minecraft:deepslate_gold_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "심층암 금 광석",
+      "심층암금광석",
+      "금",
+      "Deepslate Gold Ore",
+      "DeepslateGoldOre",
+      "minecraft:deepslate_gold_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_deepslate_iron_ore",
+    "title": "심층암 철 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 심층암 철 광석 (minecraft:deepslate_iron_ore)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "심층암 철 광석",
+      "심층암철광석",
+      "철",
+      "Deepslate Iron Ore",
+      "DeepslateIronOre",
+      "minecraft:deepslate_iron_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_deepslate_lapis_ore",
+    "title": "심층암 청금석 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 심층암 청금석 광석 (minecraft:deepslate_lapis_ore)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "심층암 청금석 광석",
+      "심층암청금석광석",
+      "청금석",
+      "Deepslate Lapis Lazuli Ore",
+      "DeepslateLapisLazuliOre",
+      "minecraft:deepslate_lapis_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_deepslate_redstone_ore",
+    "title": "심층암 레드스톤 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 심층암 레드스톤 광석 (minecraft:deepslate_redstone_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "심층암 레드스톤 광석",
+      "심층암레드스톤광석",
+      "레드스톤",
+      "Deepslate Redstone Ore",
+      "DeepslateRedstoneOre",
+      "minecraft:deepslate_redstone_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_diamond_block",
+    "title": "다이아몬드 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 다이아몬드 블록 (minecraft:diamond_block)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "다이아몬드 블록",
+      "다이아몬드블록",
+      "Block of Diamond",
+      "BlockofDiamond",
+      "minecraft:diamond_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_diamond_ore",
+    "title": "다이아몬드 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 다이아몬드 광석 (minecraft:diamond_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "다이아몬드 광석",
+      "다이아몬드광석",
+      "다이아몬드",
+      "Diamond Ore",
+      "DiamondOre",
+      "minecraft:diamond_ore",
+      "다이아",
+      "다이아 광석",
+      "다이아광석"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_emerald_block",
+    "title": "에메랄드 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 에메랄드 블록 (minecraft:emerald_block)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "에메랄드 블록",
+      "에메랄드블록",
+      "Block of Emerald",
+      "BlockofEmerald",
+      "minecraft:emerald_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_emerald_ore",
+    "title": "에메랄드 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 에메랄드 광석 (minecraft:emerald_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "에메랄드 광석",
+      "에메랄드광석",
+      "에메랄드",
+      "Emerald Ore",
+      "EmeraldOre",
+      "minecraft:emerald_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_chiseled_copper",
+    "title": "약간 녹슨 조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 조각된 구리 (minecraft:exposed_chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 조각된 구리",
+      "약간녹슨조각된구리",
+      "Exposed Chiseled Copper",
+      "ExposedChiseledCopper",
+      "minecraft:exposed_chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_copper",
+    "title": "약간 녹슨 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 구리 (minecraft:exposed_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 구리",
+      "약간녹슨구리",
+      "Exposed Copper",
+      "ExposedCopper",
+      "minecraft:exposed_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_copper_bulb",
+    "title": "약간 녹슨 구리 전구 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 구리 전구 (minecraft:exposed_copper_bulb)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 구리 전구",
+      "약간녹슨구리전구",
+      "Exposed Copper Bulb",
+      "ExposedCopperBulb",
+      "minecraft:exposed_copper_bulb"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_copper_chest",
+    "title": "약간 녹슨 구리 상자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 구리 상자 (minecraft:exposed_copper_chest)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 구리 상자",
+      "약간녹슨구리상자",
+      "Exposed Copper Chest",
+      "ExposedCopperChest",
+      "minecraft:exposed_copper_chest"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_copper_grate",
+    "title": "약간 녹슨 구리 격자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 구리 격자 (minecraft:exposed_copper_grate)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 구리 격자",
+      "약간녹슨구리격자",
+      "Exposed Copper Grate",
+      "ExposedCopperGrate",
+      "minecraft:exposed_copper_grate"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_copper_trapdoor",
+    "title": "약간 녹슨 구리 다락문 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 구리 다락문 (minecraft:exposed_copper_trapdoor)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 구리 다락문",
+      "약간녹슨구리다락문",
+      "Exposed Copper Trapdoor",
+      "ExposedCopperTrapdoor",
+      "minecraft:exposed_copper_trapdoor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_cut_copper",
+    "title": "약간 녹슨 깎인 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 깎인 구리 (minecraft:exposed_cut_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 깎인 구리",
+      "약간녹슨깎인구리",
+      "Exposed Cut Copper",
+      "ExposedCutCopper",
+      "minecraft:exposed_cut_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_cut_copper_slab",
+    "title": "약간 녹슨 깎인 구리 반 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 깎인 구리 반 블록 (minecraft:exposed_cut_copper_slab)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 깎인 구리 반 블록",
+      "약간녹슨깎인구리반블록",
+      "Exposed Cut Copper Slab",
+      "ExposedCutCopperSlab",
+      "minecraft:exposed_cut_copper_slab"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_cut_copper_stairs",
+    "title": "약간 녹슨 깎인 구리 계단 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 깎인 구리 계단 (minecraft:exposed_cut_copper_stairs)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 깎인 구리 계단",
+      "약간녹슨깎인구리계단",
+      "Exposed Cut Copper Stairs",
+      "ExposedCutCopperStairs",
+      "minecraft:exposed_cut_copper_stairs"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_exposed_lightning_rod",
+    "title": "약간 녹슨 피뢰침 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 약간 녹슨 피뢰침 (minecraft:exposed_lightning_rod)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "약간 녹슨 피뢰침",
+      "약간녹슨피뢰침",
+      "Exposed Lightning Rod",
+      "ExposedLightningRod",
+      "minecraft:exposed_lightning_rod"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_gold_block",
+    "title": "금 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 금 블록 (minecraft:gold_block)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "금 블록",
+      "금블록",
+      "Block of Gold",
+      "BlockofGold",
+      "minecraft:gold_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_gold_ore",
+    "title": "금 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 금 광석 (minecraft:gold_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "금 광석",
+      "금광석",
+      "금",
+      "Gold Ore",
+      "GoldOre",
+      "minecraft:gold_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_iron_block",
+    "title": "철 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 철 블록 (minecraft:iron_block)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "철 블록",
+      "철블록",
+      "Block of Iron",
+      "BlockofIron",
+      "minecraft:iron_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_iron_ore",
+    "title": "철 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 철 광석 (minecraft:iron_ore)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "철 광석",
+      "철광석",
+      "철",
+      "Iron Ore",
+      "IronOre",
+      "minecraft:iron_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_lapis_block",
+    "title": "청금석 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 청금석 블록 (minecraft:lapis_block)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "청금석 블록",
+      "청금석블록",
+      "Block of Lapis Lazuli",
+      "BlockofLapisLazuli",
+      "minecraft:lapis_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_lapis_ore",
+    "title": "청금석 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 청금석 광석 (minecraft:lapis_ore)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "청금석 광석",
+      "청금석광석",
+      "청금석",
+      "Lapis Lazuli Ore",
+      "LapisLazuliOre",
+      "minecraft:lapis_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_lightning_rod",
+    "title": "피뢰침 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 피뢰침 (minecraft:lightning_rod)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "피뢰침",
+      "Lightning Rod",
+      "LightningRod",
+      "minecraft:lightning_rod"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_netherite_block",
+    "title": "네더라이트 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 네더라이트 블록 (minecraft:netherite_block)의 도구 조건 자료. 포함 태그: needs_diamond_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "네더라이트 블록",
+      "네더라이트블록",
+      "Block of Netherite",
+      "BlockofNetherite",
+      "minecraft:netherite_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_diamond_tool.json"
+  },
+  {
+    "id": "game_harvest_obsidian",
+    "title": "흑요석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 흑요석 (minecraft:obsidian)의 도구 조건 자료. 포함 태그: needs_diamond_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "흑요석",
+      "Obsidian",
+      "minecraft:obsidian"
+    ],
+    "resource": "data/minecraft/tags/block/needs_diamond_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_chiseled_copper",
+    "title": "산화된 조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 조각된 구리 (minecraft:oxidized_chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 조각된 구리",
+      "산화된조각된구리",
+      "Oxidized Chiseled Copper",
+      "OxidizedChiseledCopper",
+      "minecraft:oxidized_chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_copper",
+    "title": "산화된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 구리 (minecraft:oxidized_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 구리",
+      "산화된구리",
+      "Oxidized Copper",
+      "OxidizedCopper",
+      "minecraft:oxidized_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_copper_bulb",
+    "title": "산화된 구리 전구 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 구리 전구 (minecraft:oxidized_copper_bulb)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 구리 전구",
+      "산화된구리전구",
+      "Oxidized Copper Bulb",
+      "OxidizedCopperBulb",
+      "minecraft:oxidized_copper_bulb"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_copper_chest",
+    "title": "산화된 구리 상자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 구리 상자 (minecraft:oxidized_copper_chest)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 구리 상자",
+      "산화된구리상자",
+      "Oxidized Copper Chest",
+      "OxidizedCopperChest",
+      "minecraft:oxidized_copper_chest"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_copper_grate",
+    "title": "산화된 구리 격자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 구리 격자 (minecraft:oxidized_copper_grate)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 구리 격자",
+      "산화된구리격자",
+      "Oxidized Copper Grate",
+      "OxidizedCopperGrate",
+      "minecraft:oxidized_copper_grate"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_copper_trapdoor",
+    "title": "산화된 구리 다락문 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 구리 다락문 (minecraft:oxidized_copper_trapdoor)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 구리 다락문",
+      "산화된구리다락문",
+      "Oxidized Copper Trapdoor",
+      "OxidizedCopperTrapdoor",
+      "minecraft:oxidized_copper_trapdoor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_cut_copper",
+    "title": "산화된 깎인 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 깎인 구리 (minecraft:oxidized_cut_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 깎인 구리",
+      "산화된깎인구리",
+      "Oxidized Cut Copper",
+      "OxidizedCutCopper",
+      "minecraft:oxidized_cut_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_cut_copper_slab",
+    "title": "산화된 깎인 구리 반 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 깎인 구리 반 블록 (minecraft:oxidized_cut_copper_slab)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 깎인 구리 반 블록",
+      "산화된깎인구리반블록",
+      "Oxidized Cut Copper Slab",
+      "OxidizedCutCopperSlab",
+      "minecraft:oxidized_cut_copper_slab"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_cut_copper_stairs",
+    "title": "산화된 깎인 구리 계단 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 깎인 구리 계단 (minecraft:oxidized_cut_copper_stairs)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 깎인 구리 계단",
+      "산화된깎인구리계단",
+      "Oxidized Cut Copper Stairs",
+      "OxidizedCutCopperStairs",
+      "minecraft:oxidized_cut_copper_stairs"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_oxidized_lightning_rod",
+    "title": "산화된 피뢰침 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 산화된 피뢰침 (minecraft:oxidized_lightning_rod)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "산화된 피뢰침",
+      "산화된피뢰침",
+      "Oxidized Lightning Rod",
+      "OxidizedLightningRod",
+      "minecraft:oxidized_lightning_rod"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_raw_copper_block",
+    "title": "구리 원석 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 구리 원석 블록 (minecraft:raw_copper_block)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "구리 원석 블록",
+      "구리원석블록",
+      "Block of Raw Copper",
+      "BlockofRawCopper",
+      "minecraft:raw_copper_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_raw_gold_block",
+    "title": "금 원석 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 금 원석 블록 (minecraft:raw_gold_block)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "금 원석 블록",
+      "금원석블록",
+      "Block of Raw Gold",
+      "BlockofRawGold",
+      "minecraft:raw_gold_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_raw_iron_block",
+    "title": "철 원석 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 철 원석 블록 (minecraft:raw_iron_block)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "철 원석 블록",
+      "철원석블록",
+      "Block of Raw Iron",
+      "BlockofRawIron",
+      "minecraft:raw_iron_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_redstone_ore",
+    "title": "레드스톤 광석 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 레드스톤 광석 (minecraft:redstone_ore)의 도구 조건 자료. 포함 태그: needs_iron_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "레드스톤 광석",
+      "레드스톤광석",
+      "레드스톤",
+      "Redstone Ore",
+      "RedstoneOre",
+      "minecraft:redstone_ore"
+    ],
+    "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+  },
+  {
+    "id": "game_harvest_respawn_anchor",
+    "title": "리스폰 정박기 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 리스폰 정박기 (minecraft:respawn_anchor)의 도구 조건 자료. 포함 태그: needs_diamond_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "리스폰 정박기",
+      "리스폰정박기",
+      "Respawn Anchor",
+      "RespawnAnchor",
+      "minecraft:respawn_anchor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_diamond_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_chiseled_copper",
+    "title": "밀랍칠한 조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 조각된 구리 (minecraft:waxed_chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 조각된 구리",
+      "밀랍칠한조각된구리",
+      "Waxed Chiseled Copper",
+      "WaxedChiseledCopper",
+      "minecraft:waxed_chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_copper_block",
+    "title": "밀랍칠한 구리 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 구리 블록 (minecraft:waxed_copper_block)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 구리 블록",
+      "밀랍칠한구리블록",
+      "Waxed Block of Copper",
+      "WaxedBlockofCopper",
+      "minecraft:waxed_copper_block"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_copper_bulb",
+    "title": "밀랍칠한 구리 전구 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 구리 전구 (minecraft:waxed_copper_bulb)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 구리 전구",
+      "밀랍칠한구리전구",
+      "Waxed Copper Bulb",
+      "WaxedCopperBulb",
+      "minecraft:waxed_copper_bulb"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_copper_chest",
+    "title": "밀랍칠한 구리 상자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 구리 상자 (minecraft:waxed_copper_chest)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 구리 상자",
+      "밀랍칠한구리상자",
+      "Waxed Copper Chest",
+      "WaxedCopperChest",
+      "minecraft:waxed_copper_chest"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_copper_grate",
+    "title": "밀랍칠한 구리 격자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 구리 격자 (minecraft:waxed_copper_grate)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 구리 격자",
+      "밀랍칠한구리격자",
+      "Waxed Copper Grate",
+      "WaxedCopperGrate",
+      "minecraft:waxed_copper_grate"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_copper_trapdoor",
+    "title": "밀랍칠한 구리 다락문 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 구리 다락문 (minecraft:waxed_copper_trapdoor)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 구리 다락문",
+      "밀랍칠한구리다락문",
+      "Waxed Copper Trapdoor",
+      "WaxedCopperTrapdoor",
+      "minecraft:waxed_copper_trapdoor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_cut_copper",
+    "title": "밀랍칠한 깎인 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 깎인 구리 (minecraft:waxed_cut_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리",
+      "밀랍칠한깎인구리",
+      "Waxed Cut Copper",
+      "WaxedCutCopper",
+      "minecraft:waxed_cut_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_cut_copper_slab",
+    "title": "밀랍칠한 깎인 구리 반 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 깎인 구리 반 블록 (minecraft:waxed_cut_copper_slab)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 반 블록",
+      "밀랍칠한깎인구리반블록",
+      "Waxed Cut Copper Slab",
+      "WaxedCutCopperSlab",
+      "minecraft:waxed_cut_copper_slab"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_cut_copper_stairs",
+    "title": "밀랍칠한 깎인 구리 계단 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 깎인 구리 계단 (minecraft:waxed_cut_copper_stairs)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 깎인 구리 계단",
+      "밀랍칠한깎인구리계단",
+      "Waxed Cut Copper Stairs",
+      "WaxedCutCopperStairs",
+      "minecraft:waxed_cut_copper_stairs"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_chiseled_copper",
+    "title": "밀랍칠한 약간 녹슨 조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 조각된 구리 (minecraft:waxed_exposed_chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 조각된 구리",
+      "밀랍칠한약간녹슨조각된구리",
+      "Waxed Exposed Chiseled Copper",
+      "WaxedExposedChiseledCopper",
+      "minecraft:waxed_exposed_chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_copper",
+    "title": "밀랍칠한 약간 녹슨 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 구리 (minecraft:waxed_exposed_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리",
+      "밀랍칠한약간녹슨구리",
+      "Waxed Exposed Copper",
+      "WaxedExposedCopper",
+      "minecraft:waxed_exposed_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_copper_bulb",
+    "title": "밀랍칠한 약간 녹슨 구리 전구 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 구리 전구 (minecraft:waxed_exposed_copper_bulb)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 전구",
+      "밀랍칠한약간녹슨구리전구",
+      "Waxed Exposed Copper Bulb",
+      "WaxedExposedCopperBulb",
+      "minecraft:waxed_exposed_copper_bulb"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_copper_chest",
+    "title": "밀랍칠한 약간 녹슨 구리 상자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 구리 상자 (minecraft:waxed_exposed_copper_chest)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 상자",
+      "밀랍칠한약간녹슨구리상자",
+      "Waxed Exposed Copper Chest",
+      "WaxedExposedCopperChest",
+      "minecraft:waxed_exposed_copper_chest"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_copper_grate",
+    "title": "밀랍칠한 약간 녹슨 구리 격자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 구리 격자 (minecraft:waxed_exposed_copper_grate)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 격자",
+      "밀랍칠한약간녹슨구리격자",
+      "Waxed Exposed Copper Grate",
+      "WaxedExposedCopperGrate",
+      "minecraft:waxed_exposed_copper_grate"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_copper_trapdoor",
+    "title": "밀랍칠한 약간 녹슨 구리 다락문 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 구리 다락문 (minecraft:waxed_exposed_copper_trapdoor)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 구리 다락문",
+      "밀랍칠한약간녹슨구리다락문",
+      "Waxed Exposed Copper Trapdoor",
+      "WaxedExposedCopperTrapdoor",
+      "minecraft:waxed_exposed_copper_trapdoor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_cut_copper",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 깎인 구리 (minecraft:waxed_exposed_cut_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리",
+      "밀랍칠한약간녹슨깎인구리",
+      "Waxed Exposed Cut Copper",
+      "WaxedExposedCutCopper",
+      "minecraft:waxed_exposed_cut_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_cut_copper_slab",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 반 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 깎인 구리 반 블록 (minecraft:waxed_exposed_cut_copper_slab)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 반 블록",
+      "밀랍칠한약간녹슨깎인구리반블록",
+      "Waxed Exposed Cut Copper Slab",
+      "WaxedExposedCutCopperSlab",
+      "minecraft:waxed_exposed_cut_copper_slab"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_cut_copper_stairs",
+    "title": "밀랍칠한 약간 녹슨 깎인 구리 계단 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 깎인 구리 계단 (minecraft:waxed_exposed_cut_copper_stairs)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 깎인 구리 계단",
+      "밀랍칠한약간녹슨깎인구리계단",
+      "Waxed Exposed Cut Copper Stairs",
+      "WaxedExposedCutCopperStairs",
+      "minecraft:waxed_exposed_cut_copper_stairs"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_exposed_lightning_rod",
+    "title": "밀랍칠한 약간 녹슨 피뢰침 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 약간 녹슨 피뢰침 (minecraft:waxed_exposed_lightning_rod)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 약간 녹슨 피뢰침",
+      "밀랍칠한약간녹슨피뢰침",
+      "Waxed Exposed Lightning Rod",
+      "WaxedExposedLightningRod",
+      "minecraft:waxed_exposed_lightning_rod"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_lightning_rod",
+    "title": "밀랍칠한 피뢰침 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 피뢰침 (minecraft:waxed_lightning_rod)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 피뢰침",
+      "밀랍칠한피뢰침",
+      "Waxed Lightning Rod",
+      "WaxedLightningRod",
+      "minecraft:waxed_lightning_rod"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_chiseled_copper",
+    "title": "밀랍칠한 산화된 조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 조각된 구리 (minecraft:waxed_oxidized_chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 조각된 구리",
+      "밀랍칠한산화된조각된구리",
+      "Waxed Oxidized Chiseled Copper",
+      "WaxedOxidizedChiseledCopper",
+      "minecraft:waxed_oxidized_chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_copper",
+    "title": "밀랍칠한 산화된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 구리 (minecraft:waxed_oxidized_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리",
+      "밀랍칠한산화된구리",
+      "Waxed Oxidized Copper",
+      "WaxedOxidizedCopper",
+      "minecraft:waxed_oxidized_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_copper_bulb",
+    "title": "밀랍칠한 산화된 구리 전구 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 구리 전구 (minecraft:waxed_oxidized_copper_bulb)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 전구",
+      "밀랍칠한산화된구리전구",
+      "Waxed Oxidized Copper Bulb",
+      "WaxedOxidizedCopperBulb",
+      "minecraft:waxed_oxidized_copper_bulb"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_copper_chest",
+    "title": "밀랍칠한 산화된 구리 상자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 구리 상자 (minecraft:waxed_oxidized_copper_chest)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 상자",
+      "밀랍칠한산화된구리상자",
+      "Waxed Oxidized Copper Chest",
+      "WaxedOxidizedCopperChest",
+      "minecraft:waxed_oxidized_copper_chest"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_copper_grate",
+    "title": "밀랍칠한 산화된 구리 격자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 구리 격자 (minecraft:waxed_oxidized_copper_grate)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 격자",
+      "밀랍칠한산화된구리격자",
+      "Waxed Oxidized Copper Grate",
+      "WaxedOxidizedCopperGrate",
+      "minecraft:waxed_oxidized_copper_grate"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_copper_trapdoor",
+    "title": "밀랍칠한 산화된 구리 다락문 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 구리 다락문 (minecraft:waxed_oxidized_copper_trapdoor)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 구리 다락문",
+      "밀랍칠한산화된구리다락문",
+      "Waxed Oxidized Copper Trapdoor",
+      "WaxedOxidizedCopperTrapdoor",
+      "minecraft:waxed_oxidized_copper_trapdoor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_cut_copper",
+    "title": "밀랍칠한 산화된 깎인 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 깎인 구리 (minecraft:waxed_oxidized_cut_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리",
+      "밀랍칠한산화된깎인구리",
+      "Waxed Oxidized Cut Copper",
+      "WaxedOxidizedCutCopper",
+      "minecraft:waxed_oxidized_cut_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_cut_copper_slab",
+    "title": "밀랍칠한 산화된 깎인 구리 반 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 깎인 구리 반 블록 (minecraft:waxed_oxidized_cut_copper_slab)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 반 블록",
+      "밀랍칠한산화된깎인구리반블록",
+      "Waxed Oxidized Cut Copper Slab",
+      "WaxedOxidizedCutCopperSlab",
+      "minecraft:waxed_oxidized_cut_copper_slab"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_cut_copper_stairs",
+    "title": "밀랍칠한 산화된 깎인 구리 계단 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 깎인 구리 계단 (minecraft:waxed_oxidized_cut_copper_stairs)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 깎인 구리 계단",
+      "밀랍칠한산화된깎인구리계단",
+      "Waxed Oxidized Cut Copper Stairs",
+      "WaxedOxidizedCutCopperStairs",
+      "minecraft:waxed_oxidized_cut_copper_stairs"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_oxidized_lightning_rod",
+    "title": "밀랍칠한 산화된 피뢰침 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 산화된 피뢰침 (minecraft:waxed_oxidized_lightning_rod)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 산화된 피뢰침",
+      "밀랍칠한산화된피뢰침",
+      "Waxed Oxidized Lightning Rod",
+      "WaxedOxidizedLightningRod",
+      "minecraft:waxed_oxidized_lightning_rod"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_chiseled_copper",
+    "title": "밀랍칠한 녹슨 조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 조각된 구리 (minecraft:waxed_weathered_chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 조각된 구리",
+      "밀랍칠한녹슨조각된구리",
+      "Waxed Weathered Chiseled Copper",
+      "WaxedWeatheredChiseledCopper",
+      "minecraft:waxed_weathered_chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_copper",
+    "title": "밀랍칠한 녹슨 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 구리 (minecraft:waxed_weathered_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리",
+      "밀랍칠한녹슨구리",
+      "Waxed Weathered Copper",
+      "WaxedWeatheredCopper",
+      "minecraft:waxed_weathered_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_copper_bulb",
+    "title": "밀랍칠한 녹슨 구리 전구 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 구리 전구 (minecraft:waxed_weathered_copper_bulb)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 전구",
+      "밀랍칠한녹슨구리전구",
+      "Waxed Weathered Copper Bulb",
+      "WaxedWeatheredCopperBulb",
+      "minecraft:waxed_weathered_copper_bulb"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_copper_chest",
+    "title": "밀랍칠한 녹슨 구리 상자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 구리 상자 (minecraft:waxed_weathered_copper_chest)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 상자",
+      "밀랍칠한녹슨구리상자",
+      "Waxed Weathered Copper Chest",
+      "WaxedWeatheredCopperChest",
+      "minecraft:waxed_weathered_copper_chest"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_copper_grate",
+    "title": "밀랍칠한 녹슨 구리 격자 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 구리 격자 (minecraft:waxed_weathered_copper_grate)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 격자",
+      "밀랍칠한녹슨구리격자",
+      "Waxed Weathered Copper Grate",
+      "WaxedWeatheredCopperGrate",
+      "minecraft:waxed_weathered_copper_grate"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_copper_trapdoor",
+    "title": "밀랍칠한 녹슨 구리 다락문 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 구리 다락문 (minecraft:waxed_weathered_copper_trapdoor)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 구리 다락문",
+      "밀랍칠한녹슨구리다락문",
+      "Waxed Weathered Copper Trapdoor",
+      "WaxedWeatheredCopperTrapdoor",
+      "minecraft:waxed_weathered_copper_trapdoor"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_cut_copper",
+    "title": "밀랍칠한 녹슨 깎인 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 깎인 구리 (minecraft:waxed_weathered_cut_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리",
+      "밀랍칠한녹슨깎인구리",
+      "Waxed Weathered Cut Copper",
+      "WaxedWeatheredCutCopper",
+      "minecraft:waxed_weathered_cut_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_cut_copper_slab",
+    "title": "밀랍칠한 녹슨 깎인 구리 반 블록 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 깎인 구리 반 블록 (minecraft:waxed_weathered_cut_copper_slab)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 반 블록",
+      "밀랍칠한녹슨깎인구리반블록",
+      "Waxed Weathered Cut Copper Slab",
+      "WaxedWeatheredCutCopperSlab",
+      "minecraft:waxed_weathered_cut_copper_slab"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_cut_copper_stairs",
+    "title": "밀랍칠한 녹슨 깎인 구리 계단 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 깎인 구리 계단 (minecraft:waxed_weathered_cut_copper_stairs)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 깎인 구리 계단",
+      "밀랍칠한녹슨깎인구리계단",
+      "Waxed Weathered Cut Copper Stairs",
+      "WaxedWeatheredCutCopperStairs",
+      "minecraft:waxed_weathered_cut_copper_stairs"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_waxed_weathered_lightning_rod",
+    "title": "밀랍칠한 녹슨 피뢰침 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 밀랍칠한 녹슨 피뢰침 (minecraft:waxed_weathered_lightning_rod)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "밀랍칠한 녹슨 피뢰침",
+      "밀랍칠한녹슨피뢰침",
+      "Waxed Weathered Lightning Rod",
+      "WaxedWeatheredLightningRod",
+      "minecraft:waxed_weathered_lightning_rod"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_weathered_chiseled_copper",
+    "title": "녹슨 조각된 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 녹슨 조각된 구리 (minecraft:weathered_chiseled_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "녹슨 조각된 구리",
+      "녹슨조각된구리",
+      "Weathered Chiseled Copper",
+      "WeatheredChiseledCopper",
+      "minecraft:weathered_chiseled_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  },
+  {
+    "id": "game_harvest_weathered_copper",
+    "title": "녹슨 구리 채굴 도구 조건",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "harvest_tool_requirement",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Java 1.21.10 기본 블록 녹슨 구리 (minecraft:weathered_copper)의 도구 조건 자료. 포함 태그: needs_stone_tool. 효율 도구 태그: pickaxe. 기본 도구의 등급 제한을 충족하는 후보: 돌 곡괭이, 구리 곡괭이, 철 곡괭이, 다이아몬드 곡괭이, 네더라이트 곡괭이. 이 태그 자료는 모든 드롭 아이템·수량·섬세한 손길·행운·블록 파괴 방식까지 판정하지 않는다. 실제 대상과 도구·내구도를 확인하며 다른 모드나 데이터 팩의 수정은 범위 밖이다.",
+    "keywords": [
+      "녹슨 구리",
+      "녹슨구리",
+      "Weathered Copper",
+      "WeatheredCopper",
+      "minecraft:weathered_copper"
+    ],
+    "resource": "data/minecraft/tags/block/needs_stone_tool.json"
+  }
+]

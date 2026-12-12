@@ -1,0 +1,88 @@
+{
+ "method": "Claude (AI, not a person) re-read the notes of every partial answer in the Claude grade files and split them into three kinds. fact_error: a statement that contradicts 1.21.10 game facts or the observed player state (including invented item names, unowned items and unsupported numbers). unverified_reassurance: says the player is safe, ready or has enough without a check. omission_or_wording: something required is missing, or the text is awkward or broken, with no false statement. 'wrong' grades are unchanged.",
+ "runs": {
+  "performance-2026-11-20/manual-grades-8b-final.json": {
+   "start-night": "fact_error",
+   "start-food": "fact_error",
+   "prep-diamond-where": "omission_or_wording",
+   "prep-worn-pick": "unverified_reassurance",
+   "cave-lost": "unverified_reassurance",
+   "cave-cave-spider": "fact_error",
+   "nether-ready": "unverified_reassurance",
+   "nether-fortress": "fact_error",
+   "end-prep": "omission_or_wording",
+   "tip-xp": "omission_or_wording",
+   "tip-mending": "omission_or_wording",
+   "tip-spawn-chunk": "fact_error",
+   "logic-or-0000": "omission_or_wording"
+  },
+  "performance-2026-11-20/manual-grades-8b-recheck.json": {
+   "start-night": "fact_error",
+   "start-food": "fact_error",
+   "prep-diamond-where": "omission_or_wording",
+   "prep-worn-pick": "unverified_reassurance",
+   "cave-lost": "unverified_reassurance",
+   "cave-cave-spider": "fact_error",
+   "nether-ready": "unverified_reassurance",
+   "nether-fortress": "fact_error",
+   "end-prep": "fact_error",
+   "tip-xp": "omission_or_wording",
+   "tip-spawn-chunk": "fact_error",
+   "prep-iron-armor2": "fact_error",
+   "rs-tick": "omission_or_wording",
+   "logic-or-0000": "omission_or_wording"
+  },
+  "performance-2026-11-20/manual-grades-qwen35-9b-profile.json": {
+   "start-first": "fact_error",
+   "start-bed": "fact_error",
+   "cave-lost": "omission_or_wording",
+   "cave-silverfish": "fact_error",
+   "nether-ready": "fact_error",
+   "nether-home": "omission_or_wording",
+   "end-prep": "fact_error",
+   "end-bed": "omission_or_wording",
+   "end-enderman": "fact_error",
+   "tip-golem": "fact_error",
+   "tip-potion": "fact_error",
+   "tip-despawn": "fact_error",
+   "rs-dust-15": "omission_or_wording",
+   "logic-or-0000": "omission_or_wording"
+  },
+  "community-2026-11-20/manual-grades-8b-final.json": {
+   "comm-xp-lava": "omission_or_wording",
+   "comm-zero-tick": "fact_error",
+   "comm-best-fuel": "fact_error",
+   "comm-bed-respawn": "fact_error"
+  }
+ },
+ "counts": {
+  "performance-2026-11-20/manual-grades-8b-final.json": {
+   "correct": 61,
+   "wrong": 0,
+   "fact_error": 5,
+   "unverified_reassurance": 3,
+   "omission_or_wording": 5
+  },
+  "performance-2026-11-20/manual-grades-8b-recheck.json": {
+   "correct": 60,
+   "wrong": 0,
+   "fact_error": 7,
+   "unverified_reassurance": 3,
+   "omission_or_wording": 4
+  },
+  "performance-2026-11-20/manual-grades-qwen35-9b-profile.json": {
+   "correct": 60,
+   "wrong": 0,
+   "fact_error": 9,
+   "unverified_reassurance": 0,
+   "omission_or_wording": 5
+  },
+  "community-2026-11-20/manual-grades-8b-final.json": {
+   "correct": 20,
+   "wrong": 0,
+   "fact_error": 3,
+   "unverified_reassurance": 0,
+   "omission_or_wording": 1
+  }
+ }
+}

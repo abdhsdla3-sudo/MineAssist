@@ -1,0 +1,35 @@
+{
+  "scope": "Generated distribution files only; actual Minecraft game directories not modified. Model weights are downloaded separately.",
+  "archives": [
+    {
+      "name": "MineAssist-0.28.3-Windows-x64-지식확장-2026-11-20.zip",
+      "sha256": "4166410aa790ee0250e7779fe4e57c56cc7131d80349b4c5f794037376a1c051",
+      "bytes": 61485664
+    },
+    {
+      "name": "MineAssist-0.28.3-Windows-x64-공유용-AI설치포함.zip",
+      "sha256": "4166410aa790ee0250e7779fe4e57c56cc7131d80349b4c5f794037376a1c051",
+      "bytes": 61485664
+    },
+    {
+      "name": "MineAssist-0.28.3-Windows-x64-공유용-2026-11-20.zip",
+      "sha256": "4166410aa790ee0250e7779fe4e57c56cc7131d80349b4c5f794037376a1c051",
+      "bytes": 61485664
+    },
+    {
+      "name": "MineAssist-0.28.3-Windows-x64-공유용.zip",
+      "sha256": "4166410aa790ee0250e7779fe4e57c56cc7131d80349b4c5f794037376a1c051",
+      "bytes": 61485664
+    },
+    {
+      "name": "MineAssist-지식확장-업데이트-2026-11-20.zip",
+      "sha256": "d4b44ff344d9558067bcd96c0a1f956c19d94bea4917f2e48b3fd8ba153b8d64",
+      "bytes": 26297487
+    }
+  ],
+  "locked_archives": [],
+  "bundle_files": 105,
+  "knowledge_documents": 5257,
+  "jar_sha256": "1376bfa190aa99fb80a94f3b0e159b9189b18cda8638e7f1467e8982979caf6e",
+  "backend_manifest_sha256": "851c7c1c287150b1e96a85b423d2c6128c2bf0c42ab40ee7c0581a7748ba76cc"
+}

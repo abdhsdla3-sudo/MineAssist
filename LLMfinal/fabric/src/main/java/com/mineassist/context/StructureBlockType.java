@@ -1,0 +1,19 @@
+package com.mineassist.context;
+
+public enum StructureBlockType {
+	HOPPER,
+	CHEST,
+	BARREL,
+	SHULKER_BOX,
+	DROPPER,
+	DISPENSER,
+	FURNACE,
+	BLAST_FURNACE,
+	SMOKER,
+	LEVER,
+	REDSTONE_WIRE,
+	REDSTONE_TORCH,
+	REPEATER,
+	COMPARATOR,
+	REDSTONE_LAMP
+}

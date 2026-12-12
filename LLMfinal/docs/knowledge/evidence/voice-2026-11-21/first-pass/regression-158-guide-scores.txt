@@ -1,0 +1,74 @@
+
+docs\knowledge\evidence\voice-2026-11-21\regression-158-guide.json [qwen3:8b-q4_K_M] 158 cases
+  correct=114  partial=8  wrong=5  no_answer=4  unrubricated=27  | 응답 평균 4.0s p50 4.0s p95 6.2s 최대 13.8s | LLM 평균 3.9s
+  처음 시작: correct=5 partial=1 wrong=1
+  시작 준비: correct=7 partial=1
+  동굴: correct=7 partial=1
+  네더: correct=10
+  엔드: correct=7 partial=1
+  플레이 팁: correct=7 partial=2 wrong=1
+  커뮤니티 상식: correct=21 partial=2 wrong=1
+  보강 1차 질문: correct=28 wrong=2
+  처음 보는 질문 2: no_answer=3 unrubricated=27
+  레드스톤 원리: correct=14
+  레드스톤 측정: correct=5 no_answer=1
+  목표 해석: correct=3
+    partial   start-wood-iron: guard:cite:quote_not_found; missing:없|못|부적합|안 됩|불가|않
+    correct   start-table: review:number:12
+    correct   start-bed: review:number:12
+    wrong     start-torch-spacing: missing:1[0-3] ?칸|1[0-3]블록|1[0-3] 블록
+    correct   prep-hurt: review:number:6; review:number:20
+    correct   prep-regen: review:number:4
+    partial   cave-creeper: missing:폭발
+    correct   nether-ready: guard:cite:quote_not_found
+    partial   end-return: missing:오버월드|스폰|침대
+    correct   end-enderman: review:name:엔더맨이랑 눈
+    partial   tip-mending: missing:모루
+    wrong     tip-spawn-chunk: missing:제거|없어|사라
+    partial   tip-potion: missing:블레이즈 가루
+    partial   comm-gold-farm: missing:좀비화 피글린|피글린
+    wrong     comm-zero-tick: missing:작동하지 않|안 된|막혀|고쳐
+    partial   comm-raid-farm: guard:cite:quote_not_found; missing:주민|침대
+    partial   prep-iron-armor2: missing:레깅스|각반; missing:부츠|신발
+    correct   hold-shield: review:number:12
+    correct   hold-witch: guard:cite:quote_not_found
+    correct   hold-anchor: guard:cite:quote_not_found
+    wrong     hold-deepslate: missing:단단|경도|느리
+    no_answer fresh-honey: failed(unavailable)
+    unrubricated fresh-ice: guard:cite:quote_not_found; guard:cite:quote_not_found
+    unrubricated fresh-map: 
+    unrubricated fresh-compass: 
+    unrubricated fresh-armor-trim: 
+    no_answer fresh-horse: failed(unavailable)
+    unrubricated fresh-drowned: 
+    unrubricated fresh-pillager-outpost: 
+    unrubricated fresh-mushroom: 
+    unrubricated fresh-cake: 
+    unrubricated fresh-grindstone: 
+    unrubricated fresh-smithing: 
+    unrubricated fresh-ghast-tear: guard:cite:quote_not_found
+    unrubricated fresh-nether-star: 
+    unrubricated fresh-end-city: 
+    no_answer fresh-dragon-egg: failed(unavailable)
+    unrubricated fresh-totem: 
+    unrubricated fresh-campfire: 
+    unrubricated fresh-sniffer: 
+    unrubricated fresh-axolotl: 
+    unrubricated fresh-bee-angry: 
+    unrubricated fresh-hunger-fast: review:number:4; review:number:20
+    unrubricated fresh-night-vision: guard:cite:quote_not_found
+    unrubricated fresh-silk-touch: guard:cite:quote_not_found
+    unrubricated fresh-fortune: guard:cite:quote_not_found; guard:cite:quote_not_found
+    correct   rs-streetlight: guard:cite:flipped:아래→위
+    correct   rs-armor-dummy: review:name:해야 상자
+    correct   logic-or-0111: review:number:4
+    no_answer logic-or-0000: failed(unavailable)
+    correct   logic-not-01: review:number:4
+    correct   logic-and-0111: review:number:4
+    correct   logic-or-0001: review:number:4
+    wrong     hold-pumpkin-farm: forbid:떨어지면
+    unrubricated fresh-tnt-cannon: 
+    unrubricated fresh-target-block: review:name:과녁 블록
+    unrubricated fresh-note-block: 
+    unrubricated fresh-dropper-elevator: 
+    unrubricated fresh-sticky-piston: 

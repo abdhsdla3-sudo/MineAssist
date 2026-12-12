@@ -1,0 +1,301 @@
+{
+  "grader": "Claude(AI 평가), 사람 검토 아님",
+  "round": "r1-2026-11-21",
+  "phrasing": "표준 말투(variant 0), temperature 0",
+  "grades": "correct / partial(틀린 말 없음, 핵심 일부 누락) / evasive(틀린 말은 없지만 질문에 답하지 못함) / wrong(사실 오류 하나 이상) / no_answer",
+  "summary": {
+    "cited": {
+      "wrong": 5,
+      "no_answer": 9,
+      "correct": 8,
+      "partial": 6,
+      "evasive": 2
+    },
+    "free": {
+      "wrong": 11,
+      "no_answer": 9,
+      "partial": 3,
+      "correct": 7
+    },
+    "citedV2": {
+      "wrong": 7,
+      "no_answer": 9,
+      "correct": 9,
+      "partial": 4,
+      "evasive": 1
+    }
+  },
+  "rows": [
+    {
+      "question": "qb-008",
+      "cited": "wrong",
+      "citedNote": "좀비는 어려움 난이도에서 나무 문을 부순다. '부술 수 없다'(근거는 전리품 표뿐)",
+      "free": "wrong",
+      "freeNote": "같은 오류",
+      "citedV2": "wrong",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-019",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-020",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-022",
+      "cited": "correct",
+      "citedNote": "밝은 곳에서 먼저 공격하지 않음. 문장 반복",
+      "free": "partial",
+      "freeNote": "핵심은 맞으나 '공격을 회피' 등 부정확한 표현",
+      "citedV2": "correct",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-026",
+      "cited": "correct",
+      "citedNote": "레이저·가시, 엘더 가디언 채굴 피로·우유",
+      "free": "correct",
+      "freeNote": "레이저·가시, 수중 호흡·야간 투시",
+      "citedV2": "correct",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-035",
+      "cited": "wrong",
+      "citedNote": "개구리불은 개구리가 먹었을 때만 나오는데 '잡으면 ... 중 하나'",
+      "free": "correct",
+      "freeNote": "마그마 크림이 나올 수 있음(군더더기 있음)",
+      "citedV2": "correct",
+      "citedV2Note": "마그마 크림이 나올 수 있음"
+    },
+    {
+      "question": "qb-040",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-042",
+      "cited": "partial",
+      "citedNote": "틀린 말은 없지만 어디서 구하는지(마을·좀비 드롭) 답하지 못함",
+      "free": "wrong",
+      "freeNote": "'감자 흙(potato_block)' 같은 없는 블록, 손 도구를 나무 곡괭이로 잘못 말함, '재료가 충분'",
+      "citedV2": "wrong",
+      "citedV2Note": "'흙이나 돌 위에 자라며 곡괭이로 캔다'"
+    },
+    {
+      "question": "qb-047",
+      "cited": "partial",
+      "citedNote": "일반 번식 설명. 벌은 꽃으로 번식한다는 핵심 빠짐",
+      "free": "partial",
+      "freeNote": "같은 누락. 성장 20분은 맞음",
+      "citedV2": "partial",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-051",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-054",
+      "cited": "wrong",
+      "citedNote": "대저택은 어두운 숲에 있고 지도 제작자의 탐험 지도로 찾는다. '우민 주변에 생성'",
+      "free": "wrong",
+      "freeNote": "같은 오류 + '우민을 찾아가면 입구'",
+      "citedV2": "wrong",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-059",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-064",
+      "cited": "evasive",
+      "citedNote": "제작법(마그마 크림)을 말하지 못하고 효과 설명만. 틀린 말은 없음",
+      "free": "wrong",
+      "freeNote": "'직접 만들 수 없고 구입해야 한다'",
+      "citedV2": "evasive",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-065",
+      "cited": "evasive",
+      "citedNote": "영혼 모래에 심는다는 답을 못 하고 '탐색하라'로 회피",
+      "free": "wrong",
+      "freeNote": "'네더 평야·강 근처', 확인 안 된 '도구와 음식은 충분'",
+      "citedV2": "wrong",
+      "citedV2Note": "'용암 위에 형성'"
+    },
+    {
+      "question": "qb-067",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-068",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-071",
+      "cited": "wrong",
+      "citedNote": "공중 부양은 셜커 탄환의 효과인데 '셜커가 공중 부양하는 생물'. 영어 섞임",
+      "free": "wrong",
+      "freeNote": "같은 오류",
+      "citedV2": "wrong",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-072",
+      "cited": "correct",
+      "citedNote": "기본 설정 드롭, keepInventory. 맞는 6,000틱 문장을 검사가 잘못 뺌",
+      "free": "correct",
+      "freeNote": "드롭·5분 소멸·keepInventory",
+      "citedV2": "correct",
+      "citedV2Note": "6,000틱 문장도 남음"
+    },
+    {
+      "question": "qb-073",
+      "cited": "correct",
+      "citedNote": "최대 15개",
+      "free": "correct",
+      "freeNote": "최대 15개",
+      "citedV2": "correct",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-080",
+      "cited": "partial",
+      "citedNote": "양조 일반 과정만. 핵심 재료(발효된 거미 눈) 없음",
+      "free": "wrong",
+      "freeNote": "'어색한 물약에 레드스톤 가루'(평범한 물약이 됨)",
+      "citedV2": "wrong",
+      "citedV2Note": "'레드스톤 가루를 추가해 만든다'"
+    },
+    {
+      "question": "qb-081",
+      "cited": "partial",
+      "citedNote": "재생 물약·가스트 눈물은 맞음. 회복 물약 설명이 빠짐(지어낸 '블랙베리'는 검사가 뺌)",
+      "free": "wrong",
+      "freeNote": "'회복 물약은 레드스톤 가루로 만든다'(반짝이는 수박 조각)",
+      "citedV2": "partial",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-086",
+      "cited": "correct",
+      "citedNote": "직업 블록을 바꾸면 변경, 거래한 주민은 고정",
+      "free": "wrong",
+      "freeNote": "관측하지 않은 '현재 상태에서는 변경 불가능'",
+      "citedV2": "correct",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-087",
+      "cited": "no_answer",
+      "citedNote": "근거 없음",
+      "free": "no_answer",
+      "freeNote": "근거 없음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-088",
+      "cited": "partial",
+      "citedNote": "재입고 필요는 맞음. 뒤 문장 일부 부정확",
+      "free": "wrong",
+      "freeNote": "직업이 없어서라고 함(직업 없는 주민은 거래 목록 자체가 없음)",
+      "citedV2": "partial",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-090",
+      "cited": "partial",
+      "citedNote": "판자 5개는 맞으나 아카시아·자작·대나무 예시만, 일반 참나무 보트 없음",
+      "free": "partial",
+      "freeNote": "아카시아 예시만",
+      "citedV2": "partial",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-092",
+      "cited": "correct",
+      "citedNote": "철 조각 8 + 횃불 1",
+      "free": "correct",
+      "freeNote": "같음",
+      "citedV2": "correct",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-095",
+      "cited": "correct",
+      "citedNote": "막대기 3 + 실 2",
+      "free": "correct",
+      "freeNote": "같음",
+      "citedV2": "correct",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-108",
+      "cited": "no_answer",
+      "citedNote": "제작법 이름 연결 실패(공식 이름 '철사 덫 갈고리')",
+      "free": "no_answer",
+      "freeNote": "같음",
+      "citedV2": "no_answer",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-116",
+      "cited": "wrong",
+      "citedNote": "'호퍼를 사용'",
+      "free": "wrong",
+      "freeNote": "'레드스톤 랜턴', '16블록'",
+      "citedV2": "wrong",
+      "citedV2Note": "v1과 같음 또는 표현만 다름"
+    },
+    {
+      "question": "qb-117",
+      "cited": "correct",
+      "citedNote": "관측기 + 피스톤, 맨 아래 칸 남김, 청크 로드",
+      "free": "correct",
+      "freeNote": "같은 내용 + 성장 속도",
+      "citedV2": "correct",
+      "citedV2Note": "인용 검사를 통과한 문장이 없어 AI 설명 대신 지식 원문을 보여 줌(원문은 맞음)"
+    }
+  ],
+  "v2": "cited-t0-v2.json: 관측 데이터를 인용 근거에 넣고 깨진 글자 허용 매칭을 더한 뒤 같은 30문항을 다시 실행. 프롬프트 문구도 조금 바뀌어 온도 0이어도 답이 달라짐"
+}

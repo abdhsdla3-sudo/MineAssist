@@ -1,0 +1,252 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "note": "Synthetic snapshots. User supplied the diamond question; player states are test fixtures, not user-world observations.",
+  "cases": [
+    {
+      "case": "diamond-stone",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "이 다이아 캐려면 어떻게 해?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:stone_pickaxe",
+            "displayName": "Stone Pickaxe",
+            "count": 1,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "현재 체력 20/20, 허기 20/20입니다. 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 돌 곡괭이로는 다이아몬드 광석의 다이아몬드 드롭 조건을 충족하지 못합니다. 실제 시선 대상과 주변 용암은 수집하지 않았습니다. Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_diamond_harvest",
+            "title": "1.21.10 다이아몬드 광석의 채굴 도구",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-20",
+            "text": "Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+          },
+          {
+            "id": "wiki_diamond_mining",
+            "title": "다이아몬드 광석을 캐는 도구와 드롭",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://minecraft.wiki/w/Diamond_Ore",
+            "verifiedOn": "2026-11-20",
+            "text": "다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용한다. 나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못한다. 섬세한 손길은 광석 블록을 얻는 데, 행운은 다이아몬드 수확량에 관계하며 마법 부여가 관측되지 않았다면 적용됐다고 단정하지 않는다. 광석 아래 용암·추락 공간은 별도로 확인하고 광석 위치를 추측하지 않는다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3905368
+          }
+        ],
+        "llmStatus": "unavailable",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 모델 답변 생성에 실패해 규칙·지식 답변으로 전환했습니다. AI 연결 설정.cmd에서 모델 설치·실제 생성을 검사하세요. 모델 상태 조회 성공과 답변 생성 성공은 별개입니다."
+        ],
+        "timings": {
+          "graphMs": 0.000300002284348011,
+          "rulesMs": 0.0032000025385059416,
+          "retrievalMs": 2.225799995358102,
+          "llmMs": 60001.492000003054,
+          "backendTotalMs": 60003.924700002244
+        }
+      }
+    },
+    {
+      "case": "diamond-iron",
+      "request": {
+        "schemaVersion": 2,
+        "mode": "basic",
+        "question": "이 다이아 캐려면 어떻게 해?",
+        "player": {
+          "x": 1.5,
+          "y": 64.0,
+          "z": -2.5,
+          "dimension": "minecraft:overworld",
+          "health": 20.0,
+          "maxHealth": 20.0,
+          "hunger": 20,
+          "saturation": 5.0,
+          "mainHand": {
+            "id": "minecraft:iron_pickaxe",
+            "displayName": "Iron Pickaxe",
+            "count": 1,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "offHand": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "inventory": [],
+          "equipment": {
+            "head": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "chest": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "legs": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            },
+            "feet": {
+              "id": "minecraft:air",
+              "displayName": "Air",
+              "count": 0,
+              "maxStackSize": 64,
+              "damage": 0,
+              "maxDamage": 0
+            }
+          }
+        },
+        "structure": null
+      },
+      "response": {
+        "responseVersion": 1,
+        "mode": "basic",
+        "cause": "context_summary",
+        "answer": "현재 체력 20/20, 허기 20/20입니다. 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 철 곡괭이는 다이아몬드 광석 채굴 도구 조건에 맞습니다. 실제 시선 대상과 주변 용암은 수집하지 않았습니다. Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+        "targets": [],
+        "suggestions": [],
+        "findings": [],
+        "sources": [
+          {
+            "id": "game_diamond_harvest",
+            "title": "1.21.10 다이아몬드 광석의 채굴 도구",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+            "verifiedOn": "2026-11-20",
+            "text": "Minecraft Java 1.21.10 기본 게임의 diamond_ore는 곡괭이 채굴 대상이며 needs_iron_tool에 속한다. 다이아몬드를 얻는 도구 조건은 철·다이아몬드·네더라이트 곡괭이가 충족한다. 나무·돌·구리·금 곡괭이는 이 광석의 수확 도구 조건을 충족하지 못한다. 빨리 부술 수 있는 것과 아이템을 얻는 것은 다르다. 실제 손의 도구와 내구도를 확인하며, 이 조건만으로 주변 용암·낙하·몹에 안전하다고 판정하지 않는다. 데이터 팩·다른 모드가 바꾼 도구 성능은 이 자료의 범위 밖이다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "resource": "data/minecraft/tags/block/needs_iron_tool.json"
+          },
+          {
+            "id": "wiki_diamond_mining",
+            "title": "다이아몬드 광석을 캐는 도구와 드롭",
+            "edition": "java",
+            "minecraftVersion": "1.21.10",
+            "category": "basic",
+            "mechanic": "diamond_mining",
+            "source": "https://minecraft.wiki/w/Diamond_Ore",
+            "verifiedOn": "2026-11-20",
+            "text": "다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용한다. 나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못한다. 섬세한 손길은 광석 블록을 얻는 데, 행운은 다이아몬드 수확량에 관계하며 마법 부여가 관측되지 않았다면 적용됐다고 단정하지 않는다. 광석 아래 용암·추락 공간은 별도로 확인하고 광석 위치를 추측하지 않는다.",
+            "score": 4.0,
+            "retrievalMethod": "lexical",
+            "license": "CC BY-NC-SA 3.0",
+            "attribution": "Minecraft Wiki contributors",
+            "revision": 3905368
+          }
+        ],
+        "llmStatus": "unavailable",
+        "limitations": [
+          "질문 시점의 스냅샷만 분석합니다.",
+          "AI 모델 답변 생성에 실패해 규칙·지식 답변으로 전환했습니다. AI 연결 설정.cmd에서 모델 설치·실제 생성을 검사하세요. 모델 상태 조회 성공과 답변 생성 성공은 별개입니다."
+        ],
+        "timings": {
+          "graphMs": 0.0005999972927384079,
+          "rulesMs": 0.0042000028770416975,
+          "retrievalMs": 0.5690999969374388,
+          "llmMs": 60000.276799997664,
+          "backendTotalMs": 60001.03279999894
+        }
+      }
+    }
+  ]
+}

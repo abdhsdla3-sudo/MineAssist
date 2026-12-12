@@ -1,0 +1,747 @@
+{
+  "schemaVersion": 3,
+  "mode": "engineering",
+  "question": "레드스톤 목표 OR. 관측한 진리표와 현재 부품을 근거로 동작 원리, 목표와 다른 이유, 수정 후보와 재검증 방법을 초보자에게 설명해 줘.",
+  "player": {
+    "x": 5.5,
+    "y": 4.0,
+    "z": 5.5,
+    "dimension": "minecraft:overworld",
+    "health": 20.0,
+    "maxHealth": 20.0,
+    "hunger": 20,
+    "saturation": 5.0,
+    "mainHand": {
+      "id": "minecraft:air",
+      "displayName": "공기",
+      "count": 0,
+      "maxStackSize": 1,
+      "damage": 0,
+      "maxDamage": 0
+    },
+    "offHand": {
+      "id": "minecraft:air",
+      "displayName": "공기",
+      "count": 0,
+      "maxStackSize": 1,
+      "damage": 0,
+      "maxDamage": 0
+    },
+    "inventory": [],
+    "equipment": {
+      "head": {
+        "id": "minecraft:air",
+        "displayName": "공기",
+        "count": 0,
+        "maxStackSize": 1,
+        "damage": 0,
+        "maxDamage": 0
+      },
+      "chest": {
+        "id": "minecraft:air",
+        "displayName": "공기",
+        "count": 0,
+        "maxStackSize": 1,
+        "damage": 0,
+        "maxDamage": 0
+      },
+      "legs": {
+        "id": "minecraft:air",
+        "displayName": "공기",
+        "count": 0,
+        "maxStackSize": 1,
+        "damage": 0,
+        "maxDamage": 0
+      },
+      "feet": {
+        "id": "minecraft:air",
+        "displayName": "공기",
+        "count": 0,
+        "maxStackSize": 1,
+        "damage": 0,
+        "maxDamage": 0
+      }
+    },
+    "supplies": {
+      "consumableFoodCount": 0,
+      "usablePickaxeCount": 0,
+      "torchCount": 0,
+      "hasLowDurabilityPickaxe": false
+    }
+  },
+  "structure": {
+    "target": {
+      "role": "TARGET",
+      "position": {
+        "x": 5,
+        "y": 4,
+        "z": 1
+      },
+      "state": {
+        "blockId": "minecraft:redstone_lamp",
+        "properties": {
+          "lit": "false"
+        }
+      },
+      "blockEntity": null
+    },
+    "structureBlocks": [
+      {
+        "role": "REDSTONE_LAMP",
+        "position": {
+          "x": 5,
+          "y": 4,
+          "z": 1
+        },
+        "state": {
+          "blockId": "minecraft:redstone_lamp",
+          "properties": {
+            "lit": "false"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "REPEATER",
+        "position": {
+          "x": 4,
+          "y": 4,
+          "z": 1
+        },
+        "state": {
+          "blockId": "minecraft:repeater",
+          "properties": {
+            "delay": "1",
+            "facing": "west",
+            "locked": "false",
+            "powered": "false"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "REDSTONE_WIRE",
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": 1
+        },
+        "state": {
+          "blockId": "minecraft:redstone_wire",
+          "properties": {
+            "east": "none",
+            "north": "side",
+            "power": "13",
+            "south": "side",
+            "west": "none"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "REDSTONE_WIRE",
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": 0
+        },
+        "state": {
+          "blockId": "minecraft:redstone_wire",
+          "properties": {
+            "east": "none",
+            "north": "none",
+            "power": "14",
+            "south": "side",
+            "west": "side"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "REDSTONE_WIRE",
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": 2
+        },
+        "state": {
+          "blockId": "minecraft:redstone_wire",
+          "properties": {
+            "east": "none",
+            "north": "side",
+            "power": "14",
+            "south": "none",
+            "west": "side"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "REDSTONE_WIRE",
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": 0
+        },
+        "state": {
+          "blockId": "minecraft:redstone_wire",
+          "properties": {
+            "east": "side",
+            "north": "none",
+            "power": "15",
+            "south": "none",
+            "west": "side"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "REDSTONE_WIRE",
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": 2
+        },
+        "state": {
+          "blockId": "minecraft:redstone_wire",
+          "properties": {
+            "east": "side",
+            "north": "none",
+            "power": "15",
+            "south": "none",
+            "west": "side"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "LEVER",
+        "position": {
+          "x": 0,
+          "y": 5,
+          "z": 0
+        },
+        "state": {
+          "blockId": "minecraft:lever",
+          "properties": {
+            "face": "floor",
+            "facing": "north",
+            "powered": "true"
+          }
+        },
+        "blockEntity": null
+      },
+      {
+        "role": "LEVER",
+        "position": {
+          "x": 0,
+          "y": 5,
+          "z": 2
+        },
+        "state": {
+          "blockId": "minecraft:lever",
+          "properties": {
+            "face": "floor",
+            "facing": "north",
+            "powered": "true"
+          }
+        },
+        "blockEntity": null
+      }
+    ],
+    "omittedBlockCount": 0,
+    "skippedBlockCount": 0
+  },
+  "redstone": {
+    "goal": "OR",
+    "inputA": {
+      "x": 0,
+      "y": 5,
+      "z": 0
+    },
+    "inputB": {
+      "x": 0,
+      "y": 5,
+      "z": 2
+    },
+    "output": {
+      "x": 5,
+      "y": 4,
+      "z": 1
+    },
+    "observations": [
+      {
+        "a": false,
+        "b": false,
+        "output": false
+      },
+      {
+        "a": false,
+        "b": true,
+        "output": false
+      },
+      {
+        "a": true,
+        "b": false,
+        "output": false
+      },
+      {
+        "a": true,
+        "b": true,
+        "output": false
+      }
+    ],
+    "probes": [
+      {
+        "position": {
+          "x": 5,
+          "y": 4,
+          "z": 1
+        },
+        "blockId": "minecraft:redstone_lamp",
+        "conductor": true,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 3,
+          "z": 1
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 5,
+          "z": 1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 4,
+          "z": 0
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 5,
+          "y": 4,
+          "z": 2
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 4,
+          "y": 4,
+          "z": 1
+        },
+        "blockId": "minecraft:repeater",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 6,
+          "y": 4,
+          "z": 1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 4,
+          "y": 3,
+          "z": 1
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 4,
+          "y": 5,
+          "z": 1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 4,
+          "y": 4,
+          "z": 0
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 4,
+          "y": 4,
+          "z": 2
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 3,
+          "y": 4,
+          "z": 1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": 1
+        },
+        "blockId": "minecraft:redstone_wire",
+        "conductor": false,
+        "neighborSignal": 14
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 3,
+          "z": 1
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 14
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 5,
+          "z": 1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": 0
+        },
+        "blockId": "minecraft:redstone_wire",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": 2
+        },
+        "blockId": "minecraft:redstone_wire",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": 1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 3,
+          "z": 0
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 5,
+          "z": 0
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": -1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": 0
+        },
+        "blockId": "minecraft:redstone_wire",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 3,
+          "y": 4,
+          "z": 0
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 3,
+          "z": 2
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 5,
+          "z": 2
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 2,
+          "y": 4,
+          "z": 3
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": 2
+        },
+        "blockId": "minecraft:redstone_wire",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 3,
+          "y": 4,
+          "z": 2
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 3,
+          "z": 0
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 5,
+          "z": 0
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": -1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 4,
+          "z": 0
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 3,
+          "z": 2
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 5,
+          "z": 2
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 1,
+          "y": 4,
+          "z": 3
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 0
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 4,
+          "z": 2
+        },
+        "blockId": "minecraft:stone",
+        "conductor": true,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 5,
+          "z": 0
+        },
+        "blockId": "minecraft:lever",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 6,
+          "z": 0
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 5,
+          "z": -1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 5,
+          "z": 1
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": -1,
+          "y": 5,
+          "z": 0
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 5,
+          "z": 2
+        },
+        "blockId": "minecraft:lever",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 6,
+          "z": 2
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": 0,
+          "y": 5,
+          "z": 3
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      },
+      {
+        "position": {
+          "x": -1,
+          "y": 5,
+          "z": 2
+        },
+        "blockId": "minecraft:air",
+        "conductor": false,
+        "neighborSignal": 15
+      }
+    ]
+  }
+}

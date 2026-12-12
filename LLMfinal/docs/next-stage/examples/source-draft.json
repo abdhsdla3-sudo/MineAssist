@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "minecraft-hopper-article",
+  "canonicalUrl": "https://www.minecraft.net/en-us/article/hopper",
+  "author": {"name": null, "publisher": "Minecraft", "identityStatus": "publisher_page_confirmed"},
+  "collectedOn": "2026-10-24",
+  "status": "REVIEW_REQUIRED",
+  "sourceKind": "official_mechanics_article",
+  "authorClaims": {"edition": null, "supportedVersions": [], "productionRate": null},
+  "extractedDraft": {"summary": "상하 호퍼로 화로의 입력·출력을 연결하고 측면 호퍼로 연료를 공급하는 원리 참고.", "materialList": null, "dimensions": null, "steps": null, "operatingConditions": null, "knownFailures": null},
+  "evidence": {"pageTextReviewed": true, "videoVisualReviewed": false, "transcriptAvailable": null, "worldFileReviewed": false, "timeSegments": [], "gameTestRuns": []},
+  "testedExactVersions": [],
+  "rights": {"status": "UNKNOWN", "redistributionAllowed": null, "attributionRequired": null},
+  "derivedDesignRefs": ["mineassist:single_furnace_proposal@1"],
+  "reviewNotes": ["문서 열람과 설계 작동 검증은 다르다.", "구조 초안의 배치 순서와 게임 검증 증거는 이 자료에서 자동 확보하지 않는다.", "재사용 조건 확인 전 원문·영상·설계 파일의 저장/재배포를 보류한다."]
+}

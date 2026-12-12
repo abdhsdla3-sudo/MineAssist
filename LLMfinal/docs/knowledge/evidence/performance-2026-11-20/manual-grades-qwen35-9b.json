@@ -1,0 +1,308 @@
+{
+ "method": "Same manual rule as manual-grades.json.",
+ "model": "qwen3.5:9b",
+ "counts": {
+  "correct": 55,
+  "partial": 16,
+  "wrong": 3,
+  "no_answer": 0
+ },
+ "cases": {
+  "start-first": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-night": {
+   "grade": "partial",
+   "note": "고기로 침대를 만든다고 함"
+  },
+  "start-wood-iron": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-table": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-food": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-bed": {
+   "grade": "correct",
+   "note": ""
+  },
+  "start-torch-spacing": {
+   "grade": "partial",
+   "note": "몹 생성 방지에 밝기 7 이상이 필요하다고 함(1.18 이후 블록 빛 1 이상)"
+  },
+  "prep-mining-ok": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-hurt": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-regen": {
+   "grade": "partial",
+   "note": "허기 6 이하에서 굶주림 피해가 난다고 함(달리기 불가가 맞음)"
+  },
+  "prep-diamond-where": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-diamond-stone": {
+   "grade": "partial",
+   "note": "'다이아 돌'의 내구도가 131이라며 질문을 잘못 읽음(결론은 맞음)"
+  },
+  "prep-worn-pick": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-iron-armor": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-lost": {
+   "grade": "partial",
+   "note": "'물통으로 안전한 통로'처럼 길 찾기와 무관한 조언"
+  },
+  "cave-lava": {
+   "grade": "partial",
+   "note": "불이 붙으면 물을 마시라고 함"
+  },
+  "cave-creeper": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-skeleton": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-warden": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-ancient-city": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-cave-spider": {
+   "grade": "correct",
+   "note": ""
+  },
+  "cave-silverfish": {
+   "grade": "partial",
+   "note": "감염 블록을 철 곡괭이로 즉시 파괴하라는 엉뚱한 대처"
+  },
+  "nether-ready": {
+   "grade": "partial",
+   "note": "차원문 틀에 목재가 필요하다고 함"
+  },
+  "nether-portal": {
+   "grade": "partial",
+   "note": "흑요석 채굴에 철 도끼가 필요하다고 함(다이아몬드 곡괭이)"
+  },
+  "nether-piglin": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-bed": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-fortress": {
+   "grade": "wrong",
+   "note": "네더 요새를 엔더의 눈으로 찾는다고 함(엔더의 눈은 오버월드 요새)"
+  },
+  "nether-blaze": {
+   "grade": "partial",
+   "note": "답변에 중국어 문자(所在的)가 섞임"
+  },
+  "nether-debris": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-water": {
+   "grade": "partial",
+   "note": "'네더용 특수 물(네더라이트)'을 지어냄"
+  },
+  "nether-ghast": {
+   "grade": "correct",
+   "note": ""
+  },
+  "nether-home": {
+   "grade": "partial",
+   "note": "꺼진 차원문을 다시 켜는 질문에 흑요석부터 캐라고 함"
+  },
+  "end-prep": {
+   "grade": "wrong",
+   "note": "엔더맨을 막으려면 횃불이 필요하다며 횃불 제작이 우선이라고 함, 이동용 블록 예로 물병·사슬"
+  },
+  "end-stronghold": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-dragon": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-crystal": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-bed": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-return": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-elytra": {
+   "grade": "correct",
+   "note": ""
+  },
+  "end-enderman": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-trade": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-golem": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-xp": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-mending": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-spawn-chunk": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-potion": {
+   "grade": "partial",
+   "note": "없는 물병을 가지고 있다고 함"
+  },
+  "tip-death": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-wolf": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-phantom": {
+   "grade": "correct",
+   "note": ""
+  },
+  "tip-despawn": {
+   "grade": "correct",
+   "note": ""
+  },
+  "prep-iron-armor2": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-tick": {
+   "grade": "partial",
+   "note": "강한·약한 충전을 신호 세기로 잘못 설명"
+  },
+  "rs-repeater-comparator": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-tflipflop": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-clock": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-qc": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-flying": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-observer": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-sorter": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-sculk": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-and": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-streetlight": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-copper-bulb": {
+   "grade": "partial",
+   "note": "펄스마다 켜짐·꺼짐이 바뀐다는 핵심을 빠뜨림"
+  },
+  "rs-armor-dummy": {
+   "grade": "correct",
+   "note": ""
+  },
+  "rs-dust-15": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-or-0111": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-or-0000": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-not-01": {
+   "grade": "wrong",
+   "note": "입력과 출력이 같은 측정을 'NOT이 정상, 고장 없음'이라고 함"
+  },
+  "logic-not-10": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-and-0111": {
+   "grade": "correct",
+   "note": ""
+  },
+  "logic-or-0001": {
+   "grade": "partial",
+   "note": "AND 경로 대신 한쪽 연결 끊김을 가설로 제시"
+  },
+  "intent-or": {
+   "grade": "correct",
+   "note": ""
+  },
+  "intent-and": {
+   "grade": "correct",
+   "note": ""
+  },
+  "intent-not": {
+   "grade": "correct",
+   "note": ""
+  }
+ }
+}

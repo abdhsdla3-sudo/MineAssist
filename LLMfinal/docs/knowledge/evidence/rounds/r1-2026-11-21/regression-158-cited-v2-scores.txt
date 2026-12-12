@@ -1,0 +1,69 @@
+
+docs\knowledge\evidence\rounds\r1-2026-11-21\regression-158-cited-v2.json [qwen3:8b-q4_K_M] 158 cases
+  correct=113  partial=10  wrong=4  no_answer=4  unrubricated=27  | 응답 평균 3.5s p50 3.6s p95 4.8s 최대 6.9s | LLM 평균 3.4s
+  처음 시작: correct=5 partial=1 wrong=1
+  시작 준비: correct=6 partial=2
+  동굴: correct=8
+  네더: correct=10
+  엔드: correct=8
+  플레이 팁: correct=8 partial=1 no_answer=1
+  커뮤니티 상식: correct=18 partial=5 wrong=1
+  보강 1차 질문: correct=27 partial=1 wrong=2
+  처음 보는 질문 2: no_answer=3 unrubricated=27
+  레드스톤 원리: correct=14
+  레드스톤 측정: correct=6
+  목표 해석: correct=3
+    partial   start-bed: missing:판자
+    wrong     start-torch-spacing: missing:1[0-3] ?칸|1[0-3]블록|1[0-3] 블록
+    correct   prep-mining-ok: review:name:있어 광석
+    partial   prep-regen: missing:18
+    partial   prep-iron-armor: missing:레깅스|각반
+    correct   nether-ready: guard:unowned:영혼 횃불
+    correct   nether-piglin: guard:cite:quote_not_found
+    correct   nether-water: guard:unowned:물 양동이
+    partial   tip-trade: missing:에메랄드
+    correct   tip-potion: guard:cite:quote_not_found
+    no_answer tip-phantom: rejected_by_grounding_check
+    partial   comm-iron-farm: missing:좀비|겁
+    partial   comm-iron-no-golem: guard:cite:quote_not_found; missing:처치|멀리
+    wrong     comm-kelp-fuel: missing:말린 켈프|켈프 블록; missing:20
+    partial   comm-cure-discount: missing:나약함; missing:황금 사과
+    partial   comm-best-fuel: missing:100
+    partial   comm-dig-down: missing:계단|2×1|사다리
+    correct   hold-sleep-monsters: guard:number:8x5
+    partial   hold-shield: missing:판자
+    correct   hold-witch: guard:cite:quote_not_found
+    wrong     hold-nether-gold: guard:cite:quote_not_found; missing:화|공격|적대
+    correct   hold-anchor: guard:cite:quote_not_found
+    wrong     hold-deepslate: missing:단단|경도|느리
+    no_answer fresh-honey: failed(unavailable)
+    unrubricated fresh-ice: 
+    unrubricated fresh-map: 
+    unrubricated fresh-compass: 
+    unrubricated fresh-armor-trim: 
+    no_answer fresh-horse: failed(unavailable)
+    unrubricated fresh-drowned: 
+    unrubricated fresh-pillager-outpost: 
+    unrubricated fresh-mushroom: 
+    unrubricated fresh-cake: 
+    unrubricated fresh-grindstone: 
+    unrubricated fresh-smithing: 
+    unrubricated fresh-ghast-tear: 
+    unrubricated fresh-nether-star: 
+    unrubricated fresh-end-city: 
+    no_answer fresh-dragon-egg: failed(unavailable)
+    unrubricated fresh-totem: 
+    unrubricated fresh-campfire: 
+    unrubricated fresh-sniffer: 
+    unrubricated fresh-axolotl: 
+    unrubricated fresh-bee-angry: 
+    unrubricated fresh-hunger-fast: 
+    unrubricated fresh-night-vision: 
+    unrubricated fresh-silk-touch: guard:cite:quote_not_found; guard:cite:quote_not_found
+    unrubricated fresh-fortune: guard:cite:quote_not_found
+    correct   logic-not-01: review:number:4
+    unrubricated fresh-tnt-cannon: 
+    unrubricated fresh-target-block: 
+    unrubricated fresh-note-block: 
+    unrubricated fresh-dropper-elevator: 
+    unrubricated fresh-sticky-piston: 

@@ -1,0 +1,78 @@
+== none.json: round r2-2026-11-21, format none, rewrite off, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'failed(disabled)': 60}
+  seconds: mean 0.2, p95 0.2, max 0.4
+  same question, different phrasing/sample: mean answer overlap 0.55; 17/30 questions changed outcome, evidence or wording a lot
+    review qb-002: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.11
+    review qb-012: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.08
+    review qb-016: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.08
+    review qb-036: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.10
+    review qb-037: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.10
+    review qb-056: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.12
+    review qb-061: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.05
+    review qb-062: outcomes ['failed(disabled)'], evidence sets 2, overlap 1.00
+    review qb-063: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.11
+    review qb-070: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.09
+    review qb-078: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.94
+    review qb-083: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.25
+    review qb-085: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.08
+    review qb-089: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.09
+    review qb-091: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.08
+    review qb-093: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.12
+    review qb-106: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.02
+== cited.json: round r2-2026-11-21, format cited, rewrite off, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'generated': 45, 'failed(unavailable)': 14, 'rejected_by_grounding_check': 1}
+  seconds: mean 2.2, p95 3.9, max 5.4
+  cited sentences kept 114, removed 11 (9%); removed by {'cite:quote_not_found': 10, 'number:8x5': 1}
+  same question, different phrasing/sample: mean answer overlap 0.26; 23/30 questions changed outcome, evidence or wording a lot
+    review qb-002: outcomes ['generated'], evidence sets 2, overlap 0.09
+    review qb-012: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.04
+    review qb-016: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.04
+    review qb-025: outcomes ['generated'], evidence sets 1, overlap 0.17
+    review qb-036: outcomes ['generated'], evidence sets 2, overlap 0.06
+    review qb-037: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.05
+    review qb-043: outcomes ['generated'], evidence sets 1, overlap 0.14
+    review qb-056: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.06
+    review qb-060: outcomes ['generated'], evidence sets 1, overlap 0.09
+    review qb-061: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.04
+    review qb-062: outcomes ['generated'], evidence sets 2, overlap 0.13
+    review qb-063: outcomes ['generated'], evidence sets 2, overlap 0.17
+    review qb-070: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.07
+    review qb-078: outcomes ['generated'], evidence sets 2, overlap 0.18
+    review qb-082: outcomes ['generated', 'rejected_by_grounding_check'], evidence sets 1, overlap 0.25
+    review qb-083: outcomes ['generated'], evidence sets 2, overlap 0.22
+    review qb-085: outcomes ['generated'], evidence sets 2, overlap 0.03
+    review qb-089: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.02
+    review qb-091: outcomes ['generated'], evidence sets 2, overlap 0.06
+    review qb-093: outcomes ['generated'], evidence sets 2, overlap 0.17
+    review qb-096: outcomes ['generated'], evidence sets 1, overlap 0.31
+    review qb-106: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.01
+    review qb-113: outcomes ['generated'], evidence sets 1, overlap 0.14
+== cited-rewrite.json: round r2-2026-11-21, format cited, rewrite on, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'generated': 45, 'failed(unavailable)': 14, 'rejected_by_grounding_check': 1}
+  seconds: mean 2.6, p95 4.5, max 5.0
+  cited sentences kept 115, removed 12 (9%); removed by {'cite:quote_not_found': 11, 'number:8x5': 1}
+  same question, different phrasing/sample: mean answer overlap 0.29; 24/30 questions changed outcome, evidence or wording a lot
+    review qb-002: outcomes ['generated'], evidence sets 2, overlap 0.12
+    review qb-012: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.04
+    review qb-016: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.04
+    review qb-025: outcomes ['generated'], evidence sets 2, overlap 0.07
+    review qb-036: outcomes ['generated'], evidence sets 2, overlap 0.39
+    review qb-037: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.05
+    review qb-043: outcomes ['generated'], evidence sets 1, overlap 0.14
+    review qb-056: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.06
+    review qb-060: outcomes ['generated'], evidence sets 1, overlap 0.08
+    review qb-061: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.03
+    review qb-062: outcomes ['generated'], evidence sets 2, overlap 0.13
+    review qb-063: outcomes ['generated'], evidence sets 2, overlap 0.17
+    review qb-069: outcomes ['generated'], evidence sets 1, overlap 0.21
+    review qb-070: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.07
+    review qb-078: outcomes ['generated'], evidence sets 2, overlap 0.05
+    review qb-082: outcomes ['generated', 'rejected_by_grounding_check'], evidence sets 1, overlap 0.25
+    review qb-083: outcomes ['generated'], evidence sets 2, overlap 0.22
+    review qb-085: outcomes ['generated'], evidence sets 2, overlap 0.38
+    review qb-089: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.02
+    review qb-091: outcomes ['generated'], evidence sets 2, overlap 0.06
+    review qb-093: outcomes ['generated'], evidence sets 2, overlap 0.17
+    review qb-096: outcomes ['generated'], evidence sets 1, overlap 0.31
+    review qb-106: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.01
+    review qb-113: outcomes ['generated'], evidence sets 1, overlap 0.14

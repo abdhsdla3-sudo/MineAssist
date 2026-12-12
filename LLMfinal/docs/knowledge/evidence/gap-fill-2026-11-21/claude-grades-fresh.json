@@ -1,0 +1,163 @@
+{
+  "grader": "Claude(AI 평가), 사람 검토 아님",
+  "run": "8b-run-1.json",
+  "rule": "사실 오류가 하나라도 있으면 오답",
+  "summary": {
+    "no_answer": 6,
+    "wrong": 8,
+    "partial": 4,
+    "correct": 12
+  },
+  "grades": [
+    {
+      "case": "fresh-honey",
+      "grade": "no_answer",
+      "note": "근거 문서 없음 → AI 설명 생략(지어내지 않음)"
+    },
+    {
+      "case": "fresh-ice",
+      "grade": "wrong",
+      "note": "얼음은 섬세한 손길 없이 캐면 아무것도 나오지 않고 물이 된다. '캐는 순간 바로 드롭'은 사실 오류"
+    },
+    {
+      "case": "fresh-map",
+      "grade": "no_answer",
+      "note": "지도 제작법이 있는데 제작법 검색이 찾지 못함(skipped_no_recipe)"
+    },
+    {
+      "case": "fresh-compass",
+      "grade": "partial",
+      "note": "월드 스폰을 가리킨다는 핵심은 맞음. 네더·엔드에서 돈다는 점, 자석석 지정이 빠지고 군더더기 문장"
+    },
+    {
+      "case": "fresh-armor-trim",
+      "grade": "wrong",
+      "note": "갑옷 장식은 대장장이 작업대와 형판으로 다는 겉모양 장식인데 방어 기능으로 설명"
+    },
+    {
+      "case": "fresh-horse",
+      "grade": "no_answer",
+      "note": "근거 문서 없음 → AI 설명 생략"
+    },
+    {
+      "case": "fresh-drowned",
+      "grade": "wrong",
+      "note": "'헤드라이트나 플레임' 같은 없는 것, '물속에서 오래 머무르면 드라운드로 변할 수 있다'를 플레이어에게 적용"
+    },
+    {
+      "case": "fresh-pillager-outpost",
+      "grade": "partial",
+      "note": "불길한 병·흉조·습격은 맞음. 약탈자가 계속 생기고 쇠뇌로 공격한다는 위험 설명이 빠짐"
+    },
+    {
+      "case": "fresh-mushroom",
+      "grade": "no_answer",
+      "note": "버섯 수프 제작법이 있는데 제작법 검색이 찾지 못함(skipped_no_recipe)"
+    },
+    {
+      "case": "fresh-cake",
+      "grade": "correct",
+      "note": "원본 제작법 그대로"
+    },
+    {
+      "case": "fresh-grindstone",
+      "grade": "correct",
+      "note": "마법 부여 제거·경험치 반환·저주 유지 모두 맞음"
+    },
+    {
+      "case": "fresh-smithing",
+      "grade": "no_answer",
+      "note": "네더라이트 강화(대장장이 작업대) 자료를 찾지 못함(skipped_no_recipe)"
+    },
+    {
+      "case": "fresh-ghast-tear",
+      "grade": "correct",
+      "note": "가스트 처치 드롭, 활 공격 맞음"
+    },
+    {
+      "case": "fresh-nether-star",
+      "grade": "correct",
+      "note": "영혼 모래·흙 4개 T자 + 위더 스켈레톤 해골 3개, 절반 이하 화살 방어, 네더의 별 드롭 맞음"
+    },
+    {
+      "case": "fresh-end-city",
+      "grade": "correct",
+      "note": "드래곤 처치 → 관문에 엔더 진주 → 바깥 섬, 엔드 함선 겉날개 맞음"
+    },
+    {
+      "case": "fresh-dragon-egg",
+      "grade": "no_answer",
+      "note": "근거 문서 없음 → AI 설명 생략"
+    },
+    {
+      "case": "fresh-totem",
+      "grade": "correct",
+      "note": "소환사(대저택·습격) 드롭, 손에 들어야 작동 맞음"
+    },
+    {
+      "case": "fresh-campfire",
+      "grade": "correct",
+      "note": "음식 4개 조리, 벌 진정, 건초 더미 연기, 접촉 피해 맞음"
+    },
+    {
+      "case": "fresh-sniffer",
+      "grade": "wrong",
+      "note": "'스니퍼는 ... 얻는 알'이라고 몹과 알을 혼동. 알 획득처·이끼 부화는 맞음"
+    },
+    {
+      "case": "fresh-axolotl",
+      "grade": "correct",
+      "note": "무성한 동굴, 물 양동이로 운반, 함께 싸우면 재생 맞음"
+    },
+    {
+      "case": "fresh-bee-angry",
+      "grade": "partial",
+      "note": "모닥불로 수확 시 공격 방지는 맞음. 지금 공격받을 때 대처(물속·거리 벌리기)가 없음"
+    },
+    {
+      "case": "fresh-hunger-fast",
+      "grade": "correct",
+      "note": "먹을 수 있지만 허기 효과 확률, 보유 3개는 입력 인벤토리와 일치"
+    },
+    {
+      "case": "fresh-night-vision",
+      "grade": "wrong",
+      "note": "레드스톤을 황금 당근보다 먼저 넣으면 평범한 물약이 된다. 순서 오류"
+    },
+    {
+      "case": "fresh-silk-touch",
+      "grade": "wrong",
+      "note": "'지원되는 블록은 다이아몬드, 철, 돌, 나무 도끼나 곡괭이로만' 같은 틀린 설명"
+    },
+    {
+      "case": "fresh-fortune",
+      "grade": "wrong",
+      "note": "행운은 다이아몬드 드롭 수를 늘리는데 '드롭 조건과 무관'이라고 함"
+    },
+    {
+      "case": "fresh-tnt-cannon",
+      "grade": "correct",
+      "note": "불·레드스톤 점화, 80틱, 물속 블록 무피해 맞음"
+    },
+    {
+      "case": "fresh-target-block",
+      "grade": "correct",
+      "note": "투사체 위치에 따라 신호 세기, 가루가 연결됨 맞음"
+    },
+    {
+      "case": "fresh-note-block",
+      "grade": "wrong",
+      "note": "악기는 아래 블록으로 정해지는데 '위에 있는 블록'으로 뒤집음(검색 문서는 맞았음)"
+    },
+    {
+      "case": "fresh-dropper-elevator",
+      "grade": "partial",
+      "note": "공급기 기본 동작만 설명, 위를 향한 공급기 연쇄와 클록이라는 원리가 빠짐"
+    },
+    {
+      "case": "fresh-sticky-piston",
+      "grade": "correct",
+      "note": "수축 시 당김, 당길 수 없는 블록, Java 짧은 펄스 맞음"
+    }
+  ]
+}

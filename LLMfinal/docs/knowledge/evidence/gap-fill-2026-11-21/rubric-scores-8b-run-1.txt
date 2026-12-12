@@ -1,0 +1,62 @@
+
+8b-run-1.json [qwen3:8b-q4_K_M] 158 cases
+  correct=119  partial=4  wrong=5  no_answer=6  unrubricated=24  | 응답 평균 2.3s p50 2.2s p95 3.2s 최대 8.0s | LLM 평균 2.2s
+  처음 시작: correct=7
+  시작 준비: correct=7 partial=1
+  동굴: correct=7 partial=1
+  네더: correct=9 wrong=1
+  엔드: correct=8
+  플레이 팁: correct=9 partial=1
+  커뮤니티 상식: correct=23 partial=1
+  보강 1차 질문: correct=26 wrong=4
+  처음 보는 질문 2: no_answer=6 unrubricated=24
+  레드스톤 원리: correct=14
+  레드스톤 측정: correct=6
+  목표 해석: correct=3
+    partial   prep-diamond-where: missing:-5[0-9]|-6[0-4]|깊은|딥슬레이트|지하
+    partial   cave-creeper: missing:폭발
+    wrong     nether-ready: missing:곡괭이|음식|갑옷|장비|방어
+    correct   nether-fortress: guard:fact:blaze_rod_locates_fortress
+    partial   tip-mending: missing:사서|낚시|상자
+    partial   comm-gold-farm: missing:좀비화 피글린|피글린
+    correct   comm-best-fuel: guard:unowned:용암 양동이
+    correct   comm-bed-respawn: guard:number:2x2
+    correct   hold-sleep-monsters: guard:number:8x5
+    wrong     hold-fall: forbid:필요하지 않습니다
+    wrong     hold-nether-gold: forbid:무관|유발하지 않
+    correct   hold-bookshelf: guard:unowned:책장
+    correct   hold-snow-golem: guard:unowned:호박
+    wrong     hold-deepslate: forbid:경험치가 적게
+    correct   hold-copper: guard:unowned:구리 주괴
+    no_answer fresh-honey: failed(unavailable)
+    unrubricated fresh-ice: 
+    no_answer fresh-map: skipped_no_recipe
+    unrubricated fresh-compass: 
+    unrubricated fresh-armor-trim: 
+    no_answer fresh-horse: failed(unavailable)
+    unrubricated fresh-drowned: 
+    unrubricated fresh-pillager-outpost: 
+    no_answer fresh-mushroom: skipped_no_recipe
+    unrubricated fresh-cake: 
+    unrubricated fresh-grindstone: 
+    no_answer fresh-smithing: skipped_no_recipe
+    unrubricated fresh-ghast-tear: 
+    unrubricated fresh-nether-star: 
+    unrubricated fresh-end-city: 
+    no_answer fresh-dragon-egg: failed(unavailable)
+    unrubricated fresh-totem: 
+    unrubricated fresh-campfire: 
+    unrubricated fresh-sniffer: 
+    unrubricated fresh-axolotl: 
+    unrubricated fresh-bee-angry: 
+    unrubricated fresh-hunger-fast: 
+    unrubricated fresh-night-vision: 
+    unrubricated fresh-silk-touch: 
+    unrubricated fresh-fortune: 
+    correct   logic-not-01: review:number:4
+    wrong     hold-pumpkin-farm: forbid:떨어지면
+    unrubricated fresh-tnt-cannon: 
+    unrubricated fresh-target-block: 
+    unrubricated fresh-note-block: 
+    unrubricated fresh-dropper-elevator: 
+    unrubricated fresh-sticky-piston: 

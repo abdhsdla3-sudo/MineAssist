@@ -1,0 +1,50 @@
+== cited.json: round r3-2026-11-21, format cited, rewrite off, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'failed(unavailable)': 18, 'generated': 42}
+  voice: answers with a plain 한다체 sentence 0/60, with 합니다체 0/60, with robotic wording 0/60
+  seconds: mean 2.8, p95 5.4, max 9.0
+  cited sentences kept 107, removed 6 (5%); removed by {'cite:quote_not_found': 5, 'unowned:화살': 1}
+  same question, different phrasing/sample: mean answer overlap 0.33; 23/30 questions changed outcome, evidence or wording a lot
+    review qb-011: outcomes ['generated'], evidence sets 1, overlap 0.23
+    review qb-015: outcomes ['generated'], evidence sets 1, overlap 0.27
+    review qb-018: outcomes ['generated'], evidence sets 1, overlap 0.17
+    review qb-021: outcomes ['generated'], evidence sets 2, overlap 0.05
+    review qb-027: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.03
+    review qb-029: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.02
+    review qb-038: outcomes ['generated'], evidence sets 1, overlap 0.16
+    review qb-041: outcomes ['generated'], evidence sets 1, overlap 0.12
+    review qb-048: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.02
+    review qb-050: outcomes ['generated'], evidence sets 2, overlap 0.32
+    review qb-053: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.01
+    review qb-055: outcomes ['generated'], evidence sets 2, overlap 0.20
+    review qb-057: outcomes ['generated'], evidence sets 2, overlap 0.17
+    review qb-066: outcomes ['generated'], evidence sets 1, overlap 0.06
+    review qb-076: outcomes ['generated'], evidence sets 1, overlap 0.29
+    review qb-077: outcomes ['generated'], evidence sets 2, overlap 0.09
+    review qb-079: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.01
+    review qb-084: outcomes ['generated'], evidence sets 2, overlap 0.07
+    review qb-098: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.02
+    review qb-100: outcomes ['generated'], evidence sets 2, overlap 0.06
+    review qb-101: outcomes ['generated'], evidence sets 2, overlap 0.05
+    review qb-105: outcomes ['generated'], evidence sets 2, overlap 0.14
+    review qb-119: outcomes ['generated'], evidence sets 1, overlap 0.33
+== none.json: round r3-2026-11-21, format none, rewrite off, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'failed(disabled)': 60}
+  voice: answers with a plain 한다체 sentence 0/60, with 합니다체 6/60, with robotic wording 11/60
+  seconds: mean 0.2, p95 0.2, max 0.5
+  same question, different phrasing/sample: mean answer overlap 0.58; 16/30 questions changed outcome, evidence or wording a lot
+    review qb-021: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.03
+    review qb-027: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.02
+    review qb-029: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.01
+    review qb-048: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.01
+    review qb-050: outcomes ['failed(disabled)'], evidence sets 2, overlap 1.00
+    review qb-053: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.02
+    review qb-055: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.77
+    review qb-057: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.12
+    review qb-076: outcomes ['failed(disabled)'], evidence sets 1, overlap 0.08
+    review qb-077: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.04
+    review qb-079: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.01
+    review qb-084: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.06
+    review qb-098: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.01
+    review qb-100: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.02
+    review qb-101: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.16
+    review qb-105: outcomes ['failed(disabled)'], evidence sets 2, overlap 1.00

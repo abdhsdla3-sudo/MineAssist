@@ -1,0 +1,1097 @@
+{
+  "target_version": "1.21.10",
+  "scope": "Curated retrieval regression cases; not answer accuracy, complete game coverage, or user-world observation.",
+  "documents": 5257,
+  "semantic_documents": 149,
+  "mechanics": {
+    "anvil_use": 1,
+    "bamboo_growth": 1,
+    "barrel_storage": 1,
+    "bastion_use": 1,
+    "beacon_base": 1,
+    "bee_harvest": 1,
+    "blast_furnace_input": 1,
+    "blast_use": 1,
+    "bogged_poison": 1,
+    "bone_meal_java": 1,
+    "breeze_combat": 1,
+    "brewing_use": 1,
+    "cactus_growth": 1,
+    "cave_creeper": 1,
+    "cave_deep_dark": 1,
+    "cave_fall": 1,
+    "cave_lava": 1,
+    "cave_preparation": 1,
+    "cave_return": 1,
+    "cave_skeleton": 1,
+    "cave_warden": 1,
+    "chicken_breeding": 1,
+    "coal_mining": 1,
+    "compass_spawn": 1,
+    "conduit_frame": 1,
+    "copper_bulb_use": 1,
+    "cow_breeding": 1,
+    "crafter_use": 1,
+    "crafting": 1,
+    "death_despawn": 1,
+    "desert_pyramid_trap": 1,
+    "diamond_mining": 2,
+    "dimension_overworld": 1,
+    "dimension_the_end": 1,
+    "dimension_the_nether": 1,
+    "dispenser_storage": 1,
+    "dispenser_use": 1,
+    "dropper_storage": 1,
+    "dropper_use": 1,
+    "drowned_trident": 1,
+    "elytra_use": 1,
+    "enchanted_book": 1,
+    "enchanting_use": 1,
+    "enchantment_properties": 42,
+    "end_bed": 1,
+    "end_city_use": 1,
+    "end_crystal": 1,
+    "end_dragon": 1,
+    "end_eye": 1,
+    "end_gateway": 1,
+    "end_portal": 1,
+    "end_preparation": 1,
+    "end_return": 1,
+    "end_shulker": 1,
+    "end_slow_falling": 1,
+    "end_void": 1,
+    "end_water": 1,
+    "enderman": 1,
+    "farmland_use": 1,
+    "firework_use": 1,
+    "fishing_treasure": 1,
+    "fortress_use": 1,
+    "fortune_limits": 1,
+    "furnace_fuel": 1,
+    "furnace_use": 1,
+    "golden_apple": 1,
+    "grindstone_use": 1,
+    "harvest_tool_requirement": 108,
+    "honey_poison": 1,
+    "hopper_lock": 1,
+    "hopper_transfer": 1,
+    "horse_taming": 1,
+    "hunger_use": 1,
+    "iron_mining": 1,
+    "lead_current": 1,
+    "lighting": 1,
+    "lodestone_binding": 1,
+    "loot_candidates": 1292,
+    "loot_conditions": 2180,
+    "mace_smash": 1,
+    "mansion_exploration": 1,
+    "map_limits": 1,
+    "melon_growth": 1,
+    "mending_equipped": 1,
+    "milk_effects": 1,
+    "monument_fatigue": 1,
+    "nether_anchor": 1,
+    "nether_bed": 1,
+    "nether_blaze": 1,
+    "nether_coordinates": 1,
+    "nether_debris": 1,
+    "nether_fire_resistance": 1,
+    "nether_ghast": 1,
+    "nether_hoglin": 1,
+    "nether_magma_cube": 1,
+    "nether_piglin": 1,
+    "nether_portal": 1,
+    "nether_preparation": 1,
+    "nether_relight": 1,
+    "nether_strider": 1,
+    "nether_wart_growth": 1,
+    "nether_water": 1,
+    "nether_wither_skeleton": 1,
+    "observer_use": 1,
+    "obsidian_mining": 1,
+    "ominous_bottle": 1,
+    "ore_generation": 25,
+    "outpost_captain": 1,
+    "overworld_bed": 1,
+    "overworld_water": 1,
+    "phantom_rest": 1,
+    "pig_breeding": 1,
+    "piston_use": 1,
+    "poison_limit": 1,
+    "powder_snow": 1,
+    "powered_rail_use": 1,
+    "pumpkin_growth": 1,
+    "raid_omen_current": 1,
+    "recipe_blasting": 25,
+    "recipe_campfire_cooking": 9,
+    "recipe_crafting_decorated_pot": 1,
+    "recipe_crafting_shaped": 700,
+    "recipe_crafting_shapeless": 320,
+    "recipe_crafting_special_armordye": 1,
+    "recipe_crafting_special_bannerduplicate": 1,
+    "recipe_crafting_special_bookcloning": 1,
+    "recipe_crafting_special_firework_rocket": 1,
+    "recipe_crafting_special_firework_star": 1,
+    "recipe_crafting_special_firework_star_fade": 1,
+    "recipe_crafting_special_mapcloning": 1,
+    "recipe_crafting_special_mapextending": 1,
+    "recipe_crafting_special_repairitem": 1,
+    "recipe_crafting_special_shielddecoration": 1,
+    "recipe_crafting_special_tippedarrow": 1,
+    "recipe_crafting_transmute": 32,
+    "recipe_smelting": 73,
+    "recipe_smithing_transform": 9,
+    "recipe_smithing_trim": 18,
+    "recipe_smoking": 9,
+    "recipe_stonecutting": 254,
+    "recovery_compass": 1,
+    "redstone_and": 1,
+    "redstone_comparator": 1,
+    "redstone_lamp": 1,
+    "redstone_not": 1,
+    "redstone_observation": 1,
+    "redstone_or": 1,
+    "redstone_repeater_direction": 1,
+    "redstone_repeater_lock": 1,
+    "redstone_torch_inversion": 1,
+    "redstone_wire_path": 1,
+    "rotten_flesh": 1,
+    "saddle_current": 1,
+    "sheep_wool": 1,
+    "shield_use": 1,
+    "shulker_storage": 1,
+    "silk_touch_limits": 1,
+    "smithing_use": 1,
+    "smoker_input": 1,
+    "smoker_use": 1,
+    "sticky_piston_use": 1,
+    "stonecutter_use": 1,
+    "sugar_cane": 1,
+    "survival": 1,
+    "totem_held": 1,
+    "trial_chambers": 1,
+    "trident_weather": 1,
+    "unbreaking_chance": 1,
+    "vault_keys": 1,
+    "villager_breeding": 1,
+    "villager_restock": 1,
+    "villager_use": 1,
+    "wheat_use": 1,
+    "witch_combat": 1,
+    "zombie_villager_cure": 1
+  },
+  "cases": 66,
+  "covered": 66,
+  "unresolved_observations": [
+    "Aimed block identity and block state in basic mode",
+    "Local light, biome and nearby hazards or mobs",
+    "Active effects and enchantments",
+    "Full circuit timing and hidden blocks",
+    "All historical version changes and all Minecraft mechanics"
+  ],
+  "results": [
+    {
+      "domain": "milk_effects",
+      "question": "우유 마시면 좋은 효과도 없어져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_milk_effects"
+      ],
+      "retrieved_ids": [
+        "wiki_milk_effects"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "honey_poison",
+      "question": "꿀병으로 시듦도 없앨 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_honey_poison"
+      ],
+      "retrieved_ids": [
+        "wiki_honey_poison"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "rotten_flesh",
+      "question": "썩은 살점을 먹어도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_rotten_flesh"
+      ],
+      "retrieved_ids": [
+        "wiki_rotten_flesh"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "golden_apple",
+      "question": "황금 사과로 용암 버텨도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_golden_apple"
+      ],
+      "retrieved_ids": [
+        "wiki_golden_apple"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "poison_limit",
+      "question": "독 걸렸는데 바로 죽어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_poison_limit"
+      ],
+      "retrieved_ids": [
+        "wiki_poison_limit"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "mending_equipped",
+      "question": "수선 붙었는데 가방 속 도구가 수리 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mending_equipped"
+      ],
+      "retrieved_ids": [
+        "wiki_mending_equipped",
+        "game_enchantment_mending"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "unbreaking_chance",
+      "question": "내구성이면 안 부서져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_unbreaking_chance"
+      ],
+      "retrieved_ids": [
+        "wiki_unbreaking_chance",
+        "game_enchantment_unbreaking"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "silk_touch_limits",
+      "question": "섬세한 손길로 몹 생성기 가져갈 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_silk_touch_limits"
+      ],
+      "retrieved_ids": [
+        "wiki_silk_touch_limits"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "fortune_limits",
+      "question": "행운 붙으면 철 블록도 늘어나?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_fortune_limits"
+      ],
+      "retrieved_ids": [
+        "wiki_fortune_limits",
+        "game_enchantment_fortune"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "enchanted_book",
+      "question": "마법이 부여된 책 어떻게 써?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_enchanted_book"
+      ],
+      "retrieved_ids": [
+        "wiki_enchanted_book"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "trident_weather",
+      "question": "삼지창 집전이 비 오는데 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_trident_weather"
+      ],
+      "retrieved_ids": [
+        "wiki_trident_weather",
+        "game_enchantment_channeling"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "mace_smash",
+      "question": "철퇴 들면 낙하 피해 없어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mace_smash"
+      ],
+      "retrieved_ids": [
+        "wiki_cave_fall",
+        "wiki_mace_smash"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "powder_snow",
+      "question": "가루눈에 가죽 장화 신으면 안전해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_powder_snow"
+      ],
+      "retrieved_ids": [
+        "wiki_powder_snow"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "witch_combat",
+      "question": "마녀 때문에 독 걸렸어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_witch_combat"
+      ],
+      "retrieved_ids": [
+        "wiki_poison_limit",
+        "wiki_witch_combat"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "drowned_trident",
+      "question": "드라운드 잡으면 삼지창 무조건 줘?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_drowned_trident"
+      ],
+      "retrieved_ids": [
+        "wiki_drowned_trident",
+        "wiki_trident_weather"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "phantom_rest",
+      "question": "팬텀이 자꾸 나와",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_phantom_rest"
+      ],
+      "retrieved_ids": [
+        "game_loot_candidates_entities_phantom_0",
+        "game_loot_condition_entities_phantom_0_0",
+        "wiki_phantom_rest"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "sugar_cane",
+      "question": "사탕수수에 뼛가루 왜 안 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_sugar_cane"
+      ],
+      "retrieved_ids": [
+        "wiki_bone_meal_java",
+        "wiki_sugar_cane"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "bamboo_growth",
+      "question": "대나무 옆에 물 필요해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bamboo_growth"
+      ],
+      "retrieved_ids": [
+        "wiki_bamboo_growth"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "cactus_growth",
+      "question": "선인장 때문에 아이템이 사라져",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_cactus_growth"
+      ],
+      "retrieved_ids": [
+        "wiki_cactus_growth"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "pumpkin_growth",
+      "question": "호박 줄기만 크고 열매가 없어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_pumpkin_growth"
+      ],
+      "retrieved_ids": [
+        "wiki_pumpkin_growth"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "melon_growth",
+      "question": "수박 줄기만 크고 열매가 없어",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_melon_growth"
+      ],
+      "retrieved_ids": [
+        "wiki_melon_growth"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "bone_meal_java",
+      "question": "뼛가루가 모든 작물에 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bone_meal_java"
+      ],
+      "retrieved_ids": [
+        "wiki_bone_meal_java"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "bee_harvest",
+      "question": "벌통에서 꿀 수확하면 왜 공격해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bee_harvest"
+      ],
+      "retrieved_ids": [
+        "wiki_bee_harvest"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "cow_breeding",
+      "question": "소 번식 먹이가 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_cow_breeding"
+      ],
+      "retrieved_ids": [
+        "wiki_cow_breeding"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "sheep_wool",
+      "question": "양털이 다시 안 자라",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_sheep_wool"
+      ],
+      "retrieved_ids": [
+        "wiki_sheep_wool"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "chicken_breeding",
+      "question": "닭 먹이랑 달걀 부화 알려줘",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_chicken_breeding"
+      ],
+      "retrieved_ids": [
+        "wiki_chicken_breeding"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "pig_breeding",
+      "question": "돼지 먹이는 밀이야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_pig_breeding"
+      ],
+      "retrieved_ids": [
+        "wiki_pig_breeding"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "horse_taming",
+      "question": "말 길들였는데 조종이 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_horse_taming"
+      ],
+      "retrieved_ids": [
+        "wiki_horse_taming"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "saddle_current",
+      "question": "안장 이제 만들 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "game_recipe_saddle"
+      ],
+      "retrieved_ids": [
+        "game_recipe_saddle"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "lead_current",
+      "question": "끈은 슬라임볼로 만드는 거야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_lead_current"
+      ],
+      "retrieved_ids": [
+        "wiki_lead_current"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "nether_wart_growth",
+      "question": "네더 사마귀를 영혼 흙에 심어도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_nether_wart_growth"
+      ],
+      "retrieved_ids": [
+        "wiki_nether_preparation",
+        "wiki_nether_wart_growth"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "compass_spawn",
+      "question": "나침반이 내 침대를 가리켜?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_compass_spawn"
+      ],
+      "retrieved_ids": [
+        "wiki_compass_spawn"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "recovery_compass",
+      "question": "회복 나침반이 빙빙 돌아",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_recovery_compass"
+      ],
+      "retrieved_ids": [
+        "wiki_compass_spawn",
+        "wiki_recovery_compass"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "lodestone_binding",
+      "question": "자석석 연결은 차원이 달라도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_lodestone_binding"
+      ],
+      "retrieved_ids": [
+        "wiki_lodestone_binding"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "map_limits",
+      "question": "지도에 동굴이 다 나와?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_map_limits"
+      ],
+      "retrieved_ids": [
+        "wiki_cave_preparation",
+        "wiki_map_limits"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "death_despawn",
+      "question": "죽었는데 아이템이 언제 사라져?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_death_despawn"
+      ],
+      "retrieved_ids": [
+        "wiki_death_despawn"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "fishing_treasure",
+      "question": "낚시 보물이 작은 웅덩이에서도 나와?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_fishing_treasure"
+      ],
+      "retrieved_ids": [
+        "wiki_fishing_treasure",
+        "game_loot_candidates_gameplay_fishing_0",
+        "game_loot_candidates_gameplay_fishing_fish_0"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "villager_restock",
+      "question": "주민 거래가 재입고 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_villager_restock"
+      ],
+      "retrieved_ids": [
+        "wiki_villager_restock",
+        "wiki_villager_use"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "villager_breeding",
+      "question": "주민 번식이 안 돼",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_villager_breeding"
+      ],
+      "retrieved_ids": [
+        "wiki_villager_breeding"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "zombie_villager_cure",
+      "question": "좀비 주민 치료 어떻게 해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_zombie_villager_cure"
+      ],
+      "retrieved_ids": [
+        "wiki_zombie_villager_cure"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "raid_omen_current",
+      "question": "습격은 대장 죽이면 바로 시작해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_raid_omen_current"
+      ],
+      "retrieved_ids": [
+        "wiki_raid_omen_current"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "ominous_bottle",
+      "question": "불길한 병 들고 있으면 흉조가 생겨?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_ominous_bottle"
+      ],
+      "retrieved_ids": [
+        "wiki_ominous_bottle"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "trial_chambers",
+      "question": "시련의 회당 준비 알려줘",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_trial_chambers"
+      ],
+      "retrieved_ids": [
+        "basic_survival",
+        "wiki_trial_chambers"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "vault_keys",
+      "question": "금고는 열쇠로 계속 열 수 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_vault_keys"
+      ],
+      "retrieved_ids": [
+        "wiki_vault_keys"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "breeze_combat",
+      "question": "브리즈 바람 공격을 어떻게 피해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_breeze_combat"
+      ],
+      "retrieved_ids": [
+        "wiki_breeze_combat"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "bogged_poison",
+      "question": "보그드 화살은 왜 아파?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_bogged_poison"
+      ],
+      "retrieved_ids": [
+        "wiki_bogged_poison"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "monument_fatigue",
+      "question": "바다 유적에서 채굴 피로가 계속 생겨",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_monument_fatigue"
+      ],
+      "retrieved_ids": [
+        "wiki_monument_fatigue",
+        "basic_survival"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "conduit_frame",
+      "question": "전달체 틀에 반 블록 써도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_conduit_frame"
+      ],
+      "retrieved_ids": [
+        "wiki_conduit_frame"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "beacon_base",
+      "question": "신호기 아래 구리 블록 써도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_beacon_base"
+      ],
+      "retrieved_ids": [
+        "wiki_beacon_base"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "desert_pyramid_trap",
+      "question": "사막 피라미드 함정은 뭐야?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_desert_pyramid_trap"
+      ],
+      "retrieved_ids": [
+        "wiki_desert_pyramid_trap"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "mansion_exploration",
+      "question": "삼림 대저택 모든 방에 보물 있어?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_mansion_exploration"
+      ],
+      "retrieved_ids": [
+        "wiki_mansion_exploration"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "outpost_captain",
+      "question": "약탈자 전초기지 대장은 어떻게 조심해?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_outpost_captain"
+      ],
+      "retrieved_ids": [
+        "wiki_outpost_captain"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "totem_held",
+      "question": "불사의 토템은 가방에만 넣어도 돼?",
+      "mode": "basic",
+      "expected_prefixes": [
+        "wiki_totem_held"
+      ],
+      "retrieved_ids": [
+        "wiki_totem_held"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "mining",
+      "question": "이 다이아 캐려면 어떻게 해?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "wiki_diamond_mining"
+      ],
+      "retrieved_ids": [
+        "game_diamond_harvest",
+        "wiki_diamond_mining"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "mining",
+      "question": "레드스톤 광석은 어떤 도구로 캐?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_harvest_redstone_ore"
+      ],
+      "retrieved_ids": [
+        "game_harvest_redstone_ore",
+        "game_loot_candidates_blocks_redstone_ore_0",
+        "game_loot_condition_blocks_redstone_ore_0_0"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "loot",
+      "question": "크리퍼가 음반을 드롭하려면?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_loot_condition_entities_creeper_1"
+      ],
+      "retrieved_ids": [
+        "game_loot_condition_entities_creeper_1_0",
+        "game_loot_candidates_entities_creeper_0",
+        "game_loot_condition_entities_creeper_0_0"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "loot",
+      "question": "네더 요새 상자 전리품 뭐 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:the_nether",
+      "expected_prefixes": [
+        "game_loot_candidates_chests_nether_bridge"
+      ],
+      "retrieved_ids": [
+        "wiki_fortress_use",
+        "game_loot_candidates_chests_nether_bridge_0",
+        "game_loot_condition_chests_nether_bridge_0_0"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "loot",
+      "question": "유리 부수면 왜 안 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_loot_condition_blocks_glass"
+      ],
+      "retrieved_ids": [
+        "game_loot_candidates_blocks_glass_0",
+        "game_loot_condition_blocks_glass_0_0"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "enchantment",
+      "question": "행운이랑 섬세한 손길 같이 붙어?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_enchantment_silk_touch"
+      ],
+      "retrieved_ids": [
+        "game_enchantment_silk_touch",
+        "wiki_fortune_limits",
+        "wiki_silk_touch_limits"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "ore",
+      "question": "철 광석 어디 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_ore_generation_ore_iron"
+      ],
+      "retrieved_ids": [
+        "wiki_iron_mining",
+        "game_ore_generation_ore_iron_middle",
+        "game_ore_generation_ore_iron_small"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "ore",
+      "question": "다이아 어디 나와?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "game_ore_generation_ore_diamond"
+      ],
+      "retrieved_ids": [
+        "game_ore_generation_ore_diamond",
+        "game_ore_generation_ore_diamond_buried",
+        "game_ore_generation_ore_diamond_large"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "dimension",
+      "question": "침대 써도 돼?",
+      "mode": "basic",
+      "dimension": "minecraft:the_nether",
+      "expected_prefixes": [
+        "wiki_nether_bed"
+      ],
+      "retrieved_ids": [
+        "wiki_nether_bed"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "dimension",
+      "question": "침대 써도 돼?",
+      "mode": "basic",
+      "dimension": "minecraft:the_end",
+      "expected_prefixes": [
+        "wiki_end_bed"
+      ],
+      "retrieved_ids": [
+        "wiki_end_bed"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "dimension",
+      "question": "물 양동이 쓸 수 있어?",
+      "mode": "basic",
+      "dimension": "minecraft:the_nether",
+      "expected_prefixes": [
+        "wiki_nether_water"
+      ],
+      "retrieved_ids": [
+        "wiki_nether_water"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "dimension",
+      "question": "물 양동이 쓸 수 있어?",
+      "mode": "basic",
+      "dimension": "minecraft:the_end",
+      "expected_prefixes": [
+        "wiki_end_water"
+      ],
+      "retrieved_ids": [
+        "wiki_end_water"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    },
+    {
+      "domain": "cave",
+      "question": "워든은 어떻게 잡아?",
+      "mode": "basic",
+      "dimension": "minecraft:overworld",
+      "expected_prefixes": [
+        "wiki_cave_warden"
+      ],
+      "retrieved_ids": [
+        "wiki_cave_warden"
+      ],
+      "actual_mode": "basic",
+      "covered": true
+    }
+  ]
+}

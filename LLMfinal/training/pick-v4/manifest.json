@@ -1,0 +1,55 @@
+{
+  "teacher": "qwen3:8b-q4_K_M",
+  "labels": "teacher",
+  "seed": 1206,
+  "emptyRatio": 0.2,
+  "skipped": {
+    "no_pick_call": 42,
+    "target_not_shown": 0,
+    "teacher_missed_target": 0,
+    "teacher_empty": 60
+  },
+  "devDocuments": [
+    "wiki_bamboo_farm",
+    "wiki_bow_crossbow",
+    "wiki_campfire_use",
+    "wiki_cave_preparation",
+    "wiki_conduit_frame",
+    "wiki_death_despawn",
+    "wiki_dolphin_grace",
+    "wiki_enchanted_book",
+    "wiki_end_portal",
+    "wiki_fortune_limits",
+    "wiki_lead_current",
+    "wiki_light_level",
+    "wiki_mansion_exploration",
+    "wiki_nether_relight",
+    "wiki_pig_breeding",
+    "wiki_powder_snow",
+    "wiki_raid_omen_current",
+    "wiki_silk_touch_limits",
+    "wiki_sniffer",
+    "wiki_tool_tiers",
+    "wiki_trade_demand",
+    "wiki_wither_summon",
+    "wiki_zombie_pickup"
+  ],
+  "splits": {
+    "train": {
+      "rows": 457,
+      "answer": 366,
+      "empty": 10,
+      "emptyHard": 31,
+      "teacherEmpty": 50,
+      "sha256": "146b6b750d5fa9ab7a1cd90254406f352a7a626db4a9562e59a6c342f98f3660"
+    },
+    "dev": {
+      "rows": 43,
+      "answer": 30,
+      "empty": 0,
+      "emptyHard": 3,
+      "teacherEmpty": 10,
+      "sha256": "302b2d11f810e38132d565176bf49385bdbb7316280cca488cd68a19dac77263"
+    }
+  }
+}

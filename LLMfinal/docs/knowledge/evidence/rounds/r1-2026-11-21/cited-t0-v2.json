@@ -1,0 +1,2535 @@
+{
+ "round": "r1-2026-11-21",
+ "model": "qwen3:8b-q4_K_M",
+ "answerFormat": "cited",
+ "temperature": 0.0,
+ "repeat": 1,
+ "variants": 2,
+ "results": [
+  {
+   "questionId": "qb-008",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-008/v0/s0",
+   "area": "생존",
+   "question": "좀비가 나무 문을 부술 수 있어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 좀비는 나무 문을 부술 수 없습니다. 좀비는 나무 문을 파괴할 능력이 없으며, 주로 썩은 살점, 철 주괴 등을 드롭합니다. 나무 문은 일반적으로 도구 없이도 파괴할 수 있지만, 좀비는 이를 할 수 없습니다.",
+   "sources": [
+    "game_loot_candidates_entities_zombie_0",
+    "game_loot_condition_entities_zombie_0_0",
+    "game_loot_condition_entities_zombie_1_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "좀비는 나무 문을 부술 수 없습니다.",
+      "evidence": "Java 1.21.10 전리품 테이블 entities/zombie.",
+      "source": "observation"
+     },
+     {
+      "sentence": "좀비는 나무 문을 파괴할 능력이 없으며, 주로 썩은 살점, 철 주괴 등을 드롭합니다.",
+      "evidence": "Java 1.21.10 전리품 조건 entities/zombie, pool 1, entry 0.",
+      "source": "observation"
+     },
+     {
+      "sentence": "나무 문은 일반적으로 도구 없이도 파괴할 수 있지만, 좀비는 이를 할 수 없습니다.",
+      "evidence": "Java 1.21.10 전리품 조건 entities/zombie, pool 0, entry 0.",
+      "source": "observation"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.005100002454128116,
+    "retrievalMs": 242.6190999976825,
+    "llmMs": 2922.0778000017162,
+    "backendTotalMs": 3164.7685000061756
+   }
+  },
+  {
+   "questionId": "qb-008",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-008/v1/s0",
+   "area": "생존",
+   "question": "좀비가 문 부숨?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.3,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불타며, 나무 문을 부술 수 있다. 현재 차원은 오버월드로, 낮에는 좀비가 생성되지 않으므로 문을 부수는 것은 어렵다. 어려움 난이도에서만 나무 문을 부술 수 있으므로, 난이도 설정을 확인해야 한다.",
+   "sources": [
+    "wiki_zombie_basic"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불타며, 나무 문을 부술 수 있다.",
+      "evidence": "좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불탄다(투구를 쓰면 타지 않음). 어려움 난이도에서는 나무 문을 부술 수 있다.",
+      "source": "wiki_zombie_basic"
+     },
+     {
+      "sentence": "현재 차원은 오버월드로, 낮에는 좀비가 생성되지 않으므로 문을 부수는 것은 어렵다.",
+      "evidence": "현재 차원은 오버월드입니다.",
+      "source": "observation"
+     },
+     {
+      "sentence": "어려움 난이도에서만 나무 문을 부술 수 있으므로, 난이도 설정을 확인해야 한다.",
+      "evidence": "어려움 난이도에서는 나무 문을 부술 수 있다.",
+      "source": "wiki_zombie_basic"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 55.96759999752976,
+    "llmMs": 3164.372100000037,
+    "backendTotalMs": 3220.4454000020633
+   }
+  },
+  {
+   "questionId": "qb-019",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-019/v0/s0",
+   "area": "생존",
+   "question": "비가 오면 달라지는 게 있어?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 26.653900000383146,
+    "llmMs": 0.02179999864893034,
+    "backendTotalMs": 26.7736000023433
+   }
+  },
+  {
+   "questionId": "qb-019",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-019/v1/s0",
+   "area": "생존",
+   "question": "비 오면 몹 더 나옴?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 23.43030000338331,
+    "llmMs": 0.019999999494757503,
+    "backendTotalMs": 23.53880000009667
+   }
+  },
+  {
+   "questionId": "qb-020",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-020/v0/s0",
+   "area": "생존",
+   "question": "용암에 빠졌을 때 어떻게 해야 해?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 25.222200005373452,
+    "llmMs": 0.028800001018680632,
+    "backendTotalMs": 25.384200002008583
+   }
+  },
+  {
+   "questionId": "qb-020",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-020/v1/s0",
+   "area": "생존",
+   "question": "용암 들어갔는데 살 방법 있음?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 24.069899998721667,
+    "llmMs": 0.021099993318784982,
+    "backendTotalMs": 24.1872999977204
+   }
+  },
+  {
+   "questionId": "qb-022",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-022/v0/s0",
+   "area": "전투",
+   "question": "거미는 낮에도 공격해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.3,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 거미는 밝은 곳에서는 먼저 공격하지 않습니다. 낮에도 공격할 수 있지만, 밝은 환경에서는 먼저 공격하지 않습니다. 거미는 낮에도 공격할 수 있지만, 밝은 곳에서는 먼저 공격하지 않습니다.",
+   "sources": [
+    "wiki_spider_basic"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "거미는 밝은 곳에서는 먼저 공격하지 않습니다.",
+      "evidence": "거미는 벽을 타고 올라오며 밝은 곳에서는 먼저 공격하지 않는다.",
+      "source": "wiki_spider_basic"
+     },
+     {
+      "sentence": "낮에도 공격할 수 있지만, 밝은 환경에서는 먼저 공격하지 않습니다.",
+      "evidence": "밝은 곳에서는 먼저 공격하지 않는다.",
+      "source": "wiki_spider_basic"
+     },
+     {
+      "sentence": "거미는 낮에도 공격할 수 있지만, 밝은 곳에서는 먼저 공격하지 않습니다.",
+      "evidence": "밝은 곳에서는 먼저 공격하지 않는다.",
+      "source": "wiki_spider_basic"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 21.34710000245832,
+    "llmMs": 2186.033400001179,
+    "backendTotalMs": 2207.4632000003476
+   }
+  },
+  {
+   "questionId": "qb-022",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-022/v1/s0",
+   "area": "전투",
+   "question": "낮에 거미가 안 때리는 이유",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.3,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 거미는 밝은 곳에서는 먼저 공격하지 않기 때문에 낮에는 공격하지 않습니다. 낮에는 빛이 들어오기 때문에 거미가 공격하지 않습니다. 거미는 낮에는 활동하지 않기 때문에 공격하지 않습니다.",
+   "sources": [
+    "wiki_spider_basic"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "거미는 밝은 곳에서는 먼저 공격하지 않기 때문에 낮에는 공격하지 않습니다.",
+      "evidence": "거미는 벽을 타고 올라오며 밝은 곳에서는 먼저 공격하지 않는다.",
+      "source": "wiki_spider_basic"
+     },
+     {
+      "sentence": "낮에는 빛이 들어오기 때문에 거미가 공격하지 않습니다.",
+      "evidence": "밝은 곳에서는 먼저 공격하지 않는다.",
+      "source": "wiki_spider_basic"
+     },
+     {
+      "sentence": "거미는 낮에는 활동하지 않기 때문에 공격하지 않습니다.",
+      "evidence": "밝은 곳에서는 먼저 공격하지 않는다.",
+      "source": "wiki_spider_basic"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.003999994078185409,
+    "retrievalMs": 27.424300002167,
+    "llmMs": 2133.8871999978437,
+    "backendTotalMs": 2161.400799996045
+   }
+  },
+  {
+   "questionId": "qb-026",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-026/v0/s0",
+   "area": "전투",
+   "question": "바다 신전의 가디언은 어떻게 상대해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 가디언은 바다 유적에서 레이저를 쏘고 가시로 반격합니다. 수중 호흡과 야간 투시를 준비해야 합니다. 엘더 가디언은 근처 플레이어에게 채굴 피로를 걸어 블록을 캐기 어렵게 만듭니다. 우유로 채굴 피로를 없애도 다시 걸릴 수 있으므로, 준비한 물품을 꼼꼼히 확인하세요.",
+   "sources": [
+    "wiki_guardian_monument"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "가디언은 바다 유적에서 레이저를 쏘고 가시로 반격합니다. 수중 호흡과 야간 투시를 준비해야 합니다.",
+      "evidence": "가디언은 바다 유적에서 레이저를 쏘고 가시로 반격한다.",
+      "source": "wiki_guardian_monument"
+     },
+     {
+      "sentence": "엘더 가디언은 근처 플레이어에게 채굴 피로를 걸어 블록을 캐기 어렵게 만듭니다.",
+      "evidence": "엘더 가디언은 유적에 3마리 있으며 근처 플레이어에게 채굴 피로를 걸어 블록을 캐기 어렵게 만든다.",
+      "source": "wiki_guardian_monument"
+     },
+     {
+      "sentence": "우유로 채굴 피로를 없애도 다시 걸릴 수 있으므로, 준비한 물품을 꼼꼼히 확인하세요.",
+      "evidence": "우유로 채굴 피로를 없애도 다시 걸릴 수 있다.",
+      "source": "wiki_guardian_monument"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 24.09560000523925,
+    "llmMs": 3665.4475000032107,
+    "backendTotalMs": 3689.6412999994936
+   }
+  },
+  {
+   "questionId": "qb-026",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-026/v1/s0",
+   "area": "전투",
+   "question": "가디언 레이저 아픈데 어떡해",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.7,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 가디언 레이저에 맞았다면 즉시 물속으로 이동해 수중 호흡을 사용하세요. 수중 호흡이 있다면 호흡을 유지하며 움직이면서 레이저를 피하세요. 야간 투시 아이템을 사용해 가디언의 움직임을 관찰하고 피하세요.",
+   "sources": [
+    "wiki_guardian_monument"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "가디언 레이저에 맞았다면 즉시 물속으로 이동해 수중 호흡을 사용하세요.",
+      "evidence": "가디언은 바다 유적에서 레이저를 쏘고 가시로 반격한다.",
+      "source": "wiki_guardian_monument"
+     },
+     {
+      "sentence": "수중 호흡이 있다면 호흡을 유지하며 움직이면서 레이저를 피하세요.",
+      "evidence": "수중 호흡과 야간 투시를 준비한다.",
+      "source": "wiki_guardian_monument"
+     },
+     {
+      "sentence": "야간 투시 아이템을 사용해 가디언의 움직임을 관찰하고 피하세요.",
+      "evidence": "수중 호흡과 야간 투시를 준비한다.",
+      "source": "wiki_guardian_monument"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 24.039500000071712,
+    "llmMs": 2680.4292000015266,
+    "backendTotalMs": 2704.5671999949263
+   }
+  },
+  {
+   "questionId": "qb-035",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-035/v0/s0",
+   "area": "전투",
+   "question": "마그마 큐브를 잡으면 뭘 줘?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 6.5,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 마그마 큐브를 잡으면 마그마 크림이 드롭될 수 있습니다. 마그마 크림은 특정 조건을 충족할 때 드롭됩니다.",
+   "sources": [
+    "wiki_nether_magma_cube",
+    "game_loot_candidates_entities_magma_cube_0",
+    "game_loot_condition_entities_magma_cube_0_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "마그마 큐브를 잡으면 마그마 크림이 드롭될 수 있습니다.",
+      "evidence": "Java 1.21.10 전리품 테이블 entities/magma_cube. 직접 표기된 아이템 후보 4종 중 1번째부터의 일부: 마그마 크림 (minecraft:magma_cream), 진줏빛 개구리불 (minecraft:pearlescent_froglight), 잔딧빛 개구리불 (minecraft:verdant_froglight), 황톳빛 개구리불 (mi",
+      "source": "game_loot_candidates_entities_magma_cube_0"
+     },
+     {
+      "sentence": "마그마 크림은 특정 조건을 충족할 때 드롭됩니다.",
+      "evidence": "Java 1.21.10 전리품 조건 entities/magma_cube, pool 0, entry 0. {\"poolIndex\":0,\"poolRolls\":1.0,\"poolConditions\":[],\"poolFunctions\":[],\"entry\":{\"type\":\"minecraft:item\",\"conditions\":[{\"condition\":\"minecraft:i",
+      "source": "game_loot_condition_entities_magma_cube_0_0"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.004199995601084083,
+    "retrievalMs": 204.60330000059912,
+    "llmMs": 6295.353800000157,
+    "backendTotalMs": 6500.048200003221
+   }
+  },
+  {
+   "questionId": "qb-035",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-035/v1/s0",
+   "area": "전투",
+   "question": "마그마 큐브 드롭",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 6.5,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 마그마 큐브를 처치하면 마그마 크림, 진줏빛 개구리불 등이 드롭될 수 있습니다.",
+   "sources": [
+    "wiki_nether_magma_cube",
+    "game_loot_candidates_entities_magma_cube_0",
+    "game_loot_condition_entities_magma_cube_0_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 근거 확인을 통과하지 못한 문장(근거 원문 불일치·알려진 오류·확인되지 않은 보유품) 2개는 AI 설명에서 뺐습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "마그마 크림은 2단계 이상의 마그마 큐브가 처치 시 드롭될 수 있습니다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 조건 entities/magma_cube, pool 0, entry 0. {\"entry\":{\"type\":\"minecraft:item\",\"conditions\":[{\"condition\":\"minecraft:entity_properties\",\"entity\":\"this\",\"predicate\":{\"type_specific\":{\"type",
+      "source": "game_loot_condition_entities_magma_cube_0_0"
+     },
+     {
+      "sentence": "드롭 아이템은 확률과 조건에 따라 달라질 수 있으므로, 전리품을 확정적으로 얻기 어렵습니다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 테이블 entities/magma_cube. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있다.",
+      "source": "game_loot_candidates_entities_magma_cube_0"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "마그마 큐브를 처치하면 마그마 크림, 진줏빛 개구리불 등이 드롭될 수 있습니다.",
+      "evidence": "Java 1.21.10 전리품 테이블 entities/magma_cube. 직접 표기된 아이템 후보 4종 중 1번째부터의 일부: 마그마 크림 (minecraft:magma_cream), 진줏빛 개구리불 (minecraft:pearlescent_froglight), 잔딧빛 개구리불 (minecraft:verdant_froglight), 황톳빛 개구리불 (mi",
+      "source": "game_loot_candidates_entities_magma_cube_0"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 243.24139999953331,
+    "llmMs": 6104.865699999209,
+    "backendTotalMs": 6348.189100004674
+   }
+  },
+  {
+   "questionId": "qb-040",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-040/v0/s0",
+   "area": "농사·동물",
+   "question": "달걀은 어떻게 모아?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 54.88349999359343,
+    "llmMs": 0.0185999961104244,
+    "backendTotalMs": 54.99400000553578
+   }
+  },
+  {
+   "questionId": "qb-040",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-040/v1/s0",
+   "area": "농사·동물",
+   "question": "닭 알 얻는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 5.7,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 닭 알을 얻으려면 닭을 사냥해 깃털이나 익히지 않은 닭고기를 얻어야 합니다. 닭을 죽이면 깃털이나 닭고기 전리품이 드롭될 수 있습니다.",
+   "sources": [
+    "game_loot_candidates_entities_chicken_0",
+    "game_loot_condition_entities_chicken_0_0",
+    "game_loot_condition_entities_chicken_1_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 근거 확인을 통과하지 못한 문장(근거 원문 불일치·알려진 오류·확인되지 않은 보유품) 2개는 AI 설명에서 뺐습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "닭을 죽이려면 나이프나 검으로 공격해 체력 0이 되도록 해야 합니다. 현재 아이ron_sword이나 iron_pickaxe는 사용 가능합니다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 조건 entities/chicken, pool 0, entry 0. 선택 후보이며 실제 드롭 보장이 아니다.",
+      "source": "game_loot_condition_entities_chicken_0_0"
+     },
+     {
+      "sentence": "닭을 죽인 후 깃털이나 닭고기를 수확해 사용할 수 있습니다. 닭고기는 익혀서 먹을 수 있습니다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "Java 1.21.10 전리품 조건 entities/chicken, pool 1, entry 0. 선택 후보이며 실제 드롭 보장이 아니다.",
+      "source": "game_loot_condition_entities_chicken_1_0"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "닭 알을 얻으려면 닭을 사냥해 깃털이나 익히지 않은 닭고기를 얻어야 합니다. 닭을 죽이면 깃털이나 닭고기 전리품이 드롭될 수 있습니다.",
+      "evidence": "Java 1.21.10 전리품 테이블 entities/chicken. 직접 표기된 아이템 후보 2종 중 1번째부터의 일부: 깃털 (minecraft:feather), 익히지 않은 닭고기 (minecraft:chicken).",
+      "source": "game_loot_candidates_entities_chicken_0"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 198.22479999857023,
+    "llmMs": 5336.892100000114,
+    "backendTotalMs": 5535.203400002501
+   }
+  },
+  {
+   "questionId": "qb-042",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-042/v0/s0",
+   "area": "농사·동물",
+   "question": "감자와 당근은 어디서 구해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 감자와 당근은 오버월드에서 흙이나 돌 위에 자라며, 캐는 도구는 곡괭이가 필요합니다. 감자와 당근은 흙이나 돌을 파서 얻을 수 있으며, 곡괭이로 캐는 것이 가장 효율적입니다.",
+   "sources": [
+    "game_loot_candidates_blocks_carrots_0",
+    "game_loot_candidates_blocks_potatoes_0",
+    "game_loot_condition_blocks_carrots_0_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "감자와 당근은 오버월드에서 흙이나 돌 위에 자라며, 캐는 도구는 곡괭이가 필요합니다.",
+      "evidence": "Java 1.21.10 전리품 테이블 blocks/carrots. 직접 표기된 아이템 후보 1종 중 1번째부터의 일부: 당근 (minecraft:carrot).",
+      "source": "game_loot_candidates_blocks_carrots_0"
+     },
+     {
+      "sentence": "감자와 당근은 흙이나 돌을 파서 얻을 수 있으며, 곡괭이로 캐는 것이 가장 효율적입니다.",
+      "evidence": "Java 1.21.10 전리품 테이블 blocks/potatoes. 직접 표기된 아이템 후보 2종 중 1번째부터의 일부: 감자 (minecraft:potato), 독이 있는 감자 (minecraft:poisonous_potato).",
+      "source": "game_loot_candidates_blocks_potatoes_0"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0030999945010989904,
+    "retrievalMs": 239.36010000034003,
+    "llmMs": 3690.803600002255,
+    "backendTotalMs": 3930.2562000011676
+   }
+  },
+  {
+   "questionId": "qb-042",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-042/v1/s0",
+   "area": "농사·동물",
+   "question": "감자 처음에 어떻게 구함?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 54.004199999326374,
+    "llmMs": 0.020600004063453525,
+    "backendTotalMs": 54.11959999764804
+   }
+  },
+  {
+   "questionId": "qb-047",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-047/v0/s0",
+   "area": "농사·동물",
+   "question": "꿀벌은 어떻게 번식시켜?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 벌은 같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳는다. 번식한 어른 동물은 5분 동안 다시 번식할 수 없다. 새끼에게 먹이를 주면 성장이 빨라진다. 먹이는 동물마다 다르다.",
+   "sources": [
+    "wiki_bee_pollination",
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "벌은 같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳는다.",
+      "evidence": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳는다.",
+      "source": "wiki_breeding"
+     },
+     {
+      "sentence": "번식한 어른 동물은 5분 동안 다시 번식할 수 없다.",
+      "evidence": "번식한 어른 동물은 5분 동안 다시 번식할 수 없다.",
+      "source": "wiki_breeding"
+     },
+     {
+      "sentence": "새끼에게 먹이를 주면 성장이 빨라진다. 먹이는 동물마다 다르다.",
+      "evidence": "새끼에게 먹이를 주면 성장이 빨라진다. 먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 준다.",
+      "source": "wiki_breeding"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 27.062900000601076,
+    "llmMs": 3830.0000000017462,
+    "backendTotalMs": 3857.164200002444
+   }
+  },
+  {
+   "questionId": "qb-047",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-047/v1/s0",
+   "area": "농사·동물",
+   "question": "벌 집으로 데려오는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.9,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 벌집을 만들기 위해 꽃가루가 있는 꽃을 찾아가야 합니다. 벌집 아래에 모닥불을 설치하면 수확 시 벌이 화내지 않습니다. 현재 보유한 물통으로 꽃을 물로 적셔 꽃가루를 유도할 수 있습니다.",
+   "sources": [
+    "wiki_bee_pollination"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "벌집을 만들기 위해 꽃가루가 있는 꽃을 찾아가야 합니다.",
+      "evidence": "벌은 꽃가루를 모아 벌집에 꿀을 채우고 지나가며 작물 성장을 돕는다.",
+      "source": "wiki_bee_pollination"
+     },
+     {
+      "sentence": "벌집 아래에 모닥불을 설치하면 수확 시 벌이 화내지 않습니다.",
+      "evidence": "벌집 아래에 모닥불을 두면 수확할 때 벌이 화내지 않는다.",
+      "source": "wiki_bee_pollination"
+     },
+     {
+      "sentence": "현재 보유한 물통으로 꽃을 물로 적셔 꽃가루를 유도할 수 있습니다.",
+      "evidence": "water_bucket",
+      "source": "observation"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 33.75840000080643,
+    "llmMs": 2648.1551000033505,
+    "backendTotalMs": 2682.0373000009567
+   }
+  },
+  {
+   "questionId": "qb-051",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-051/v0/s0",
+   "area": "탐험",
+   "question": "정글 신전에서 조심할 게 뭐야?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 25.209699997503776,
+    "llmMs": 0.02149999636458233,
+    "backendTotalMs": 25.32019999489421
+   }
+  },
+  {
+   "questionId": "qb-051",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-051/v1/s0",
+   "area": "탐험",
+   "question": "정글 사원 함정 있음?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 22.29829999851063,
+    "llmMs": 0.01960000372491777,
+    "backendTotalMs": 22.408099997846875
+   }
+  },
+  {
+   "questionId": "qb-054",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-054/v0/s0",
+   "area": "탐험",
+   "question": "삼림 대저택은 어떻게 찾아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.1,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 삼림 대저택은 우민 주변에 생성되며, 전투와 조명, 귀환 준비가 필요합니다. 대저택 내부의 방 위치나 적의 좌표는 직접 탐색해야 합니다. 현재 차원은 오버월드이며, 체력과 허기 상태가 모두 만족합니다.",
+   "sources": [
+    "wiki_mansion_exploration"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "삼림 대저택은 우민 주변에 생성되며, 전투와 조명, 귀환 준비가 필요합니다.",
+      "evidence": "삼림 대저택에는 우민과 여러 방이 있어 전투·조명·귀환 준비가 필요하다.",
+      "source": "wiki_mansion_exploration"
+     },
+     {
+      "sentence": "대저택 내부의 방 위치나 적의 좌표는 직접 탐색해야 합니다.",
+      "evidence": "실제로 보지 않은 방 위치나 적의 좌표를 만들어 안내하지 않는다.",
+      "source": "wiki_mansion_exploration"
+     },
+     {
+      "sentence": "현재 차원은 오버월드이며, 체력과 허기 상태가 모두 만족합니다.",
+      "evidence": "현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.",
+      "source": "observation"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 23.62379999976838,
+    "llmMs": 2973.256899997068,
+    "backendTotalMs": 2996.9748000003165
+   }
+  },
+  {
+   "questionId": "qb-054",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-054/v1/s0",
+   "area": "탐험",
+   "question": "대저택 지도 어디서 구해",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.5,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 대저택 지도는 특정 지역을 탐색해야 나타납니다.",
+   "sources": [
+    "wiki_map_limits"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "대저택 지도는 특정 지역을 탐색해야 나타납니다.",
+      "evidence": "지도는 탐색한 지역을 기록하며 한 장이 모든 월드와 지하 동굴을 상세히 보여 주는 것은 아니다.",
+      "source": "wiki_map_limits"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0042000028770416975,
+    "retrievalMs": 183.1497000021045,
+    "llmMs": 1095.5782000019099,
+    "backendTotalMs": 1279.0115000025253
+   }
+  },
+  {
+   "questionId": "qb-059",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-059/v0/s0",
+   "area": "탐험",
+   "question": "이글루 밑에 뭐가 있어?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 52.96939999971073,
+    "llmMs": 0.019099999917671084,
+    "backendTotalMs": 53.075099996931385
+   }
+  },
+  {
+   "questionId": "qb-059",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-059/v1/s0",
+   "area": "탐험",
+   "question": "이글루 지하실 있음?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 21.771399995486718,
+    "llmMs": 0.018600003386382014,
+    "backendTotalMs": 21.870799995667767
+   }
+  },
+  {
+   "questionId": "qb-064",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-064/v0/s0",
+   "area": "네더",
+   "question": "화염 저항 물약은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 화염 저항 물약은 네더에서 용암과 화염 피해를 막아주는 효과를 제공합니다. 물약을 들고 있다는 사실과 마셔서 효과가 활성화된 상태를 구분해야 합니다. 효과 종류와 남은 시간을 실제로 확인해야 합니다.",
+   "sources": [
+    "wiki_nether_fire_resistance"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "화염 저항 물약은 네더에서 용암과 화염 피해를 막아주는 효과를 제공합니다.",
+      "evidence": "화염 저항은 용암·화염 계열 피해를 막는 효과지만 낙하·공허·익사·모든 물리 공격에 대한 무적 효과가 아니다.",
+      "source": "wiki_nether_fire_resistance"
+     },
+     {
+      "sentence": "물약을 들고 있다는 사실과 마셔서 효과가 활성화된 상태를 구분해야 합니다.",
+      "evidence": "물약을 들고 있다는 사실과 마셔서 효과가 활성화된 상태를 구분하며, 현재 효과를 수집하지 않았다면 이미 보호받고 있다고 단정하지 않는다.",
+      "source": "wiki_nether_fire_resistance"
+     },
+     {
+      "sentence": "효과 종류와 남은 시간을 실제로 확인해야 합니다.",
+      "evidence": "네더 탐험에서는 효과 종류와 남은 시간을 실제로 확인한다.",
+      "source": "wiki_nether_fire_resistance"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 1.1831999945570715,
+    "llmMs": 3333.1685999946785,
+    "backendTotalMs": 3334.4135000006645
+   }
+  },
+  {
+   "questionId": "qb-064",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-064/v1/s0",
+   "area": "네더",
+   "question": "불 저항 포션 재료",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.7,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 불 저항 포션은 양조기에서 네더 사마귀와 효과 재료를 조합해 만든다. 레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다. 화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다.",
+   "sources": [
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "불 저항 포션은 양조기에서 네더 사마귀와 효과 재료를 조합해 만든다.",
+      "evidence": "물약은 양조기에서 물병에 네더 사마귀를 넣어 어색한 물약을 만든 뒤 효과 재료를 넣어 만든다.",
+      "source": "wiki_potion_basics"
+     },
+     {
+      "sentence": "레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다.",
+      "evidence": "레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다.",
+      "source": "wiki_potion_basics"
+     },
+     {
+      "sentence": "화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다.",
+      "evidence": "화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다.",
+      "source": "wiki_potion_basics"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 23.521600000094622,
+    "llmMs": 3524.68090000184,
+    "backendTotalMs": 3548.268400001689
+   }
+  },
+  {
+   "questionId": "qb-065",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-065/v0/s0",
+   "area": "네더",
+   "question": "네더 와트는 어디에 심어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다. 소모형 음식 12개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 0개를 확인했습니다.\nAI 설명: 네더 와트는 네더의 지형 특성상 주로 용암 위에 형성됩니다. 와트는 주로 용암 주변의 블록 위에 생성되며, 탐험 시 주의해야 합니다. 와트를 찾기 위해 조명을 충분히 준비하고, 용암 근처를 주의 깊게 탐색하세요.",
+   "sources": [
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "네더 와트는 네더의 지형 특성상 주로 용암 위에 형성됩니다.",
+      "evidence": "네더에 들어가기 전 음식, 조명, 이동용 블록, 장비와 귀환 방법을 준비한다.",
+      "source": "wiki_nether_preparation"
+     },
+     {
+      "sentence": "와트는 주로 용암 주변의 블록 위에 생성되며, 탐험 시 주의해야 합니다.",
+      "evidence": "낙하·용암·적대적 몹 위험을 고려한다.",
+      "source": "wiki_nether_preparation"
+     },
+     {
+      "sentence": "와트를 찾기 위해 조명을 충분히 준비하고, 용암 근처를 주의 깊게 탐색하세요.",
+      "evidence": "실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않는다.",
+      "source": "wiki_nether_preparation"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0045000051613897085,
+    "retrievalMs": 25.728299995535053,
+    "llmMs": 3173.1732999978703,
+    "backendTotalMs": 3199.22879999649
+   }
+  },
+  {
+   "questionId": "qb-065",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-065/v1/s0",
+   "area": "네더",
+   "question": "네더 사마귀 키우는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.5,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 네더 사마귀는 영혼 모래에 심어야 합니다. 영혼 흙이나 일반 농지와 혼동하지 마세요.",
+   "sources": [
+    "wiki_nether_wart_growth"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "네더 사마귀는 영혼 모래에 심어야 합니다. 영혼 흙이나 일반 농지와 혼동하지 마세요.",
+      "evidence": "네더 사마귀는 영혼 모래에 심는다. 영혼 흙이나 일반 농지와 혼동하지 않는다.",
+      "source": "wiki_nether_wart_growth"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 21.57920000172453,
+    "llmMs": 1302.7336000013747,
+    "backendTotalMs": 1324.3900000015856
+   }
+  },
+  {
+   "questionId": "qb-067",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-067/v0/s0",
+   "area": "네더",
+   "question": "뒤틀린 숲은 안전해?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 21.44459999544779,
+    "llmMs": 0.01809999957913533,
+    "backendTotalMs": 21.54500000324333
+   }
+  },
+  {
+   "questionId": "qb-067",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-067/v1/s0",
+   "area": "네더",
+   "question": "진홍 숲이랑 뒤틀린 숲 뭐가 덜 위험함",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 25.594099999580067,
+    "llmMs": 0.021700005163438618,
+    "backendTotalMs": 25.70949999790173
+   }
+  },
+  {
+   "questionId": "qb-068",
+   "variant": 0,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-068/v0/s0",
+   "area": "엔드",
+   "question": "드래곤의 숨결은 어떻게 모아?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 22.587300001760013,
+    "llmMs": 0.019999999494757503,
+    "backendTotalMs": 22.693700004310813
+   }
+  },
+  {
+   "questionId": "qb-068",
+   "variant": 1,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-068/v1/s0",
+   "area": "엔드",
+   "question": "드래곤 브레스 병에 담기",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 21.611600001051556,
+    "llmMs": 0.01809999957913533,
+    "backendTotalMs": 21.71690000250237
+   }
+  },
+  {
+   "questionId": "qb-071",
+   "variant": 0,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-071/v0/s0",
+   "area": "엔드",
+   "question": "셜커에게 맞으면 왜 떠올라?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.7,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 셜커에게 맞으면 떠올라 because 셜커는 엔드 도시의 공중 부양 능력을 가진 몬스터입니다.",
+   "sources": [
+    "wiki_end_city_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "셜커에게 맞으면 떠올라 because 셜커는 엔드 도시의 공중 부양 능력을 가진 몬스터입니다.",
+      "evidence": "엔드 도시는 엔드 외곽 섬에서 찾는 구조물이며 셜커의 공중 부양과 추락 위험이 있다.",
+      "source": "wiki_end_city_use"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 22.744499998225365,
+    "llmMs": 1450.6697000033455,
+    "backendTotalMs": 1473.504599998705
+   }
+  },
+  {
+   "questionId": "qb-071",
+   "variant": 1,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-071/v1/s0",
+   "area": "엔드",
+   "question": "셜커 맞고 공중에 뜸 어떡해",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 셜커 맞은 후 공중 부양 시 엔드 도시의 겉날개를 사용해 추락을 멈추세요. 엔드 도시에 함선이 있는지 확인하고, 겉날개를 사용해 안전하게 이동하세요. 섬 사이 이동 시 엔드 함선을 이용해 귀환 수단을 준비하세요.",
+   "sources": [
+    "wiki_end_city_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "셜커 맞은 후 공중 부양 시 엔드 도시의 겉날개를 사용해 추락을 멈추세요.",
+      "evidence": "엔드 도시는 엔드 외곽 섬에서 찾는 구조물이며 셜커의 공중 부양과 추락 위험이 있다.",
+      "source": "wiki_end_city_use"
+     },
+     {
+      "sentence": "엔드 도시에 함선이 있는지 확인하고, 겉날개를 사용해 안전하게 이동하세요.",
+      "evidence": "겉날개는 엔드 도시에 동반될 수 있는 엔드 함선의 아이템 액자에서 얻는다.",
+      "source": "wiki_end_city_use"
+     },
+     {
+      "sentence": "섬 사이 이동 시 엔드 함선을 이용해 귀환 수단을 준비하세요.",
+      "evidence": "섬 사이 이동과 귀환 수단을 준비하며 관측하지 않은 도시 좌표를 만들어내지 않는다.",
+      "source": "wiki_end_city_use"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 24.541999999200925,
+    "llmMs": 3219.514700002037,
+    "backendTotalMs": 3244.152999999642
+   }
+  },
+  {
+   "questionId": "qb-072",
+   "variant": 0,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-072/v0/s0",
+   "area": "엔드",
+   "question": "엔드에서 죽으면 아이템은 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 엔드에서 죽으면 기본 설정에서는 아이템과 경험치 일부가 사망 위치에 떨어집니다. 아이템은 6,000틱(약 5분) 동안 청크가 로드되는 동안 보존되지만, 청크가 로드되지 않으면 시간이 흐르지 않습니다. keepInventory가 켜져 있으면 아이템과 경험치를 그대로 가진 채 부활합니다.",
+   "sources": [
+    "wiki_death_despawn",
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "엔드에서 죽으면 기본 설정에서는 아이템과 경험치 일부가 사망 위치에 떨어집니다.",
+      "evidence": "기본 설정(keepInventory 꺼짐)에서는 죽으면 인벤토리 아이템과 경험치 일부가 사망 위치에 떨어진다.",
+      "source": "wiki_death_despawn"
+     },
+     {
+      "sentence": "아이템은 6,000틱(약 5분) 동안 청크가 로드되는 동안 보존되지만, 청크가 로드되지 않으면 시간이 흐르지 않습니다.",
+      "evidence": "떨어진 아이템은 그 청크가 로드되어 처리되는 동안 6,000틱(약 5분)이 지나면 사라지므로 리스폰 후 빨리 돌아가야 한다.",
+      "source": "wiki_death_despawn"
+     },
+     {
+      "sentence": "keepInventory가 켜져 있으면 아이템과 경험치를 그대로 가진 채 부활합니다.",
+      "evidence": "keepInventory가 켜져 있으면 아이템과 경험치를 그대로 가진 채 부활한다.",
+      "source": "wiki_death_despawn"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 27.31829999538604,
+    "llmMs": 4034.2917000016314,
+    "backendTotalMs": 4061.7179999971995
+   }
+  },
+  {
+   "questionId": "qb-072",
+   "variant": 1,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-072/v1/s0",
+   "area": "엔드",
+   "question": "엔드에서 죽으면 템 다 날아감?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 엔드에서 죽으면 기본 설정에서는 아이템이 사망 위치에 떨어지고 5분 후 사라집니다. keepInventory가 켜져 있으면 아이템과 경험치를 그대로 가진 채 부활합니다. 리스폰 후 빨리 돌아가 아이템을 수거해야 합니다.",
+   "sources": [
+    "wiki_death_despawn",
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "엔드에서 죽으면 기본 설정에서는 아이템이 사망 위치에 떨어지고 5분 후 사라집니다.",
+      "evidence": "기본 설정(keepInventory 꺼짐)에서는 죽으면 인벤토리 아이템과 경험치 일부가 사망 위치에 떨어진다.",
+      "source": "wiki_death_despawn"
+     },
+     {
+      "sentence": "keepInventory가 켜져 있으면 아이템과 경험치를 그대로 가진 채 부활합니다.",
+      "evidence": "keepInventory가 켜져 있으면 아이템과 경험치를 그대로 가진 채 부활한다.",
+      "source": "wiki_death_despawn"
+     },
+     {
+      "sentence": "리스폰 후 빨리 돌아가 아이템을 수거해야 합니다.",
+      "evidence": "떨어진 아이템은 그 청크가 로드되어 처리되는 동안 6,000틱(약 5분)이 지나면 사라지므로 리스폰 후 빨리 돌아가야 한다.",
+      "source": "wiki_death_despawn"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 23.64800000214018,
+    "llmMs": 3711.1651999948663,
+    "backendTotalMs": 3734.9055000013323
+   }
+  },
+  {
+   "questionId": "qb-073",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-073/v0/s0",
+   "area": "마법·양조",
+   "question": "마법 부여대에 책장은 몇 개가 필요해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.3,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 마법 부여대에 책장은 최대 15개까지 사용할 수 있습니다.",
+   "sources": [
+    "wiki_enchanting_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "마법 부여대에 책장은 최대 15개까지 사용할 수 있습니다.",
+      "evidence": "유효하게 배치한 책장은 최대 15개까지 선택지의 수준을 높인다.",
+      "source": "wiki_enchanting_use"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.005100002454128116,
+    "retrievalMs": 26.067999999213498,
+    "llmMs": 1171.50810000021,
+    "backendTotalMs": 1197.6692999960505
+   }
+  },
+  {
+   "questionId": "qb-073",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-073/v1/s0",
+   "area": "마법·양조",
+   "question": "마법부여 30레벨 하려면 책장 몇 개",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 24.66450000065379,
+    "llmMs": 0.020899999071843922,
+    "backendTotalMs": 24.77270000235876
+   }
+  },
+  {
+   "questionId": "qb-080",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-080/v0/s0",
+   "area": "마법·양조",
+   "question": "나약함 물약은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 나약함 물약은 양조기를 사용해 물병에 네더 사마귀를 넣고, 레드스톤 가루를 추가해 지속 시간을 늘려 만든다. 레드스톤 가루를 넣으면 효과 지속 시간이 증가하며, 발광석 가루는 효과 강도를 높인다. 양조기의 연료로는 블레이즈 가루를 사용해야 한다.",
+   "sources": [
+    "wiki_brewing_use",
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "나약함 물약은 양조기를 사용해 물병에 네더 사마귀를 넣고, 레드스톤 가루를 추가해 지속 시간을 늘려 만든다.",
+      "evidence": "물약은 양조기에서 물병에 네더 사마귀를 넣어 어색한 물약을 만든 뒤 효과 재료를 넣어 만든다.",
+      "source": "wiki_potion_basics"
+     },
+     {
+      "sentence": "레드스톤 가루를 넣으면 효과 지속 시간이 증가하며, 발광석 가루는 효과 강도를 높인다.",
+      "evidence": "레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다.",
+      "source": "wiki_potion_basics"
+     },
+     {
+      "sentence": "양조기의 연료로는 블레이즈 가루를 사용해야 한다.",
+      "evidence": "양조기는 블레이즈 가루를 연료로 사용하며 물병과 재료를 넣어 물약을 만든다.",
+      "source": "wiki_brewing_use"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000600004568696022,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 24.042999997618608,
+    "llmMs": 3833.664799996768,
+    "backendTotalMs": 3857.778800003871
+   }
+  },
+  {
+   "questionId": "qb-080",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-080/v1/s0",
+   "area": "마법·양조",
+   "question": "약화 포션 재료",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 약화 포션은 양조기에서 물병에 네더 사마귀를 넣고 효과 재료를 추가해 만든다. 레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다. 화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다.",
+   "sources": [
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "약화 포션은 양조기에서 물병에 네더 사마귀를 넣고 효과 재료를 추가해 만든다.",
+      "evidence": "물약은 양조기에서 물병에 네더 사마귀를 넣어 어색한 물약을 만든 뒤 효과 재료를 넣어 만든다.",
+      "source": "wiki_potion_basics"
+     },
+     {
+      "sentence": "레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다.",
+      "evidence": "레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다.",
+      "source": "wiki_potion_basics"
+     },
+     {
+      "sentence": "화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다.",
+      "evidence": "화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다.",
+      "source": "wiki_potion_basics"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 20.40589999523945,
+    "llmMs": 3652.2746000046027,
+    "backendTotalMs": 3672.7461999980733
+   }
+  },
+  {
+   "questionId": "qb-081",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-081/v0/s0",
+   "area": "마법·양조",
+   "question": "재생 물약과 회복 물약은 뭐가 달라?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.7,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 재생 물약은 생명력을 지속적으로 회복시키는 효과를 가진다. 재생 물약은 어색한 물약에 가스트의 눈물을 넣어 만든다.",
+   "sources": [
+    "wiki_regeneration_potion",
+    "wiki_brewing_use",
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 근거 확인을 통과하지 못한 문장(근거 원문 불일치·알려진 오류·확인되지 않은 보유품) 1개는 AI 설명에서 뺐습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "회복 물약은 일시적으로 체력을 회복시키는 효과를 가진다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "회복 물약은 체력을 일시적으로 회복시킨다.",
+      "source": "wiki_potion_basics"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "재생 물약은 생명력을 지속적으로 회복시키는 효과를 가진다.",
+      "evidence": "재생은 일정 시간 동안 생명력을 계속 회복시키는 효과다.",
+      "source": "wiki_regeneration_potion"
+     },
+     {
+      "sentence": "재생 물약은 어색한 물약에 가스트의 눈물을 넣어 만든다.",
+      "evidence": "재생 물약은 어색한 물약에 가스트의 눈물을 넣어 만든다.",
+      "source": "wiki_regeneration_potion"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 28.16280000115512,
+    "llmMs": 2622.061699999904,
+    "backendTotalMs": 2650.2889999974286
+   }
+  },
+  {
+   "questionId": "qb-081",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-081/v1/s0",
+   "area": "마법·양조",
+   "question": "재생 포션 vs 치유 포션",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.7,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 재생 포션은 생명력을 회복시키는 효과를 가진다. 재생 포션은 어색한 물약에 가스트의 눈물을 넣어 만든다.",
+   "sources": [
+    "wiki_potion_basics",
+    "wiki_regeneration_potion"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 근거 확인을 통과하지 못한 문장(근거 원문 불일치·알려진 오류·확인되지 않은 보유품) 1개는 AI 설명에서 뺐습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "치유 포션은 일시적으로 체력을 회복시킨다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "치유 포션은 체력을 일시적으로 회복시킨다.",
+      "source": "wiki_potion_basics"
+     }
+    ],
+    "citations": [
+     {
+      "sentence": "재생 포션은 생명력을 회복시키는 효과를 가진다.",
+      "evidence": "재생은 일정 시간 동안 생명력을 계속 회복시키는 효과다.",
+      "source": "wiki_regeneration_potion"
+     },
+     {
+      "sentence": "재생 포션은 어색한 물약에 가스트의 눈물을 넣어 만든다.",
+      "evidence": "재생 물약은 어색한 물약에 가스트의 눈물을 넣어 만든다.",
+      "source": "wiki_regeneration_potion"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0040000013541430235,
+    "retrievalMs": 22.894399997312576,
+    "llmMs": 2472.179500000493,
+    "backendTotalMs": 2495.133000003989
+   }
+  },
+  {
+   "questionId": "qb-086",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-086/v0/s0",
+   "area": "주민",
+   "question": "주민 직업을 바꿀 수 있어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.5,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 주민의 직업은 직업 블록을 바꿔 변경할 수 있습니다. 직업 블록을 변경하려면 주민이 해당 블록에 접근해야 합니다. 이미 거래한 주민은 직업이 고정되어 변경할 수 없습니다.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민의 직업은 직업 블록을 바꿔 변경할 수 있습니다.",
+      "evidence": "한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있다.",
+      "source": "wiki_trading_basics"
+     },
+     {
+      "sentence": "직업 블록을 변경하려면 주민이 해당 블록에 접근해야 합니다.",
+      "evidence": "직업이 없는 주민은 주변(Java 48칸 안)에서 아무도 쓰지 않는 직업 블록을 찾아 걸어가고, 2칸 안에 닿으면 그 블록의 직업을 얻는다(초록 입자).",
+      "source": "wiki_villager_use"
+     },
+     {
+      "sentence": "이미 거래한 주민은 직업이 고정되어 변경할 수 없습니다.",
+      "evidence": "한 번이라도 거래한 주민은 직업이 고정된다.",
+      "source": "wiki_villager_use"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 34.137800001190044,
+    "llmMs": 3401.329899999837,
+    "backendTotalMs": 3435.609799998929
+   }
+  },
+  {
+   "questionId": "qb-086",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-086/v1/s0",
+   "area": "주민",
+   "question": "주민 직업 리롤하는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 주민의 직업을 리롤하려면 아직 거래하지 않은 주민을 선택하고 작업 블록을 부숴 다시 설치해야 합니다. 작업 블록을 부숴 다시 설치하면 주민의 거래 목록이 새로 정해지며, 원하는 아이템이 나오면 한 번 거래해 고정해야 합니다. 주민이 작업 블록에 접근할 수 있도록 길이 막혀 있거나 다른 주민이 차지한 경우 리롤이 불가능합니다.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_use",
+    "wiki_trading_hall"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민의 직업을 리롤하려면 아직 거래하지 않은 주민을 선택하고 작업 블록을 부숴 다시 설치해야 합니다.",
+      "evidence": "한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있다.",
+      "source": "wiki_trading_basics"
+     },
+     {
+      "sentence": "작업 블록을 부숴 다시 설치하면 주민의 거래 목록이 새로 정해지며, 원하는 아이템이 나오면 한 번 거래해 고정해야 합니다.",
+      "evidence": "리롤(거래 바꾸기)은 아직 한 번도 거래하지 않은 주민의 작업 블록을 부 Schumer 다시 놓는 것이다.",
+      "source": "wiki_trading_hall"
+     },
+     {
+      "sentence": "주민이 작업 블록에 접근할 수 있도록 길이 막혀 있거나 다른 주민이 차지한 경우 리롤이 불가능합니다.",
+      "evidence": "직업 블록까지 길이 막혀 있거나 다른 주민이 이미 차지했으면 직업을 얻지 못한다.",
+      "source": "wiki_villager_use"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 24.519700004020706,
+    "llmMs": 4109.909200000402,
+    "backendTotalMs": 4134.525399997074
+   }
+  },
+  {
+   "questionId": "qb-087",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-087/v0/s0",
+   "area": "주민",
+   "question": "떠돌이 상인은 뭘 팔아?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.002700006007216871,
+    "retrievalMs": 21.989599998050835,
+    "llmMs": 0.019500002963468432,
+    "backendTotalMs": 22.093799998401664
+   }
+  },
+  {
+   "questionId": "qb-087",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-087/v1/s0",
+   "area": "주민",
+   "question": "떠돌이 상인한테 뭐 사면 좋음",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0035000048228539526,
+    "retrievalMs": 28.02529999462422,
+    "llmMs": 0.037500001781154424,
+    "backendTotalMs": 28.214699996169657
+   }
+  },
+  {
+   "questionId": "qb-088",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-088/v0/s0",
+   "area": "주민",
+   "question": "주민 거래에 X 표시가 뜨는 이유가 뭐야?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 주민 거래에 X 표시가 뜨는 이유는 거래 조건이 충족되지 않았기 때문입니다. 주민이 작업 블록에서 일하고 있지 않거나, 직업이 정상적으로 설정되지 않았을 수 있습니다. 주민이 이미 거래를 완료했거나, 작업 블록이 막혀 있을 수 있습니다.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_restock",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민 거래에 X 표시가 뜨는 이유는 거래 조건이 충족되지 않았기 때문입니다.",
+      "evidence": "Java 주민의 거래 재입고에는 자신의 작업대 접근과 일하는 시간 등 조건을 확인한다.",
+      "source": "wiki_villager_restock"
+     },
+     {
+      "sentence": "주민이 작업 블록에서 일하고 있지 않거나, 직업이 정상적으로 설정되지 않았을 수 있습니다.",
+      "evidence": "직업이 없는 주민은 주변(Java 48칸 안)에서 아무도 쓰지 않는 직업 블록을 찾아 걸어가고, 2칸 안에 닿으면 그 블록의 직업을 얻는다(초록 입자).",
+      "source": "wiki_villager_use"
+     },
+     {
+      "sentence": "주민이 이미 거래를 완료했거나, 작업 블록이 막혀 있을 수 있습니다.",
+      "evidence": "한 번이라도 거래한 주민은 직업이 고정된다. 직업 블록까지 길이 막혀 있거나 다른 주민이 이미 차지했으면 직업을 얻지 못한다.",
+      "source": "wiki_villager_use"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 35.192600000300445,
+    "llmMs": 4226.204300000973,
+    "backendTotalMs": 4261.529999996128
+   }
+  },
+  {
+   "questionId": "qb-088",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-088/v1/s0",
+   "area": "주민",
+   "question": "거래 잠겼는데 어떻게 풂",
+   "mode": "basic",
+   "outcome": "rejected_by_grounding_check",
+   "client_timeout_65s": false,
+   "seconds": 1.7,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래한다. 거래할수록 경험이 쌓여 수습생부터 달인까지 등급이 오르고 새 거래가 열린다. 한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있다. 좀비 주민을 치료하면 큰 할인을 받는다. 거래는 주민이 작업 블록에서 일하면 다시 채워진다.",
+   "sources": [
+    "wiki_trading_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명의 형식·관측 근거 검사를 통과하지 못했습니다. 관측 결과와 규칙 안내를 표시합니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "주민 거래가 잠겼다면 직업 블록을 바꿔야 합니다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래한다. 한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있다.",
+      "source": "wiki_trading_basics"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 23.343900000327267,
+    "llmMs": 1530.0347000011243,
+    "backendTotalMs": 1553.4753000029013
+   }
+  },
+  {
+   "questionId": "qb-090",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-090/v0/s0",
+   "area": "제작",
+   "question": "보트는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.1,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 acacia_boat. 유형: 패턴 제작. 결과: 아카시아나무 보트 (minecraft:acacia_boat) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / ###. 기호별 재료: #=아카시아나무 판자 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 보트는 3×3 작업대에서 아카시아나무 판자 5개를 사용해 제작합니다. 패턴은 위에서 아래로 #·# / ### 형태입니다. 제작 결과는 아카시아나무 보트 1개입니다.",
+   "sources": [
+    "game_recipe_acacia_boat",
+    "game_recipe_bamboo_raft",
+    "game_recipe_birch_boat"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "보트는 3×3 작업대에서 아카시아나무 판자 5개를 사용해 제작합니다.",
+      "evidence": "기호별 재료: #=아카시아나무 판자 5개.",
+      "source": "game_recipe_acacia_boat"
+     },
+     {
+      "sentence": "패턴은 위에서 아래로 #·# / ### 형태입니다.",
+      "evidence": "패턴(위에서 아래, ·는 빈 칸): #·# / ###.",
+      "source": "game_recipe_acacia_boat"
+     },
+     {
+      "sentence": "제작 결과는 아카시아나무 보트 1개입니다.",
+      "evidence": "결과: 아카시아나무 보트 (minecraft:acacia_boat) 1개.",
+      "source": "game_recipe_acacia_boat"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000600004568696022,
+    "rulesMs": 0.005099995178170502,
+    "retrievalMs": 139.16360000439454,
+    "llmMs": 2874.1089000031934,
+    "backendTotalMs": 3013.508100004401
+   }
+  },
+  {
+   "questionId": "qb-090",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-090/v1/s0",
+   "area": "제작",
+   "question": "보트 제작법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.5,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 acacia_boat. 유형: 패턴 제작. 결과: 아카시아나무 보트 (minecraft:acacia_boat) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / ###. 기호별 재료: #=아카시아나무 판자 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 아카시아나무 보트는 3×3 작업대에서 아카시아나무 판자 5개를 사용해 제작합니다. 자작나무 보트는 3×3 작업대에서 자작나무 판자 5개를 사용해 제작합니다. 대나무 뗏목은 3×3 작업대에서 대나무 판자 5개를 사용해 제작합니다.",
+   "sources": [
+    "game_recipe_acacia_boat",
+    "game_recipe_bamboo_raft",
+    "game_recipe_birch_boat"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "아카시아나무 보트는 3×3 작업대에서 아카시아나무 판자 5개를 사용해 제작합니다.",
+      "evidence": "#=아카시아나무 판자 5개. 3×3 작업대가 필요합니다.",
+      "source": "game_recipe_acacia_boat"
+     },
+     {
+      "sentence": "자작나무 보트는 3×3 작업대에서 자작나무 판자 5개를 사용해 제작합니다.",
+      "evidence": "#=자작나무 판자 5개. 3×3 작업대가 필요합니다.",
+      "source": "game_recipe_birch_boat"
+     },
+     {
+      "sentence": "대나무 뗏목은 3×3 작업대에서 대나무 판자 5개를 사용해 제작합니다.",
+      "evidence": "#=대나무 판자 5개. 3×3 작업대가 필요합니다.",
+      "source": "game_recipe_bamboo_raft"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0026999987312592566,
+    "retrievalMs": 168.22600000159582,
+    "llmMs": 3293.511600000784,
+    "backendTotalMs": 3461.793900001794
+   }
+  },
+  {
+   "questionId": "qb-092",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-092/v0/s0",
+   "area": "제작",
+   "question": "랜턴은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.7,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 lantern. 유형: 패턴 제작. 결과: 랜턴 (minecraft:lantern) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / X#X / XXX. 기호별 재료: X=철 조각 8개; #=횃불 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 랜턴은 3×3 작업대에서 제작합니다. 재료로 철 조각 8개와 횃불 1개가 필요합니다. 패턴은 위에서 아래로 XXX / X#X / XXX 형태입니다.",
+   "sources": [
+    "game_recipe_lantern"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "랜턴은 3×3 작업대에서 제작합니다.",
+      "evidence": "Minecraft Java 1.21.10 원본 제작법 lantern.",
+      "source": "game_recipe_lantern"
+     },
+     {
+      "sentence": "재료로 철 조각 8개와 횃불 1개가 필요합니다.",
+      "evidence": "기호별 재료: X=철 조각 8개; #=횃불 1개.",
+      "source": "game_recipe_lantern"
+     },
+     {
+      "sentence": "패턴은 위에서 아래로 XXX / X#X / XXX 형태입니다.",
+      "evidence": "패턴(위에서 아래, ·는 빈 칸): XXX / X#X / XXX.",
+      "source": "game_recipe_lantern"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 232.85300000134157,
+    "llmMs": 2329.1967999975896,
+    "backendTotalMs": 2562.277600001835
+   }
+  },
+  {
+   "questionId": "qb-092",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-092/v1/s0",
+   "area": "제작",
+   "question": "랜턴 제작법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.7,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 lantern. 유형: 패턴 제작. 결과: 랜턴 (minecraft:lantern) 1개. 패턴(위에서 아래, ·는 빈 칸): XXX / X#X / XXX. 기호별 재료: X=철 조각 8개; #=횃불 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 랜턴은 철 조각 8개와 횃불 1개로 제작합니다. 제작 패턴은 3×3 작업대에서 위에서 아래로 XXX / X#X / XXX 형태입니다. 랜턴 제작 결과물은 랜턴 1개입니다.",
+   "sources": [
+    "game_recipe_lantern"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "랜턴은 철 조각 8개와 횃불 1개로 제작합니다.",
+      "evidence": "X=철 조각 8개; #=횃불 1개.",
+      "source": "game_recipe_lantern"
+     },
+     {
+      "sentence": "제작 패턴은 3×3 작업대에서 위에서 아래로 XXX / X#X / XXX 형태입니다.",
+      "evidence": "패턴(위에서 아래, ·는 빈 칸): XXX / X#X / XXX.",
+      "source": "game_recipe_lantern"
+     },
+     {
+      "sentence": "랜턴 제작 결과물은 랜턴 1개입니다.",
+      "evidence": "결과: 랜턴 (minecraft:lantern) 1개.",
+      "source": "game_recipe_lantern"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0043000036384910345,
+    "retrievalMs": 186.04319999576546,
+    "llmMs": 2366.734900002484,
+    "backendTotalMs": 2552.830200002063
+   }
+  },
+  {
+   "questionId": "qb-095",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-095/v0/s0",
+   "area": "제작",
+   "question": "낚싯대는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.9,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 fishing_rod. 유형: 패턴 제작. 결과: 낚싯대 (minecraft:fishing_rod) 1개. 패턴(위에서 아래, ·는 빈 칸): ··# / ·#X / #·X. 기호별 재료: #=막대기 3개; X=실 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 낚싯대는 3×3 작업대에서 제작됩니다. 패턴은 ··# / ·#X / #·X 형태로, #는 막대기 3개, X는 실 2개를 의미합니다. 실과 막대기를 사용해 낚싯대를 만들 수 있습니다.",
+   "sources": [
+    "game_recipe_fishing_rod"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "낚싯대는 3×3 작업대에서 제작됩니다.",
+      "evidence": "Minecraft Java 1.21.10 원본 제작법 fishing_rod.",
+      "source": "game_recipe_fishing_rod"
+     },
+     {
+      "sentence": "패턴은 ··# / ·#X / #·X 형태로, #는 막대기 3개, X는 실 2개를 의미합니다.",
+      "evidence": "기호별 재료: #=막대기 3개; X=실 2개.",
+      "source": "game_recipe_fishing_rod"
+     },
+     {
+      "sentence": "실과 막대기를 사용해 낚싯대를 만들 수 있습니다.",
+      "evidence": "결과: 낚싯대 (minecraft:fishing_rod) 1개.",
+      "source": "game_recipe_fishing_rod"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 204.96540000021923,
+    "llmMs": 2552.3863999987952,
+    "backendTotalMs": 2757.609799999045
+   }
+  },
+  {
+   "questionId": "qb-095",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-095/v1/s0",
+   "area": "제작",
+   "question": "낚싯대 재료",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 낚싯대를 만들기 위해 빵과 나무를 사용해야 합니다.",
+   "sources": [
+    "wiki_fishing_treasure"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "낚싯대를 만들기 위해 빵과 나무를 사용해야 합니다.",
+      "evidence": "물에서 낚시할 수 있다는 것과 보물 전리품 조건을 만족한다는 것은 다르다.",
+      "source": "wiki_fishing_treasure"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 75.46480000019073,
+    "llmMs": 1085.2799999993294,
+    "backendTotalMs": 1160.8235999956378
+   }
+  },
+  {
+   "questionId": "qb-108",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-108/v0/s0",
+   "area": "레드스톤",
+   "question": "철사 덫은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "skipped_no_recipe",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "1.21.10 제작법 근거를 찾지 못해 AI의 임의 레시피 생성을 생략했습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 140.35960000182968,
+    "llmMs": 0.005599998985417187,
+    "backendTotalMs": 140.57820000016363
+   }
+  },
+  {
+   "questionId": "qb-108",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-108/v1/s0",
+   "area": "레드스톤",
+   "question": "트립와이어 설치법",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "내장 자료에서 근거를 찾지 못해, AI가 기억으로 추측하지 않도록 AI 설명을 생략했습니다. 질문에 아이템·몹·블록 이름을 넣어 다시 물어보세요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 77.42359999974724,
+    "llmMs": 0.01870000414783135,
+    "backendTotalMs": 77.52809999510646
+   }
+  },
+  {
+   "questionId": "qb-116",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-116/v0/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 신호를 위층으로 올리는 방법이 있어?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.7,
+   "answer": "확인: 바라보는 곳 주변에서 분석할 레드스톤·운반 장치를 찾지 못해 원리 설명으로 답합니다. 레드스톤 신호를 받는 호퍼는 자체 수집, 당기기, 밀어넣기 동작을 멈춘다. 다시 작동시키려면 호퍼에 전달되는 신호를 확인한다. 잠금은 계획된 제어 장치일 수 있으므로 신호를 무조건 제거하라고 단정하지 않는다.\nAI 설명: 레드스톤 신호를 위층으로 전달하려면 호퍼를 사용할 수 있다. 호퍼가 신호를 받으면 자동으로 작동이 중단된다. 호퍼는 신호를 받는 경우 잠금 상태가 될 수 있다.",
+   "sources": [
+    "engineering_hopper_lock"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "주변에서 지원 장치를 찾지 못해 일반 원리만 설명합니다. 실제 회로나 장치의 상태는 진단하지 않았습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 신호를 위층으로 전달하려면 호퍼를 사용할 수 있다.",
+      "evidence": "레드스톤 신호를 받는 호퍼는 자체 수집, 당기기, 밀어넣기 동작을 멈춘다.",
+      "source": "engineering_hopper_lock"
+     },
+     {
+      "sentence": "호퍼가 신호를 받으면 자동으로 작동이 중단된다.",
+      "evidence": "다시 작동시키려면 호퍼에 전달되는 신호를 확인한다.",
+      "source": "engineering_hopper_lock"
+     },
+     {
+      "sentence": "호퍼는 신호를 받는 경우 잠금 상태가 될 수 있다.",
+      "evidence": "잠금은 계획된 제어 장치일 수 있으므로 신호를 무조건 제거하라고 단정하지 않는다.",
+      "source": "engineering_hopper_lock"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.012700002116616815,
+    "rulesMs": 0.008600000001024455,
+    "retrievalMs": 5.831499998748768,
+    "llmMs": 2661.4626000009594,
+    "backendTotalMs": 2667.3644999973476
+   }
+  },
+  {
+   "questionId": "qb-116",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-116/v1/s0",
+   "area": "레드스톤",
+   "question": "레드스톤 계단처럼 올리는 법",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.1,
+   "answer": "확인: 바라보는 곳 주변에서 분석할 레드스톤·운반 장치를 찾지 못해 원리 설명으로 답합니다. 기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화한다. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측한다. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없다. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증한다.\nAI 설명: 레드스톤 계단은 신호 세기 0을 OFF, 1~15를 ON으로 간단히 구분한다. 계단의 방향과 지연을 관측해 수정 후보를 제안해야 한다. 수정한 배선에서는 이전 관측을 버리고 재검증해야 한다.",
+   "sources": [
+    "redstone_observation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "주변에서 지원 장치를 찾지 못해 일반 원리만 설명합니다. 실제 회로나 장치의 상태는 진단하지 않았습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "레드스톤 계단은 신호 세기 0을 OFF, 1~15를 ON으로 간단히 구분한다.",
+      "evidence": "기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화한다.",
+      "source": "redstone_observation"
+     },
+     {
+      "sentence": "계단의 방향과 지연을 관측해 수정 후보를 제안해야 한다.",
+      "evidence": "중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고",
+      "source": "redstone_observation"
+     },
+     {
+      "sentence": "수정한 배선에서는 이전 관측을 버리고 재검증해야 한다.",
+      "evidence": "수정한 배선에서는 이전 관측을 버리고 재검증한다.",
+      "source": "redstone_observation"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.013900003978051245,
+    "rulesMs": 0.00979999458650127,
+    "retrievalMs": 1.6653000056976452,
+    "llmMs": 2976.934899998014,
+    "backendTotalMs": 2978.6678000018583
+   }
+  },
+  {
+   "questionId": "qb-117",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-117/v0/s0",
+   "area": "레드스톤",
+   "question": "사탕수수 자동 농장은 어떤 원리야?",
+   "mode": "basic",
+   "outcome": "rejected_by_grounding_check",
+   "client_timeout_65s": false,
+   "seconds": 2.5,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 사탕수수는 풀·흙·모래·진흙 등 바닥 바로 옆(대각선 아님)에 물이 있어야 심을 수 있다. 무작위 틱 16번마다 한 칸 자라 평균 약 18분에 한 칸씩 자라고, 자연적으로는 3칸까지만 자란다. 빛은 필요 없다. 자동 농장은 2칸째 위치를 관측기로 보고, 자라면 피스톤이 2칸째를 부숴 아래 호퍼나 물길로 모은다. 맨 아래 칸은 남겨 다시 자라게 한다. 청크가 로드되어 있을 때만 자라므로 근처에 있어야 한다. 종이와 책, 사서 주민 거래에 많이 쓴다.",
+   "sources": [
+    "wiki_sugar_cane_farm"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명의 형식·관측 근거 검사를 통과하지 못했습니다. 관측 결과와 규칙 안내를 표시합니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [
+     {
+      "sentence": "사탕수수 자동 농장은 물이 있는 바닥에 심고, 자라면 피스톤이 2칸째를 부숴 호퍼나 물길로 모은다.",
+      "checks": [
+       "cite:quote_not_found"
+      ],
+      "evidence": "사탕수수는 풀·흙·모래·진흙 등 바닥 바로 옆(대각선 아님)에 물이 있어야 심을 수 있다. 자동 농장은 2칸째 위치를 관측기로 보고, 자라면 피스톤이 2칸째를 부숴 아래 호퍼나 물길로 모운다.",
+      "source": "wiki_sugar_cane_farm"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 63.650299998698756,
+    "llmMs": 2373.0137000020477,
+    "backendTotalMs": 2436.835599997721
+   }
+  },
+  {
+   "questionId": "qb-117",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-117/v1/s0",
+   "area": "레드스톤",
+   "question": "사탕수수 자동 수확 원리",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.3,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 사탕수수는 물이 있는 바닥에 심고, 자라며 자동으로 피스톤이 2칸째를 부숴 호퍼나 물길로 모을 수 있습니다.",
+   "sources": [
+    "wiki_sugar_cane_farm"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "사탕수수는 물이 있는 바닥에 심고, 자라며 자동으로 피스톤이 2칸째를 부숴 호퍼나 물길로 모을 수 있습니다.",
+      "evidence": "사탕수수는 풀·흙·모래·진흙 등 바닥 바로 옆(대각선 아님)에 물이 있어야 심을 수 있다. 무작위 틱 16번마다 한 칸 자라 평균 약 18분에 한 칸씩 자라고, 자연적으로는 3칸까지만 자란다.",
+      "source": "wiki_sugar_cane_farm"
+     }
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 27.666000001772773,
+    "llmMs": 2200.5196000027354,
+    "backendTotalMs": 2228.2705000034184
+   }
+  }
+ ]
+}

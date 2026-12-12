@@ -1,0 +1,66 @@
+== pick.json: round r4-2026-11-25, format pick, rewrite off, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'generated': 46, 'failed(unavailable)': 14}
+  voice: answers with a plain 한다체 sentence 0/60, with 합니다체 5/60, with robotic wording 0/60
+  seconds: mean 0.9, p95 1.4, max 5.5
+  cited sentences kept 100, removed 1 (1%); removed by {'pick:bridge_without_picks': 1}
+  same question, different phrasing/sample: mean answer overlap 0.49; 16/30 questions changed outcome, evidence or wording a lot
+    review qb-001: outcomes ['generated'], evidence sets 2, overlap 0.34
+    review qb-007: outcomes ['generated'], evidence sets 1, overlap 0.24
+    review qb-013: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.01
+    review qb-014: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.02
+    review qb-017: outcomes ['failed(unavailable)'], evidence sets 2, overlap 0.88
+    review qb-030: outcomes ['generated'], evidence sets 1, overlap 0.06
+    review qb-031: outcomes ['generated'], evidence sets 1, overlap 0.03
+    review qb-044: outcomes ['generated'], evidence sets 2, overlap 0.01
+    review qb-075: outcomes ['generated'], evidence sets 2, overlap 0.01
+    review qb-104: outcomes ['generated'], evidence sets 2, overlap 0.36
+    review qb-110: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.04
+    review qb-111: outcomes ['generated'], evidence sets 2, overlap 0.07
+    review qb-112: outcomes ['generated'], evidence sets 2, overlap 0.26
+    review qb-114: outcomes ['generated'], evidence sets 1, overlap 0.35
+    review qb-118: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.02
+    review qb-120: outcomes ['generated'], evidence sets 2, overlap 0.02
+== cited.json: round r4-2026-11-25, format cited, rewrite off, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'generated': 50, 'failed(unavailable)': 10}
+  voice: answers with a plain 한다체 sentence 0/60, with 합니다체 0/60, with robotic wording 0/60
+  seconds: mean 3.1, p95 5.8, max 6.2
+  cited sentences kept 120, removed 11 (8%); removed by {'cite:quote_not_found': 11}
+  same question, different phrasing/sample: mean answer overlap 0.28; 21/30 questions changed outcome, evidence or wording a lot
+    review qb-001: outcomes ['generated'], evidence sets 2, overlap 0.10
+    review qb-003: outcomes ['generated'], evidence sets 1, overlap 0.16
+    review qb-005: outcomes ['generated'], evidence sets 1, overlap 0.13
+    review qb-007: outcomes ['generated'], evidence sets 1, overlap 0.18
+    review qb-009: outcomes ['generated'], evidence sets 1, overlap 0.23
+    review qb-013: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.01
+    review qb-014: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.03
+    review qb-017: outcomes ['generated'], evidence sets 2, overlap 0.09
+    review qb-030: outcomes ['generated'], evidence sets 1, overlap 0.19
+    review qb-031: outcomes ['generated'], evidence sets 1, overlap 0.13
+    review qb-032: outcomes ['generated'], evidence sets 1, overlap 0.18
+    review qb-044: outcomes ['generated'], evidence sets 2, overlap 0.08
+    review qb-075: outcomes ['generated'], evidence sets 2, overlap 0.09
+    review qb-103: outcomes ['generated'], evidence sets 1, overlap 0.14
+    review qb-104: outcomes ['generated'], evidence sets 2, overlap 0.29
+    review qb-107: outcomes ['generated'], evidence sets 1, overlap 0.18
+    review qb-110: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.01
+    review qb-111: outcomes ['generated'], evidence sets 2, overlap 0.11
+    review qb-112: outcomes ['generated'], evidence sets 2, overlap 0.07
+    review qb-118: outcomes ['failed(unavailable)', 'generated'], evidence sets 2, overlap 0.09
+    review qb-120: outcomes ['generated'], evidence sets 2, overlap 0.05
+== none.json: round r4-2026-11-25, format none, rewrite off, temperature 0.0, 2 phrasing(s) x 1 sample(s), 60 answers
+  outcomes: {'failed(disabled)': 60}
+  voice: answers with a plain 한다체 sentence 0/60, with 합니다체 9/60, with robotic wording 0/60
+  seconds: mean 0.2, p95 0.2, max 0.4
+  same question, different phrasing/sample: mean answer overlap 0.71; 12/30 questions changed outcome, evidence or wording a lot
+    review qb-001: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.04
+    review qb-013: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.01
+    review qb-014: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.03
+    review qb-017: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.88
+    review qb-044: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.03
+    review qb-075: outcomes ['failed(disabled)'], evidence sets 2, overlap 1.00
+    review qb-104: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.19
+    review qb-110: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.02
+    review qb-111: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.06
+    review qb-112: outcomes ['failed(disabled)'], evidence sets 2, overlap 1.00
+    review qb-118: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.03
+    review qb-120: outcomes ['failed(disabled)'], evidence sets 2, overlap 0.03

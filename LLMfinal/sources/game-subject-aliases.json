@@ -1,0 +1,151 @@
+{
+  "abandoned_mineshaft": [
+    "폐광"
+  ],
+  "ancient_city": [
+    "고대 도시"
+  ],
+  "bastion": [
+    "보루 잔해",
+    "보루",
+    "바스티온"
+  ],
+  "buried_treasure": [
+    "묻힌 보물",
+    "보물 상자"
+  ],
+  "desert_pyramid": [
+    "사막 피라미드",
+    "사막 신전"
+  ],
+  "end_city": [
+    "엔드 도시",
+    "엔드 시티"
+  ],
+  "igloo": [
+    "이글루"
+  ],
+  "jungle_temple": [
+    "정글 사원"
+  ],
+  "nether_bridge": [
+    "네더 요새",
+    "지옥 요새"
+  ],
+  "pillager_outpost": [
+    "약탈자 전초기지"
+  ],
+  "ruined_portal": [
+    "망가진 차원문",
+    "폐허 차원문"
+  ],
+  "shipwreck": [
+    "난파선"
+  ],
+  "simple_dungeon": [
+    "던전",
+    "몬스터 방"
+  ],
+  "spawn_bonus_chest": [
+    "보너스 상자"
+  ],
+  "stronghold": [
+    "요새",
+    "엔드 요새"
+  ],
+  "underwater_ruin": [
+    "바다 유적",
+    "해저 폐허"
+  ],
+  "village": [
+    "마을"
+  ],
+  "woodland_mansion": [
+    "삼림 대저택"
+  ],
+  "trial_chambers": [
+    "시련의 회당",
+    "시련의 방",
+    "시험의 방"
+  ],
+  "fishing": [
+    "낚시"
+  ],
+  "piglin_bartering": [
+    "피글린 교환",
+    "피글린 물물교환"
+  ],
+  "cat_morning_gift": [
+    "고양이 선물"
+  ],
+  "hero_of_the_village": [
+    "마을의 영웅 선물"
+  ],
+  "sniffer_digging": [
+    "스니퍼 파기",
+    "스니퍼 씨앗"
+  ],
+  "archaeology": [
+    "고고학"
+  ],
+  "enchantment/fire_protection": [
+    "화염 보호",
+    "화보"
+  ],
+  "enchantment/blast_protection": [
+    "폭발 보호"
+  ],
+  "enchantment/projectile_protection": [
+    "발사체 보호"
+  ],
+  "enchantment/feather_falling": [
+    "낙하 보호"
+  ],
+  "enchantment/silk_touch": [
+    "섬손",
+    "섬세"
+  ],
+  "enchantment/unbreaking": [
+    "내구성 마법",
+    "내구 마법"
+  ],
+  "enchantment/looting": [
+    "루팅",
+    "전리품 마법"
+  ],
+  "enchantment/aqua_affinity": [
+    "친수성"
+  ],
+  "enchantment/respiration": [
+    "수중 호흡"
+  ],
+  "enchantment/frost_walker": [
+    "차가운 발걸음"
+  ],
+  "tag/creeper_drop_music_discs": [
+    "음반",
+    "뮤직 디스크"
+  ],
+  "block/diamond_ore": [
+    "다이아",
+    "다이아 광석"
+  ],
+  "block/deepslate_diamond_ore": [
+    "심층암 다이아",
+    "심층암 다이아 광석"
+  ],
+  "item/diamond": [
+    "다이아"
+  ],
+  "item/totem_of_undying": [
+    "토템",
+    "불사 토템"
+  ],
+  "item/golden_apple": [
+    "금사과"
+  ],
+  "item/enchanted_golden_apple": [
+    "노치 사과",
+    "마법 황금사과"
+  ]
+}

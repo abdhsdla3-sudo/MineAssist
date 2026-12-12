@@ -1,0 +1,1876 @@
+{
+ "round": "r2-2026-11-21",
+ "model": "qwen3:8b-q4_K_M",
+ "answerFormat": "none",
+ "queryRewrite": "off",
+ "temperature": 0.0,
+ "repeat": 1,
+ "variants": 2,
+ "results": [
+  {
+   "questionId": "qb-002",
+   "variant": 0,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-002/v0/s0",
+   "area": "생존",
+   "question": "돌 곡괭이로는 언제 바꾸는 게 좋아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.3,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 곡괭이는 나무·돌·구리·철·금·다이아몬드·네더라이트 등급이 있다. 돌은 나무 이상, 철·구리·청금석은 돌 이상, 다이아몬드·금·레드스톤·에메랄드는 철 이상, 흑요석·고대 잔해는 다이아몬드 이상이 필요하다. 금은 빠르지만 등급이 낮고 내구도가 적다. 등급이 부족하면 블록이 부서져도 아무것도 나오지 않는다.",
+   "sources": [
+    "wiki_tool_tiers"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.0047000066842883825,
+    "retrievalMs": 64.3627999961609,
+    "llmMs": 0.0,
+    "backendTotalMs": 64.48359999922104
+   }
+  },
+  {
+   "questionId": "qb-002",
+   "variant": 1,
+   "sample": 0,
+   "state": "day1",
+   "case": "qb-002/v1/s0",
+   "area": "생존",
+   "question": "나무 곡괭이 계속 써도 됨?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 괭이는 흙과 잔디 블록을 경작지로 만들어 작물을 심게 한다. 잎·건초 더미·스컬크·말린 켈프 블록·이끼 블록 등을 빠르게 캐는 도구이기도 하다. 경작지 아래에 공기가 있거나 위에 블록이 있으면 흙으로 돌아간다.",
+   "sources": [
+    "wiki_hoe_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0006999980541877449,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 23.394200004986487,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.492699998314492
+   }
+  },
+  {
+   "questionId": "qb-012",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-012/v0/s0",
+   "area": "생존",
+   "question": "점토는 어디서 구해?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Java 1.21.10 전리품 테이블 blocks/clay. 직접 표기된 아이템 후보 2종 중 1번째부터의 일부: 점토 (minecraft:clay), 점토 덩이 (minecraft:clay_ball). 참조 태그·테이블: 없음. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있다. 참조의 전체 아이템, 모든 조건의 실행과 확률은 계산하지 않았다. 경험치·특수 이벤트는 별도다.",
+   "sources": [
+    "game_loot_candidates_blocks_clay_0",
+    "game_loot_condition_blocks_clay_0_0",
+    "game_loot_condition_archaeology_trail_ruins_common_0_3"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 187.67420000222046,
+    "llmMs": 0.0,
+    "backendTotalMs": 187.80210000113584
+   }
+  },
+  {
+   "questionId": "qb-012",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-012/v1/s0",
+   "area": "생존",
+   "question": "점토 블록 어디 있음?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 49.687400001857895,
+    "llmMs": 0.0,
+    "backendTotalMs": 49.78500000288477
+   }
+  },
+  {
+   "questionId": "qb-016",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-016/v0/s0",
+   "area": "생존",
+   "question": "유리는 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Minecraft Java 1.21.10 원본 제작법 glass. 유형: 화로. 결과: 유리 (minecraft:glass) 1개. 입력 재료: 태그 #minecraft:smelts_to_glass (모래 또는 붉은 모래). 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_glass"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 130.95310000062454,
+    "llmMs": 0.0,
+    "backendTotalMs": 131.17609999608248
+   }
+  },
+  {
+   "questionId": "qb-016",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-016/v1/s0",
+   "area": "생존",
+   "question": "모래 구우면 유리 됨?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 60.82109999988461,
+    "llmMs": 0.0,
+    "backendTotalMs": 60.9277999974438
+   }
+  },
+  {
+   "questionId": "qb-025",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-025/v0/s0",
+   "area": "전투",
+   "question": "낮인데 좀비가 불에 안 타는 이유가 뭐야?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불탄다(투구를 쓰면 타지 않음). 어려움 난이도에서는 나무 문을 부술 수 있다. 주민을 공격해 좀비 주민으로 만들 수 있다. 물속에 오래 있으면 드라운드가 된다. 썩은 살점과 가끔 철 주괴·당근·감자를 떨어뜨린다.",
+   "sources": [
+    "wiki_zombie_basic"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005999972927384079,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 24.955399996542837,
+    "llmMs": 0.0,
+    "backendTotalMs": 25.061699998332188
+   }
+  },
+  {
+   "questionId": "qb-025",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-025/v1/s0",
+   "area": "전투",
+   "question": "좀비가 햇빛에 안 탐",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불탄다(투구를 쓰면 타지 않음). 어려움 난이도에서는 나무 문을 부술 수 있다. 주민을 공격해 좀비 주민으로 만들 수 있다. 물속에 오래 있으면 드라운드가 된다. 썩은 살점과 가끔 철 주괴·당근·감자를 떨어뜨린다.",
+   "sources": [
+    "wiki_zombie_basic"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 22.456100006820634,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.556299998541363
+   }
+  },
+  {
+   "questionId": "qb-028",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-028/v0/s0",
+   "area": "전투",
+   "question": "방패는 어떻게 써?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 방패는 사용해 들어 올렸을 때 앞쪽의 여러 공격을 막는 도구다. 모든 방향·피해 원인을 막는 무적 장비는 아니며 도끼 공격 등에 일시적으로 비활성화될 수 있다. 공격 방향, 실제 방어 동작, 방패 내구도를 확인한다.",
+   "sources": [
+    "wiki_shield_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0026000052457675338,
+    "retrievalMs": 20.287999999709427,
+    "llmMs": 0.0,
+    "backendTotalMs": 20.37929999642074
+   }
+  },
+  {
+   "questionId": "qb-028",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-028/v1/s0",
+   "area": "전투",
+   "question": "방패로 막는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 방패는 사용해 들어 올렸을 때 앞쪽의 여러 공격을 막는 도구다. 모든 방향·피해 원인을 막는 무적 장비는 아니며 도끼 공격 등에 일시적으로 비활성화될 수 있다. 공격 방향, 실제 방어 동작, 방패 내구도를 확인한다.",
+   "sources": [
+    "wiki_shield_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 19.707300001755357,
+    "llmMs": 0.0,
+    "backendTotalMs": 19.79879999998957
+   }
+  },
+  {
+   "questionId": "qb-036",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-036/v0/s0",
+   "area": "전투",
+   "question": "위더 스켈레톤 해골은 어떻게 얻어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 위더 스켈레톤은 네더 요새에서 만날 수 있으며 공격으로 위더 상태 이상을 줄 수 있다. 주변 통로와 엄폐·귀환을 고려한다. 우유는 상태 효과를 제거하지만 유익한 효과도 함께 사라질 수 있으므로 현재 효과를 모르면 단정하지 않는다. 화염 저항만으로 모든 공격을 막는 것은 아니다.",
+   "sources": [
+    "wiki_nether_wither_skeleton"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0026000052457675338,
+    "retrievalMs": 23.075299999618437,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.175099995569326
+   }
+  },
+  {
+   "questionId": "qb-036",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-036/v1/s0",
+   "area": "전투",
+   "question": "위더 해골 잘 안 나오는데 확률 몇임",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Java 1.21.10 전리품 테이블 entities/wither. 직접 표기된 아이템 후보 0종 중 1번째부터의 일부: 직접 아이템 항목 없음. 참조 태그·테이블: 없음. 후보 목록이며 항상 얻는다는 뜻이 아니다. 조건·추첨·함수가 최종 결과를 바꿀 수 있다. 참조의 전체 아이템, 모든 조건의 실행과 확률은 계산하지 않았다. 경험치·특수 이벤트는 별도다.",
+   "sources": [
+    "game_loot_candidates_entities_wither_0",
+    "wiki_wither_summon"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 197.7143000040087,
+    "llmMs": 0.0,
+    "backendTotalMs": 198.00639999448322
+   }
+  },
+  {
+   "questionId": "qb-037",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-037/v0/s0",
+   "area": "농사·동물",
+   "question": "밀을 빨리 키우는 방법이 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 51.32059999596095,
+    "llmMs": 0.0,
+    "backendTotalMs": 51.42429999978049
+   }
+  },
+  {
+   "questionId": "qb-037",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-037/v1/s0",
+   "area": "농사·동물",
+   "question": "뼛가루 쓰면 빨리 자람?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 뼛가루는 지원되는 식물의 성장을 돕지만 모든 식물에 작동하지 않는다. Java 1.21.10에서 사탕수수·선인장·네더 사마귀에 뼛가루를 쓰는 방법을 일반 성장법으로 안내하지 않는다. Bedrock 공략과 섞지 말고 작물별 조건을 확인한다.",
+   "sources": [
+    "wiki_bone_meal_java"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 21.38800000102492,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.48000000306638
+   }
+  },
+  {
+   "questionId": "qb-039",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-039/v0/s0",
+   "area": "농사·동물",
+   "question": "양 털 색을 바꿀 수 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 23.52909999899566,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.636300000362098
+   }
+  },
+  {
+   "questionId": "qb-039",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-039/v1/s0",
+   "area": "농사·동물",
+   "question": "양 염색하는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 21.119599994563032,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.24319999711588
+   }
+  },
+  {
+   "questionId": "qb-043",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-043/v0/s0",
+   "area": "농사·동물",
+   "question": "선인장은 어떻게 키워?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 선인장은 적합한 모래 계열 바닥과 옆 공간을 확인한다. 사탕수수처럼 물 옆에 심어야 하는 작물이 아니다. 선인장에 닿는 아이템이 파괴될 수 있으므로 수확물 이동 경로와 직접 충돌하는지 확인한다.",
+   "sources": [
+    "wiki_cactus_growth"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 20.69310000661062,
+    "llmMs": 0.0,
+    "backendTotalMs": 20.786600005521905
+   }
+  },
+  {
+   "questionId": "qb-043",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-043/v1/s0",
+   "area": "농사·동물",
+   "question": "선인장 옆에 블록 놓으면 어떻게 됨?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 선인장은 적합한 모래 계열 바닥과 옆 공간을 확인한다. 사탕수수처럼 물 옆에 심어야 하는 작물이 아니다. 선인장에 닿는 아이템이 파괴될 수 있으므로 수확물 이동 경로와 직접 충돌하는지 확인한다.",
+   "sources": [
+    "wiki_cactus_growth"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 27.33019999868702,
+    "llmMs": 0.0,
+    "backendTotalMs": 27.465099999972153
+   }
+  },
+  {
+   "questionId": "qb-046",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-046/v0/s0",
+   "area": "농사·동물",
+   "question": "앵무새는 어떻게 길들여?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00019999424694105983,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 20.910999999614432,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.0086999941268
+   }
+  },
+  {
+   "questionId": "qb-046",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-046/v1/s0",
+   "area": "농사·동물",
+   "question": "앵무새한테 쿠키 줘도 됨?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000100000761449337,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 21.931199997197837,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.024900004907977
+   }
+  },
+  {
+   "questionId": "qb-052",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-052/v0/s0",
+   "area": "탐험",
+   "question": "난파선에서는 뭘 얻을 수 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 22.931200001039542,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.03780000511324
+   }
+  },
+  {
+   "questionId": "qb-052",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-052/v1/s0",
+   "area": "탐험",
+   "question": "난파선 털면 뭐 나옴",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 23.35519999905955,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.46459999535
+   }
+  },
+  {
+   "questionId": "qb-056",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-056/v0/s0",
+   "area": "탐험",
+   "question": "폐광에서 조심할 게 뭐야?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 22.22319999418687,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.325999998429324
+   }
+  },
+  {
+   "questionId": "qb-056",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-056/v1/s0",
+   "area": "탐험",
+   "question": "폐광 탐험 팁",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 소모형 음식 4개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 12개를 확인했습니다. 탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다. 허기를 충분히 채우면 체력이 자연 회복될 수 있다. 광질 준비는 체력, 음식, 곡괭이와 조명 보유 상태를 함께 점검하되 안전을 보장하지 않는다.",
+   "sources": [
+    "basic_survival"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000100000761449337,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 22.649799997452646,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.743800000171177
+   }
+  },
+  {
+   "questionId": "qb-058",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-058/v0/s0",
+   "area": "탐험",
+   "question": "고고학 솔은 어떻게 써?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 솔로 수상한 모래·수상한 자갈을 문지르면 안에 든 도자기 조각, 스니퍼 알, 다양한 보물을 얻는다. 너무 빨리 부수면 아이템이 사라지므로 블록을 부수지 말고 계속 문지른다. 사막 우물·사막 사원·바다 유적·길의 유적에서 찾을 수 있다. 아르마딜로를 솔질하면 인갑을 얻는다.",
+   "sources": [
+    "wiki_brush_archaeology"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 21.135599999979604,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.226500000921078
+   }
+  },
+  {
+   "questionId": "qb-058",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-058/v1/s0",
+   "area": "탐험",
+   "question": "솔로 수상한 모래 긁는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 솔로 수상한 모래·수상한 자갈을 문지르면 안에 든 도자기 조각, 스니퍼 알, 다양한 보물을 얻는다. 너무 빨리 부수면 아이템이 사라지므로 블록을 부수지 말고 계속 문지른다. 사막 우물·사막 사원·바다 유적·길의 유적에서 찾을 수 있다. 아르마딜로를 솔질하면 인갑을 얻는다.",
+   "sources": [
+    "wiki_brush_archaeology"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 24.496799996995833,
+    "llmMs": 0.0,
+    "backendTotalMs": 24.59159999853
+   }
+  },
+  {
+   "questionId": "qb-060",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-060/v0/s0",
+   "area": "네더",
+   "question": "네더에서 포털을 잃어버렸을 때 어떻게 찾아?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 소모형 음식 12개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 0개를 확인했습니다. 네더에 들어가기 전 음식, 조명, 이동용 블록, 장비와 귀환 방법을 준비한다. 포털 위치를 기록하고 낙하·용암·적대적 몹 위험을 고려한다. 실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않는다.",
+   "sources": [
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0040000013541430235,
+    "retrievalMs": 40.433399997709785,
+    "llmMs": 0.0,
+    "backendTotalMs": 40.74109999783104
+   }
+  },
+  {
+   "questionId": "qb-060",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-060/v1/s0",
+   "area": "네더",
+   "question": "네더 포털 어디 있는지 모르겠음",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 소모형 음식 12개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 0개를 확인했습니다. 네더에 들어가기 전 음식, 조명, 이동용 블록, 장비와 귀환 방법을 준비한다. 포털 위치를 기록하고 낙하·용암·적대적 몹 위험을 고려한다. 실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않는다.",
+   "sources": [
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.0043000036384910345,
+    "retrievalMs": 32.19589999935124,
+    "llmMs": 0.0,
+    "backendTotalMs": 32.298899997840635
+   }
+  },
+  {
+   "questionId": "qb-061",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-061/v0/s0",
+   "area": "네더",
+   "question": "네더 석영은 어디서 얻어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Java 1.21.10 광석 생성 시도 자료 minecraft:ore_quartz_deltas. 대상: 네더 석영 광석. 참조 생물군계 중 일부: 현무암 삼각주. 생물군계 태그로 확인한 차원: nether. 높이·횟수 파라미터: [{\"type\":\"minecraft:count\",\"count\":32},{\"type\":\"minecraft:height_range\",\"height\":{\"type\":\"minecraft:uniform\",\"max_inclusive\":{\"below_top\":10},\"min_inclusive\":{\"above_bottom\":10}}}]. above_bottom은 차원 최저 높이를 기준으로 더하는 값이며 absolute는 절대 Y다. 이는 생성 시도 분포이고 월드 높이·기반암·대체 블록·생물군계 조건이 함께 적용된다. 광맥 좌표·보장 수량·최적 안전 층을 확정하지 않는다. 옛 버전의 Y층 권고와 섞지 않는다.",
+   "sources": [
+    "game_ore_generation_ore_quartz_deltas",
+    "game_ore_generation_ore_quartz_nether",
+    "game_loot_condition_blocks_nether_quartz_ore_0_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 188.39139999909094,
+    "llmMs": 0.0,
+    "backendTotalMs": 188.52999999944586
+   }
+  },
+  {
+   "questionId": "qb-061",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-061/v1/s0",
+   "area": "네더",
+   "question": "석영 얻는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 201.8326999968849,
+    "llmMs": 0.0,
+    "backendTotalMs": 202.11610000114888
+   }
+  },
+  {
+   "questionId": "qb-062",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-062/v0/s0",
+   "area": "네더",
+   "question": "영혼 모래 위에서 왜 느려져?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 물 기둥 바닥에 영혼 모래를 두면 위로 밀어 올리는 거품 기둥, 마그마 블록을 두면 아래로 끌어내리는 거품 기둥이 생긴다. 기둥 전체가 물 근원이어야 하므로 흐르는 물을 근원으로 채워야 한다. 아이템과 몹 운반, 물 엘리베이터에 쓴다.",
+   "sources": [
+    "wiki_bubble_column"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 51.55469999590423,
+    "llmMs": 0.0,
+    "backendTotalMs": 51.65610000403831
+   }
+  },
+  {
+   "questionId": "qb-062",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-062/v1/s0",
+   "area": "네더",
+   "question": "영혼 모래 빨리 지나가는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 물 기둥 바닥에 영혼 모래를 두면 위로 밀어 올리는 거품 기둥, 마그마 블록을 두면 아래로 끌어내리는 거품 기둥이 생긴다. 기둥 전체가 물 근원이어야 하므로 흐르는 물을 근원으로 채워야 한다. 아이템과 몹 운반, 물 엘리베이터에 쓴다.",
+   "sources": [
+    "wiki_bubble_column",
+    "wiki_shovel_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 22.710000004735775,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.806300003139768
+   }
+  },
+  {
+   "questionId": "qb-063",
+   "variant": 0,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-063/v0/s0",
+   "area": "네더",
+   "question": "피글린 보루에는 뭐가 있어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 피글린은 금 갑옷을 한 부위 이상 입은 플레이어에게는 먼저 공격하지 않는다. 하지만 근처에서 상자·통·셜커 상자 등을 열거나 부수거나, 금 블록·금 광석·네더 금 광석·심층암 금 광석·금 원석 블록·금이 박힌 흑암을 부수면 금 갑옷을 입었어도 화를 내고 공격한다. 피글린에게 금 주괴를 주면 물물교환으로 무작위 아이템을 준다. 피글린 야수는 금 갑옷과 관계없이 공격한다.",
+   "sources": [
+    "wiki_nether_piglin",
+    "wiki_bastion_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 21.745199999713805,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.849099997780286
+   }
+  },
+  {
+   "questionId": "qb-063",
+   "variant": 1,
+   "sample": 0,
+   "state": "nether",
+   "case": "qb-063/v1/s0",
+   "area": "네더",
+   "question": "보루 가면 뭐 얻음",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 보루 잔해는 네더 구조물이며 피글린과 피글린 야수 등으로 위험하다. 네더라이트 강화 형판을 구할 수 있는 장소다. 금 장비를 착용해도 피글린 야수가 중립화되는 것은 아니며 상자 열기나 공격 행동도 주의한다. 구조물 변형과 전리품은 달라 실제 상자 내용을 확인한다.",
+   "sources": [
+    "wiki_bastion_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 21.271799996611662,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.360999999160413
+   }
+  },
+  {
+   "questionId": "qb-069",
+   "variant": 0,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-069/v0/s0",
+   "area": "엔드",
+   "question": "엔드 돌은 어떤 도구로 캐?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 소모형 음식 8개, 사용 가능한 곡괭이 0개, 횃불·영혼 횃불 0개를 확인했습니다. 엔드는 오버월드와 다른 차원이며 공허 낙하 위험이 있다. 음식, 장비, 이동용 블록과 전투·귀환 계획을 준비한다. 차원에 들어갔다는 사실만으로 엔더 드래곤의 생존 여부나 귀환 차원문의 현재 활성 상태를 알 수 없다. 실제 관측 없이 이미 처치했거나 안전하게 귀환할 수 있다고 단정하지 않는다.",
+   "sources": [
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 23.056399993947707,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.271700003533624
+   }
+  },
+  {
+   "questionId": "qb-069",
+   "variant": 1,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-069/v1/s0",
+   "area": "엔드",
+   "question": "엔드 석재 캐는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 소모형 음식 8개, 사용 가능한 곡괭이 0개, 횃불·영혼 횃불 0개를 확인했습니다. 엔드는 오버월드와 다른 차원이며 공허 낙하 위험이 있다. 음식, 장비, 이동용 블록과 전투·귀환 계획을 준비한다. 차원에 들어갔다는 사실만으로 엔더 드래곤의 생존 여부나 귀환 차원문의 현재 활성 상태를 알 수 없다. 실제 관측 없이 이미 처치했거나 안전하게 귀환할 수 있다고 단정하지 않는다.",
+   "sources": [
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 219.3630999972811,
+    "llmMs": 0.0,
+    "backendTotalMs": 219.48259999771835
+   }
+  },
+  {
+   "questionId": "qb-070",
+   "variant": 0,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-070/v0/s0",
+   "area": "엔드",
+   "question": "후렴과를 먹으면 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0039000005926936865,
+    "retrievalMs": 51.304099994013086,
+    "llmMs": 0.0,
+    "backendTotalMs": 51.40250000113156
+   }
+  },
+  {
+   "questionId": "qb-070",
+   "variant": 1,
+   "sample": 0,
+   "state": "in_end",
+   "case": "qb-070/v1/s0",
+   "area": "엔드",
+   "question": "코러스 열매 먹으면 순간이동함?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 엔더 진주를 던지면 떨어진 곳으로 순간이동하고 5의 낙하 피해를 받는다. 던진 뒤 짧은 재사용 대기 시간이 있다. 낮은 확률로 엔더마이트가 생긴다. 1.21.2부터 날아가는 엔더 진주는 주변 청크를 불러온다. 엔더의 눈을 만드는 재료이며 엔더맨이 떨어뜨리거나 피글린 물물교환으로 얻는다.",
+   "sources": [
+    "wiki_ender_pearl_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000500003807246685,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 22.403199996915646,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.500400002172682
+   }
+  },
+  {
+   "questionId": "qb-078",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-078/v0/s0",
+   "area": "마법·양조",
+   "question": "보호 마법 부여는 종류가 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Java 1.21.10 마법 부여 보호 (minecraft:protection)의 선언 정보. 기본 최대 레벨 4. 적용 장비 슬롯: armor. 지원 아이템 29종 중 일부: 가죽 장화, 구리 부츠, 사슬 부츠, 금 부츠, 철 부츠, 다이아몬드 부츠, 네더라이트 부츠, 가죽 바지, 구리 레깅스, 사슬 레깅스, 금 레깅스, 철 레깅스. 같은 배타 집합의 다른 마법 부여: 폭발로부터 보호, 화염으로부터 보호, 발사체로부터 보호. 이것은 일반 최대 레벨·지원 범위·배타 집합 정보이며 모든 효과·획득 경로·모루 비용·명령어 예외·실제 장비의 부가 데이터를 판정하지 않는다.",
+   "sources": [
+    "game_enchantment_protection"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 43.8813000000664,
+    "llmMs": 0.0,
+    "backendTotalMs": 44.00270000041928
+   }
+  },
+  {
+   "questionId": "qb-078",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-078/v1/s0",
+   "area": "마법·양조",
+   "question": "화염 보호랑 보호 차이",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Java 1.21.10 마법 부여 화염으로부터 보호 (minecraft:fire_protection)의 선언 정보. 기본 최대 레벨 4. 적용 장비 슬롯: armor. 지원 아이템 29종 중 일부: 가죽 장화, 구리 부츠, 사슬 부츠, 금 부츠, 철 부츠, 다이아몬드 부츠, 네더라이트 부츠, 가죽 바지, 구리 레깅스, 사슬 레깅스, 금 레깅스, 철 레깅스. 같은 배타 집합의 다른 마법 부여: 보호, 폭발로부터 보호, 발사체로부터 보호. 이것은 일반 최대 레벨·지원 범위·배타 집합 정보이며 모든 효과·획득 경로·모루 비용·명령어 예외·실제 장비의 부가 데이터를 판정하지 않는다.",
+   "sources": [
+    "game_enchantment_fire_protection",
+    "game_enchantment_protection"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 31.9861999960267,
+    "llmMs": 0.0,
+    "backendTotalMs": 32.104800004162826
+   }
+  },
+  {
+   "questionId": "qb-082",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-082/v0/s0",
+   "area": "마법·양조",
+   "question": "투척용 물약은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 물약은 양조기에서 물병에 네더 사마귀를 넣어 어색한 물약을 만든 뒤 효과 재료를 넣어 만든다. 레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다. 화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다. 발효된 거미 눈은 효과를 반대로 바꾼다. 양조기 연료는 블레이즈 가루다.",
+   "sources": [
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 21.458500006701797,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.530300000449643
+   }
+  },
+  {
+   "questionId": "qb-082",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-082/v1/s0",
+   "area": "마법·양조",
+   "question": "던지는 포션 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 물약은 양조기에서 물병에 네더 사마귀를 넣어 어색한 물약을 만든 뒤 효과 재료를 넣어 만든다. 레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다. 화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다. 발효된 거미 눈은 효과를 반대로 바꾼다. 양조기 연료는 블레이즈 가루다.",
+   "sources": [
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 20.77090000238968,
+    "llmMs": 0.0,
+    "backendTotalMs": 20.8414000007906
+   }
+  },
+  {
+   "questionId": "qb-083",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-083/v0/s0",
+   "area": "마법·양조",
+   "question": "잔류형 물약은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 양조기는 블레이즈 가루를 연료로 사용하며 물병과 재료를 넣어 물약을 만든다. 네더 사마귀로 만드는 어색한 물약은 다수의 물약에 쓰는 바탕이지만 모든 물약이 같은 순서를 따르는 것은 아니다. 목표 효과에 맞는 단계와 현재 병의 종류를 확인한다. 투척용·잔류형 전환도 별도 단계다.",
+   "sources": [
+    "wiki_brewing_use",
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 22.231800001463853,
+    "llmMs": 0.0,
+    "backendTotalMs": 22.30200000485638
+   }
+  },
+  {
+   "questionId": "qb-083",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-083/v1/s0",
+   "area": "마법·양조",
+   "question": "구름처럼 남는 포션 만드는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 물약은 양조기에서 물병에 네더 사마귀를 넣어 어색한 물약을 만든 뒤 효과 재료를 넣어 만든다. 레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올린다. 화약을 넣으면 투척용, 드래곤의 숨결을 넣으면 잔류형이 된다. 발효된 거미 눈은 효과를 반대로 바꾼다. 양조기 연료는 블레이즈 가루다.",
+   "sources": [
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 23.031500000797678,
+    "llmMs": 0.0,
+    "backendTotalMs": 23.112299997592345
+   }
+  },
+  {
+   "questionId": "qb-085",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-085/v0/s0",
+   "area": "주민",
+   "question": "주민은 어떻게 번식시켜?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳는다. 번식한 어른 동물은 5분 동안 다시 번식할 수 없다. 대부분의 새끼는 20분이 지나야 어른이 되고 스니퍼 새끼는 40분이 걸린다. 새끼에게 먹이를 주면 성장이 빨라진다. 먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 준다.",
+   "sources": [
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0026000052457675338,
+    "retrievalMs": 20.88989999901969,
+    "llmMs": 0.0,
+    "backendTotalMs": 20.98889999615494
+   }
+  },
+  {
+   "questionId": "qb-085",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-085/v1/s0",
+   "area": "주민",
+   "question": "주민 늘리는 법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 주민 번식에는 번식 의사와 먹이, 아기를 위한 유효한 침대 및 접근 공간 같은 조건이 관계한다. 직업 작업대를 놓기만 하면 주민이 자동으로 늘어나는 것은 아니다. 침대 위 공간·여분 침대·주민 상태를 확인하며 현재 관측하지 않은 침대 수를 지어내지 않는다.",
+   "sources": [
+    "wiki_villager_breeding"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.003999994078185409,
+    "retrievalMs": 19.512300001224503,
+    "llmMs": 0.0,
+    "backendTotalMs": 19.60749999852851
+   }
+  },
+  {
+   "questionId": "qb-089",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-089/v0/s0",
+   "area": "주민",
+   "question": "주민은 밤에 왜 집으로 가?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 24.92589999746997,
+    "llmMs": 0.0,
+    "backendTotalMs": 25.02630000526551
+   }
+  },
+  {
+   "questionId": "qb-089",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-089/v1/s0",
+   "area": "주민",
+   "question": "주민한테 침대 필요함?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 오버월드에서 침대는 밤이나 뇌우 때 잘 수 있고 리스폰 지점도 정한다. 침대 머리 기준 가로 8칸, 세로 5칸 안에 몬스터가 있으면 '지금은 쉴 수 없습니다. 근처에 몬스터가 있습니다'가 뜨고 잘 수 없다. 그 몬스터를 처치하거나 멀어질 때까지 기다리거나, 침대 주변을 벽으로 막고 밝혀서 몬스터가 다가오지 못하게 한다. 침대에서 3칸(Java) 안에 있어야 잘 수 있다. 불이 붙었거나 독·굶주림으로 피해를 받으면 잠이 깬다.",
+   "sources": [
+    "wiki_overworld_bed"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 21.07619999878807,
+    "llmMs": 0.0,
+    "backendTotalMs": 21.180300005653407
+   }
+  },
+  {
+   "questionId": "qb-091",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-091/v0/s0",
+   "area": "제작",
+   "question": "레일은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Minecraft Java 1.21.10 원본 제작법 rail. 유형: 패턴 제작. 결과: 레일 (minecraft:rail) 16개. 패턴(위에서 아래, ·는 빈 칸): X·X / X#X / X·X. 기호별 재료: X=철 주괴 6개; #=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_rail"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0035000048228539526,
+    "retrievalMs": 138.68439999350812,
+    "llmMs": 0.0,
+    "backendTotalMs": 138.9908999990439
+   }
+  },
+  {
+   "questionId": "qb-091",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-091/v1/s0",
+   "area": "제작",
+   "question": "레일 재료 뭐임",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 레일은 광산 수레가 다니는 길이다. 일반 레일은 모퉁이를 만들 수 있지만 전동·감지·활성화 레일은 곧게만 놓인다. 평지에서는 전동 레일을 일정 간격으로 두고 경사로에서는 더 촘촘히 둔다. 레일 아래 블록이 사라지면 레일이 떨어진다.",
+   "sources": [
+    "wiki_rail_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 66.21859999722801,
+    "llmMs": 0.0,
+    "backendTotalMs": 66.31100000231527
+   }
+  },
+  {
+   "questionId": "qb-093",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-093/v0/s0",
+   "area": "제작",
+   "question": "망원경은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Minecraft Java 1.21.10 원본 제작법 spyglass. 유형: 패턴 제작. 결과: 망원경 (minecraft:spyglass) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#· / ·X· / ·X·. 기호별 재료: #=자수정 조각 1개; X=구리 주괴 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_spyglass"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 131.07640000089305,
+    "llmMs": 0.0,
+    "backendTotalMs": 131.2857000011718
+   }
+  },
+  {
+   "questionId": "qb-093",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-093/v1/s0",
+   "area": "제작",
+   "question": "망원경 재료",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 망원경은 구리 주괴와 자수정 조각으로 만들며 쓰면 멀리 있는 곳을 확대해 본다. 탐험 중 구조물·몹을 미리 확인하는 데 쓴다.",
+   "sources": [
+    "wiki_spyglass_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 57.17460000596475,
+    "llmMs": 0.0,
+    "backendTotalMs": 57.255500003520865
+   }
+  },
+  {
+   "questionId": "qb-096",
+   "variant": 0,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-096/v0/s0",
+   "area": "제작",
+   "question": "활은 어떻게 만들어?",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Minecraft Java 1.21.10 원본 제작법 bow. 유형: 패턴 제작. 결과: 활 (minecraft:bow) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#X / #·X / ·#X. 기호별 재료: #=막대기 3개; X=실 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_bow"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0041000021155923605,
+    "retrievalMs": 145.10109999537235,
+    "llmMs": 0.0,
+    "backendTotalMs": 145.41810000082478
+   }
+  },
+  {
+   "questionId": "qb-096",
+   "variant": 1,
+   "sample": 0,
+   "state": "stone_kit",
+   "case": "qb-096/v1/s0",
+   "area": "제작",
+   "question": "활 제작법",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. Minecraft Java 1.21.10 원본 제작법 bow. 유형: 패턴 제작. 결과: 활 (minecraft:bow) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#X / #·X / ·#X. 기호별 재료: #=막대기 3개; X=실 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_bow"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 153.31529999821214,
+    "llmMs": 0.0,
+    "backendTotalMs": 153.3592000050703
+   }
+  },
+  {
+   "questionId": "qb-106",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-106/v0/s0",
+   "area": "레드스톤",
+   "question": "일광 감지기는 어떻게 써?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 분석할 레드스톤·운반 장치를 찾지 못해 원리 설명으로 답합니다. 일광 감지기는 하늘 빛에 따라 0~15의 신호를 낸다. 클릭하면 반전 모드가 되어 밤에 강한 신호를 낸다. 날씨와 시간의 영향을 받는다. 하늘이 보이는 곳에 설치해야 하며, 위를 블록으로 덮으면 신호가 약해지므로 감지기 위는 비워 둔다. 밤에 자동으로 켜지는 가로등은 반전 모드로 바꾼 일광 감지기 바로 옆이나 아래에 레드스톤 램프를 붙이거나, 레드스톤 가루로 감지기와 램프를 이어서 만든다. 낮밤 감지에도 쓴다.",
+   "sources": [
+    "wiki_daylight_detector"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "주변에서 지원 장치를 찾지 못해 일반 원리만 설명합니다. 실제 회로나 장치의 상태는 진단하지 않았습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.011199997970834374,
+    "rulesMs": 0.007599999662488699,
+    "retrievalMs": 3.633699998317752,
+    "llmMs": 0.0,
+    "backendTotalMs": 3.689099998155143
+   }
+  },
+  {
+   "questionId": "qb-106",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-106/v1/s0",
+   "area": "레드스톤",
+   "question": "일광 센서 반전 모드",
+   "mode": "basic",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 62.90629999421071,
+    "llmMs": 0.0,
+    "backendTotalMs": 63.23259999771835
+   }
+  },
+  {
+   "questionId": "qb-113",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-113/v0/s0",
+   "area": "레드스톤",
+   "question": "꿀 블록과 슬라임 블록은 뭐가 달라?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 분석할 레드스톤·운반 장치를 찾지 못해 원리 설명으로 답합니다. 슬라임 블록은 피스톤에 밀릴 때 옆에 붙은 블록을 같이 움직인다. 플라잉 머신은 이 성질에 관측기와 피스톤(끈끈이 피스톤)을 엮은 장치로, 피스톤이 블록을 밀면 관측기가 그 변화를 감지해 다음 피스톤을 작동시키는 과정이 반복되어 스스로 계속 이동한다. 피스톤 하나가 움직일 수 있는 블록은 최대 12개다. 꿀 블록도 비슷하게 붙지만 슬라임 블록과 꿀 블록은 서로 붙지 않아 두 장치를 나누는 데 쓴다. 흑요석·유약 바른 테라코타 등 일부 블록은 붙지 않거나 움직이지 않는다. 슬라임 블록은 낙하 피해를 없애고 튕겨 낸다.",
+   "sources": [
+    "wiki_slime_honey"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "주변에서 지원 장치를 찾지 못해 일반 원리만 설명합니다. 실제 회로나 장치의 상태는 진단하지 않았습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.010399999155197293,
+    "rulesMs": 0.007299997378140688,
+    "retrievalMs": 3.9963000017451122,
+    "llmMs": 0.0,
+    "backendTotalMs": 4.054599994560704
+   }
+  },
+  {
+   "questionId": "qb-113",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-113/v1/s0",
+   "area": "레드스톤",
+   "question": "슬라임 블록 꿀 블록 안 붙는 거",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 분석할 레드스톤·운반 장치를 찾지 못해 원리 설명으로 답합니다. 슬라임 블록은 피스톤에 밀릴 때 옆에 붙은 블록을 같이 움직인다. 플라잉 머신은 이 성질에 관측기와 피스톤(끈끈이 피스톤)을 엮은 장치로, 피스톤이 블록을 밀면 관측기가 그 변화를 감지해 다음 피스톤을 작동시키는 과정이 반복되어 스스로 계속 이동한다. 피스톤 하나가 움직일 수 있는 블록은 최대 12개다. 꿀 블록도 비슷하게 붙지만 슬라임 블록과 꿀 블록은 서로 붙지 않아 두 장치를 나누는 데 쓴다. 흑요석·유약 바른 테라코타 등 일부 블록은 붙지 않거나 움직이지 않는다. 슬라임 블록은 낙하 피해를 없애고 튕겨 낸다.",
+   "sources": [
+    "wiki_slime_honey"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "주변에서 지원 장치를 찾지 못해 일반 원리만 설명합니다. 실제 회로나 장치의 상태는 진단하지 않았습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00809999619377777,
+    "rulesMs": 0.006400005077011883,
+    "retrievalMs": 0.8944000001065433,
+    "llmMs": 0.0,
+    "backendTotalMs": 0.9520000021439046
+   }
+  },
+  {
+   "questionId": "qb-115",
+   "variant": 0,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-115/v0/s0",
+   "area": "레드스톤",
+   "question": "피스톤으로 밀 수 없는 블록은 뭐야?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 분석할 레드스톤·운반 장치를 찾지 못해 원리 설명으로 답합니다. 피스톤은 전원으로 확장하며 한 번에 최대 12개 블록을 밀 수 있다. 움직일 수 없는 블록이나 이동 중 깨지는 블록 등이 있어 개수만으로 성공을 보장하지 않는다. Java의 준연결성은 직접 전원과 다른 갱신 조건을 만들 수 있다. 관측된 방향·전원·밀 대상과 공간을 확인한 뒤 제한된 범위에서 시험한다.",
+   "sources": [
+    "wiki_piston_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "주변에서 지원 장치를 찾지 못해 일반 원리만 설명합니다. 실제 회로나 장치의 상태는 진단하지 않았습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00809999619377777,
+    "rulesMs": 0.005699999746866524,
+    "retrievalMs": 0.890900002559647,
+    "llmMs": 0.0,
+    "backendTotalMs": 0.9415000022272579
+   }
+  },
+  {
+   "questionId": "qb-115",
+   "variant": 1,
+   "sample": 0,
+   "state": "iron_kit",
+   "case": "qb-115/v1/s0",
+   "area": "레드스톤",
+   "question": "피스톤이 흑요석 밀어?",
+   "mode": "engineering",
+   "outcome": "failed(disabled)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "바라보는 곳 주변에서 분석할 레드스톤·운반 장치를 찾지 못해 원리 설명으로 답합니다. 피스톤은 전원으로 확장하며 한 번에 최대 12개 블록을 밀 수 있다. 움직일 수 없는 블록이나 이동 중 깨지는 블록 등이 있어 개수만으로 성공을 보장하지 않는다. Java의 준연결성은 직접 전원과 다른 갱신 조건을 만들 수 있다. 관측된 방향·전원·밀 대상과 공간을 확인한 뒤 제한된 범위에서 시험한다.",
+   "sources": [
+    "wiki_piston_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "주변에서 지원 장치를 찾지 못해 일반 원리만 설명합니다. 실제 회로나 장치의 상태는 진단하지 않았습니다.",
+    "생성형 AI는 설정되지 않았습니다. AI 연결 설정.cmd에서 이 PC의 Ollama와 모델을 준비할 수 있습니다."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.008499999239575118,
+    "rulesMs": 0.006000002031214535,
+    "retrievalMs": 1.0975999975926243,
+    "llmMs": 0.0,
+    "backendTotalMs": 1.153199998952914
+   }
+  }
+ ]
+}

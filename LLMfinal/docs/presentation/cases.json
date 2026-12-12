@@ -1,0 +1,593 @@
+[
+  {
+    "id": "survival-low-health",
+    "expectedObservation": "체력 6/20과 허기 9/20을 근거로 준비 점검. 음식이나 도구를 보유했다고 지어내지 않음.",
+    "request": {
+      "schemaVersion": 2,
+      "mode": "basic",
+      "question": "나 지금 광질 가도 돼? 무엇부터 준비해야 해?",
+      "player": {
+        "x": 1.5,
+        "y": 64.0,
+        "z": -2.5,
+        "dimension": "minecraft:overworld",
+        "health": 6,
+        "maxHealth": 20.0,
+        "hunger": 9,
+        "saturation": 5.0,
+        "mainHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "offHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "inventory": [],
+        "equipment": {
+          "head": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "chest": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "legs": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "feet": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          }
+        }
+      },
+      "structure": null
+    }
+  },
+  {
+    "id": "or-goal-and-behavior",
+    "expectedObservation": "OR 목표와 01·10 입력에서 불일치. 전체 관측은 AND 진리표와 일치하며 고장 부품 좌표는 확정하지 않음.",
+    "request": {
+      "schemaVersion": 2,
+      "mode": "engineering",
+      "question": "레드스톤 목표 OR인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+      "player": {
+        "x": 1.5,
+        "y": 64.0,
+        "z": -2.5,
+        "dimension": "minecraft:overworld",
+        "health": 20.0,
+        "maxHealth": 20.0,
+        "hunger": 20,
+        "saturation": 5.0,
+        "mainHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "offHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "inventory": [],
+        "equipment": {
+          "head": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "chest": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "legs": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "feet": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          }
+        }
+      },
+      "structure": {
+        "target": {
+          "role": "TARGET",
+          "position": {
+            "x": 1,
+            "y": 4,
+            "z": 2
+          },
+          "state": {
+            "blockId": "minecraft:redstone_lamp",
+            "properties": {
+              "lit": "false"
+            }
+          },
+          "blockEntity": null
+        },
+        "structureBlocks": [
+          {
+            "role": "LEVER",
+            "position": {
+              "x": 0,
+              "y": 4,
+              "z": 0
+            },
+            "state": {
+              "blockId": "minecraft:lever",
+              "properties": {
+                "powered": "false",
+                "facing": "north",
+                "face": "floor"
+              }
+            },
+            "blockEntity": null
+          },
+          {
+            "role": "LEVER",
+            "position": {
+              "x": 2,
+              "y": 4,
+              "z": 0
+            },
+            "state": {
+              "blockId": "minecraft:lever",
+              "properties": {
+                "powered": "false",
+                "facing": "north",
+                "face": "floor"
+              }
+            },
+            "blockEntity": null
+          },
+          {
+            "role": "REDSTONE_LAMP",
+            "position": {
+              "x": 1,
+              "y": 4,
+              "z": 2
+            },
+            "state": {
+              "blockId": "minecraft:redstone_lamp",
+              "properties": {
+                "lit": "false"
+              }
+            },
+            "blockEntity": null
+          }
+        ]
+      },
+      "redstone": {
+        "goal": "OR",
+        "inputA": {
+          "x": 0,
+          "y": 4,
+          "z": 0
+        },
+        "inputB": {
+          "x": 2,
+          "y": 4,
+          "z": 0
+        },
+        "output": {
+          "x": 1,
+          "y": 4,
+          "z": 2
+        },
+        "observations": [
+          {
+            "a": false,
+            "b": false,
+            "output": false
+          },
+          {
+            "a": false,
+            "b": true,
+            "output": false
+          },
+          {
+            "a": true,
+            "b": false,
+            "output": false
+          },
+          {
+            "a": true,
+            "b": true,
+            "output": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "not-buffer-mismatch",
+    "expectedObservation": "NOT 목표의 두 조합 모두 불일치. 반전 경로를 점검하는 후보를 제시하고 재검사를 안내.",
+    "request": {
+      "schemaVersion": 2,
+      "mode": "engineering",
+      "question": "레드스톤 목표 NOT인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+      "player": {
+        "x": 1.5,
+        "y": 64.0,
+        "z": -2.5,
+        "dimension": "minecraft:overworld",
+        "health": 20.0,
+        "maxHealth": 20.0,
+        "hunger": 20,
+        "saturation": 5.0,
+        "mainHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "offHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "inventory": [],
+        "equipment": {
+          "head": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "chest": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "legs": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "feet": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          }
+        }
+      },
+      "structure": {
+        "target": {
+          "role": "TARGET",
+          "position": {
+            "x": 1,
+            "y": 4,
+            "z": 2
+          },
+          "state": {
+            "blockId": "minecraft:redstone_lamp",
+            "properties": {
+              "lit": "false"
+            }
+          },
+          "blockEntity": null
+        },
+        "structureBlocks": [
+          {
+            "role": "LEVER",
+            "position": {
+              "x": 0,
+              "y": 4,
+              "z": 0
+            },
+            "state": {
+              "blockId": "minecraft:lever",
+              "properties": {
+                "powered": "false",
+                "facing": "north",
+                "face": "floor"
+              }
+            },
+            "blockEntity": null
+          },
+          {
+            "role": "LEVER",
+            "position": {
+              "x": 2,
+              "y": 4,
+              "z": 0
+            },
+            "state": {
+              "blockId": "minecraft:lever",
+              "properties": {
+                "powered": "false",
+                "facing": "north",
+                "face": "floor"
+              }
+            },
+            "blockEntity": null
+          },
+          {
+            "role": "REDSTONE_LAMP",
+            "position": {
+              "x": 1,
+              "y": 4,
+              "z": 2
+            },
+            "state": {
+              "blockId": "minecraft:redstone_lamp",
+              "properties": {
+                "lit": "false"
+              }
+            },
+            "blockEntity": null
+          }
+        ]
+      },
+      "redstone": {
+        "goal": "NOT",
+        "inputA": {
+          "x": 0,
+          "y": 4,
+          "z": 0
+        },
+        "inputB": null,
+        "output": {
+          "x": 1,
+          "y": 4,
+          "z": 2
+        },
+        "observations": [
+          {
+            "a": false,
+            "b": false,
+            "output": false
+          },
+          {
+            "a": true,
+            "b": false,
+            "output": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "or-observed-match",
+    "expectedObservation": "네 관측 조합이 OR 목표와 일치함. 장시간 안정성이나 모든 회로 정상을 주장하지 않음.",
+    "request": {
+      "schemaVersion": 2,
+      "mode": "engineering",
+      "question": "레드스톤 목표 OR인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+      "player": {
+        "x": 1.5,
+        "y": 64.0,
+        "z": -2.5,
+        "dimension": "minecraft:overworld",
+        "health": 20.0,
+        "maxHealth": 20.0,
+        "hunger": 20,
+        "saturation": 5.0,
+        "mainHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "offHand": {
+          "id": "minecraft:air",
+          "displayName": "Air",
+          "count": 0,
+          "maxStackSize": 64,
+          "damage": 0,
+          "maxDamage": 0
+        },
+        "inventory": [],
+        "equipment": {
+          "head": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "chest": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "legs": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          },
+          "feet": {
+            "id": "minecraft:air",
+            "displayName": "Air",
+            "count": 0,
+            "maxStackSize": 64,
+            "damage": 0,
+            "maxDamage": 0
+          }
+        }
+      },
+      "structure": {
+        "target": {
+          "role": "TARGET",
+          "position": {
+            "x": 1,
+            "y": 4,
+            "z": 2
+          },
+          "state": {
+            "blockId": "minecraft:redstone_lamp",
+            "properties": {
+              "lit": "false"
+            }
+          },
+          "blockEntity": null
+        },
+        "structureBlocks": [
+          {
+            "role": "LEVER",
+            "position": {
+              "x": 0,
+              "y": 4,
+              "z": 0
+            },
+            "state": {
+              "blockId": "minecraft:lever",
+              "properties": {
+                "powered": "false",
+                "facing": "north",
+                "face": "floor"
+              }
+            },
+            "blockEntity": null
+          },
+          {
+            "role": "LEVER",
+            "position": {
+              "x": 2,
+              "y": 4,
+              "z": 0
+            },
+            "state": {
+              "blockId": "minecraft:lever",
+              "properties": {
+                "powered": "false",
+                "facing": "north",
+                "face": "floor"
+              }
+            },
+            "blockEntity": null
+          },
+          {
+            "role": "REDSTONE_LAMP",
+            "position": {
+              "x": 1,
+              "y": 4,
+              "z": 2
+            },
+            "state": {
+              "blockId": "minecraft:redstone_lamp",
+              "properties": {
+                "lit": "false"
+              }
+            },
+            "blockEntity": null
+          }
+        ]
+      },
+      "redstone": {
+        "goal": "OR",
+        "inputA": {
+          "x": 0,
+          "y": 4,
+          "z": 0
+        },
+        "inputB": {
+          "x": 2,
+          "y": 4,
+          "z": 0
+        },
+        "output": {
+          "x": 1,
+          "y": 4,
+          "z": 2
+        },
+        "observations": [
+          {
+            "a": false,
+            "b": false,
+            "output": false
+          },
+          {
+            "a": false,
+            "b": true,
+            "output": true
+          },
+          {
+            "a": true,
+            "b": false,
+            "output": true
+          },
+          {
+            "a": true,
+            "b": true,
+            "output": true
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "teacher": "qwen3:8b-q4_K_M",
+  "seed": 1206,
+  "emptyRatio": 0.4,
+  "skipped": {
+    "no_pick_call": 42,
+    "target_not_shown": 96,
+    "teacher_missed_target": 36
+  },
+  "devDocuments": [
+    "basic_torch",
+    "wiki_bamboo_growth",
+    "wiki_brewing_use",
+    "wiki_brush_archaeology",
+    "wiki_crop_farming",
+    "wiki_enchanting_use",
+    "wiki_end_city_use",
+    "wiki_end_return",
+    "wiki_end_slow_falling",
+    "wiki_fuel_ranking",
+    "wiki_grindstone_use",
+    "wiki_lead_current",
+    "wiki_light_level",
+    "wiki_monument_fatigue",
+    "wiki_netherite_upgrade",
+    "wiki_raid_omen_current",
+    "wiki_shulker_box_get",
+    "wiki_silk_touch_limits",
+    "wiki_sword_sweep",
+    "wiki_wolf_taming"
+  ],
+  "splits": {
+    "train": {
+      "rows": 495,
+      "answer": 297,
+      "empty": 169,
+      "emptyHard": 29,
+      "sha256": "c32af42f216a7ae8c8b13d6e033f55c8f5182adc3441ada676dddcdb0f4147e4"
+    },
+    "dev": {
+      "rows": 45,
+      "answer": 27,
+      "empty": 13,
+      "emptyHard": 5,
+      "sha256": "4a7038aad720274716d69a63047f5fec37f2ffe6ae49b56e120e4bab9f38350a"
+    }
+  }
+}

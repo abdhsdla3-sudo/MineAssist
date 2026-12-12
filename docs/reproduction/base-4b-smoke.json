@@ -1,0 +1,54 @@
+{
+ "model": "qwen3:4b-instruct-2507-q4_K_M",
+ "backend_port": 8799,
+ "scope": "Real Backend over HTTP and real local model; synthetic player and circuit states.",
+ "results": [
+  {
+   "state": "iron_kit",
+   "case": "cave-lava",
+   "area": "동굴",
+   "question": "용암을 만나면 어떻게 해야 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 27.3,
+   "answer": "용암을 만나면 흐르는 쪽 칸을 블록으로 막아 차단하고, 오버월드에서는 물 양동이로 물을 부어 용암 원천을 흑요석으로, 흐르는 용암을 조약돌이나 돌로 굳힐 수 있어요. 바로 발밑이나 머리 위를 무작정 파기보다 발판과 인접 칸을 확인하며 채굴해요. 동굴이나 광석 주변에는 보이지 않는 용암·낙하 공간이 있을 수 있어요.",
+   "sources": [
+    "wiki_cave_lava"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "용암을 만나면 흐르는 쪽 칸을 블록으로 막아 차단하고, 오버월드에서는 물 양동이로 물을 부어 용암 원천을 흑요석으로, 흐르는 용암을 조약돌이나 돌로 굳힐 수 있다.",
+      "source": "wiki_cave_lava",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "바로 발밑이나 머리 위를 무작정 파기보다 발판과 인접 칸을 확인하며 채굴한다.",
+      "source": "wiki_cave_lava",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "동굴이나 광석 주변에는 보이지 않는 용암·낙하 공간이 있을 수 있다.",
+      "source": "wiki_cave_lava",
+      "pick": "k1-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0008999923011288047,
+    "rulesMs": 0.00790000194683671,
+    "retrievalMs": 135.95779999741353,
+    "llmMs": 27058.299900003476,
+    "backendTotalMs": 27195.28949999949
+   }
+  }
+ ]
+}

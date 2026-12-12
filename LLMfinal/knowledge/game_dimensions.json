@@ -1,0 +1,56 @@
+[
+  {
+    "id": "game_dimension_overworld",
+    "title": "오버월드 차원 유형의 침대·정박기 규칙",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "dimension_overworld",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Minecraft Java 1.21.10의 오버월드 차원 유형 리소스. 침대의 수면·리스폰 기능: 지원 (bed_works=true). 리스폰 정박기의 리스폰 기능: 지원하지 않음 (respawn_anchor_works=false). coordinate_scale=1.0, ultrawarm=false. 이 자료는 차원 유형의 선언값이며 모든 아이템 상호작용·폭발 조건·안전을 증명하지 않는다. 플레이어의 현재 차원과 질문에서 준비하려는 차원을 구분한다.",
+    "keywords": [
+      "오버월드 차원 규칙",
+      "오버월드 리스폰 규칙",
+      "지상 차원 차원 규칙",
+      "지상 차원 리스폰 규칙"
+    ],
+    "resource": "data/minecraft/dimension_type/overworld.json"
+  },
+  {
+    "id": "game_dimension_the_nether",
+    "title": "네더 차원 유형의 침대·정박기 규칙",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "dimension_the_nether",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Minecraft Java 1.21.10의 네더 차원 유형 리소스. 침대의 수면·리스폰 기능: 지원하지 않음 (bed_works=false). 리스폰 정박기의 리스폰 기능: 지원 (respawn_anchor_works=true). coordinate_scale=8.0, ultrawarm=true. 이 자료는 차원 유형의 선언값이며 모든 아이템 상호작용·폭발 조건·안전을 증명하지 않는다. 플레이어의 현재 차원과 질문에서 준비하려는 차원을 구분한다.",
+    "keywords": [
+      "네더 차원 규칙",
+      "네더 리스폰 규칙",
+      "지옥 차원 규칙",
+      "지옥 리스폰 규칙"
+    ],
+    "resource": "data/minecraft/dimension_type/the_nether.json"
+  },
+  {
+    "id": "game_dimension_the_end",
+    "title": "엔드 차원 유형의 침대·정박기 규칙",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "dimension_the_end",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-20",
+    "text": "Minecraft Java 1.21.10의 엔드 차원 유형 리소스. 침대의 수면·리스폰 기능: 지원하지 않음 (bed_works=false). 리스폰 정박기의 리스폰 기능: 지원하지 않음 (respawn_anchor_works=false). coordinate_scale=1.0, ultrawarm=false. 이 자료는 차원 유형의 선언값이며 모든 아이템 상호작용·폭발 조건·안전을 증명하지 않는다. 플레이어의 현재 차원과 질문에서 준비하려는 차원을 구분한다.",
+    "keywords": [
+      "엔드 차원 규칙",
+      "엔드 리스폰 규칙",
+      "엔더월드 차원 규칙",
+      "엔더월드 리스폰 규칙"
+    ],
+    "resource": "data/minecraft/dimension_type/the_end.json"
+  }
+]

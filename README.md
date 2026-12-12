@@ -2,6 +2,10 @@
 
 **게임 상태를 활용하는 로컬 LLM 기반 Minecraft 서바이벌·레드스톤 가이드**
 
+[LLMfinal 과제 제출 폴더](LLMfinal/) · [제출 자료 안내](LLMfinal/SUBMISSION.md) · [고정 학습 데이터와 검사 방법](LLMfinal/training/README.md)
+
+[4B 변경 사항 보완 발표 PDF](docs/presentation/4B-update/MineAssist-4B-보완발표.pdf) · [발표자료 구성과 배경](docs/presentation/4B-update/README.md)
+
 LLM 과목 프로젝트의 기획, 구현, 시연, 모델 실험과 실행 방법을 정리한 저장소입니다. 마인크래프트·서바이벌을 처음 시작한 사람과, 야생은 해 봤지만 레드스톤은 처음 배우는 사람을 대상으로 개발했습니다.
 
 [최종 보고서 PDF](docs/report/MineAssist-최종보고서.pdf) · [Word 원본](docs/report/MineAssist-최종보고서.docx) · [개발 환경·실행 방법](docs/DEVELOPMENT_ENVIRONMENT.md) · [배포 파일](https://github.com/abdhsdla3-sudo/MineAssist/releases/latest)

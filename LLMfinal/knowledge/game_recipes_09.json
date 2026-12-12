@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "game_recipe_pink_bed",
+    "title": "분홍색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_bed. 유형: 패턴 제작. 결과: 분홍색 침대 (minecraft:pink_bed) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / XXX. 기호별 재료: #=분홍색 양털 3개; X=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 침대",
+      "Pink Bed",
+      "minecraft:pink_bed",
+      "pink bed",
+      "bed",
+      "침대"
+    ],
+    "resource": "data/minecraft/recipe/pink_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_bundle",
+    "title": "분홍색 꾸러미",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_bundle. 유형: 아이템 변환 제작. 결과: 분홍색 꾸러미 (minecraft:pink_bundle) 1개. 입력: 태그 #minecraft:bundles (꾸러미 또는 검은색 꾸러미 또는 파란색 꾸러미 또는 갈색 꾸러미 또는 청록색 꾸러미 또는 회색 꾸러미 또는 초록색 꾸러미 또는 하늘색 꾸러미 외 9종); 추가 재료: 분홍색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 꾸러미",
+      "Pink Bundle",
+      "minecraft:pink_bundle",
+      "pink bundle"
+    ],
+    "resource": "data/minecraft/recipe/pink_bundle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_candle",
+    "title": "분홍색 초",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_candle. 유형: 순서 없는 제작. 결과: 분홍색 초 (minecraft:pink_candle) 1개. 재료(배치 순서 무관): 초 1개; 분홍색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 초",
+      "Pink Candle",
+      "minecraft:pink_candle",
+      "pink candle"
+    ],
+    "resource": "data/minecraft/recipe/pink_candle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_carpet",
+    "title": "분홍색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_carpet. 유형: 패턴 제작. 결과: 분홍색 양탄자 (minecraft:pink_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=분홍색 양털 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 양탄자",
+      "Pink Carpet",
+      "minecraft:pink_carpet",
+      "pink carpet"
+    ],
+    "resource": "data/minecraft/recipe/pink_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_concrete_powder",
+    "title": "분홍색 콘크리트 가루",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_concrete_powder. 유형: 순서 없는 제작. 결과: 분홍색 콘크리트 가루 (minecraft:pink_concrete_powder) 8개. 재료(배치 순서 무관): 분홍색 염료 1개; 모래 4개; 자갈 4개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 콘크리트 가루",
+      "Pink Concrete Powder",
+      "minecraft:pink_concrete_powder",
+      "pink concrete powder",
+      "concrete powder",
+      "콘크리트 가루"
+    ],
+    "resource": "data/minecraft/recipe/pink_concrete_powder.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_dye_from_cactus_flower",
+    "title": "분홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_dye_from_cactus_flower. 유형: 순서 없는 제작. 결과: 분홍색 염료 (minecraft:pink_dye) 1개. 재료(배치 순서 무관): 선인장 꽃 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 염료",
+      "Pink Dye",
+      "minecraft:pink_dye",
+      "pink dye from cactus flower"
+    ],
+    "resource": "data/minecraft/recipe/pink_dye_from_cactus_flower.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_dye_from_peony",
+    "title": "분홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_dye_from_peony. 유형: 순서 없는 제작. 결과: 분홍색 염료 (minecraft:pink_dye) 2개. 재료(배치 순서 무관): 모란 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 염료",
+      "Pink Dye",
+      "minecraft:pink_dye",
+      "pink dye from peony"
+    ],
+    "resource": "data/minecraft/recipe/pink_dye_from_peony.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_dye_from_pink_petals",
+    "title": "분홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_dye_from_pink_petals. 유형: 순서 없는 제작. 결과: 분홍색 염료 (minecraft:pink_dye) 1개. 재료(배치 순서 무관): 분홍 꽃잎 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 염료",
+      "Pink Dye",
+      "minecraft:pink_dye",
+      "pink dye from pink petals"
+    ],
+    "resource": "data/minecraft/recipe/pink_dye_from_pink_petals.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_dye_from_pink_tulip",
+    "title": "분홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_dye_from_pink_tulip. 유형: 순서 없는 제작. 결과: 분홍색 염료 (minecraft:pink_dye) 1개. 재료(배치 순서 무관): 분홍색 튤립 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 염료",
+      "Pink Dye",
+      "minecraft:pink_dye",
+      "pink dye from pink tulip"
+    ],
+    "resource": "data/minecraft/recipe/pink_dye_from_pink_tulip.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_dye_from_red_white_dye",
+    "title": "분홍색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_dye_from_red_white_dye. 유형: 순서 없는 제작. 결과: 분홍색 염료 (minecraft:pink_dye) 2개. 재료(배치 순서 무관): 빨간색 염료 1개; 하얀색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 염료",
+      "Pink Dye",
+      "minecraft:pink_dye",
+      "pink dye from red white dye"
+    ],
+    "resource": "data/minecraft/recipe/pink_dye_from_red_white_dye.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_glazed_terracotta",
+    "title": "분홍색 유광 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_glazed_terracotta. 유형: 화로. 결과: 분홍색 유광 테라코타 (minecraft:pink_glazed_terracotta) 1개. 입력 재료: 분홍색 테라코타. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 유광 테라코타",
+      "Pink Glazed Terracotta",
+      "minecraft:pink_glazed_terracotta",
+      "pink glazed terracotta"
+    ],
+    "resource": "data/minecraft/recipe/pink_glazed_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_harness",
+    "title": "분홍색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_harness. 유형: 패턴 제작. 결과: 분홍색 하네스 (minecraft:pink_harness) 1개. 패턴(위에서 아래, ·는 빈 칸): LLL / G#G. 기호별 재료: L=가죽 3개; G=유리 2개; #=분홍색 양털 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 하네스",
+      "Pink Harness",
+      "minecraft:pink_harness",
+      "pink harness"
+    ],
+    "resource": "data/minecraft/recipe/pink_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_shulker_box",
+    "title": "분홍색 셜커 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_shulker_box. 유형: 아이템 변환 제작. 결과: 분홍색 셜커 상자 (minecraft:pink_shulker_box) 1개. 입력: 태그 #minecraft:shulker_boxes (셜커 상자 또는 검은색 셜커 상자 또는 파란색 셜커 상자 또는 갈색 셜커 상자 또는 청록색 셜커 상자 또는 회색 셜커 상자 또는 초록색 셜커 상자 또는 하늘색 셜커 상자 외 9종); 추가 재료: 분홍색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 셜커 상자",
+      "Pink Shulker Box",
+      "minecraft:pink_shulker_box",
+      "pink shulker box"
+    ],
+    "resource": "data/minecraft/recipe/pink_shulker_box.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_stained_glass",
+    "title": "분홍색 색유리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_stained_glass. 유형: 패턴 제작. 결과: 분홍색 색유리 (minecraft:pink_stained_glass) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=유리 8개; X=분홍색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 색유리",
+      "Pink Stained Glass",
+      "minecraft:pink_stained_glass",
+      "pink stained glass",
+      "stained glass",
+      "색유리"
+    ],
+    "resource": "data/minecraft/recipe/pink_stained_glass.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_stained_glass_pane",
+    "title": "분홍색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_stained_glass_pane. 유형: 패턴 제작. 결과: 분홍색 색유리 판 (minecraft:pink_stained_glass_pane) 16개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=분홍색 색유리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 색유리 판",
+      "Pink Stained Glass Pane",
+      "minecraft:pink_stained_glass_pane",
+      "pink stained glass pane"
+    ],
+    "resource": "data/minecraft/recipe/pink_stained_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_stained_glass_pane_from_glass_pane",
+    "title": "분홍색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_stained_glass_pane_from_glass_pane. 유형: 패턴 제작. 결과: 분홍색 색유리 판 (minecraft:pink_stained_glass_pane) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #$# / ###. 기호별 재료: #=유리판 8개; $=분홍색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 색유리 판",
+      "Pink Stained Glass Pane",
+      "minecraft:pink_stained_glass_pane",
+      "pink stained glass pane from glass pane"
+    ],
+    "resource": "data/minecraft/recipe/pink_stained_glass_pane_from_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_pink_terracotta",
+    "title": "분홍색 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 pink_terracotta. 유형: 패턴 제작. 결과: 분홍색 테라코타 (minecraft:pink_terracotta) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=테라코타 8개; X=분홍색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "분홍색 테라코타",
+      "Pink Terracotta",
+      "minecraft:pink_terracotta",
+      "pink terracotta"
+    ],
+    "resource": "data/minecraft/recipe/pink_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_piston",
+    "title": "피스톤",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 piston. 유형: 패턴 제작. 결과: 피스톤 (minecraft:piston) 1개. 패턴(위에서 아래, ·는 빈 칸): TTT / #X# / #R#. 기호별 재료: T=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개; #=조약돌 4개; X=철 주괴 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "피스톤",
+      "Piston",
+      "minecraft:piston",
+      "piston"
+    ],
+    "resource": "data/minecraft/recipe/piston.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite",
+    "title": "윤나는 안산암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite. 유형: 패턴 제작. 결과: 윤나는 안산암 (minecraft:polished_andesite) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=안산암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암",
+      "Polished Andesite",
+      "minecraft:polished_andesite",
+      "polished andesite"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite_from_andesite_stonecutting",
+    "title": "윤나는 안산암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite_from_andesite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 안산암 (minecraft:polished_andesite) 1개. 입력 재료: 안산암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암",
+      "Polished Andesite",
+      "minecraft:polished_andesite",
+      "polished andesite from andesite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite_from_andesite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite_slab",
+    "title": "윤나는 안산암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite_slab. 유형: 패턴 제작. 결과: 윤나는 안산암 반 블록 (minecraft:polished_andesite_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=윤나는 안산암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암 반 블록",
+      "Polished Andesite Slab",
+      "minecraft:polished_andesite_slab",
+      "polished andesite slab"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite_slab_from_andesite_stonecutting",
+    "title": "윤나는 안산암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite_slab_from_andesite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 안산암 반 블록 (minecraft:polished_andesite_slab) 2개. 입력 재료: 안산암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암 반 블록",
+      "Polished Andesite Slab",
+      "minecraft:polished_andesite_slab",
+      "polished andesite slab from andesite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite_slab_from_andesite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite_slab_from_polished_andesite_stonecutting",
+    "title": "윤나는 안산암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite_slab_from_polished_andesite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 안산암 반 블록 (minecraft:polished_andesite_slab) 2개. 입력 재료: 윤나는 안산암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암 반 블록",
+      "Polished Andesite Slab",
+      "minecraft:polished_andesite_slab",
+      "polished andesite slab from polished andesite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite_slab_from_polished_andesite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite_stairs",
+    "title": "윤나는 안산암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite_stairs. 유형: 패턴 제작. 결과: 윤나는 안산암 계단 (minecraft:polished_andesite_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=윤나는 안산암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암 계단",
+      "Polished Andesite Stairs",
+      "minecraft:polished_andesite_stairs",
+      "polished andesite stairs"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite_stairs_from_andesite_stonecutting",
+    "title": "윤나는 안산암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite_stairs_from_andesite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 안산암 계단 (minecraft:polished_andesite_stairs) 1개. 입력 재료: 안산암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암 계단",
+      "Polished Andesite Stairs",
+      "minecraft:polished_andesite_stairs",
+      "polished andesite stairs from andesite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite_stairs_from_andesite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_andesite_stairs_from_polished_andesite_stonecutting",
+    "title": "윤나는 안산암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_andesite_stairs_from_polished_andesite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 안산암 계단 (minecraft:polished_andesite_stairs) 1개. 입력 재료: 윤나는 안산암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 안산암 계단",
+      "Polished Andesite Stairs",
+      "minecraft:polished_andesite_stairs",
+      "polished andesite stairs from polished andesite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_andesite_stairs_from_polished_andesite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_basalt",
+    "title": "윤나는 현무암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_basalt. 유형: 패턴 제작. 결과: 윤나는 현무암 (minecraft:polished_basalt) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=현무암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 현무암",
+      "Polished Basalt",
+      "minecraft:polished_basalt",
+      "polished basalt"
+    ],
+    "resource": "data/minecraft/recipe/polished_basalt.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_basalt_from_basalt_stonecutting",
+    "title": "윤나는 현무암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_basalt_from_basalt_stonecutting. 유형: 석재 절단기. 결과: 윤나는 현무암 (minecraft:polished_basalt) 1개. 입력 재료: 현무암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 현무암",
+      "Polished Basalt",
+      "minecraft:polished_basalt",
+      "polished basalt from basalt stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_basalt_from_basalt_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone",
+    "title": "윤나는 흑암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone. 유형: 패턴 제작. 결과: 윤나는 흑암 (minecraft:polished_blackstone) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=흑암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암",
+      "Polished Blackstone",
+      "minecraft:polished_blackstone",
+      "polished blackstone"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_slab",
+    "title": "윤나는 흑암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_slab. 유형: 패턴 제작. 결과: 윤나는 흑암 벽돌 반 블록 (minecraft:polished_blackstone_brick_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=윤나는 흑암 벽돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 반 블록",
+      "Polished Blackstone Brick Slab",
+      "minecraft:polished_blackstone_brick_slab",
+      "polished blackstone brick slab"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_slab_from_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_slab_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 반 블록 (minecraft:polished_blackstone_brick_slab) 2개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 반 블록",
+      "Polished Blackstone Brick Slab",
+      "minecraft:polished_blackstone_brick_slab",
+      "polished blackstone brick slab from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_slab_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_slab_from_polished_blackstone_bricks_stonecutting",
+    "title": "윤나는 흑암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_slab_from_polished_blackstone_bricks_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 반 블록 (minecraft:polished_blackstone_brick_slab) 2개. 입력 재료: 윤나는 흑암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 반 블록",
+      "Polished Blackstone Brick Slab",
+      "minecraft:polished_blackstone_brick_slab",
+      "polished blackstone brick slab from polished blackstone bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_slab_from_polished_blackstone_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_slab_from_polished_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_slab_from_polished_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 반 블록 (minecraft:polished_blackstone_brick_slab) 2개. 입력 재료: 윤나는 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 반 블록",
+      "Polished Blackstone Brick Slab",
+      "minecraft:polished_blackstone_brick_slab",
+      "polished blackstone brick slab from polished blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_slab_from_polished_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_stairs",
+    "title": "윤나는 흑암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_stairs. 유형: 패턴 제작. 결과: 윤나는 흑암 벽돌 계단 (minecraft:polished_blackstone_brick_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=윤나는 흑암 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 계단",
+      "Polished Blackstone Brick Stairs",
+      "minecraft:polished_blackstone_brick_stairs",
+      "polished blackstone brick stairs"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_stairs_from_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_stairs_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 계단 (minecraft:polished_blackstone_brick_stairs) 1개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 계단",
+      "Polished Blackstone Brick Stairs",
+      "minecraft:polished_blackstone_brick_stairs",
+      "polished blackstone brick stairs from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_stairs_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_stairs_from_polished_blackstone_bricks_stonecutting",
+    "title": "윤나는 흑암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_stairs_from_polished_blackstone_bricks_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 계단 (minecraft:polished_blackstone_brick_stairs) 1개. 입력 재료: 윤나는 흑암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 계단",
+      "Polished Blackstone Brick Stairs",
+      "minecraft:polished_blackstone_brick_stairs",
+      "polished blackstone brick stairs from polished blackstone bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_stairs_from_polished_blackstone_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_stairs_from_polished_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_stairs_from_polished_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 계단 (minecraft:polished_blackstone_brick_stairs) 1개. 입력 재료: 윤나는 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 계단",
+      "Polished Blackstone Brick Stairs",
+      "minecraft:polished_blackstone_brick_stairs",
+      "polished blackstone brick stairs from polished blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_stairs_from_polished_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_wall",
+    "title": "윤나는 흑암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_wall. 유형: 패턴 제작. 결과: 윤나는 흑암 벽돌 담장 (minecraft:polished_blackstone_brick_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=윤나는 흑암 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 담장",
+      "Polished Blackstone Brick Wall",
+      "minecraft:polished_blackstone_brick_wall",
+      "polished blackstone brick wall"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_wall_from_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_wall_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 담장 (minecraft:polished_blackstone_brick_wall) 1개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 담장",
+      "Polished Blackstone Brick Wall",
+      "minecraft:polished_blackstone_brick_wall",
+      "polished blackstone brick wall from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_wall_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_wall_from_polished_blackstone_bricks_stonecutting",
+    "title": "윤나는 흑암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_wall_from_polished_blackstone_bricks_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 담장 (minecraft:polished_blackstone_brick_wall) 1개. 입력 재료: 윤나는 흑암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 담장",
+      "Polished Blackstone Brick Wall",
+      "minecraft:polished_blackstone_brick_wall",
+      "polished blackstone brick wall from polished blackstone bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_wall_from_polished_blackstone_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_brick_wall_from_polished_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_brick_wall_from_polished_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 담장 (minecraft:polished_blackstone_brick_wall) 1개. 입력 재료: 윤나는 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌 담장",
+      "Polished Blackstone Brick Wall",
+      "minecraft:polished_blackstone_brick_wall",
+      "polished blackstone brick wall from polished blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_brick_wall_from_polished_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_bricks",
+    "title": "윤나는 흑암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_bricks. 유형: 패턴 제작. 결과: 윤나는 흑암 벽돌 (minecraft:polished_blackstone_bricks) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=윤나는 흑암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌",
+      "Polished Blackstone Bricks",
+      "minecraft:polished_blackstone_bricks",
+      "polished blackstone bricks"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_bricks_from_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_bricks_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 (minecraft:polished_blackstone_bricks) 1개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌",
+      "Polished Blackstone Bricks",
+      "minecraft:polished_blackstone_bricks",
+      "polished blackstone bricks from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_bricks_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_bricks_from_polished_blackstone_stonecutting",
+    "title": "윤나는 흑암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_bricks_from_polished_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 벽돌 (minecraft:polished_blackstone_bricks) 1개. 입력 재료: 윤나는 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 벽돌",
+      "Polished Blackstone Bricks",
+      "minecraft:polished_blackstone_bricks",
+      "polished blackstone bricks from polished blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_bricks_from_polished_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_button",
+    "title": "윤나는 흑암 버튼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_button. 유형: 순서 없는 제작. 결과: 윤나는 흑암 버튼 (minecraft:polished_blackstone_button) 1개. 재료(배치 순서 무관): 윤나는 흑암 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 버튼",
+      "Polished Blackstone Button",
+      "minecraft:polished_blackstone_button",
+      "polished blackstone button"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_button.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_from_blackstone_stonecutting",
+    "title": "윤나는 흑암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 (minecraft:polished_blackstone) 1개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암",
+      "Polished Blackstone",
+      "minecraft:polished_blackstone",
+      "polished blackstone from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_pressure_plate",
+    "title": "윤나는 흑암 압력판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_pressure_plate. 유형: 패턴 제작. 결과: 윤나는 흑암 압력판 (minecraft:polished_blackstone_pressure_plate) 1개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=윤나는 흑암 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 압력판",
+      "Polished Blackstone Pressure Plate",
+      "minecraft:polished_blackstone_pressure_plate",
+      "polished blackstone pressure plate"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_pressure_plate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_slab",
+    "title": "윤나는 흑암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_slab. 유형: 패턴 제작. 결과: 윤나는 흑암 반 블록 (minecraft:polished_blackstone_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=윤나는 흑암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 반 블록",
+      "Polished Blackstone Slab",
+      "minecraft:polished_blackstone_slab",
+      "polished blackstone slab"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_slab_from_blackstone_stonecutting",
+    "title": "윤나는 흑암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_slab_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 반 블록 (minecraft:polished_blackstone_slab) 2개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 반 블록",
+      "Polished Blackstone Slab",
+      "minecraft:polished_blackstone_slab",
+      "polished blackstone slab from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_slab_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_slab_from_polished_blackstone_stonecutting",
+    "title": "윤나는 흑암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_slab_from_polished_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 반 블록 (minecraft:polished_blackstone_slab) 2개. 입력 재료: 윤나는 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 반 블록",
+      "Polished Blackstone Slab",
+      "minecraft:polished_blackstone_slab",
+      "polished blackstone slab from polished blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_slab_from_polished_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_stairs",
+    "title": "윤나는 흑암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_stairs. 유형: 패턴 제작. 결과: 윤나는 흑암 계단 (minecraft:polished_blackstone_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=윤나는 흑암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 계단",
+      "Polished Blackstone Stairs",
+      "minecraft:polished_blackstone_stairs",
+      "polished blackstone stairs"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_stairs_from_blackstone_stonecutting",
+    "title": "윤나는 흑암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_stairs_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 계단 (minecraft:polished_blackstone_stairs) 1개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 계단",
+      "Polished Blackstone Stairs",
+      "minecraft:polished_blackstone_stairs",
+      "polished blackstone stairs from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_stairs_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_stairs_from_polished_blackstone_stonecutting",
+    "title": "윤나는 흑암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_stairs_from_polished_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 계단 (minecraft:polished_blackstone_stairs) 1개. 입력 재료: 윤나는 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 계단",
+      "Polished Blackstone Stairs",
+      "minecraft:polished_blackstone_stairs",
+      "polished blackstone stairs from polished blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_stairs_from_polished_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_wall",
+    "title": "윤나는 흑암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_wall. 유형: 패턴 제작. 결과: 윤나는 흑암 담장 (minecraft:polished_blackstone_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=윤나는 흑암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 담장",
+      "Polished Blackstone Wall",
+      "minecraft:polished_blackstone_wall",
+      "polished blackstone wall"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_wall_from_blackstone_stonecutting",
+    "title": "윤나는 흑암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_wall_from_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 담장 (minecraft:polished_blackstone_wall) 1개. 입력 재료: 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 담장",
+      "Polished Blackstone Wall",
+      "minecraft:polished_blackstone_wall",
+      "polished blackstone wall from blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_wall_from_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_blackstone_wall_from_polished_blackstone_stonecutting",
+    "title": "윤나는 흑암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_blackstone_wall_from_polished_blackstone_stonecutting. 유형: 석재 절단기. 결과: 윤나는 흑암 담장 (minecraft:polished_blackstone_wall) 1개. 입력 재료: 윤나는 흑암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 흑암 담장",
+      "Polished Blackstone Wall",
+      "minecraft:polished_blackstone_wall",
+      "polished blackstone wall from polished blackstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_blackstone_wall_from_polished_blackstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate",
+    "title": "윤나는 심층암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate. 유형: 패턴 제작. 결과: 윤나는 심층암 (minecraft:polished_deepslate) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=심층암 조약돌 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암",
+      "Polished Deepslate",
+      "minecraft:polished_deepslate",
+      "polished deepslate"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_from_cobbled_deepslate_stonecutting",
+    "title": "윤나는 심층암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 윤나는 심층암 (minecraft:polished_deepslate) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암",
+      "Polished Deepslate",
+      "minecraft:polished_deepslate",
+      "polished deepslate from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_slab",
+    "title": "윤나는 심층암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_slab. 유형: 패턴 제작. 결과: 윤나는 심층암 반 블록 (minecraft:polished_deepslate_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=윤나는 심층암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 반 블록",
+      "Polished Deepslate Slab",
+      "minecraft:polished_deepslate_slab",
+      "polished deepslate slab"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_slab_from_cobbled_deepslate_stonecutting",
+    "title": "윤나는 심층암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_slab_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 윤나는 심층암 반 블록 (minecraft:polished_deepslate_slab) 2개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 반 블록",
+      "Polished Deepslate Slab",
+      "minecraft:polished_deepslate_slab",
+      "polished deepslate slab from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_slab_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_slab_from_polished_deepslate_stonecutting",
+    "title": "윤나는 심층암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_slab_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 윤나는 심층암 반 블록 (minecraft:polished_deepslate_slab) 2개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 반 블록",
+      "Polished Deepslate Slab",
+      "minecraft:polished_deepslate_slab",
+      "polished deepslate slab from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_slab_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_stairs",
+    "title": "윤나는 심층암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_stairs. 유형: 패턴 제작. 결과: 윤나는 심층암 계단 (minecraft:polished_deepslate_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=윤나는 심층암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 계단",
+      "Polished Deepslate Stairs",
+      "minecraft:polished_deepslate_stairs",
+      "polished deepslate stairs"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_stairs_from_cobbled_deepslate_stonecutting",
+    "title": "윤나는 심층암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_stairs_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 윤나는 심층암 계단 (minecraft:polished_deepslate_stairs) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 계단",
+      "Polished Deepslate Stairs",
+      "minecraft:polished_deepslate_stairs",
+      "polished deepslate stairs from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_stairs_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_stairs_from_polished_deepslate_stonecutting",
+    "title": "윤나는 심층암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_stairs_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 윤나는 심층암 계단 (minecraft:polished_deepslate_stairs) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 계단",
+      "Polished Deepslate Stairs",
+      "minecraft:polished_deepslate_stairs",
+      "polished deepslate stairs from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_stairs_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_wall",
+    "title": "윤나는 심층암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_wall. 유형: 패턴 제작. 결과: 윤나는 심층암 담장 (minecraft:polished_deepslate_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=윤나는 심층암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 담장",
+      "Polished Deepslate Wall",
+      "minecraft:polished_deepslate_wall",
+      "polished deepslate wall"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_wall_from_cobbled_deepslate_stonecutting",
+    "title": "윤나는 심층암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_wall_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 윤나는 심층암 담장 (minecraft:polished_deepslate_wall) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 담장",
+      "Polished Deepslate Wall",
+      "minecraft:polished_deepslate_wall",
+      "polished deepslate wall from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_wall_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_deepslate_wall_from_polished_deepslate_stonecutting",
+    "title": "윤나는 심층암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_deepslate_wall_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 윤나는 심층암 담장 (minecraft:polished_deepslate_wall) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 심층암 담장",
+      "Polished Deepslate Wall",
+      "minecraft:polished_deepslate_wall",
+      "polished deepslate wall from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_deepslate_wall_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite",
+    "title": "윤나는 섬록암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite. 유형: 패턴 제작. 결과: 윤나는 섬록암 (minecraft:polished_diorite) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=섬록암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암",
+      "Polished Diorite",
+      "minecraft:polished_diorite",
+      "polished diorite"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite_from_diorite_stonecutting",
+    "title": "윤나는 섬록암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite_from_diorite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 섬록암 (minecraft:polished_diorite) 1개. 입력 재료: 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암",
+      "Polished Diorite",
+      "minecraft:polished_diorite",
+      "polished diorite from diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite_from_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite_slab",
+    "title": "윤나는 섬록암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite_slab. 유형: 패턴 제작. 결과: 윤나는 섬록암 반 블록 (minecraft:polished_diorite_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=윤나는 섬록암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암 반 블록",
+      "Polished Diorite Slab",
+      "minecraft:polished_diorite_slab",
+      "polished diorite slab"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite_slab_from_diorite_stonecutting",
+    "title": "윤나는 섬록암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite_slab_from_diorite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 섬록암 반 블록 (minecraft:polished_diorite_slab) 2개. 입력 재료: 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암 반 블록",
+      "Polished Diorite Slab",
+      "minecraft:polished_diorite_slab",
+      "polished diorite slab from diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite_slab_from_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite_slab_from_polished_diorite_stonecutting",
+    "title": "윤나는 섬록암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite_slab_from_polished_diorite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 섬록암 반 블록 (minecraft:polished_diorite_slab) 2개. 입력 재료: 윤나는 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암 반 블록",
+      "Polished Diorite Slab",
+      "minecraft:polished_diorite_slab",
+      "polished diorite slab from polished diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite_slab_from_polished_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite_stairs",
+    "title": "윤나는 섬록암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite_stairs. 유형: 패턴 제작. 결과: 윤나는 섬록암 계단 (minecraft:polished_diorite_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=윤나는 섬록암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암 계단",
+      "Polished Diorite Stairs",
+      "minecraft:polished_diorite_stairs",
+      "polished diorite stairs"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite_stairs_from_diorite_stonecutting",
+    "title": "윤나는 섬록암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite_stairs_from_diorite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 섬록암 계단 (minecraft:polished_diorite_stairs) 1개. 입력 재료: 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암 계단",
+      "Polished Diorite Stairs",
+      "minecraft:polished_diorite_stairs",
+      "polished diorite stairs from diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite_stairs_from_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_diorite_stairs_from_polished_diorite_stonecutting",
+    "title": "윤나는 섬록암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_diorite_stairs_from_polished_diorite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 섬록암 계단 (minecraft:polished_diorite_stairs) 1개. 입력 재료: 윤나는 섬록암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 섬록암 계단",
+      "Polished Diorite Stairs",
+      "minecraft:polished_diorite_stairs",
+      "polished diorite stairs from polished diorite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_diorite_stairs_from_polished_diorite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite",
+    "title": "윤나는 화강암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite. 유형: 패턴 제작. 결과: 윤나는 화강암 (minecraft:polished_granite) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=화강암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암",
+      "Polished Granite",
+      "minecraft:polished_granite",
+      "polished granite"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite_from_granite_stonecutting",
+    "title": "윤나는 화강암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite_from_granite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 화강암 (minecraft:polished_granite) 1개. 입력 재료: 화강암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암",
+      "Polished Granite",
+      "minecraft:polished_granite",
+      "polished granite from granite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite_from_granite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite_slab",
+    "title": "윤나는 화강암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite_slab. 유형: 패턴 제작. 결과: 윤나는 화강암 반 블록 (minecraft:polished_granite_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=윤나는 화강암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암 반 블록",
+      "Polished Granite Slab",
+      "minecraft:polished_granite_slab",
+      "polished granite slab"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite_slab_from_granite_stonecutting",
+    "title": "윤나는 화강암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite_slab_from_granite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 화강암 반 블록 (minecraft:polished_granite_slab) 2개. 입력 재료: 화강암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암 반 블록",
+      "Polished Granite Slab",
+      "minecraft:polished_granite_slab",
+      "polished granite slab from granite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite_slab_from_granite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite_slab_from_polished_granite_stonecutting",
+    "title": "윤나는 화강암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite_slab_from_polished_granite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 화강암 반 블록 (minecraft:polished_granite_slab) 2개. 입력 재료: 윤나는 화강암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암 반 블록",
+      "Polished Granite Slab",
+      "minecraft:polished_granite_slab",
+      "polished granite slab from polished granite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite_slab_from_polished_granite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite_stairs",
+    "title": "윤나는 화강암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite_stairs. 유형: 패턴 제작. 결과: 윤나는 화강암 계단 (minecraft:polished_granite_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=윤나는 화강암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암 계단",
+      "Polished Granite Stairs",
+      "minecraft:polished_granite_stairs",
+      "polished granite stairs"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite_stairs_from_granite_stonecutting",
+    "title": "윤나는 화강암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite_stairs_from_granite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 화강암 계단 (minecraft:polished_granite_stairs) 1개. 입력 재료: 화강암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암 계단",
+      "Polished Granite Stairs",
+      "minecraft:polished_granite_stairs",
+      "polished granite stairs from granite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite_stairs_from_granite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_granite_stairs_from_polished_granite_stonecutting",
+    "title": "윤나는 화강암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_granite_stairs_from_polished_granite_stonecutting. 유형: 석재 절단기. 결과: 윤나는 화강암 계단 (minecraft:polished_granite_stairs) 1개. 입력 재료: 윤나는 화강암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 화강암 계단",
+      "Polished Granite Stairs",
+      "minecraft:polished_granite_stairs",
+      "polished granite stairs from polished granite stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_granite_stairs_from_polished_granite_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff",
+    "title": "윤나는 응회암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff. 유형: 패턴 제작. 결과: 윤나는 응회암 (minecraft:polished_tuff) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=응회암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암",
+      "Polished Tuff",
+      "minecraft:polished_tuff",
+      "polished tuff"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_from_tuff_stonecutting",
+    "title": "윤나는 응회암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_from_tuff_stonecutting. 유형: 석재 절단기. 결과: 윤나는 응회암 (minecraft:polished_tuff) 1개. 입력 재료: 응회암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암",
+      "Polished Tuff",
+      "minecraft:polished_tuff",
+      "polished tuff from tuff stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_from_tuff_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_slab",
+    "title": "윤나는 응회암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_slab. 유형: 패턴 제작. 결과: 윤나는 응회암 반 블록 (minecraft:polished_tuff_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=윤나는 응회암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 반 블록",
+      "Polished Tuff Slab",
+      "minecraft:polished_tuff_slab",
+      "polished tuff slab"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_slab_from_polished_tuff_stonecutting",
+    "title": "윤나는 응회암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_slab_from_polished_tuff_stonecutting. 유형: 석재 절단기. 결과: 윤나는 응회암 반 블록 (minecraft:polished_tuff_slab) 2개. 입력 재료: 윤나는 응회암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 반 블록",
+      "Polished Tuff Slab",
+      "minecraft:polished_tuff_slab",
+      "polished tuff slab from polished tuff stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_slab_from_polished_tuff_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_slab_from_tuff_stonecutting",
+    "title": "윤나는 응회암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_slab_from_tuff_stonecutting. 유형: 석재 절단기. 결과: 윤나는 응회암 반 블록 (minecraft:polished_tuff_slab) 2개. 입력 재료: 응회암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 반 블록",
+      "Polished Tuff Slab",
+      "minecraft:polished_tuff_slab",
+      "polished tuff slab from tuff stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_slab_from_tuff_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_stairs",
+    "title": "윤나는 응회암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_stairs. 유형: 패턴 제작. 결과: 윤나는 응회암 계단 (minecraft:polished_tuff_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=윤나는 응회암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 계단",
+      "Polished Tuff Stairs",
+      "minecraft:polished_tuff_stairs",
+      "polished tuff stairs"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_stairs_from_polished_tuff_stonecutting",
+    "title": "윤나는 응회암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_stairs_from_polished_tuff_stonecutting. 유형: 석재 절단기. 결과: 윤나는 응회암 계단 (minecraft:polished_tuff_stairs) 1개. 입력 재료: 윤나는 응회암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 계단",
+      "Polished Tuff Stairs",
+      "minecraft:polished_tuff_stairs",
+      "polished tuff stairs from polished tuff stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_stairs_from_polished_tuff_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_stairs_from_tuff_stonecutting",
+    "title": "윤나는 응회암 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_stairs_from_tuff_stonecutting. 유형: 석재 절단기. 결과: 윤나는 응회암 계단 (minecraft:polished_tuff_stairs) 1개. 입력 재료: 응회암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 계단",
+      "Polished Tuff Stairs",
+      "minecraft:polished_tuff_stairs",
+      "polished tuff stairs from tuff stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_stairs_from_tuff_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_wall",
+    "title": "윤나는 응회암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_wall. 유형: 패턴 제작. 결과: 윤나는 응회암 담장 (minecraft:polished_tuff_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=윤나는 응회암 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 담장",
+      "Polished Tuff Wall",
+      "minecraft:polished_tuff_wall",
+      "polished tuff wall"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_wall_from_polished_tuff_stonecutting",
+    "title": "윤나는 응회암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_wall_from_polished_tuff_stonecutting. 유형: 석재 절단기. 결과: 윤나는 응회암 담장 (minecraft:polished_tuff_wall) 1개. 입력 재료: 윤나는 응회암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 담장",
+      "Polished Tuff Wall",
+      "minecraft:polished_tuff_wall",
+      "polished tuff wall from polished tuff stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_wall_from_polished_tuff_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_polished_tuff_wall_from_tuff_stonecutting",
+    "title": "윤나는 응회암 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 polished_tuff_wall_from_tuff_stonecutting. 유형: 석재 절단기. 결과: 윤나는 응회암 담장 (minecraft:polished_tuff_wall) 1개. 입력 재료: 응회암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "윤나는 응회암 담장",
+      "Polished Tuff Wall",
+      "minecraft:polished_tuff_wall",
+      "polished tuff wall from tuff stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/polished_tuff_wall_from_tuff_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_popped_chorus_fruit",
+    "title": "튀긴 후렴과",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 popped_chorus_fruit. 유형: 화로. 결과: 튀긴 후렴과 (minecraft:popped_chorus_fruit) 1개. 입력 재료: 후렴과. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "튀긴 후렴과",
+      "Popped Chorus Fruit",
+      "minecraft:popped_chorus_fruit",
+      "popped chorus fruit"
+    ],
+    "resource": "data/minecraft/recipe/popped_chorus_fruit.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_powered_rail",
+    "title": "동력 레일",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 powered_rail. 유형: 패턴 제작. 결과: 동력 레일 (minecraft:powered_rail) 6개. 패턴(위에서 아래, ·는 빈 칸): X·X / X#X / XRX. 기호별 재료: X=금 주괴 6개; #=막대기 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "동력 레일",
+      "Powered Rail",
+      "minecraft:powered_rail",
+      "powered rail"
+    ],
+    "resource": "data/minecraft/recipe/powered_rail.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_prismarine",
+    "title": "프리즈머린",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 prismarine. 유형: 패턴 제작. 결과: 프리즈머린 (minecraft:prismarine) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=프리즈머린 조각 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "프리즈머린",
+      "Prismarine",
+      "minecraft:prismarine",
+      "prismarine"
+    ],
+    "resource": "data/minecraft/recipe/prismarine.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_prismarine_brick_slab",
+    "title": "프리즈머린 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 prismarine_brick_slab. 유형: 패턴 제작. 결과: 프리즈머린 벽돌 반 블록 (minecraft:prismarine_brick_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=프리즈머린 벽돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "프리즈머린 벽돌 반 블록",
+      "Prismarine Brick Slab",
+      "minecraft:prismarine_brick_slab",
+      "prismarine brick slab"
+    ],
+    "resource": "data/minecraft/recipe/prismarine_brick_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_prismarine_brick_slab_from_prismarine_stonecutting",
+    "title": "프리즈머린 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 prismarine_brick_slab_from_prismarine_stonecutting. 유형: 석재 절단기. 결과: 프리즈머린 벽돌 반 블록 (minecraft:prismarine_brick_slab) 2개. 입력 재료: 프리즈머린 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "프리즈머린 벽돌 반 블록",
+      "Prismarine Brick Slab",
+      "minecraft:prismarine_brick_slab",
+      "prismarine brick slab from prismarine stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/prismarine_brick_slab_from_prismarine_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_prismarine_brick_stairs",
+    "title": "프리즈머린 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 prismarine_brick_stairs. 유형: 패턴 제작. 결과: 프리즈머린 벽돌 계단 (minecraft:prismarine_brick_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=프리즈머린 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "프리즈머린 벽돌 계단",
+      "Prismarine Brick Stairs",
+      "minecraft:prismarine_brick_stairs",
+      "prismarine brick stairs"
+    ],
+    "resource": "data/minecraft/recipe/prismarine_brick_stairs.json",
+    "result_kind": "fixed"
+  }
+]

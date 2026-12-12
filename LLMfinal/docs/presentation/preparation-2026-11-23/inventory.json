@@ -1,0 +1,395 @@
+{
+  "prepared_on": "2026-11-23",
+  "source_revision": "91d47d8d835ee3212a07b435db3edc14a2f39939",
+  "source_state": "Current working tree, including pre-existing uncommitted implementation and evidence. HEAD alone does not reproduce this snapshot.",
+  "runtime_changes_by_this_task": false,
+  "scope": "Presentation reference materials, not a rebuilt installer, a slide deck, or a new game capture.",
+  "counts": {
+    "documents": 5394,
+    "general_summaries": 286,
+    "project_documents": 16,
+    "wiki_summaries": 265,
+    "recipe_entries": 1461,
+    "game_condition_entries": 3647,
+    "other_game_summaries": 5,
+    "raw_wiki_articles": 515,
+    "raw_wiki_characters": 9007417,
+    "question_bank": 120,
+    "questions_used": 90
+  },
+  "grader": "Claude AI evaluation; not human review",
+  "round_summaries": {
+    "r1-2026-11-21": {
+      "cited": {
+        "wrong": 5,
+        "no_answer": 9,
+        "correct": 8,
+        "partial": 6,
+        "evasive": 2
+      },
+      "free": {
+        "wrong": 11,
+        "no_answer": 9,
+        "partial": 3,
+        "correct": 7
+      },
+      "citedV2": {
+        "wrong": 7,
+        "no_answer": 9,
+        "correct": 9,
+        "partial": 4,
+        "evasive": 1
+      }
+    },
+    "r2-2026-11-21": {
+      "none": {
+        "partial": 7,
+        "evasive": 7,
+        "correct": 9,
+        "no_answer": 7
+      },
+      "cited": {
+        "wrong": 6,
+        "evasive": 3,
+        "correct": 12,
+        "partial": 2,
+        "no_answer": 7
+      },
+      "cited_rewrite": {
+        "wrong": 6,
+        "evasive": 2,
+        "correct": 12,
+        "partial": 3,
+        "no_answer": 7
+      }
+    },
+    "r3-2026-11-21": {
+      "cited_guide": {
+        "no_answer": 7,
+        "wrong": 9,
+        "correct": 9,
+        "evasive": 1,
+        "partial": 4
+      },
+      "none": {
+        "no_answer": 7,
+        "correct": 11,
+        "evasive": 8,
+        "partial": 4
+      }
+    }
+  },
+  "round_statuses": [
+    {
+      "id": "r1-2026-11-21",
+      "status": "measured",
+      "questions": 30
+    },
+    {
+      "id": "r2-2026-11-21",
+      "status": "measured",
+      "questions": 30
+    },
+    {
+      "id": "r3-2026-11-21",
+      "status": "consumed",
+      "questions": 30
+    }
+  ],
+  "copies": [
+    {
+      "source": "docs/presentation/evidence/8b-native-goal-interpretation.png",
+      "copy": "assets/8b-native-goal-interpretation.png",
+      "source_sha256": "4f73ca5bc4b42ec0ba1b270074d686bca139f761ac411f26117a961c5696e800",
+      "copy_sha256": "4f73ca5bc4b42ec0ba1b270074d686bca139f761ac411f26117a961c5696e800",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/8b-native-not-mismatch.png",
+      "copy": "assets/8b-native-not-mismatch.png",
+      "source_sha256": "7d4d54e170e0ff2637b7d3b30f5a3d53c8d76ec6992aeaacda324af3ddf991d3",
+      "copy_sha256": "7d4d54e170e0ff2637b7d3b30f5a3d53c8d76ec6992aeaacda324af3ddf991d3",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/8b-native-not-repaired.png",
+      "copy": "assets/8b-native-not-repaired.png",
+      "source_sha256": "8e48f2325636e2d163629d2d0c56675b0b7c20a36d289de4473f4c26db53a865",
+      "copy_sha256": "8e48f2325636e2d163629d2d0c56675b0b7c20a36d289de4473f4c26db53a865",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/repeater-reversed.png",
+      "copy": "assets/repeater-reversed.png",
+      "source_sha256": "0e38f209576ab04861fd7c1c6016727d4ed53ea56a0761523131b06c6d921530",
+      "copy_sha256": "0e38f209576ab04861fd7c1c6016727d4ed53ea56a0761523131b06c6d921530",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/wire-missing.png",
+      "copy": "assets/wire-missing.png",
+      "source_sha256": "df9ecb9323a9862dbdd5c65135115776eb15b1d9be6c082f3da7bbc8d04692fb",
+      "copy_sha256": "df9ecb9323a9862dbdd5c65135115776eb15b1d9be6c082f3da7bbc8d04692fb",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/wire-repaired.png",
+      "copy": "assets/wire-repaired.png",
+      "source_sha256": "fd968261e76d0af54dabb7df18df4e9e0c6b30e22233b90dbfb56145bbbcc1f5",
+      "copy_sha256": "fd968261e76d0af54dabb7df18df4e9e0c6b30e22233b90dbfb56145bbbcc1f5",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-not-mismatch.png",
+      "copy": "assets/redstone-not-mismatch.png",
+      "source_sha256": "59f97a677a6c59fd05e4f4c07d1e7eb5362fa933ccefe2f2d9aaca2a90da03ea",
+      "copy_sha256": "59f97a677a6c59fd05e4f4c07d1e7eb5362fa933ccefe2f2d9aaca2a90da03ea",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-not-repaired.png",
+      "copy": "assets/redstone-not-repaired.png",
+      "source_sha256": "2472f43fbc3f92fffa8e3cef7ea3186271d9c44d9d4a11787046789fe44d4b3b",
+      "copy_sha256": "2472f43fbc3f92fffa8e3cef7ea3186271d9c44d9d4a11787046789fe44d4b3b",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r1-2026-11-21/claude-grades.json",
+      "copy": "evidence/rounds/r1-2026-11-21/claude-grades.json",
+      "source_sha256": "7b8a0ae223d5bfc090288a81a8c43ec7aebac88471d44c8c74eff651bbb3817e",
+      "copy_sha256": "8f363db54e0bdf9d3bd9770df792f10d9dd4777003337a65e3c835e82a5fe0e2",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r1-2026-11-21/free-t0.json",
+      "copy": "evidence/rounds/r1-2026-11-21/free-t0.json",
+      "source_sha256": "06b4785fe4fd2c430c77d7ddbb856ff0a1fbd91fb7f2689396deba00ec695768",
+      "copy_sha256": "26daae90b72c63f592bd7842754acb83839755b94828a0e8e364a6bfc7bac1e1",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r1-2026-11-21/cited-t0.json",
+      "copy": "evidence/rounds/r1-2026-11-21/cited-t0.json",
+      "source_sha256": "978da3c243a75c491ad4ad863eb2ef1be61a669565b0ffa0fd659925f01c9dcc",
+      "copy_sha256": "16e536358115c35a535bbfe3b9e20f847edfd408d04d851dfa932744ba49971f",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r1-2026-11-21/cited-t0-v2.json",
+      "copy": "evidence/rounds/r1-2026-11-21/cited-t0-v2.json",
+      "source_sha256": "112b7bb3c7335bf14b97db3ac40d0ec67cdb7a8285e9f15040ed1f166b0fe74a",
+      "copy_sha256": "c7ee81829b86eb97d5cc4fdf4d75ae0909660f8b3a224c6f1dd04e86a31c8cfa",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r1-2026-11-21/cited-t07-x3.json",
+      "copy": "evidence/rounds/r1-2026-11-21/cited-t07-x3.json",
+      "source_sha256": "9a24fd5adb683fe6fbbb1bdbf68f30c73be2e19c4eb87b2cc2d34d6ece07f697",
+      "copy_sha256": "082b57da2e68c79060c0e414543b3b7d569d451d9a3b78d404c30a07724a83ff",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r1-2026-11-21/report.txt",
+      "copy": "evidence/rounds/r1-2026-11-21/report.txt",
+      "source_sha256": "d0c1e8ea53fa510b139c35a6d10fc73d95ccac1b0571da56444355fe3ff59f89",
+      "copy_sha256": "d0c1e8ea53fa510b139c35a6d10fc73d95ccac1b0571da56444355fe3ff59f89",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r2-2026-11-21/claude-grades.json",
+      "copy": "evidence/rounds/r2-2026-11-21/claude-grades.json",
+      "source_sha256": "3f0c1bee78574013968c770a0384f2708f8eab9cfcf9a33748c333c68736af0d",
+      "copy_sha256": "104eee48d2a5ebb362888f54245eaee260afb398736b157fbf2632403ae5fea4",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r2-2026-11-21/none.json",
+      "copy": "evidence/rounds/r2-2026-11-21/none.json",
+      "source_sha256": "6bff6b7b1fb77f6164c258ef5d48d7bbc5a077c79694e08cbcd141c2be286c34",
+      "copy_sha256": "f50e43aa602dc7c5d0e0bff14ce7a764ab1b6f133c623d8227fab66c76281b58",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r2-2026-11-21/cited.json",
+      "copy": "evidence/rounds/r2-2026-11-21/cited.json",
+      "source_sha256": "dc46bfa859ce1215db20e5076adcd4fba0e9e70cf2165cb67ec8b67db8629a8e",
+      "copy_sha256": "17fdfd1f92372402947c5d5a40818215b4ce5667109d8d4d63f1d9a3370921ce",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r2-2026-11-21/cited-rewrite.json",
+      "copy": "evidence/rounds/r2-2026-11-21/cited-rewrite.json",
+      "source_sha256": "d9560bdb4b7cf2c0aef0a93a261bb4081c4d106e784a5c996c02bd4e73cfd91a",
+      "copy_sha256": "86c4b867c02279e3e8c03c30255d75006fb3bc6ba15015997fe32a6c52726654",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r2-2026-11-21/report.txt",
+      "copy": "evidence/rounds/r2-2026-11-21/report.txt",
+      "source_sha256": "d1a52983f9b8ba7db6179d98ad5cfeca1500ac5c93de97c1901ded7fb6a0954f",
+      "copy_sha256": "d1a52983f9b8ba7db6179d98ad5cfeca1500ac5c93de97c1901ded7fb6a0954f",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r3-2026-11-21/claude-grades.json",
+      "copy": "evidence/rounds/r3-2026-11-21/claude-grades.json",
+      "source_sha256": "def932bb21dfa9d39c0c09bf3381f80b0e970d6998f631fbae1ffc7ff7cc34ce",
+      "copy_sha256": "c52b739b9c4c4c9ba99a3b3b080422838e6700fdbd21181ed788f644e244539f",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r3-2026-11-21/none.json",
+      "copy": "evidence/rounds/r3-2026-11-21/none.json",
+      "source_sha256": "fd244f667b750db97b3df11d8155bb27969d213e2872c2491ec89ad96082aaaf",
+      "copy_sha256": "b8b650c80552a901adb62bd29d986f711a08341fde0b1e01b27df0b73a5c49eb",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r3-2026-11-21/cited.json",
+      "copy": "evidence/rounds/r3-2026-11-21/cited.json",
+      "source_sha256": "a71ce42f583a1fb4058356cb1d7e17b11ed5adfd9f72df95c445e0571d28688f",
+      "copy_sha256": "15cad2bdef9d5392c438b1ed9b280ac6bc8caf4596fc7f3d38cd2aaa9d90ccdc",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/rounds/r3-2026-11-21/report.txt",
+      "copy": "evidence/rounds/r3-2026-11-21/report.txt",
+      "source_sha256": "d7e38ec490adfc6683b860729d8a272dc45abe8c4e734e7d8e81b2237c3cd606",
+      "copy_sha256": "d7e38ec490adfc6683b860729d8a272dc45abe8c4e734e7d8e81b2237c3cd606",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/8b-final.json",
+      "copy": "evidence/model-comparison/8b-final.json",
+      "source_sha256": "66777d84f80e0c85ca60b4eb09ee6ef3cf7e533bb40828cd6e6f703d2a9379bb",
+      "copy_sha256": "70be47cba2dee5b4f1ea2407d66f5870a0c1776ba615cac3c78b4fbf819aed1e",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/8b-recheck.json",
+      "copy": "evidence/model-comparison/8b-recheck.json",
+      "source_sha256": "318bb17a0d3ed5a6610a3d992f01174ae82b58f0b3ea7296a64ecdb288bc90ee",
+      "copy_sha256": "015715bb77f76186378acfc41c5acfdb6e34700f82f22a13a996aa2820b7cebb",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/qwen35-9b-profile-run-1.json",
+      "copy": "evidence/model-comparison/qwen35-9b-profile-run-1.json",
+      "source_sha256": "695d9182294d6186de11c0652445837fa1863ce48c8792b22f494cba5aea017d",
+      "copy_sha256": "ab5c1881249a080ae0e9762c7171bb39daf8d49d2e9302c581606d63b7014fbc",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/qwen35-9b-profile-run-2.json",
+      "copy": "evidence/model-comparison/qwen35-9b-profile-run-2.json",
+      "source_sha256": "d328fde4fcda9740f60a9a48985fa81fec8dc02e44bd20f25b95ba63c9535911",
+      "copy_sha256": "fc1096be5394d16ba19a385698c4baf2c5fb91756cc1949eb46bb6b30717dc18",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/4b-run-1.json",
+      "copy": "evidence/model-comparison/4b-run-1.json",
+      "source_sha256": "198eb962d099528dca0471b0fef88e8938c8391de9223e1c72db6b8500e792cf",
+      "copy_sha256": "fc6038fc6d53d52659c05cdb75426207edce6ab6795cd4c4ee455bb9b215c177",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/manual-grades.json",
+      "copy": "evidence/model-comparison/manual-grades.json",
+      "source_sha256": "bdd327e12b017e66e1cdd3baf7ad001ae03166ffc4972f081486b2b2bb258ff1",
+      "copy_sha256": "3f710f76ec148ac9060515079483e86ec50c525ce1a109cd9ac0a0a2168370ac",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/manual-grades-8b-final.json",
+      "copy": "evidence/model-comparison/manual-grades-8b-final.json",
+      "source_sha256": "f69d006f15ea6e88e83094797080aea635389f8949c75c8da3ab6d7d476a2183",
+      "copy_sha256": "5f2dbd7c8024c26f07e255ab86f9d1d445b4ec1be8dd30f4e2526a2b355f0241",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/manual-grades-8b-recheck.json",
+      "copy": "evidence/model-comparison/manual-grades-8b-recheck.json",
+      "source_sha256": "7237c63156ac042d6d182c07b66e4228b9aaca3abd2338311369cb978449e060",
+      "copy_sha256": "38556424d5f837a7032548d16428bb735dc0a580e7add1c1fc479e321e9dbac1",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/knowledge/evidence/performance-2026-11-20/manual-grades-qwen35-9b-profile.json",
+      "copy": "evidence/model-comparison/manual-grades-qwen35-9b-profile.json",
+      "source_sha256": "48c91fd3baa0b672a48784d7a45dc12e6649acc2a8f341055abd97771bee6f8f",
+      "copy_sha256": "f8b80e3b82ffcb3bbb203a18b7fbaf736da3771d2c75014ef2ee524e62c3ca3f",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/presentation/evidence/4b-structured-failure.json",
+      "copy": "evidence/model-comparison/4b-structured-failure.json",
+      "source_sha256": "9b4550c16af7d9ed42aadf01c33e54e2dc6911a7de979bd944e092bbf41a8af9",
+      "copy_sha256": "2f446cc3071bbde0b94b521fe9e594fbff91d65d9e19acd2901728b2a729c938",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/repeater-reversed-request.json",
+      "copy": "evidence/redstone/repeater-reversed-request.json",
+      "source_sha256": "eb710a999290c67aaf51f71623c211401fe1f2b6c10c3899a5bac09932049081",
+      "copy_sha256": "5886079a08a1e3fe150bf5d6f2ea0e6834826aad0052dcf8edb6c3bb4f30ecbc",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/repeater-reversed-answer.txt",
+      "copy": "evidence/redstone/repeater-reversed-answer.txt",
+      "source_sha256": "8849bc48840919f31eb2f2ceba1991ffdc640716592780ee8a9c60185d5bd130",
+      "copy_sha256": "8849bc48840919f31eb2f2ceba1991ffdc640716592780ee8a9c60185d5bd130",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/repeater-repaired-request.json",
+      "copy": "evidence/redstone/repeater-repaired-request.json",
+      "source_sha256": "21a6c18b6af7bd38c4b6b24dbdada9b8e67e2f5a3be26cf170d68888621353aa",
+      "copy_sha256": "f5c169289e60d41f9a25547c94202c6113fa87f712db91825ec0b68e82239d92",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/repeater-repaired-answer.txt",
+      "copy": "evidence/redstone/repeater-repaired-answer.txt",
+      "source_sha256": "27368f6f52ee83797fc20101417cde354ae5bd59db7f1faa687899afe7844903",
+      "copy_sha256": "27368f6f52ee83797fc20101417cde354ae5bd59db7f1faa687899afe7844903",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/wire-missing-request.json",
+      "copy": "evidence/redstone/wire-missing-request.json",
+      "source_sha256": "4398b54b32598f90ecd7f8e49af67440dd6c3d8726a237e23ca422fa6f4418e8",
+      "copy_sha256": "1af09b735f6f8a7238ee14c11ade056910d78a9bf512c7e458321d01cab5adbb",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/wire-missing-answer.txt",
+      "copy": "evidence/redstone/wire-missing-answer.txt",
+      "source_sha256": "8984412127af9a862aa25b4cca2f4cdb13f720cee3e83feaec969ac0f227b584",
+      "copy_sha256": "8984412127af9a862aa25b4cca2f4cdb13f720cee3e83feaec969ac0f227b584",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/wire-repaired-request.json",
+      "copy": "evidence/redstone/wire-repaired-request.json",
+      "source_sha256": "21a6c18b6af7bd38c4b6b24dbdada9b8e67e2f5a3be26cf170d68888621353aa",
+      "copy_sha256": "f5c169289e60d41f9a25547c94202c6113fa87f712db91825ec0b68e82239d92",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/wire-repaired-answer.txt",
+      "copy": "evidence/redstone/wire-repaired-answer.txt",
+      "source_sha256": "27368f6f52ee83797fc20101417cde354ae5bd59db7f1faa687899afe7844903",
+      "copy_sha256": "27368f6f52ee83797fc20101417cde354ae5bd59db7f1faa687899afe7844903",
+      "copy_note": "Source unchanged; text paths masked if present."
+    },
+    {
+      "source": "docs/presentation/evidence/redstone-faults-2026-11-18/development-failures.json",
+      "copy": "evidence/redstone/development-failures.json",
+      "source_sha256": "3ef562d228807626fec32e1d35898b18ccb6a924371754774feff058a94651f6",
+      "copy_sha256": "d9c51cf7f6c286308b8fae078419a6eda9f5e3b2e531ab9c01ed6233efc60cec",
+      "copy_note": "JSON formatting normalized; private local paths masked if present. Source unchanged."
+    }
+  ]
+}

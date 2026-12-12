@@ -1,0 +1,43 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "scope": "Actual model call after bounded active-effect observation guard; synthetic player state.",
+  "response": {
+    "responseVersion": 1,
+    "mode": "basic",
+    "cause": "context_summary",
+    "answer": "현재 체력 20/20, 허기 20/20입니다. 우유는 독 같은 해로운 효과뿐 아니라 이로운 상태 효과도 제거한다. 체력이나 허기를 회복하는 만능 치료제는 아니다. 용암·낙하·질식 같은 피해 원인은 별도로 피해야 한다. 현재 효과 목록을 관측하지 않았다면 어떤 효과가 걸렸다고 단정하지 않는다.",
+    "targets": [],
+    "suggestions": [],
+    "findings": [],
+    "sources": [
+      {
+        "id": "wiki_milk_effects",
+        "title": "우유와 상태 효과",
+        "edition": "java",
+        "minecraftVersion": "1.21.10",
+        "category": "basic",
+        "mechanic": "milk_effects",
+        "source": "https://minecraft.wiki/w/Milk_Bucket",
+        "verifiedOn": "2026-11-20",
+        "text": "우유는 독 같은 해로운 효과뿐 아니라 이로운 상태 효과도 제거한다. 체력이나 허기를 회복하는 만능 치료제는 아니다. 용암·낙하·질식 같은 피해 원인은 별도로 피해야 한다. 현재 효과 목록을 관측하지 않았다면 어떤 효과가 걸렸다고 단정하지 않는다.",
+        "score": 1.0,
+        "retrievalMethod": "lexical",
+        "license": "CC BY-NC-SA 3.0",
+        "attribution": "Minecraft Wiki contributors",
+        "revision": 3903441
+      }
+    ],
+    "llmStatus": "unavailable",
+    "limitations": [
+      "질문 시점의 스냅샷만 분석합니다.",
+      "AI 설명의 형식·관측 근거 검사를 통과하지 못했습니다. 관측 결과와 규칙 안내를 표시합니다."
+    ],
+    "timings": {
+      "graphMs": 0.000600004568696022,
+      "rulesMs": 0.004199995601084083,
+      "retrievalMs": 57.45759999990696,
+      "llmMs": 4182.887200004188,
+      "backendTotalMs": 4240.45340000157
+    }
+  }
+}

@@ -1,0 +1,1914 @@
+[
+  {
+    "id": "game_recipe_crimson_stairs",
+    "title": "진홍빛 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_stairs. 유형: 패턴 제작. 결과: 진홍빛 계단 (minecraft:crimson_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=진홍빛 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 계단",
+      "Crimson Stairs",
+      "minecraft:crimson_stairs",
+      "crimson stairs"
+    ],
+    "resource": "data/minecraft/recipe/crimson_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crimson_trapdoor",
+    "title": "진홍빛 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crimson_trapdoor. 유형: 패턴 제작. 결과: 진홍빛 다락문 (minecraft:crimson_trapdoor) 2개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=진홍빛 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "진홍빛 다락문",
+      "Crimson Trapdoor",
+      "minecraft:crimson_trapdoor",
+      "crimson trapdoor"
+    ],
+    "resource": "data/minecraft/recipe/crimson_trapdoor.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_crossbow",
+    "title": "쇠뇌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 crossbow. 유형: 패턴 제작. 결과: 쇠뇌 (minecraft:crossbow) 1개. 패턴(위에서 아래, ·는 빈 칸): #&# / ~$~ / ·#·. 기호별 재료: #=막대기 3개; &=철 주괴 1개; ~=실 2개; $=철사 덫 갈고리 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "쇠뇌",
+      "Crossbow",
+      "minecraft:crossbow",
+      "crossbow"
+    ],
+    "resource": "data/minecraft/recipe/crossbow.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper",
+    "title": "깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper. 유형: 패턴 제작. 결과: 깎인 구리 (minecraft:cut_copper) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=구리 블록 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리",
+      "Cut Copper",
+      "minecraft:cut_copper",
+      "cut copper"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper_from_copper_block_stonecutting",
+    "title": "깎인 구리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper_from_copper_block_stonecutting. 유형: 석재 절단기. 결과: 깎인 구리 (minecraft:cut_copper) 4개. 입력 재료: 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리",
+      "Cut Copper",
+      "minecraft:cut_copper",
+      "cut copper from copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper_from_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper_slab",
+    "title": "깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper_slab. 유형: 패턴 제작. 결과: 깎인 구리 반 블록 (minecraft:cut_copper_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=깎인 구리 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리 반 블록",
+      "Cut Copper Slab",
+      "minecraft:cut_copper_slab",
+      "cut copper slab"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper_slab_from_copper_block_stonecutting",
+    "title": "깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper_slab_from_copper_block_stonecutting. 유형: 석재 절단기. 결과: 깎인 구리 반 블록 (minecraft:cut_copper_slab) 8개. 입력 재료: 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리 반 블록",
+      "Cut Copper Slab",
+      "minecraft:cut_copper_slab",
+      "cut copper slab from copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper_slab_from_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper_slab_from_cut_copper_stonecutting",
+    "title": "깎인 구리 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper_slab_from_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 깎인 구리 반 블록 (minecraft:cut_copper_slab) 2개. 입력 재료: 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리 반 블록",
+      "Cut Copper Slab",
+      "minecraft:cut_copper_slab",
+      "cut copper slab from cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper_slab_from_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper_stairs",
+    "title": "깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper_stairs. 유형: 패턴 제작. 결과: 깎인 구리 계단 (minecraft:cut_copper_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=깎인 구리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리 계단",
+      "Cut Copper Stairs",
+      "minecraft:cut_copper_stairs",
+      "cut copper stairs"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper_stairs_from_copper_block_stonecutting",
+    "title": "깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper_stairs_from_copper_block_stonecutting. 유형: 석재 절단기. 결과: 깎인 구리 계단 (minecraft:cut_copper_stairs) 4개. 입력 재료: 구리 블록. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리 계단",
+      "Cut Copper Stairs",
+      "minecraft:cut_copper_stairs",
+      "cut copper stairs from copper block stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper_stairs_from_copper_block_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_copper_stairs_from_cut_copper_stonecutting",
+    "title": "깎인 구리 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_copper_stairs_from_cut_copper_stonecutting. 유형: 석재 절단기. 결과: 깎인 구리 계단 (minecraft:cut_copper_stairs) 1개. 입력 재료: 깎인 구리. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 구리 계단",
+      "Cut Copper Stairs",
+      "minecraft:cut_copper_stairs",
+      "cut copper stairs from cut copper stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_copper_stairs_from_cut_copper_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_red_sandstone",
+    "title": "깎인 붉은 사암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_red_sandstone. 유형: 패턴 제작. 결과: 깎인 붉은 사암 (minecraft:cut_red_sandstone) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=붉은 사암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 붉은 사암",
+      "Cut Red Sandstone",
+      "minecraft:cut_red_sandstone",
+      "cut red sandstone"
+    ],
+    "resource": "data/minecraft/recipe/cut_red_sandstone.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_red_sandstone_from_red_sandstone_stonecutting",
+    "title": "깎인 붉은 사암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_red_sandstone_from_red_sandstone_stonecutting. 유형: 석재 절단기. 결과: 깎인 붉은 사암 (minecraft:cut_red_sandstone) 1개. 입력 재료: 붉은 사암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 붉은 사암",
+      "Cut Red Sandstone",
+      "minecraft:cut_red_sandstone",
+      "cut red sandstone from red sandstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_red_sandstone_from_red_sandstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_red_sandstone_slab",
+    "title": "깎인 붉은 사암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_red_sandstone_slab. 유형: 패턴 제작. 결과: 깎인 붉은 사암 반 블록 (minecraft:cut_red_sandstone_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=깎인 붉은 사암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 붉은 사암 반 블록",
+      "Cut Red Sandstone Slab",
+      "minecraft:cut_red_sandstone_slab",
+      "cut red sandstone slab"
+    ],
+    "resource": "data/minecraft/recipe/cut_red_sandstone_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_red_sandstone_slab_from_cut_red_sandstone_stonecutting",
+    "title": "깎인 붉은 사암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_red_sandstone_slab_from_cut_red_sandstone_stonecutting. 유형: 석재 절단기. 결과: 깎인 붉은 사암 반 블록 (minecraft:cut_red_sandstone_slab) 2개. 입력 재료: 깎인 붉은 사암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 붉은 사암 반 블록",
+      "Cut Red Sandstone Slab",
+      "minecraft:cut_red_sandstone_slab",
+      "cut red sandstone slab from cut red sandstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_red_sandstone_slab_from_cut_red_sandstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_red_sandstone_slab_from_red_sandstone_stonecutting",
+    "title": "깎인 붉은 사암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_red_sandstone_slab_from_red_sandstone_stonecutting. 유형: 석재 절단기. 결과: 깎인 붉은 사암 반 블록 (minecraft:cut_red_sandstone_slab) 2개. 입력 재료: 붉은 사암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 붉은 사암 반 블록",
+      "Cut Red Sandstone Slab",
+      "minecraft:cut_red_sandstone_slab",
+      "cut red sandstone slab from red sandstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_red_sandstone_slab_from_red_sandstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_sandstone",
+    "title": "깎인 사암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_sandstone. 유형: 패턴 제작. 결과: 깎인 사암 (minecraft:cut_sandstone) 4개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=사암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 사암",
+      "Cut Sandstone",
+      "minecraft:cut_sandstone",
+      "cut sandstone"
+    ],
+    "resource": "data/minecraft/recipe/cut_sandstone.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_sandstone_from_sandstone_stonecutting",
+    "title": "깎인 사암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_sandstone_from_sandstone_stonecutting. 유형: 석재 절단기. 결과: 깎인 사암 (minecraft:cut_sandstone) 1개. 입력 재료: 사암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 사암",
+      "Cut Sandstone",
+      "minecraft:cut_sandstone",
+      "cut sandstone from sandstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_sandstone_from_sandstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_sandstone_slab",
+    "title": "깎인 사암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_sandstone_slab. 유형: 패턴 제작. 결과: 깎인 사암 반 블록 (minecraft:cut_sandstone_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=깎인 사암 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 사암 반 블록",
+      "Cut Sandstone Slab",
+      "minecraft:cut_sandstone_slab",
+      "cut sandstone slab"
+    ],
+    "resource": "data/minecraft/recipe/cut_sandstone_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_sandstone_slab_from_cut_sandstone_stonecutting",
+    "title": "깎인 사암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_sandstone_slab_from_cut_sandstone_stonecutting. 유형: 석재 절단기. 결과: 깎인 사암 반 블록 (minecraft:cut_sandstone_slab) 2개. 입력 재료: 깎인 사암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 사암 반 블록",
+      "Cut Sandstone Slab",
+      "minecraft:cut_sandstone_slab",
+      "cut sandstone slab from cut sandstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_sandstone_slab_from_cut_sandstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cut_sandstone_slab_from_sandstone_stonecutting",
+    "title": "깎인 사암 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cut_sandstone_slab_from_sandstone_stonecutting. 유형: 석재 절단기. 결과: 깎인 사암 반 블록 (minecraft:cut_sandstone_slab) 2개. 입력 재료: 사암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "깎인 사암 반 블록",
+      "Cut Sandstone Slab",
+      "minecraft:cut_sandstone_slab",
+      "cut sandstone slab from sandstone stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/cut_sandstone_slab_from_sandstone_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_banner",
+    "title": "청록색 현수막",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_banner. 유형: 패턴 제작. 결과: 청록색 현수막 (minecraft:cyan_banner) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·|·. 기호별 재료: #=청록색 양털 6개; |=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 현수막",
+      "Cyan Banner",
+      "minecraft:cyan_banner",
+      "cyan banner"
+    ],
+    "resource": "data/minecraft/recipe/cyan_banner.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_bed",
+    "title": "청록색 침대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_bed. 유형: 패턴 제작. 결과: 청록색 침대 (minecraft:cyan_bed) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / XXX. 기호별 재료: #=청록색 양털 3개; X=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 침대",
+      "Cyan Bed",
+      "minecraft:cyan_bed",
+      "cyan bed",
+      "bed",
+      "침대"
+    ],
+    "resource": "data/minecraft/recipe/cyan_bed.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_bundle",
+    "title": "청록색 꾸러미",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_bundle. 유형: 아이템 변환 제작. 결과: 청록색 꾸러미 (minecraft:cyan_bundle) 1개. 입력: 태그 #minecraft:bundles (꾸러미 또는 검은색 꾸러미 또는 파란색 꾸러미 또는 갈색 꾸러미 또는 청록색 꾸러미 또는 회색 꾸러미 또는 초록색 꾸러미 또는 하늘색 꾸러미 외 9종); 추가 재료: 청록색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 꾸러미",
+      "Cyan Bundle",
+      "minecraft:cyan_bundle",
+      "cyan bundle"
+    ],
+    "resource": "data/minecraft/recipe/cyan_bundle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_candle",
+    "title": "청록색 초",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_candle. 유형: 순서 없는 제작. 결과: 청록색 초 (minecraft:cyan_candle) 1개. 재료(배치 순서 무관): 초 1개; 청록색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 초",
+      "Cyan Candle",
+      "minecraft:cyan_candle",
+      "cyan candle"
+    ],
+    "resource": "data/minecraft/recipe/cyan_candle.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_carpet",
+    "title": "청록색 양탄자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_carpet. 유형: 패턴 제작. 결과: 청록색 양탄자 (minecraft:cyan_carpet) 3개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=청록색 양털 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 양탄자",
+      "Cyan Carpet",
+      "minecraft:cyan_carpet",
+      "cyan carpet"
+    ],
+    "resource": "data/minecraft/recipe/cyan_carpet.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_concrete_powder",
+    "title": "청록색 콘크리트 가루",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_concrete_powder. 유형: 순서 없는 제작. 결과: 청록색 콘크리트 가루 (minecraft:cyan_concrete_powder) 8개. 재료(배치 순서 무관): 청록색 염료 1개; 모래 4개; 자갈 4개. 재료 칸 수 때문에 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 콘크리트 가루",
+      "Cyan Concrete Powder",
+      "minecraft:cyan_concrete_powder",
+      "cyan concrete powder",
+      "concrete powder",
+      "콘크리트 가루"
+    ],
+    "resource": "data/minecraft/recipe/cyan_concrete_powder.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_dye",
+    "title": "청록색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_dye. 유형: 순서 없는 제작. 결과: 청록색 염료 (minecraft:cyan_dye) 2개. 재료(배치 순서 무관): 파란색 염료 1개; 초록색 염료 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 염료",
+      "Cyan Dye",
+      "minecraft:cyan_dye",
+      "cyan dye"
+    ],
+    "resource": "data/minecraft/recipe/cyan_dye.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_dye_from_pitcher_plant",
+    "title": "청록색 염료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_dye_from_pitcher_plant. 유형: 순서 없는 제작. 결과: 청록색 염료 (minecraft:cyan_dye) 2개. 재료(배치 순서 무관): 벌레잡이풀 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 염료",
+      "Cyan Dye",
+      "minecraft:cyan_dye",
+      "cyan dye from pitcher plant"
+    ],
+    "resource": "data/minecraft/recipe/cyan_dye_from_pitcher_plant.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_glazed_terracotta",
+    "title": "청록색 유광 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_glazed_terracotta. 유형: 화로. 결과: 청록색 유광 테라코타 (minecraft:cyan_glazed_terracotta) 1개. 입력 재료: 청록색 테라코타. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 유광 테라코타",
+      "Cyan Glazed Terracotta",
+      "minecraft:cyan_glazed_terracotta",
+      "cyan glazed terracotta"
+    ],
+    "resource": "data/minecraft/recipe/cyan_glazed_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_harness",
+    "title": "청록색 하네스",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_harness. 유형: 패턴 제작. 결과: 청록색 하네스 (minecraft:cyan_harness) 1개. 패턴(위에서 아래, ·는 빈 칸): LLL / G#G. 기호별 재료: L=가죽 3개; G=유리 2개; #=청록색 양털 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 하네스",
+      "Cyan Harness",
+      "minecraft:cyan_harness",
+      "cyan harness"
+    ],
+    "resource": "data/minecraft/recipe/cyan_harness.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_shulker_box",
+    "title": "청록색 셜커 상자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_transmute",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_shulker_box. 유형: 아이템 변환 제작. 결과: 청록색 셜커 상자 (minecraft:cyan_shulker_box) 1개. 입력: 태그 #minecraft:shulker_boxes (셜커 상자 또는 검은색 셜커 상자 또는 파란색 셜커 상자 또는 갈색 셜커 상자 또는 청록색 셜커 상자 또는 회색 셜커 상자 또는 초록색 셜커 상자 또는 하늘색 셜커 상자 외 9종); 추가 재료: 청록색 염료. 부가 데이터 보존은 게임 제작 판정을 따릅니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 셜커 상자",
+      "Cyan Shulker Box",
+      "minecraft:cyan_shulker_box",
+      "cyan shulker box"
+    ],
+    "resource": "data/minecraft/recipe/cyan_shulker_box.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_stained_glass",
+    "title": "청록색 색유리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_stained_glass. 유형: 패턴 제작. 결과: 청록색 색유리 (minecraft:cyan_stained_glass) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=유리 8개; X=청록색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 색유리",
+      "Cyan Stained Glass",
+      "minecraft:cyan_stained_glass",
+      "cyan stained glass",
+      "stained glass",
+      "색유리"
+    ],
+    "resource": "data/minecraft/recipe/cyan_stained_glass.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_stained_glass_pane",
+    "title": "청록색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_stained_glass_pane. 유형: 패턴 제작. 결과: 청록색 색유리 판 (minecraft:cyan_stained_glass_pane) 16개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=청록색 색유리 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 색유리 판",
+      "Cyan Stained Glass Pane",
+      "minecraft:cyan_stained_glass_pane",
+      "cyan stained glass pane"
+    ],
+    "resource": "data/minecraft/recipe/cyan_stained_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_stained_glass_pane_from_glass_pane",
+    "title": "청록색 색유리 판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_stained_glass_pane_from_glass_pane. 유형: 패턴 제작. 결과: 청록색 색유리 판 (minecraft:cyan_stained_glass_pane) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #$# / ###. 기호별 재료: #=유리판 8개; $=청록색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 색유리 판",
+      "Cyan Stained Glass Pane",
+      "minecraft:cyan_stained_glass_pane",
+      "cyan stained glass pane from glass pane"
+    ],
+    "resource": "data/minecraft/recipe/cyan_stained_glass_pane_from_glass_pane.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_cyan_terracotta",
+    "title": "청록색 테라코타",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 cyan_terracotta. 유형: 패턴 제작. 결과: 청록색 테라코타 (minecraft:cyan_terracotta) 8개. 패턴(위에서 아래, ·는 빈 칸): ### / #X# / ###. 기호별 재료: #=테라코타 8개; X=청록색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "청록색 테라코타",
+      "Cyan Terracotta",
+      "minecraft:cyan_terracotta",
+      "cyan terracotta"
+    ],
+    "resource": "data/minecraft/recipe/cyan_terracotta.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_boat",
+    "title": "짙은 참나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_boat. 유형: 패턴 제작. 결과: 짙은 참나무 보트 (minecraft:dark_oak_boat) 1개. 패턴(위에서 아래, ·는 빈 칸): #·# / ###. 기호별 재료: #=짙은 참나무 판자 5개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 보트",
+      "Dark Oak Boat",
+      "minecraft:dark_oak_boat",
+      "dark oak boat",
+      "boat",
+      "보트"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_button",
+    "title": "짙은 참나무 버튼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_button. 유형: 순서 없는 제작. 결과: 짙은 참나무 버튼 (minecraft:dark_oak_button) 1개. 재료(배치 순서 무관): 짙은 참나무 판자 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 버튼",
+      "Dark Oak Button",
+      "minecraft:dark_oak_button",
+      "dark oak button"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_button.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_chest_boat",
+    "title": "상자가 실린 짙은 참나무 보트",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_chest_boat. 유형: 순서 없는 제작. 결과: 상자가 실린 짙은 참나무 보트 (minecraft:dark_oak_chest_boat) 1개. 재료(배치 순서 무관): 상자 1개; 짙은 참나무 보트 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "상자가 실린 짙은 참나무 보트",
+      "Dark Oak Boat with Chest",
+      "minecraft:dark_oak_chest_boat",
+      "dark oak chest boat",
+      "chest boat",
+      "상자가 실린 보트"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_chest_boat.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_door",
+    "title": "짙은 참나무 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_door. 유형: 패턴 제작. 결과: 짙은 참나무 문 (minecraft:dark_oak_door) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ## / ##. 기호별 재료: #=짙은 참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 문",
+      "Dark Oak Door",
+      "minecraft:dark_oak_door",
+      "dark oak door"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_door.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_fence",
+    "title": "짙은 참나무 울타리",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_fence. 유형: 패턴 제작. 결과: 짙은 참나무 울타리 (minecraft:dark_oak_fence) 3개. 패턴(위에서 아래, ·는 빈 칸): W#W / W#W. 기호별 재료: W=짙은 참나무 판자 4개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 울타리",
+      "Dark Oak Fence",
+      "minecraft:dark_oak_fence",
+      "dark oak fence"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_fence.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_fence_gate",
+    "title": "짙은 참나무 울타리 문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_fence_gate. 유형: 패턴 제작. 결과: 짙은 참나무 울타리 문 (minecraft:dark_oak_fence_gate) 1개. 패턴(위에서 아래, ·는 빈 칸): #W# / #W#. 기호별 재료: #=막대기 4개; W=짙은 참나무 판자 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 울타리 문",
+      "Dark Oak Fence Gate",
+      "minecraft:dark_oak_fence_gate",
+      "dark oak fence gate"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_fence_gate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_hanging_sign",
+    "title": "짙은 참나무 매다는 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_hanging_sign. 유형: 패턴 제작. 결과: 짙은 참나무 매다는 표지판 (minecraft:dark_oak_hanging_sign) 6개. 패턴(위에서 아래, ·는 빈 칸): X·X / ### / ###. 기호별 재료: X=철 사슬 2개; #=껍질 벗긴 짙은 참나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 매다는 표지판",
+      "Dark Oak Hanging Sign",
+      "minecraft:dark_oak_hanging_sign",
+      "dark oak hanging sign"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_hanging_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_planks",
+    "title": "짙은 참나무 판자",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_planks. 유형: 순서 없는 제작. 결과: 짙은 참나무 판자 (minecraft:dark_oak_planks) 4개. 재료(배치 순서 무관): 태그 #minecraft:dark_oak_logs (짙은 참나무 원목 또는 짙은 참나무 또는 껍질 벗긴 짙은 참나무 원목 또는 껍질 벗긴 짙은 참나무) 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 판자",
+      "Dark Oak Planks",
+      "minecraft:dark_oak_planks",
+      "dark oak planks",
+      "planks",
+      "판자"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_planks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_pressure_plate",
+    "title": "짙은 참나무 압력판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_pressure_plate. 유형: 패턴 제작. 결과: 짙은 참나무 압력판 (minecraft:dark_oak_pressure_plate) 1개. 패턴(위에서 아래, ·는 빈 칸): ##. 기호별 재료: #=짙은 참나무 판자 2개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 압력판",
+      "Dark Oak Pressure Plate",
+      "minecraft:dark_oak_pressure_plate",
+      "dark oak pressure plate"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_pressure_plate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_shelf",
+    "title": "짙은 참나무 선반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_shelf. 유형: 패턴 제작. 결과: 짙은 참나무 선반 (minecraft:dark_oak_shelf) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ··· / ###. 기호별 재료: #=껍질 벗긴 짙은 참나무 원목 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 선반",
+      "Dark Oak Shelf",
+      "minecraft:dark_oak_shelf",
+      "dark oak shelf"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_shelf.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_sign",
+    "title": "짙은 참나무 표지판",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_sign. 유형: 패턴 제작. 결과: 짙은 참나무 표지판 (minecraft:dark_oak_sign) 3개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ·X·. 기호별 재료: #=짙은 참나무 판자 6개; X=막대기 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 표지판",
+      "Dark Oak Sign",
+      "minecraft:dark_oak_sign",
+      "dark oak sign"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_sign.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_slab",
+    "title": "짙은 참나무 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_slab. 유형: 패턴 제작. 결과: 짙은 참나무 반 블록 (minecraft:dark_oak_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=짙은 참나무 판자 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 반 블록",
+      "Dark Oak Slab",
+      "minecraft:dark_oak_slab",
+      "dark oak slab"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_stairs",
+    "title": "짙은 참나무 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_stairs. 유형: 패턴 제작. 결과: 짙은 참나무 계단 (minecraft:dark_oak_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=짙은 참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 계단",
+      "Dark Oak Stairs",
+      "minecraft:dark_oak_stairs",
+      "dark oak stairs"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_trapdoor",
+    "title": "짙은 참나무 다락문",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_trapdoor. 유형: 패턴 제작. 결과: 짙은 참나무 다락문 (minecraft:dark_oak_trapdoor) 2개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=짙은 참나무 판자 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무 다락문",
+      "Dark Oak Trapdoor",
+      "minecraft:dark_oak_trapdoor",
+      "dark oak trapdoor"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_trapdoor.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_oak_wood",
+    "title": "짙은 참나무",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_oak_wood. 유형: 패턴 제작. 결과: 짙은 참나무 (minecraft:dark_oak_wood) 3개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=짙은 참나무 원목 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 참나무",
+      "Dark Oak Wood",
+      "minecraft:dark_oak_wood",
+      "dark oak wood"
+    ],
+    "resource": "data/minecraft/recipe/dark_oak_wood.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_prismarine",
+    "title": "짙은 프리즈머린",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_prismarine. 유형: 패턴 제작. 결과: 짙은 프리즈머린 (minecraft:dark_prismarine) 1개. 패턴(위에서 아래, ·는 빈 칸): SSS / SIS / SSS. 기호별 재료: S=프리즈머린 조각 8개; I=검은색 염료 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 프리즈머린",
+      "Dark Prismarine",
+      "minecraft:dark_prismarine",
+      "dark prismarine"
+    ],
+    "resource": "data/minecraft/recipe/dark_prismarine.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_prismarine_slab",
+    "title": "짙은 프리즈머린 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_prismarine_slab. 유형: 패턴 제작. 결과: 짙은 프리즈머린 반 블록 (minecraft:dark_prismarine_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=짙은 프리즈머린 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 프리즈머린 반 블록",
+      "Dark Prismarine Slab",
+      "minecraft:dark_prismarine_slab",
+      "dark prismarine slab"
+    ],
+    "resource": "data/minecraft/recipe/dark_prismarine_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_prismarine_slab_from_dark_prismarine_stonecutting",
+    "title": "짙은 프리즈머린 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_prismarine_slab_from_dark_prismarine_stonecutting. 유형: 석재 절단기. 결과: 짙은 프리즈머린 반 블록 (minecraft:dark_prismarine_slab) 2개. 입력 재료: 짙은 프리즈머린. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 프리즈머린 반 블록",
+      "Dark Prismarine Slab",
+      "minecraft:dark_prismarine_slab",
+      "dark prismarine slab from dark prismarine stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/dark_prismarine_slab_from_dark_prismarine_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_prismarine_stairs",
+    "title": "짙은 프리즈머린 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_prismarine_stairs. 유형: 패턴 제작. 결과: 짙은 프리즈머린 계단 (minecraft:dark_prismarine_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=짙은 프리즈머린 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 프리즈머린 계단",
+      "Dark Prismarine Stairs",
+      "minecraft:dark_prismarine_stairs",
+      "dark prismarine stairs"
+    ],
+    "resource": "data/minecraft/recipe/dark_prismarine_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_dark_prismarine_stairs_from_dark_prismarine_stonecutting",
+    "title": "짙은 프리즈머린 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 dark_prismarine_stairs_from_dark_prismarine_stonecutting. 유형: 석재 절단기. 결과: 짙은 프리즈머린 계단 (minecraft:dark_prismarine_stairs) 1개. 입력 재료: 짙은 프리즈머린. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "짙은 프리즈머린 계단",
+      "Dark Prismarine Stairs",
+      "minecraft:dark_prismarine_stairs",
+      "dark prismarine stairs from dark prismarine stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/dark_prismarine_stairs_from_dark_prismarine_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_daylight_detector",
+    "title": "햇빛 감지기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 daylight_detector. 유형: 패턴 제작. 결과: 햇빛 감지기 (minecraft:daylight_detector) 1개. 패턴(위에서 아래, ·는 빈 칸): GGG / QQQ / WWW. 기호별 재료: G=유리 3개; Q=네더 석영 3개; W=태그 #minecraft:wooden_slabs (참나무 반 블록 또는 가문비나무 반 블록 또는 자작나무 반 블록 또는 정글나무 반 블록 또는 아카시아나무 반 블록 또는 짙은 참나무 반 블록 또는 창백한 참나무 반 블록 또는 진홍빛 반 블록 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "햇빛 감지기",
+      "Daylight Detector",
+      "minecraft:daylight_detector",
+      "daylight detector"
+    ],
+    "resource": "data/minecraft/recipe/daylight_detector.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_decorated_pot",
+    "title": "동적 제작법: decorated pot",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_decorated_pot",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 decorated_pot. 유형: crafting_decorated_pot. 이 항목은 특수·동적 제작법입니다. 정적 리소스만으로 최종 결과·수량·모든 조건을 확정하지 않으며 실제 게임의 제작 판정이 필요합니다.",
+    "keywords": [
+      "decorated_pot",
+      "decorated pot",
+      "crafting_decorated_pot",
+      "장식된 도자기"
+    ],
+    "resource": "data/minecraft/recipe/decorated_pot.json",
+    "result_kind": "dynamic_notice"
+  },
+  {
+    "id": "game_recipe_decorated_pot_simple",
+    "title": "장식된 도자기",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 decorated_pot_simple. 유형: 패턴 제작. 결과: 장식된 도자기 (minecraft:decorated_pot) 1개. 패턴(위에서 아래, ·는 빈 칸): ·#· / #·# / ·#·. 기호별 재료: #=벽돌 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "장식된 도자기",
+      "Decorated Pot",
+      "minecraft:decorated_pot",
+      "decorated pot simple"
+    ],
+    "resource": "data/minecraft/recipe/decorated_pot_simple.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate",
+    "title": "심층암",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_smelting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate. 유형: 화로. 결과: 심층암 (minecraft:deepslate) 1개. 입력 재료: 심층암 조약돌. 기본 조리 시간: 200 게임 틱. 연료와 실제 장치 상태는 별도 확인합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암",
+      "Deepslate",
+      "minecraft:deepslate",
+      "deepslate"
+    ],
+    "resource": "data/minecraft/recipe/deepslate.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_slab",
+    "title": "심층암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_slab. 유형: 패턴 제작. 결과: 심층암 벽돌 반 블록 (minecraft:deepslate_brick_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=심층암 벽돌 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 반 블록",
+      "Deepslate Brick Slab",
+      "minecraft:deepslate_brick_slab",
+      "deepslate brick slab"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_slab_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_slab_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 반 블록 (minecraft:deepslate_brick_slab) 2개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 반 블록",
+      "Deepslate Brick Slab",
+      "minecraft:deepslate_brick_slab",
+      "deepslate brick slab from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_slab_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_slab_from_deepslate_bricks_stonecutting",
+    "title": "심층암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_slab_from_deepslate_bricks_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 반 블록 (minecraft:deepslate_brick_slab) 2개. 입력 재료: 심층암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 반 블록",
+      "Deepslate Brick Slab",
+      "minecraft:deepslate_brick_slab",
+      "deepslate brick slab from deepslate bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_slab_from_deepslate_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_slab_from_polished_deepslate_stonecutting",
+    "title": "심층암 벽돌 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_slab_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 반 블록 (minecraft:deepslate_brick_slab) 2개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 반 블록",
+      "Deepslate Brick Slab",
+      "minecraft:deepslate_brick_slab",
+      "deepslate brick slab from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_slab_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_stairs",
+    "title": "심층암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_stairs. 유형: 패턴 제작. 결과: 심층암 벽돌 계단 (minecraft:deepslate_brick_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=심층암 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 계단",
+      "Deepslate Brick Stairs",
+      "minecraft:deepslate_brick_stairs",
+      "deepslate brick stairs"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_stairs_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_stairs_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 계단 (minecraft:deepslate_brick_stairs) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 계단",
+      "Deepslate Brick Stairs",
+      "minecraft:deepslate_brick_stairs",
+      "deepslate brick stairs from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_stairs_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_stairs_from_deepslate_bricks_stonecutting",
+    "title": "심층암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_stairs_from_deepslate_bricks_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 계단 (minecraft:deepslate_brick_stairs) 1개. 입력 재료: 심층암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 계단",
+      "Deepslate Brick Stairs",
+      "minecraft:deepslate_brick_stairs",
+      "deepslate brick stairs from deepslate bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_stairs_from_deepslate_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_stairs_from_polished_deepslate_stonecutting",
+    "title": "심층암 벽돌 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_stairs_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 계단 (minecraft:deepslate_brick_stairs) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 계단",
+      "Deepslate Brick Stairs",
+      "minecraft:deepslate_brick_stairs",
+      "deepslate brick stairs from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_stairs_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_wall",
+    "title": "심층암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_wall. 유형: 패턴 제작. 결과: 심층암 벽돌 담장 (minecraft:deepslate_brick_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=심층암 벽돌 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 담장",
+      "Deepslate Brick Wall",
+      "minecraft:deepslate_brick_wall",
+      "deepslate brick wall"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_wall_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_wall_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 담장 (minecraft:deepslate_brick_wall) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 담장",
+      "Deepslate Brick Wall",
+      "minecraft:deepslate_brick_wall",
+      "deepslate brick wall from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_wall_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_wall_from_deepslate_bricks_stonecutting",
+    "title": "심층암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_wall_from_deepslate_bricks_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 담장 (minecraft:deepslate_brick_wall) 1개. 입력 재료: 심층암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 담장",
+      "Deepslate Brick Wall",
+      "minecraft:deepslate_brick_wall",
+      "deepslate brick wall from deepslate bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_wall_from_deepslate_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_brick_wall_from_polished_deepslate_stonecutting",
+    "title": "심층암 벽돌 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_brick_wall_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 담장 (minecraft:deepslate_brick_wall) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌 담장",
+      "Deepslate Brick Wall",
+      "minecraft:deepslate_brick_wall",
+      "deepslate brick wall from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_brick_wall_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_bricks",
+    "title": "심층암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_bricks. 유형: 패턴 제작. 결과: 심층암 벽돌 (minecraft:deepslate_bricks) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=윤나는 심층암 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌",
+      "Deepslate Bricks",
+      "minecraft:deepslate_bricks",
+      "deepslate bricks"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_bricks.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_bricks_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_bricks_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 (minecraft:deepslate_bricks) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌",
+      "Deepslate Bricks",
+      "minecraft:deepslate_bricks",
+      "deepslate bricks from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_bricks_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_bricks_from_polished_deepslate_stonecutting",
+    "title": "심층암 벽돌",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_bricks_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 벽돌 (minecraft:deepslate_bricks) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 벽돌",
+      "Deepslate Bricks",
+      "minecraft:deepslate_bricks",
+      "deepslate bricks from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_bricks_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_slab",
+    "title": "심층암 타일 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_slab. 유형: 패턴 제작. 결과: 심층암 타일 반 블록 (minecraft:deepslate_tile_slab) 6개. 패턴(위에서 아래, ·는 빈 칸): ###. 기호별 재료: #=심층암 타일 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 반 블록",
+      "Deepslate Tile Slab",
+      "minecraft:deepslate_tile_slab",
+      "deepslate tile slab"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_slab.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_slab_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 타일 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_slab_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 반 블록 (minecraft:deepslate_tile_slab) 2개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 반 블록",
+      "Deepslate Tile Slab",
+      "minecraft:deepslate_tile_slab",
+      "deepslate tile slab from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_slab_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_slab_from_deepslate_bricks_stonecutting",
+    "title": "심층암 타일 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_slab_from_deepslate_bricks_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 반 블록 (minecraft:deepslate_tile_slab) 2개. 입력 재료: 심층암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 반 블록",
+      "Deepslate Tile Slab",
+      "minecraft:deepslate_tile_slab",
+      "deepslate tile slab from deepslate bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_slab_from_deepslate_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_slab_from_deepslate_tiles_stonecutting",
+    "title": "심층암 타일 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_slab_from_deepslate_tiles_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 반 블록 (minecraft:deepslate_tile_slab) 2개. 입력 재료: 심층암 타일. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 반 블록",
+      "Deepslate Tile Slab",
+      "minecraft:deepslate_tile_slab",
+      "deepslate tile slab from deepslate tiles stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_slab_from_deepslate_tiles_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_slab_from_polished_deepslate_stonecutting",
+    "title": "심층암 타일 반 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_slab_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 반 블록 (minecraft:deepslate_tile_slab) 2개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 반 블록",
+      "Deepslate Tile Slab",
+      "minecraft:deepslate_tile_slab",
+      "deepslate tile slab from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_slab_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_stairs",
+    "title": "심층암 타일 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_stairs. 유형: 패턴 제작. 결과: 심층암 타일 계단 (minecraft:deepslate_tile_stairs) 4개. 패턴(위에서 아래, ·는 빈 칸): #·· / ##· / ###. 기호별 재료: #=심층암 타일 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 계단",
+      "Deepslate Tile Stairs",
+      "minecraft:deepslate_tile_stairs",
+      "deepslate tile stairs"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_stairs.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_stairs_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 타일 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_stairs_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 계단 (minecraft:deepslate_tile_stairs) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 계단",
+      "Deepslate Tile Stairs",
+      "minecraft:deepslate_tile_stairs",
+      "deepslate tile stairs from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_stairs_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_stairs_from_deepslate_bricks_stonecutting",
+    "title": "심층암 타일 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_stairs_from_deepslate_bricks_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 계단 (minecraft:deepslate_tile_stairs) 1개. 입력 재료: 심층암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 계단",
+      "Deepslate Tile Stairs",
+      "minecraft:deepslate_tile_stairs",
+      "deepslate tile stairs from deepslate bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_stairs_from_deepslate_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_stairs_from_deepslate_tiles_stonecutting",
+    "title": "심층암 타일 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_stairs_from_deepslate_tiles_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 계단 (minecraft:deepslate_tile_stairs) 1개. 입력 재료: 심층암 타일. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 계단",
+      "Deepslate Tile Stairs",
+      "minecraft:deepslate_tile_stairs",
+      "deepslate tile stairs from deepslate tiles stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_stairs_from_deepslate_tiles_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_stairs_from_polished_deepslate_stonecutting",
+    "title": "심층암 타일 계단",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_stairs_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 계단 (minecraft:deepslate_tile_stairs) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 계단",
+      "Deepslate Tile Stairs",
+      "minecraft:deepslate_tile_stairs",
+      "deepslate tile stairs from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_stairs_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_wall",
+    "title": "심층암 타일 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_wall. 유형: 패턴 제작. 결과: 심층암 타일 담장 (minecraft:deepslate_tile_wall) 6개. 패턴(위에서 아래, ·는 빈 칸): ### / ###. 기호별 재료: #=심층암 타일 6개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 담장",
+      "Deepslate Tile Wall",
+      "minecraft:deepslate_tile_wall",
+      "deepslate tile wall"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_wall.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_wall_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 타일 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_wall_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 담장 (minecraft:deepslate_tile_wall) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 담장",
+      "Deepslate Tile Wall",
+      "minecraft:deepslate_tile_wall",
+      "deepslate tile wall from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_wall_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_wall_from_deepslate_bricks_stonecutting",
+    "title": "심층암 타일 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_wall_from_deepslate_bricks_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 담장 (minecraft:deepslate_tile_wall) 1개. 입력 재료: 심층암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 담장",
+      "Deepslate Tile Wall",
+      "minecraft:deepslate_tile_wall",
+      "deepslate tile wall from deepslate bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_wall_from_deepslate_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_wall_from_deepslate_tiles_stonecutting",
+    "title": "심층암 타일 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_wall_from_deepslate_tiles_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 담장 (minecraft:deepslate_tile_wall) 1개. 입력 재료: 심층암 타일. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 담장",
+      "Deepslate Tile Wall",
+      "minecraft:deepslate_tile_wall",
+      "deepslate tile wall from deepslate tiles stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_wall_from_deepslate_tiles_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tile_wall_from_polished_deepslate_stonecutting",
+    "title": "심층암 타일 담장",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tile_wall_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 담장 (minecraft:deepslate_tile_wall) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일 담장",
+      "Deepslate Tile Wall",
+      "minecraft:deepslate_tile_wall",
+      "deepslate tile wall from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tile_wall_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tiles",
+    "title": "심층암 타일",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tiles. 유형: 패턴 제작. 결과: 심층암 타일 (minecraft:deepslate_tiles) 4개. 패턴(위에서 아래, ·는 빈 칸): SS / SS. 기호별 재료: S=심층암 벽돌 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일",
+      "Deepslate Tiles",
+      "minecraft:deepslate_tiles",
+      "deepslate tiles"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tiles.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tiles_from_cobbled_deepslate_stonecutting",
+    "title": "심층암 타일",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tiles_from_cobbled_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 (minecraft:deepslate_tiles) 1개. 입력 재료: 심층암 조약돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일",
+      "Deepslate Tiles",
+      "minecraft:deepslate_tiles",
+      "deepslate tiles from cobbled deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tiles_from_cobbled_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tiles_from_deepslate_bricks_stonecutting",
+    "title": "심층암 타일",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tiles_from_deepslate_bricks_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 (minecraft:deepslate_tiles) 1개. 입력 재료: 심층암 벽돌. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일",
+      "Deepslate Tiles",
+      "minecraft:deepslate_tiles",
+      "deepslate tiles from deepslate bricks stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tiles_from_deepslate_bricks_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_deepslate_tiles_from_polished_deepslate_stonecutting",
+    "title": "심층암 타일",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_stonecutting",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 deepslate_tiles_from_polished_deepslate_stonecutting. 유형: 석재 절단기. 결과: 심층암 타일 (minecraft:deepslate_tiles) 1개. 입력 재료: 윤나는 심층암. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "심층암 타일",
+      "Deepslate Tiles",
+      "minecraft:deepslate_tiles",
+      "deepslate tiles from polished deepslate stonecutting"
+    ],
+    "resource": "data/minecraft/recipe/deepslate_tiles_from_polished_deepslate_stonecutting.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_detector_rail",
+    "title": "감지 레일",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 detector_rail. 유형: 패턴 제작. 결과: 감지 레일 (minecraft:detector_rail) 6개. 패턴(위에서 아래, ·는 빈 칸): X·X / X#X / XRX. 기호별 재료: X=철 주괴 6개; #=돌 압력판 1개; R=레드스톤 가루 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "감지 레일",
+      "Detector Rail",
+      "minecraft:detector_rail",
+      "detector rail"
+    ],
+    "resource": "data/minecraft/recipe/detector_rail.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond",
+    "title": "다이아몬드",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shapeless",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond. 유형: 순서 없는 제작. 결과: 다이아몬드 (minecraft:diamond) 9개. 재료(배치 순서 무관): 다이아몬드 블록 1개. 인벤토리의 2×2 제작 칸에서도 만들 수 있습니다. 작업대가 필수는 아닙니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드",
+      "Diamond",
+      "minecraft:diamond",
+      "diamond"
+    ],
+    "resource": "data/minecraft/recipe/diamond.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_axe",
+    "title": "다이아몬드 도끼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_axe. 유형: 패턴 제작. 결과: 다이아몬드 도끼 (minecraft:diamond_axe) 1개. 패턴(위에서 아래, ·는 빈 칸): XX / X# / ·#. 기호별 재료: X=태그 #minecraft:diamond_tool_materials (다이아몬드) 3개; #=막대기 2개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 도끼",
+      "Diamond Axe",
+      "minecraft:diamond_axe",
+      "diamond axe"
+    ],
+    "resource": "data/minecraft/recipe/diamond_axe.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_block",
+    "title": "다이아몬드 블록",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_block. 유형: 패턴 제작. 결과: 다이아몬드 블록 (minecraft:diamond_block) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / ### / ###. 기호별 재료: #=다이아몬드 9개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 블록",
+      "Block of Diamond",
+      "minecraft:diamond_block",
+      "diamond block"
+    ],
+    "resource": "data/minecraft/recipe/diamond_block.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_boots",
+    "title": "다이아몬드 부츠",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_boots. 유형: 패턴 제작. 결과: 다이아몬드 부츠 (minecraft:diamond_boots) 1개. 패턴(위에서 아래, ·는 빈 칸): X·X / X·X. 기호별 재료: X=다이아몬드 4개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 부츠",
+      "Diamond Boots",
+      "minecraft:diamond_boots",
+      "diamond boots"
+    ],
+    "resource": "data/minecraft/recipe/diamond_boots.json",
+    "result_kind": "fixed"
+  },
+  {
+    "id": "game_recipe_diamond_chestplate",
+    "title": "다이아몬드 흉갑",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "recipe_crafting_shaped",
+    "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+    "verified_on": "2026-11-19",
+    "text": "Minecraft Java 1.21.10 원본 제작법 diamond_chestplate. 유형: 패턴 제작. 결과: 다이아몬드 흉갑 (minecraft:diamond_chestplate) 1개. 패턴(위에서 아래, ·는 빈 칸): X·X / XXX / XXX. 기호별 재료: X=다이아몬드 8개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+    "keywords": [
+      "다이아몬드 흉갑",
+      "Diamond Chestplate",
+      "minecraft:diamond_chestplate",
+      "diamond chestplate"
+    ],
+    "resource": "data/minecraft/recipe/diamond_chestplate.json",
+    "result_kind": "fixed"
+  }
+]

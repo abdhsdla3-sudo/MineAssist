@@ -1,0 +1,34 @@
+// Opt-in, isolated Windows client test. Prepare the pinned runtime with windowsInstaller first.
+gradle.projectsEvaluated {
+    def fabric = gradle.rootProject.project(':fabric')
+    fabric.tasks.register('prepareFaultGameBackend', Copy) {
+        dependsOn fabric.tasks.named('deleteGameTestRunDir'), gradle.rootProject.tasks.named('backendDistribution')
+        from { zipTree(gradle.rootProject.backendDistributionZip.get().asFile) }
+        into fabric.layout.buildDirectory.dir('run/clientGameTest/mineassist/backend')
+        doLast {
+            def runtime = gradle.rootProject.file('build/installer-inputs/python-3.14.10-embed-amd64.zip')
+            if (!runtime.isFile()) { throw new GradleException('Run windowsInstaller first to prepare its verified embedded Python runtime.') }
+            project.copy {
+                from project.zipTree(runtime)
+                into new File(destinationDir, "${gradle.rootProject.backendVersion}/runtime")
+            }
+            def config = fabric.layout.buildDirectory.file('run/clientGameTest/config/mineassist.json').get().asFile
+            config.parentFile.mkdirs()
+            def model = gradle.rootProject.findProperty('testModel') ?: 'qwen3:8b-q4_K_M'
+            config.setText(groovy.json.JsonOutput.toJson([ollamaModel: model]), 'UTF-8')
+        }
+    }
+    fabric.tasks.named('runClientGameTest') {
+        dependsOn fabric.tasks.named('prepareFaultGameBackend')
+        environment 'PATH', System.getenv('SystemRoot') + '\\System32'
+        environment 'MINEASSIST_LLM_PROVIDER', 'disabled'
+        environment 'MINEASSIST_LLM_MODEL', ''
+        environment 'MINEASSIST_LLM_URL', 'http://127.0.0.1:1'
+        environment 'MINEASSIST_EMBEDDING_MODEL', ''
+    }
+    fabric.loom.runs.configureEach {
+        vmArg '-Dmineassist.test.managed=true'
+        vmArg '-Dmineassist.test.reasoning=true'
+        vmArg '-Dmineassist.test.faults=true'
+    }
+}

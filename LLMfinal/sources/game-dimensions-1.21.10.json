@@ -1,0 +1,38 @@
+{
+  "minecraft_version": "1.21.10",
+  "source": "https://www.minecraft.net/en-us/article/minecraft-java-edition-1-21-10",
+  "game_archive_sha256": "e65ca028bc58da12bf8413066c90ecd4d48c94fb351d9bbd22ecdff5c87f9482",
+  "resources": [
+    {
+      "resource": "data/minecraft/dimension_type/overworld.json",
+      "sha256": "e55609ea78fa17ae6cac9456de8ad3cbb317b897c82c0b77c3458294d62eccdc",
+      "facts": {
+        "bed_works": true,
+        "respawn_anchor_works": false,
+        "ultrawarm": false,
+        "coordinate_scale": 1.0
+      }
+    },
+    {
+      "resource": "data/minecraft/dimension_type/the_nether.json",
+      "sha256": "26953e0426b058a44a4c1f2060a1a15823c03dd511f57dd7ef97dfa6327a3825",
+      "facts": {
+        "bed_works": false,
+        "respawn_anchor_works": true,
+        "ultrawarm": true,
+        "coordinate_scale": 8.0
+      }
+    },
+    {
+      "resource": "data/minecraft/dimension_type/the_end.json",
+      "sha256": "cddd6141dd674f204d54e7bc5ca11c3a99293028bd3dd02d27ae9fbdbb75db27",
+      "facts": {
+        "bed_works": false,
+        "respawn_anchor_works": false,
+        "ultrawarm": false,
+        "coordinate_scale": 1.0
+      }
+    }
+  ],
+  "scope": "Dimension-type declaration facts only; not all dimension behavior or wiki text."
+}

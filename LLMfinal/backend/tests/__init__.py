@@ -1,0 +1,1 @@
+"""MineAssist backend tests."""

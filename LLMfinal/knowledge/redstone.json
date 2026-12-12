@@ -1,0 +1,79 @@
+[
+  {
+    "id": "redstone_and",
+    "title": "AND 논리와 실제 회로 비교",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_and",
+    "source": "https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic",
+    "verified_on": "2026-11-15",
+    "text": "AND는 입력 A와 B가 모두 ON일 때만 출력이 ON이다. 00→0, 01→0, 10→0, 11→1의 진리표로 목표를 정의한다. 레드스톤 레버 두 개와 출력 램프를 지정해 네 조합을 관측한다. 목표와 다르면 신호가 합쳐지는 경로와 횃불 반전을 확인한다. 한 조합만으로 회로 종류나 고장 부품을 확정하지 않는다.",
+    "keywords": [
+      "AND",
+      "앤드",
+      "둘 다",
+      "모두 켜",
+      "동시에"
+    ]
+  },
+  {
+    "id": "redstone_or",
+    "title": "OR 논리와 수정 후 재검증",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_or",
+    "source": "https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic",
+    "verified_on": "2026-11-15",
+    "text": "OR는 두 입력 중 하나 이상 ON이면 출력이 ON이다. 00→0, 01→1, 10→1, 11→1로 검사한다. 둘 다 켰을 때만 출력이 켜지는 관측은 AND 진리표와 일치할 수 있으나 모든 조합 확인이 필요하다. 독립된 입력 신호가 출력으로 전달되는 경로와 반전 단계를 점검하고 변경 후 네 조합을 다시 측정한다. 구체적인 변경 위치는 실제 배선 근거가 있어야 한다.",
+    "keywords": [
+      "OR",
+      "오어",
+      "하나만",
+      "둘 중 하나",
+      "어느 하나"
+    ]
+  },
+  {
+    "id": "redstone_not",
+    "title": "NOT과 레드스톤 횃불의 반전",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_not",
+    "source": "https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic",
+    "verified_on": "2026-11-15",
+    "text": "NOT은 입력 0일 때 출력 1, 입력 1일 때 출력 0이다. 레드스톤 횃불은 부착된 블록에 전원이 들어오면 꺼지는 반전 부품이다. 레버에서 출력으로 직접 연결된 길과 횃불을 거친 길을 구분한다. 레버를 끄고 켜 두 조합을 측정한다. 실제 횃불의 부착 방향과 전원 경로를 관측하지 않고 고장 위치를 확정하지 않는다.",
+    "keywords": [
+      "NOT",
+      "낫 게이트",
+      "반전",
+      "끄면 켜",
+      "횃불"
+    ]
+  },
+  {
+    "id": "redstone_observation",
+    "title": "레드스톤 진단의 근거와 한계",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "redstone_observation",
+    "source": "https://education.minecraft.net/en-us/lessons/minecraft-boolean-logic",
+    "verified_on": "2026-11-15",
+    "text": "기초 논리 학습은 레드스톤의 신호 세기 0을 OFF, 1~15를 ON으로 단순화한다. 목표는 사용자가 명시하고 입력 레버와 출력 램프의 조합을 실제로 관측한다. 신호 지연이나 클록과 메모리가 있는 회로는 정적인 진리표만으로 검증할 수 없다. 중계기의 방향·지연·잠금, 가루의 연결·신호 세기를 관측해 수정 후보를 제안하고, 수정한 배선에서는 이전 관측을 버리고 재검증한다.",
+    "keywords": [
+      "레드스톤",
+      "논리",
+      "회로",
+      "레버",
+      "램프",
+      "중계기",
+      "비교기",
+      "진리표",
+      "redstone",
+      "logic"
+    ]
+  }
+]

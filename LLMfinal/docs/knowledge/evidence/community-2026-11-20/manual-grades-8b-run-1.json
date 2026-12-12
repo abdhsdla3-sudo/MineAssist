@@ -1,0 +1,18 @@
+{
+  "method": "Claude read every answer against knowledge/wiki_community.json and the wiki source",
+  "model": "qwen3:8b-q4_K_M",
+  "run": "8b-run-1.json",
+  "counts": {
+    "correct": 13,
+    "partial": 5,
+    "wrong": 6
+  },
+  "wrong": {
+    "comm-cobble-obsidian": "흐르는 용암이 물에 닿으면 흑요석이라고 함(반대)",
+    "comm-reroll": "마법 부여 책으로 리롤한다고 함",
+    "comm-enderman-farm": "오버월드 뒤틀린 숲에 지으라고 함(지식 문서 오류: 뒤틀린 숲은 네더)",
+    "comm-best-fuel": "블레이즈 막대가 가장 좋다고 함",
+    "comm-spawn-proof": "반 블록·유리 위에 몹이 생긴다고 뒤집음",
+    "comm-cramming": "근거 문서를 찾지 못해 '스트레스·열사병'을 지어냄"
+  }
+}

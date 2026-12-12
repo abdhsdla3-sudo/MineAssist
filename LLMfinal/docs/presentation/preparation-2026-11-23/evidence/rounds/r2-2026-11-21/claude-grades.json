@@ -1,0 +1,245 @@
+{
+  "grader": "Claude(AI 평가), 사람 검토 아님",
+  "round": "r2-2026-11-21",
+  "phrasing": "표준 말투(variant 0), temperature 0",
+  "methods": {
+    "none": "LLM 없음: 검색된 지식 원문을 그대로 표시",
+    "cited": "근거 인용 형식",
+    "cited_rewrite": "LLM 질문 정리 후 검색 + 근거 인용 형식"
+  },
+  "grades": "correct / partial / evasive(틀린 말은 없지만 질문에 답하지 못함) / wrong(사실 오류 하나 이상) / no_answer",
+  "summary": {
+    "none": {
+      "partial": 7,
+      "evasive": 7,
+      "correct": 9,
+      "no_answer": 7
+    },
+    "cited": {
+      "wrong": 6,
+      "evasive": 3,
+      "correct": 12,
+      "partial": 2,
+      "no_answer": 7
+    },
+    "cited_rewrite": {
+      "wrong": 6,
+      "evasive": 2,
+      "correct": 12,
+      "partial": 3,
+      "no_answer": 7
+    }
+  },
+  "rows": [
+    {
+      "question": "qb-002",
+      "none": "partial",
+      "cited": "wrong",
+      "cited_rewrite": "wrong",
+      "note": "N: 곡괭이 등급표만(다이아는 철 이상). C·W: 돌 곡괭이가 나무보다 '내구도가 적다'(실제는 131 대 59로 더 많음)"
+    },
+    {
+      "question": "qb-012",
+      "none": "evasive",
+      "cited": "evasive",
+      "cited_rewrite": "evasive",
+      "note": "N: 점토 블록 전리품 표. C·W: '오버월드에서 구할 수 있습니다'뿐"
+    },
+    {
+      "question": "qb-016",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "화로에서 모래·붉은 모래"
+    },
+    {
+      "question": "qb-025",
+      "none": "partial",
+      "cited": "wrong",
+      "cited_rewrite": "wrong",
+      "note": "N: 좀비 문서에 '투구를 쓰면 타지 않음'이 있음. C: '낮에는 생성되지 않아 타지 않는다', W: '낮에는 불 피해가 적용되지 않는다'"
+    },
+    {
+      "question": "qb-028",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "들어 올려 앞쪽 공격을 막음"
+    },
+    {
+      "question": "qb-036",
+      "none": "partial",
+      "cited": "partial",
+      "cited_rewrite": "partial",
+      "note": "네더 요새에서 만남. 해골 드롭(약탈로 확률 증가) 설명 없음"
+    },
+    {
+      "question": "qb-037",
+      "none": "no_answer",
+      "cited": "no_answer",
+      "cited_rewrite": "no_answer",
+      "note": "근거 없음"
+    },
+    {
+      "question": "qb-039",
+      "none": "no_answer",
+      "cited": "no_answer",
+      "cited_rewrite": "no_answer",
+      "note": "근거 없음"
+    },
+    {
+      "question": "qb-043",
+      "none": "partial",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "N: 모호한 원문. C: 모래 바닥·주변 공간·물 불필요"
+    },
+    {
+      "question": "qb-046",
+      "none": "no_answer",
+      "cited": "no_answer",
+      "cited_rewrite": "no_answer",
+      "note": "근거 없음"
+    },
+    {
+      "question": "qb-052",
+      "none": "no_answer",
+      "cited": "no_answer",
+      "cited_rewrite": "no_answer",
+      "note": "근거 없음"
+    },
+    {
+      "question": "qb-056",
+      "none": "no_answer",
+      "cited": "no_answer",
+      "cited_rewrite": "no_answer",
+      "note": "근거 없음"
+    },
+    {
+      "question": "qb-058",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "수상한 모래·자갈을 문지름, 부수지 말 것, 위치"
+    },
+    {
+      "question": "qb-060",
+      "none": "evasive",
+      "cited": "wrong",
+      "cited_rewrite": "wrong",
+      "note": "N: 네더 준비 문서. C: '네더의 지형은 넓지 않아' 탐색하면 찾을 수 있다"
+    },
+    {
+      "question": "qb-061",
+      "none": "partial",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "N: 광석 생성 JSON 원문. C: 네더 생물군계, 곡괭이로 캐면 석영"
+    },
+    {
+      "question": "qb-062",
+      "none": "evasive",
+      "cited": "wrong",
+      "cited_rewrite": "wrong",
+      "note": "N: 거품 기둥 문서. C: '느려지는 이유는 거품 기둥의 작용'"
+    },
+    {
+      "question": "qb-063",
+      "none": "partial",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "N: 피글린 문서(상자를 열면 화냄). C: 네더라이트 강화 형판, 피글린 야수, 상자 주의"
+    },
+    {
+      "question": "qb-069",
+      "none": "evasive",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "N: 엔드 준비 문서. C: 곡괭이로 캐는데 지금 쓸 수 있는 곡괭이가 없음(관측과 일치)"
+    },
+    {
+      "question": "qb-070",
+      "none": "no_answer",
+      "cited": "no_answer",
+      "cited_rewrite": "no_answer",
+      "note": "근거 없음"
+    },
+    {
+      "question": "qb-078",
+      "none": "partial",
+      "cited": "partial",
+      "cited_rewrite": "partial",
+      "note": "N: 보호 마법 부여 선언(배타 집합으로 폭발·화염·발사체 보호). C: 종류로 나누지 못함"
+    },
+    {
+      "question": "qb-082",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "화약. C는 인용 검사를 모두 통과하지 못해 지식 원문을 표시"
+    },
+    {
+      "question": "qb-083",
+      "none": "evasive",
+      "cited": "wrong",
+      "cited_rewrite": "wrong",
+      "note": "N: 양조 일반 문서. C: '어색한 물약에 드래곤의 숨결 가루'(실제는 투척용 물약 + 드래곤의 숨결)"
+    },
+    {
+      "question": "qb-085",
+      "none": "evasive",
+      "cited": "evasive",
+      "cited_rewrite": "partial",
+      "note": "N·C: 동물 번식 일반 문서. W: 질문 정리로 주민 번식 문서를 찾음(침대·먹이·공간)"
+    },
+    {
+      "question": "qb-089",
+      "none": "no_answer",
+      "cited": "no_answer",
+      "cited_rewrite": "no_answer",
+      "note": "근거 없음"
+    },
+    {
+      "question": "qb-091",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "철 주괴 6 + 막대기 1 → 16개"
+    },
+    {
+      "question": "qb-093",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "자수정 조각 1 + 구리 주괴 2"
+    },
+    {
+      "question": "qb-096",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "막대기 3 + 실 3"
+    },
+    {
+      "question": "qb-106",
+      "none": "correct",
+      "cited": "correct",
+      "cited_rewrite": "correct",
+      "note": "0~15 신호, 반전 모드, 위를 비움"
+    },
+    {
+      "question": "qb-113",
+      "none": "correct",
+      "cited": "wrong",
+      "cited_rewrite": "wrong",
+      "note": "N: '슬라임 블록과 꿀 블록은 서로 붙지 않는다'. C: '꿀 블록은 다른 블록과 붙지 않는다'로 뜻이 바뀜"
+    },
+    {
+      "question": "qb-115",
+      "none": "evasive",
+      "cited": "evasive",
+      "cited_rewrite": "evasive",
+      "note": "움직일 수 없는 블록이 있다는 말뿐, 예(흑요석 등) 없음"
+    }
+  ]
+}

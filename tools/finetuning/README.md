@@ -1,5 +1,7 @@
 # MineAssist QLoRA 실험 도구
 
+최신 배포용 4B의 재현 명령은 [개발 환경·실행 안내 7장](../../docs/DEVELOPMENT_ENVIRONMENT.md#7-4b-미세-조정-모델-다시-만들기)을 따른다. 아래 기본 재현 명령은 초기 8B pilot 실험용이다. 4B 다운로드에는 `--model Qwen/Qwen3-4B-Instruct-2507 --workspace <학습과-같은-qwen3-4b-폴더>`를 지정한다. 초기·4B 고정 자료의 수량과 검사 방법은 [학습 데이터 안내](../../training/README.md)에 있다.
+
 게임 Backend와 분리된 학습 전용 도구다. 실행해도 Ollama의 모델, 모드 설정, 공유 설치기는 바꾸지 않는다. 런타임 의존성에 학습 라이브러리를 추가하지 않는다.
 
 ## 방식

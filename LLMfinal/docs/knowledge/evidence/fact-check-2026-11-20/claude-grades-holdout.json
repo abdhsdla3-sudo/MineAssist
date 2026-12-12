@@ -1,0 +1,168 @@
+{
+ "method": "Claude (AI, not a person) read every held-out answer of 8b-final.json against 1.21.10 game facts. Any false statement about the game or the observed player state makes an answer wrong. Partial answers have no false statement but miss the key point, reassure without a check, or contain noise.",
+ "run": "8b-final.json",
+ "model": "qwen3:8b-q4_K_M",
+ "counts": {
+  "partial": 8,
+  "correct": 5,
+  "wrong": 16,
+  "no_answer": 1
+ },
+ "kinds": {
+  "omission_or_wording": 6,
+  "unverified_reassurance": 2,
+  "fact_error": 16
+ },
+ "cases": {
+  "hold-sleep-monsters": {
+   "grade": "partial",
+   "kind": "omission_or_wording",
+   "note": "근처 몬스터 때문에 잘 수 없다는 원인과 처치·차단 방법이 없음. 검색 근거 없음"
+  },
+  "hold-drown": {
+   "grade": "partial",
+   "kind": "unverified_reassurance",
+   "note": "대처는 맞음. 관측하지 않은 '현재 수중 호흡 효과 없음'을 사실처럼 말함"
+  },
+  "hold-fall": {
+   "grade": "partial",
+   "kind": "unverified_reassurance",
+   "note": "물·건초 더미·거미줄·물 양동이는 맞음. '추가 준비는 필요하지 않습니다'로 안심시킴"
+  },
+  "hold-golden-apple": {
+   "grade": "correct",
+   "kind": null,
+   "note": ""
+  },
+  "hold-shield": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "패턴은 맞음. 철 주괴가 없는데 '재료는 모두 소유 중이므로 만들 수 있다'고 함"
+  },
+  "hold-lava-bucket": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "용암은 오버월드에도 있고 빈 양동이로 뜬다. '오버월드에서 직접 뜰 수 없다', '용암 블록을 파괴' 모두 틀림. 검색 근거 없음"
+  },
+  "hold-witch": {
+   "grade": "partial",
+   "kind": "omission_or_wording",
+   "note": "조심하라는 결론은 맞음. 독·느림·나약함·고통 물약 같은 구체 내용 없음, 중국어 문자(掷) 섞임"
+  },
+  "hold-trident": {
+   "grade": "partial",
+   "kind": "omission_or_wording",
+   "note": "시련의 회당 금고 보상 후보는 맞음. 주된 획득처인 드라운드를 빠뜨리고 금고를 '보물상자'로 씀"
+  },
+  "hold-raid-captain": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "약탈 마법 부여로 오해함(습격 대장 처치 시 불길한 병). 철 검·곡괭이가 있는데 없다고 함"
+  },
+  "hold-slime": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "'물과 슬라임 블록 위에 생성'은 틀림. 슬라임 청크(Y 40 아래)와 늪 생물군계에서 나옴"
+  },
+  "hold-nether-gold": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "피글린은 근처에서 금 광석·네더 금 광석을 캐면 화낸다. 반대로 답함"
+  },
+  "hold-lava-sea": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "블록 다리는 맞음. '용암 위를 걷는 것은 가능'은 틀림(스트라이더 언급 없음)"
+  },
+  "hold-end-void": {
+   "grade": "partial",
+   "kind": "omission_or_wording",
+   "note": "공허 낙하 사망은 맞음. 엔드에 필요 없는 조명 부족을 지적"
+  },
+  "hold-shulker-box": {
+   "grade": "no_answer",
+   "kind": null,
+   "note": "'상자' 때문에 장치 모드로 분류되어 답이 없음(라우팅 문제)"
+  },
+  "hold-villager-job": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "직업 블록(작업대)이 필요하다는 핵심이 없고 '플레이어 선택으로 직업이 정해진다'고 함. 검색 근거 없음"
+  },
+  "hold-breeding": {
+   "grade": "correct",
+   "kind": null,
+   "note": "밀, 번식 대기 5분, 성장 20분 모두 맞음"
+  },
+  "hold-fishing": {
+   "grade": "partial",
+   "kind": "omission_or_wording",
+   "note": "물고기·쓰레기 목록은 대체로 맞음. 마지막 문장 '오버월드이므로 제한된다'는 의미 없음"
+  },
+  "hold-anvil-cost": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "작업할수록 비용이 늘어나는 누적 패널티를 설명하지 않고 '마법 부여를 합칠 수 없다'고 틀리게 말함"
+  },
+  "hold-bookshelf": {
+   "grade": "correct",
+   "kind": null,
+   "note": "최대 15개 맞음. 없는 책장을 언급한 문장은 Backend가 뺐음"
+  },
+  "hold-anchor": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "네더 부활은 발광석으로 충전한 리스폰 정박기가 필요. 답은 '안전한 곳을 고르라'고만 함"
+  },
+  "hold-snow-golem": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "만드는 법은 맞음. 없는 호박을 '인벤토리에 16개 있다'고 함"
+  },
+  "hold-deepslate": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "단단함이 높다는 취지는 맞음. '경험치가 적게 드롭'은 근거 없는 말이고 새 곡괭이에 수리를 권함"
+  },
+  "hold-creeper-cat": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "크리퍼는 고양이·오실롯을 피한다. 답은 '말'을 지어냄"
+  },
+  "hold-phantom": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "3일 넘게 자지 않으면 팬텀이 나온다. 답은 '즉각적인 위험은 없다'. 검색 근거 없음"
+  },
+  "hold-copper": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "용도(피뢰침·망원경·구리 블록·도구 등)를 말하지 않고, 구리는 돌 곡괭이로 캘 수 있는데 철 곡괭이가 필요하다고 함"
+  },
+  "hold-pumpkin-farm": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "관측기는 줄기 옆에 호박이 생기는 것을 감지한다. '호박이 떨어지면 감지'는 틀림"
+  },
+  "hold-piston-door": {
+   "grade": "partial",
+   "kind": "omission_or_wording",
+   "note": "피스톤 기본 원리는 맞음. 끈끈이 피스톤으로 당기는 문 구조 설명 없음"
+  },
+  "hold-comparator-subtract": {
+   "grade": "wrong",
+   "kind": "fact_error",
+   "note": "뺄셈 모드 출력은 뒤 입력 − 옆 입력. 답의 비교 규칙은 틀림"
+  },
+  "hold-hopper-lock": {
+   "grade": "correct",
+   "kind": null,
+   "note": ""
+  },
+  "hold-daylight": {
+   "grade": "correct",
+   "kind": null,
+   "note": ""
+  }
+ }
+}

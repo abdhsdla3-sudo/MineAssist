@@ -1,0 +1,47 @@
+plugins {
+	id 'base'
+}
+
+def isWindows = System.getProperty('os.name').toLowerCase(java.util.Locale.ROOT).contains('windows')
+
+// Single source of truth: backend/mineassist_backend/__init__.py (__version__).
+def backendVersionMatcher = file('backend/mineassist_backend/__init__.py').getText('UTF-8') =~ /(?m)^__version__ = "([0-9]+\.[0-9]+\.[0-9]+)"$/
+if (!backendVersionMatcher.find()) { throw new GradleException('Cannot read __version__ from backend/mineassist_backend/__init__.py') }
+ext.backendVersion = backendVersionMatcher.group(1)
+ext.backendDistributionZip = layout.buildDirectory.file("distributions/mineassist-backend-${backendVersion}.zip")
+
+tasks.register('backendTest', Exec) {
+	group = 'verification'
+	description = 'Runs the local Python Backend unit and HTTP regression tests without loading AI models.'
+	workingDir layout.projectDirectory.dir('backend')
+	commandLine((isWindows ? ['py', '-3'] : ['python3']) + ['-X', 'utf8', '-m', 'unittest', 'discover'])
+	environment 'MINEASSIST_LLM_PROVIDER', 'disabled'
+	environment 'MINEASSIST_EMBEDDING_MODEL', ''
+}
+
+tasks.named('check') {
+	dependsOn tasks.named('backendTest'), ':fabric:check'
+}
+
+tasks.named('assemble') {
+	dependsOn ':fabric:assemble', 'backendDistribution'
+}
+
+tasks.register('backendDistribution', Exec) {
+	group = 'distribution'
+	description = 'Builds the versioned Backend ZIP without installing or starting it.'
+	workingDir layout.projectDirectory
+	commandLine((isWindows ? ['py', '-3'] : ['python3']) + ['-X', 'utf8', 'tools/build_backend_bundle.py'])
+}
+
+tasks.register('windowsInstaller', Exec) {
+	group = 'distribution'
+	description = 'Builds the double-click Windows x64 MineAssist installer.'
+	dependsOn ':fabric:remapJar', 'backendDistribution'
+	workingDir layout.projectDirectory
+	doFirst {
+		if (!isWindows) { throw new GradleException('windowsInstaller requires Windows and .NET Framework 4.x.') }
+		def modJar = project(':fabric').tasks.named('remapJar').get().archiveFile.get().asFile
+		commandLine 'py', '-3', '-X', 'utf8', 'tools/build_windows_installer.py', modJar.absolutePath
+	}
+}

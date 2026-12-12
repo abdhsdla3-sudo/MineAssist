@@ -1,4 +1,4 @@
-"""QLoRA for the sentence-pick task (training/pick-v1, built by build_pick_dataset.py).
+"""QLoRA for the sentence-pick task (training/pick-v4, built by build_pick_dataset.py).
 
 Same method as run_pilot.py (NF4 base, LoRA on attention and MLP, loss only on the assistant answer,
 best dev-loss epoch kept), with a longer length limit because the pick prompt lists up to 40 sentences.
@@ -6,7 +6,7 @@ After training it merges the adapter into the bf16 base and saves a full model f
 Never changes Ollama or the mod configuration.
 
 Usage (training venv):
-  python -X utf8 tools/finetuning/run_pick.py --workspace D:/AI/MineAssistTraining/qwen3-4b --run-name pick-v1-4b
+  python -X utf8 tools/finetuning/run_pick.py --workspace D:/AI/MineAssistTraining/qwen3-4b --run-name pick-v4-4b
 """
 from __future__ import annotations
 
@@ -25,6 +25,7 @@ from peft.utils import get_peft_model_state_dict, set_peft_model_state_dict
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from run_pilot import emit, encode, loss_for  # noqa: E402
+from validate_dataset import validate_pick  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -33,24 +34,31 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--workspace", type=Path, required=True)
     parser.add_argument("--run-name", required=True)
-    parser.add_argument("--dataset", type=Path, default=ROOT / "training" / "pick-v1")
+    parser.add_argument("--dataset", type=Path, default=ROOT / "training" / "pick-v4")
     parser.add_argument("--epochs", type=int, default=3)
     parser.add_argument("--max-length", type=int, default=4096)
     parser.add_argument("--merge-only", action="store_true", help="only merge an existing run's adapter")
     args = parser.parse_args()
+    args.workspace = args.workspace.resolve()
+    args.dataset = args.dataset.resolve()
     run = args.workspace / "runs" / args.run_name
     if args.merge_only:
         merge((args.workspace / "model-path.txt").read_text(encoding="utf-8").strip(), run)
         return
-    run.mkdir(parents=True, exist_ok=False)
-    manifest = json.loads((args.dataset / "manifest.json").read_text(encoding="utf-8"))
+    manifest = validate_pick(args.dataset)
+    base_record = json.loads((args.workspace / "base-model.json").read_text(encoding="utf-8"))
+    try:
+        dataset_name = str(args.dataset.relative_to(ROOT))
+    except ValueError:
+        dataset_name = str(args.dataset)
     config = {"epochs": args.epochs, "learningRate": 0.0001, "r": 8, "alpha": 16, "dropout": 0.05,
               "maxLength": args.max_length, "gradientAccumulation": 8, "seed": 1206,
               "targetModules": ["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],
               "quantization": "NF4 double quantization", "computeDtype": "bfloat16", "optimizer": "torch AdamW",
               "checkpointSelection": "lowest dev assistant-token loss",
-              "data": manifest["splits"], "dataset": str(args.dataset.relative_to(ROOT)),
-              "base": json.loads((args.workspace / "base-model.json").read_text(encoding="utf-8"))}
+              "data": manifest["splits"], "dataset": dataset_name,
+              "base": base_record}
+    run.mkdir(parents=True, exist_ok=False)
     (run / "config.json").write_text(json.dumps(config, ensure_ascii=False, indent=2), encoding="utf-8")
     emit({"phase": "frozen", "config": config})
     set_seed(config["seed"])

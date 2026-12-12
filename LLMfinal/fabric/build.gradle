@@ -1,0 +1,246 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+def compatModsDir = providers.gradleProperty('compatModsDir').orNull
+def clientRunDirectory = compatModsDir ? 'run/compat-client' : 'run/dev-client'
+
+loom {
+	splitEnvironmentSourceSets()
+
+	runs {
+		client {
+			runDirectory = file(clientRunDirectory)
+		}
+
+		server {
+			runDirectory = file('run/dev-server')
+		}
+	}
+
+	mods {
+		mineassist {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+if (providers.gradleProperty('clientGameTests').isPresent()) {
+	fabricApi {
+		configureTests {
+			createSourceSet = true
+			modId = 'mineassist-test'
+			enableGameTests = false
+			enableClientGameTests = true
+		}
+	}
+	if (providers.gradleProperty('managedBackendGameTests').isPresent()) {
+		if (providers.gradleProperty('offlineGameTests').isPresent() || providers.gradleProperty('modelGameTests').isPresent()) {
+			throw new GradleException('managedBackendGameTests requires its own isolated rules-only Backend')
+		}
+		tasks.register('prepareGameTestBackend', Copy) {
+			dependsOn tasks.named('deleteGameTestRunDir'), rootProject.tasks.named('backendDistribution')
+			from { zipTree(rootProject.backendDistributionZip.get().asFile) }
+			into layout.buildDirectory.dir('run/clientGameTest/mineassist/backend')
+		}
+		tasks.named('runClientGameTest') { dependsOn tasks.named('prepareGameTestBackend') }
+		loom.runs.configureEach { vmArg '-Dmineassist.test.managed=true' }
+	}
+	if (compatModsDir) {
+		tasks.register('prepareGameTestCompatMods', Copy) {
+			dependsOn tasks.named('deleteGameTestRunDir')
+			from compatModsDir
+			include 'sodium-fabric-*.jar'
+			into layout.buildDirectory.dir('run/clientGameTest/mods')
+		}
+		tasks.named('runClientGameTest') {
+			dependsOn tasks.named('prepareGameTestCompatMods')
+		}
+	}
+}
+
+if (compatModsDir) {
+	tasks.register('prepareCompatMods', Sync) {
+		from compatModsDir
+		include 'sodium-fabric-*.jar'
+		into file("${clientRunDirectory}/mods")
+	}
+
+	tasks.named('runClient') {
+		dependsOn tasks.named('prepareCompatMods')
+	}
+}
+
+if (providers.gradleProperty('debugMetrics').isPresent()) {
+	loom.runs.configureEach {
+		vmArg '-Dmineassist.debug=true'
+	}
+}
+
+if (providers.gradleProperty('offlineGameTests').isPresent()) {
+	loom.runs.configureEach {
+		vmArg '-Dmineassist.test.offline=true'
+	}
+}
+
+if (providers.gradleProperty('modelGameTests').isPresent()) {
+	if (providers.gradleProperty('offlineGameTests').isPresent()) {
+		throw new GradleException('modelGameTests and offlineGameTests cannot be used together')
+	}
+	loom.runs.configureEach {
+		vmArg '-Dmineassist.test.model=true'
+	}
+}
+
+processResources {
+	inputs.property 'version', project.version
+
+	filesMatching('fabric.mod.json') {
+		expand 'version': inputs.properties.version
+	}
+}
+
+processResources {
+	dependsOn rootProject.tasks.named('backendDistribution')
+	from(rootProject.layout.buildDirectory.file('distributions/backend-manifest.json')) {
+		into 'mineassist'
+	}
+	from(rootProject.file('distribution/windows/runtime-sha256.json')) {
+		into 'mineassist'
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	options.encoding = 'UTF-8'
+	options.release = 21
+	options.compilerArgs.add '-Xlint:deprecation'
+}
+
+tasks.register('jsonSerializationTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates MineAssist JSON request serialization.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.serialization.MineAssistJsonTest'
+}
+
+tasks.register('backendIntegrationTest', JavaExec) {
+	group = 'verification'
+	description = 'Checks Java health and echo calls against a running local Backend.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.BackendClientIntegrationTest'
+}
+
+tasks.register('assistantResponseTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates structured assistant response contracts and UTF-8 text.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.serialization.AssistantResponseTest'
+}
+
+tasks.register('assistantDisplayTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates display payload codec and size limits.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.AssistantDisplayPayloadTest'
+}
+
+tasks.register('backendSafetyTest', JavaExec) {
+	group = 'verification'
+	description = 'Checks local-only endpoints, redirects, invalid responses, and body limits.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.BackendClientSafetyTest'
+}
+
+tasks.register('backendProcessManagerTest', JavaExec) {
+	group = 'verification'
+	description = 'Checks trusted Backend bundles, manual reuse, offline and disabled startup.'
+	dependsOn testClasses, rootProject.tasks.named('backendDistribution')
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.BackendProcessManagerTest'
+	args rootProject.backendDistributionZip.get().asFile.absolutePath
+}
+
+tasks.register('buildSessionTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates server-owned session state, stale results and placement/operation separation.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.build.BuildSessionTest'
+}
+
+tasks.register('distributionJarTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates the actual deployable JAR, version predicates, and UTF-8 language resources.'
+	dependsOn testClasses, tasks.named('remapJar')
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.serialization.DistributionJarTest'
+	args project.version.toString(), tasks.named('remapJar').get().archiveFile.get().asFile.absolutePath
+}
+
+tasks.register('pendingAnalysisTest', JavaExec) {
+	group = 'verification'
+	description = 'Validates staged analysis cancellation and retry identity.'
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.network.PendingAnalysisTest'
+}
+
+tasks.named('test') {
+	failOnNoDiscoveredTests = false
+}
+
+tasks.register('controlHelpTest', JavaExec) {
+	dependsOn testClasses
+	classpath = sourceSets.test.runtimeClasspath
+	mainClass = 'com.mineassist.ui.ControlHelpTest'
+}
+
+tasks.named('check') {
+	dependsOn tasks.named('controlHelpTest')
+	dependsOn tasks.named('buildSessionTest')
+	dependsOn tasks.named('backendProcessManagerTest')
+	dependsOn tasks.named('jsonSerializationTest')
+	dependsOn tasks.named('assistantResponseTest')
+	dependsOn tasks.named('assistantDisplayTest')
+	dependsOn tasks.named('backendSafetyTest')
+	dependsOn tasks.named('distributionJarTest')
+	dependsOn tasks.named('pendingAnalysisTest')
+}
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(21)
+	}
+
+	withSourcesJar()
+}
+
+publishing {
+	publications {
+		create('mavenJava', MavenPublication) {
+			artifactId = project.archives_base_name
+			from components.java
+		}
+	}
+}

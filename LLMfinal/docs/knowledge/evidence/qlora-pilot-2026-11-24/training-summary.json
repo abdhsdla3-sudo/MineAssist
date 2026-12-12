@@ -1,0 +1,14 @@
+{
+  "trainingCompleted": true,
+  "optimizerSteps": 36,
+  "bestEpoch": 3,
+  "bestDevLoss": 0.25237344205379486,
+  "trainableParameters": 21823488,
+  "adapterDeltaL2": 4.029140343921623,
+  "torch": "2.6.0+cu118",
+  "cuda": "11.8",
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "peakAllocatedMiB": 6998.0048828125,
+  "trainingSeconds": 1823.7,
+  "limitations": "Synthetic pilot; deterministic checks are not human correctness ratings. No Ollama deployment or general Minecraft accuracy claim."
+}

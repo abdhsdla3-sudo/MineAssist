@@ -1,0 +1,110 @@
+[
+  {
+    "id": "engineering_dropper_storage",
+    "title": "공급기의 저장 공간과 호퍼 연결",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "dropper_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week--dropper",
+    "verified_on": "2026-10-24",
+    "text": "공급기는 9슬롯에 아이템을 보관한다. 활성화되면 아이템을 내보내고 앞에 인벤토리가 있으면 넣을 수 있지만, 인벤토리 스냅샷 하나만으로 실제 활성화나 펄스 이력을 알 수는 없다. 현재 분석은 호퍼와의 연결과 목적지 공간을 확인하며 공급기 자체의 동작 경로는 확정하지 않는다.",
+    "keywords": ["공급기", "드로퍼", "dropper", "minecraft:dropper"]
+  },
+  {
+    "id": "engineering_dispenser_storage",
+    "title": "발사기의 저장 공간과 아이템별 동작",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "dispenser_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week-dispenser",
+    "verified_on": "2026-10-24",
+    "text": "발사기는 아이템에 따라 발사·설치·사용 동작이 달라진다. 현재 월드에서 실제 9슬롯을 읽어 호퍼의 공급과 추출 경로를 확인한다. 발사 방향을 호퍼 운반 방향으로 해석하지 않으며 회로의 펄스 이력이나 아이템별 발사 성공은 이 스냅샷으로 판정하지 않는다.",
+    "keywords": ["발사기", "디스펜서", "dispenser", "minecraft:dispenser"]
+  },
+  {
+    "id": "engineering_shulker_storage",
+    "title": "셜커 상자와 호퍼 운반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "shulker_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week--shulker-box",
+    "verified_on": "2026-10-24",
+    "text": "셜커 상자는 27슬롯 저장 공간이며 호퍼로 아이템을 넣고 꺼낼 수 있다. 셜커 상자 안에는 다른 셜커 상자를 넣을 수 없다. 덮개의 방향을 호퍼 운반 방향으로 혼동하지 않는다. 공간 부족과 셜커 상자 아이템의 중첩 삽입 제한은 구분하고, 함께 든 다른 아이템까지 모두 운반 불가라고 단정하지 않는다.",
+    "keywords": ["셜커", "셜커 상자", "셜커상자", "shulker", "shulker_box", "SHULKER_NESTING_REJECTED"]
+  },
+  {
+    "id": "engineering_hopper_lock",
+    "title": "레드스톤 신호로 잠긴 호퍼",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "hopper_lock",
+    "source": "https://www.minecraft.net/en-us/article/hopper",
+    "verified_on": "2026-10-12",
+    "text": "레드스톤 신호를 받는 호퍼는 자체 수집, 당기기, 밀어넣기 동작을 멈춘다. 다시 작동시키려면 호퍼에 전달되는 신호를 확인한다. 잠금은 계획된 제어 장치일 수 있으므로 신호를 무조건 제거하라고 단정하지 않는다.",
+    "keywords": ["호퍼", "잠금", "잠긴", "호퍼 신호", "호퍼 레드스톤", "레드스톤 신호", "멈췄", "hopper", "locked", "HOPPER_LOCKED"]
+  },
+  {
+    "id": "engineering_hopper_transfer",
+    "title": "호퍼와 컨테이너 연결",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "hopper_transfer",
+    "source": "https://www.minecraft.net/en-us/article/hopper",
+    "verified_on": "2026-10-12",
+    "text": "호퍼는 위쪽 컨테이너에서 아이템을 당기고 연결된 컨테이너로 운반한다. 호퍼끼리 연결하면 운반 경로를 만들 수 있다. 화로의 측면에 연결한 호퍼는 연료 공급에 사용할 수 있다. 실제 경로 진단은 스캔된 좌표와 호퍼 방향을 근거로 한다.",
+    "keywords": ["호퍼", "운반", "이동", "방향", "연결", "자동 운반", "제련기", "공장", "hopper", "transfer", "smelter", "minecraft:hopper"]
+  },
+  {
+    "id": "engineering_barrel_storage",
+    "title": "통과 호퍼의 아이템 운반",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "barrel_storage",
+    "source": "https://www.minecraft.net/en-us/article/block-week--barrel",
+    "verified_on": "2026-10-24",
+    "text": "통은 아이템을 보관하는 컨테이너이며 호퍼로 아이템을 넣고 뺄 수 있다. 스냅샷에서 통의 저장 공간과 연결 호퍼의 방향·잠금 상태를 함께 확인한다. 통이 가득 찼다는 판정은 실제 모든 슬롯의 최대 스택 수를 확인한 경우로 제한하며, 한 시점의 상태로 이후 운반 성공을 보장하지 않는다.",
+    "keywords": ["통", "나무통", "배럴", "barrel", "minecraft:barrel", "OUTPUT_BLOCKED"]
+  },
+  {
+    "id": "engineering_smoker_input",
+    "title": "훈연기의 음식 입력과 연료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "smoker_input",
+    "source": "https://www.minecraft.net/en-us/article/block-week--smoker",
+    "verified_on": "2026-10-24",
+    "text": "훈연기는 음식 가열을 위한 장치이며 일반 화로와 처리 가능한 입력이 다르다. 호퍼로 입력과 연료를 공급하고 결과를 꺼낼 수 있다. 실제 입력의 유효성은 현재 월드의 SMOKING 제작법 조회로 확인하며 연료만 넣으면 모든 입력이 처리된다고 단정하지 않는다.",
+    "keywords": ["훈연기", "smoker", "smoking", "minecraft:smoker"]
+  },
+  {
+    "id": "engineering_blast_furnace_input",
+    "title": "용광로의 입력과 연료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "blast_furnace_input",
+    "source": "https://www.minecraft.net/en-us/article/block-week--blast-furnace",
+    "verified_on": "2026-10-24",
+    "text": "용광로는 광물과 일부 금속 장비를 처리하는 장치이며 일반 화로와 입력 범위가 같지 않다. 호퍼로 아이템을 공급하고 꺼낼 수 있다. 실제 입력은 현재 월드의 BLASTING 제작법으로 확인한다. 제작법 존재는 출력 공간이나 이후 작업 성공을 보장하지 않는다.",
+    "keywords": ["용광로", "blast", "blasting", "minecraft:blast_furnace"]
+  },
+  {
+    "id": "engineering_furnace_fuel",
+    "title": "화로의 입력과 연료",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "engineering",
+    "mechanic": "furnace_fuel",
+    "source": "https://www.minecraft.net/en-us/article/block-week-furnace",
+    "verified_on": "2026-10-12",
+    "text": "화로의 제련에는 제련 가능한 입력과 연료가 필요하다. 석탄과 목탄은 일반적인 연료다. 입력이 있어도 해당 제작법이 유효한지는 별도로 확인해야 한다. 연료 슬롯이 비었다는 스냅샷만으로 이미 진행 중인 연소까지 없다고 단정하지 않는다.",
+    "keywords": ["화로", "연료", "제련", "석탄", "목탄", "furnace", "fuel", "smelt", "NO_FUEL", "INVALID_SMELTING_INPUT", "minecraft:furnace"]
+  }
+]

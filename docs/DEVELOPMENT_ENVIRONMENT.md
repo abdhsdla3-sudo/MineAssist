@@ -106,39 +106,72 @@ gradlew.bat windowsInstaller --no-daemon --console=plain
 
 ## 7. 4B 미세 조정 모델 다시 만들기
 
-`tools/finetuning/README.md`에 전체 절차가 있다. 요약:
+저장소 루트의 Windows CMD에서 실행한다. 아래 작업 공간 `D:\AI\MineAssistTraining`은 사용 가능한 경로로 바꾸되, 다운로드와 학습에서 같은 `qwen3-4b` 폴더를 사용한다.
+GPU 학습은 CUDA와 BF16을 지원하는 GPU가 필요하다. 아래는 원래 실험의 PyTorch 2.6.0+cu118 환경을 준비하는 예이며 CPU만으로는 학습 스크립트를 실행할 수 없다.
 
 ```bat
-rem 0) 학습 전용 가상 환경 (게임 Backend와 분리)
-py -3 -m venv --system-site-packages <작업폴더>\venv
-<작업폴더>\venv\Scripts\python.exe -m pip install -r tools\finetuning\requirements.txt
-<작업폴더>\venv\Scripts\python.exe -X utf8 tools\finetuning\download_model.py --model Qwen/Qwen3-4B-Instruct-2507
+rem 0) 학습 전용 환경. Backend 실행 환경과 분리한다.
+py -3 -m venv D:\AI\MineAssistTraining\venv
+D:\AI\MineAssistTraining\venv\Scripts\python.exe -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu118
+D:\AI\MineAssistTraining\venv\Scripts\python.exe -m pip install -r tools\finetuning\requirements.txt
 
-rem 1) 학습 자료 만들기 (8B가 고른 문장을 정답으로 사용, 평가 질문 제외)
-py -3 -X utf8 tools\finetuning\build_pick_dataset.py --labels teacher --empty-ratio 0.2 --out training\pick-v4
+rem 1) 저장된 고정 데이터 검사. 재현할 때 데이터 생성기를 다시 실행하지 않는다.
+py -3 -X utf8 tools\finetuning\validate_dataset.py --dataset training\pick-v4
 
-rem 2) QLoRA 학습 (NF4, LoRA r8/alpha16, 3에폭, 최대 길이 4,096) 후 bf16 원본에 병합
-<작업폴더>\venv\Scripts\python.exe -X utf8 tools\finetuning\run_pick.py --workspace <작업폴더>\qwen3-4b --run-name pick-v4-4b --dataset training\pick-v4
+rem 2) 원래 실험 기록의 4B 리비전 다운로드. 학습과 같은 작업 공간을 쓴다.
+D:\AI\MineAssistTraining\venv\Scripts\python.exe -X utf8 tools\finetuning\download_model.py --model Qwen/Qwen3-4B-Instruct-2507 --revision cdbee75f17c01a7cc42f958dc650907174af0554 --workspace D:\AI\MineAssistTraining\qwen3-4b
 
-rem 3) GGUF f16 변환 → Q4_K_M 양자화 (llama.cpp)
-python convert_hf_to_gguf.py <작업폴더>\qwen3-4b\runs\pick-v4-4b\merged --outtype f16
-llama-quantize <f16.gguf> pick-v4-4b-q4_K_M.gguf Q4_K_M
-
-rem 4) Ollama 등록 (설치기와 같은 경로: 크기·SHA-256 확인 후 ollama create)
-py -3 distribution\ai-setup.py --game-directory <게임폴더> --model mineassist-qwen3-4b:pick-v4-q4_K_M --model-file pick-v4-4b-q4_K_M.gguf
+rem 3) QLoRA 학습과 병합. 기존 run 폴더가 있으면 새 이름을 사용한다.
+D:\AI\MineAssistTraining\venv\Scripts\python.exe -X utf8 tools\finetuning\run_pick.py --workspace D:\AI\MineAssistTraining\qwen3-4b --run-name pick-v4-reproduced --dataset training\pick-v4
 ```
 
-병합만 다시 할 때는 `run_pick.py`에 `--merge-only`를 붙인다. `convert_hf_to_gguf.py`가 `sentencepiece`를 요구하면 `FileNotFoundError`를 내는 대체 모듈을 `PYTHONPATH`에 둔다(Qwen 토크나이저는 이 패키지를 쓰지 않는다). 개발셋 손실이 가장 낮은 에폭의 어댑터를 쓴다.
+학습 데이터는 457개, 개발 검증 데이터는 43개다. NF4, LoRA r8/alpha16, 최대 길이 4,096, 3에폭 중 개발 손실이 가장 낮은 어댑터를 사용한다. 병합만 다시 할 때는 같은 run 이름에 `--merge-only`를 붙인다.
+새 자료를 만들 때만 `build_pick_dataset.py`를 사용하며, `--out`에 기존 `training/pick-v4` 대신 새 폴더를 지정한다. 교사 모델 추론으로 자료를 다시 만들면 고정 학습 자료와 달라질 수 있다.
 
-학습 결과 v4는 개발셋 손실 0.971 → 0.105(1에폭)였고, 2·3에폭에 개발셋 손실이 다시 올라 1에폭 어댑터를 썼다.
+### GGUF 변환과 재학습 모델 등록
+
+별도로 준비한 llama.cpp의 `convert_hf_to_gguf.py`와 빌드된 `llama-quantize.exe`가 필요하다. 원래 작업 기록은 [인수인계 문서](CODEX_HANDOFF_2026-12-06.md)에 있다. 원래 변환 도구의 정확한 커밋과 학습 환경 전체가 확보된 것은 아니므로, 재학습 GGUF가 배포 파일과 바이트 단위로 같다고 보장하지 않는다.
+
+```bat
+rem 경로는 실제 llama.cpp 설치 위치에 맞춘다. 변환기가 요구하는 Python 패키지도 해당 환경에 설치한다.
+set LLAMA_CPP=D:\AI\llama.cpp-src
+set LLAMA_QUANTIZE=D:\AI\llama.cpp-build\bin\Release\llama-quantize.exe
+D:\AI\MineAssistTraining\venv\Scripts\python.exe %LLAMA_CPP%\convert_hf_to_gguf.py D:\AI\MineAssistTraining\qwen3-4b\runs\pick-v4-reproduced\merged --outtype f16 --outfile D:\AI\MineAssistTraining\qwen3-4b\reproduced-f16.gguf
+%LLAMA_QUANTIZE% D:\AI\MineAssistTraining\qwen3-4b\reproduced-f16.gguf D:\AI\MineAssistTraining\qwen3-4b\reproduced-q4_K_M.gguf Q4_K_M
+```
+
+`distribution/qwen3-4b-pick.Modelfile`을 복사하고 맨 위에 다음 한 줄을 추가한다.
+
+```text
+FROM D:/AI/MineAssistTraining/qwen3-4b/reproduced-q4_K_M.gguf
+```
+
+복사한 파일을 `D:\AI\MineAssistTraining\qwen3-4b\Modelfile`로 저장한 뒤 등록한다.
+
+```bat
+ollama create mineassist-qwen3-4b:reproduced -f D:\AI\MineAssistTraining\qwen3-4b\Modelfile
+```
+
+재학습 모델을 사용할 때는 Backend의 `MINEASSIST_LLM_MODEL`에 등록명을 지정한다. `distribution/ai-setup.py`는 기존 배포용 GGUF와 같은 크기·SHA-256을 요구하므로 재학습한 파일의 등록에는 사용하지 않는다.
 
 ## 8. 평가 다시 하기
 
 | 평가 | 명령 | 결과 위치 |
 | --- | --- | --- |
-| 실사용 74문항 자동 채점 | `py -3 tools\live_answer_eval.py` → `py -3 tools\score_live_answers.py` | `build\model-size\` |
+| 실사용 74문항 자동 채점 | 아래 실사용 평가 명령 참고 | `build\model-size\` |
 | 커뮤니티 질문 61개 | `sources\community-questions-heldout-2026-12-06.json` 사용 | `build\community-eval\` |
 | 회차 평가 | `py -3 tools\eval_rounds.py` | `docs\knowledge\evidence\rounds\` |
+
+실사용 평가는 프로젝트 경로와 결과 파일을 반드시 전달한다. 현재 실행할 모델은 `MINEASSIST_EVAL_MODEL`로 지정한다. 학습 없이 배포 8B로 검사하는 예:
+
+```bat
+if not exist build\model-size mkdir build\model-size
+set MINEASSIST_EVAL_MODEL=qwen3:8b-q4_K_M
+py -3 -X utf8 tools\live_answer_eval.py . build\model-size\live-reproduced-8b.json
+py -3 -X utf8 tools\score_live_answers.py build\model-size\live-reproduced-8b.json --json build\model-size\score-reproduced-8b.json
+```
+
+이 명령은 실제 Ollama 모델을 실행한다. 재측정 결과는 원래 실험 결과와 구분해 보관한다. 원래 최신 4B 비교의 원본 답변·판정 CSV는 현재 Git 저장소에 포함되어 있지 않다. 가용 자료와 미확보 자료는 [제출 자료 안내](../SUBMISSION.md)에 명시했다.
 
 판정 중 사람 대신 Claude가 한 것은 모두 "Claude 예비 판정 (AI 평가)"로 표시했다.
 

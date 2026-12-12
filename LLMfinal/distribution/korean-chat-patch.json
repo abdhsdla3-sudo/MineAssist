@@ -1,0 +1,13 @@
+{
+  "minecraftVersion": "1.21.10",
+  "modId": "koreanpatch",
+  "version": "1.9.6+mc1.21.10",
+  "filename": "koreanpatch-fabric-1.9.6+mc1.21.10.jar",
+  "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/qlpnVPbz/koreanpatch-fabric-1.9.6%2Bmc1.21.10.jar",
+  "sha512": "35eff674750588f3e6a4c256fac43d0e646bcc3a04248ed74731388f056eb5ea16460af7ca60e0c35282a85f7a21d58a8c5db8df6b2d242e5a11fd3b0758fdbd",
+  "project": "https://modrinth.com/mod/korean-chat-patch",
+  "sourceUrl": "https://codeload.github.com/najoan125/KoreanPatch-multiLoader/zip/da5812d7f9071be4fd9630fdde916012457fa291",
+  "sourceCommit": "da5812d7f9071be4fd9630fdde916012457fa291",
+  "sourceSha256": "338df1d956b4fa5d5da360c551b1b9ae3130430250eb0aad7b2ee34be0f275f3",
+  "license": "LGPL-3.0-only"
+}

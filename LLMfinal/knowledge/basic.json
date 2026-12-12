@@ -1,0 +1,38 @@
+[
+  {
+    "id": "basic_survival",
+    "title": "생존과 탐험 준비",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "survival",
+    "source": "https://www.minecraft.net/en-us/article/how-minecraft",
+    "verified_on": "2026-10-12",
+    "text": "탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다. 허기를 충분히 채우면 체력이 자연 회복될 수 있다. 광질 준비는 체력, 음식, 곡괭이와 조명 보유 상태를 함께 점검하되 안전을 보장하지 않는다.",
+    "keywords": ["생존", "탐험", "광질", "채굴", "준비", "음식", "허기", "체력", "mining", "survival", "food", "health", "hunger"]
+  },
+  {
+    "id": "basic_torch",
+    "title": "횃불과 조명",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "lighting",
+    "source": "https://www.minecraft.net/en-us/article/taking-inventory-torch",
+    "verified_on": "2026-10-12",
+    "text": "횃불은 막대기와 석탄 또는 목탄으로 만들 수 있다. 블록 위나 벽에 설치해 주변을 밝힌다. 지하 탐험 시 길을 밝힐 조명을 준비한다. 이 문서는 몹별 생성 조건이나 안전을 보장하지 않는다.",
+    "keywords": ["횃불", "조명", "밝기", "석탄", "목탄", "어두", "torch", "light", "coal", "charcoal", "minecraft:torch"]
+  },
+  {
+    "id": "basic_crafting",
+    "title": "나무 판자와 작업대",
+    "edition": "java",
+    "minecraft_version": "1.21.10",
+    "category": "basic",
+    "mechanic": "crafting",
+    "source": "https://www.minecraft.net/en-us/article/how-minecraft",
+    "verified_on": "2026-10-12",
+    "text": "원목 하나를 판자 네 개로 제작할 수 있다. 판자 네 개로 작업대를 만들면 3×3 제작 칸을 사용할 수 있다. 제작법 안내는 해당 재료가 실제 인벤토리에 있는지 확인해야 한다.",
+    "keywords": ["작업대", "제작", "판자", "원목", "craft", "planks", "log", "minecraft:crafting_table"]
+  }
+]

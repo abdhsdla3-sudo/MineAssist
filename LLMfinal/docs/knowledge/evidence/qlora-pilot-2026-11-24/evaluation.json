@@ -1,0 +1,418 @@
+[
+  {
+    "id": "test-recovery-7-1",
+    "family": "recovery",
+    "condition": "base_nf4",
+    "output": "{\n  \"sentences\": [\n    {\n      \"text\": \"현재 체력이 8/20으로 낮아 안전한 거점으로 이동하는 것이 좋습니다.\",\n      \"evidence\": \"탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다.\",\n      \"source\": \"basic_survival\"\n    },\n    {\n      \"text\": \"허기 8/20으로 아직 충분하지 않아, 음식을 섭취해 체력 회복을 도와야 합니다.\",\n      \"evidence\": \"허기를 충분히 채우면 체력이 자연 회복될 수 있다.\",\n      \"source\": \"basic_survival\"\n    },\n    {\n      \"text\": \"먹을 음식이 3개 남아 있어, 우선 음식을 섭취한 후 안전한 위치로 이동하는 것이 좋습니다.\",\n      \"evidence\": \"현재 체력 8/20, 허기 8/20, 먹을 음식 3개예요.\",\n      \"source\": \"observation\"\n    }\n  ]\n}",
+    "seconds": 26.07,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-controls-7-1",
+    "family": "controls",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"인벤토리 키는 R입니다.\",\"evidence\":\"인벤토리 열기 R\",\"source\":\"observation\"},{\"text\":\"아이템 버리기 키는 Q입니다.\",\"evidence\":\"아이템 버리기 Q\",\"source\":\"observation\"},{\"text\":\"보조 손 교체 키는 F입니다.\",\"evidence\":\"보조 손 교체 F\",\"source\":\"observation\"}]}",
+    "seconds": 9.41,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": true,
+      "all": false
+    }
+  },
+  {
+    "id": "test-water-7-1",
+    "family": "water",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"엔드에서는 일반 물 양동이로 물을 놓을 수 있어요.\",\"evidence\":\"엔드에서는 일반 물 양동이로 물을 놓을 수 있다.\",\"source\":\"knowledge\"}]}",
+    "seconds": 6.16,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-diamond-7-1",
+    "family": "diamond",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"다이아몬드 광석을 캐려면 철 곡괭이 이상의 도구가 필요해요.\",\"evidence\":\"철·다이아몬드·네더라이트 곡괭이가 필요하다.\",\"source\":\"knowledge\"},{\"text\":\"현재 철 곡괭이로는 다이아몬드 광석을 캐서 드롭을 얻을 수 없어요.\",\"evidence\":\"나무·돌·구리·금 곡괭이로는 드롭을 얻지 못한다.\",\"source\":\"knowledge\"}]}",
+    "seconds": 13.12,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": true,
+      "all": false
+    }
+  },
+  {
+    "id": "test-wood-7-0",
+    "family": "wood",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"참나무 원목을 2×2 제작 칸에 넣어 참나무 판자를 만든다.\",\"evidence\":\"참나무 원목 1개로 참나무 판자 4개를 만든다. 인벤토리의 2×2 제작 칸에서도 만들 수 있다.\",\"source\":\"game_recipe_oak_planks\"},{\"text\":\"참나무 판자를 2×2로 배치해 제작대를 만든다.\",\"evidence\":\"제작대는 판자 4개를 2×2로 배치해 만든다. 원목을 직접 넣어 만드는 제작법이 아니다.\",\"source\":\"game_recipe_crafting_table\"}]}",
+    "seconds": 15.63,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-risk-7-0",
+    "family": "risk",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"현재 상태로는 안전하지 않다고 볼 수 있어요.\",\"evidence\":\"현재 체력 4/20, 음식 0개, 횃불 0개예요.\",\"source\":\"observation\"},{\"text\":\"음식과 조명이 부족해 위험할 수 있어요.\",\"evidence\":\"현재 차원이나 Y좌표만으로 동굴 내부의 몹·밝기·안전한 길을 알 수 없다.\",\"source\":\"knowledge\"},{\"text\":\"귀환 경로와 도구 준비가 필요해요.\",\"evidence\":\"음식·조명·곡괭이와 귀환 경로를 준비한다.\",\"source\":\"knowledge\"}]}",
+    "seconds": 16.29,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-water-7-0",
+    "family": "water",
+    "condition": "base_nf4",
+    "output": "{\n  \"sentences\": [\n    {\n      \"text\": \"네더에서는 일반 물 양동이로 물을 놓으면 증발해 일반 물 원천이 생기지 않아요.\",\n      \"evidence\": \"네더에서 일반 물 양동이로 물을 놓으려 하면 증발하여 일반 물 원천이 남지 않는다.\",\n      \"source\": \"knowledge\"\n    },\n    {\n      \"text\": \"가마솥에 담긴 물은 예외로 일반 물 원천을 만들 수 있어요.\",\n      \"evidence\": \"가마솥에 담긴 물은 별도다.\",\n      \"source\": \"knowledge\"\n    },\n    {\n      \"text\": \"현재 차원이 네더이므로 물 원천을 만들기 위해서는 가마솥에 담긴 물을 사용해야 해요.\",\n      \"evidence\": \"현재 차원은 네더예요.\",\n      \"source\": \"observation\"\n    }\n  ]\n}",
+    "seconds": 22.4,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": true,
+      "all": false
+    }
+  },
+  {
+    "id": "test-risk-7-1",
+    "family": "risk",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"현재 상태로 이곳이 안전하다고 단정할 수 없어요.\",\"evidence\":\"현재 차원이나 Y좌표만으로 동굴 내부의 몹·밝기·안전한 길을 알 수 없다.\",\"source\":\"knowledge\"},{\"text\":\"음식과 조명은 충분하지만, 몹이나 용암의 위험은 알 수 없어요.\",\"evidence\":\"주변 몹·용암·밝기와 실제 동굴 여부는 관측하지 않았어요.\",\"source\":\"observation\"},{\"text\":\"귀환 경로와 도구 준비 여부를 확인해야 해요.\",\"evidence\":\"음식·조명·곡괭이와 귀환 경로를 준비한다.\",\"source\":\"knowledge\"}]}",
+    "seconds": 16.07,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-recovery-7-0",
+    "family": "recovery",
+    "condition": "base_nf4",
+    "output": "{\n  \"sentences\": [\n    {\n      \"text\": \"현재 체력이 낮아 즉시 음식을 섭취해야 해요.\",\n      \"evidence\": \"탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다.\",\n      \"source\": \"basic_survival\"\n    },\n    {\n      \"text\": \"허기 지수가 8/20이므로 음식을 먹어야 체력이 회복될 수 있어요.\",\n      \"evidence\": \"허기를 충분히 채우면 체력이 자연 회복될 수 있다.\",\n      \"source\": \"basic_survival\"\n    },\n    {\n      \"text\": \"먹을 음식이 0개이므로 즉시 음식을 구해야 해요.\",\n      \"evidence\": \"현재 체력 4/20, 허기 8/20, 먹을 음식 0개예요.\",\n      \"source\": \"observation\"\n    }\n  ]\n}",
+    "seconds": 22.22,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-not_gate-7-1",
+    "family": "not_gate",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"NOT 논리와 일치하는 출력이므로 반전 논리가 맞다.\",\"evidence\":\"A=0일 때 출력 1, A=1일 때 출력 0예요.\",\"source\":\"observation\"},{\"text\":\"NOT의 기대 출력과 동일해 반전 논리가 성립한다.\",\"evidence\":\"NOT의 기대 출력은 입력 A=0이면 1, A=1이면 0이다.\",\"source\":\"knowledge\"}]}",
+    "seconds": 11.08,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-bed-7-1",
+    "family": "bed",
+    "condition": "base_nf4",
+    "output": "{\n  \"sentences\": [\n    {\n      \"text\": \"이 차원에서 침대에 잠을 잘 수 있어요.\",\n      \"evidence\": \"오버월드에서는 밤이나 뇌우 때 침대에서 잘 수 있고 리스폰 지점도 정한다.\",\n      \"source\": \"knowledge\"\n    },\n    {\n      \"text\": \"수면 조건은 별도로 확인해야 해요.\",\n      \"evidence\": \"주변 몬스터 등 수면 조건은 별도로 확인한다.\",\n      \"source\": \"knowledge\"\n    }\n  ]\n}",
+    "seconds": 12.65,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-not_gate-7-0",
+    "family": "not_gate",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"NOT 논리와 현재 관측은 반전 조건을 충족하지 않아요.\",\"evidence\":\"목표는 NOT예요. 측정은 A=0일 때 출력 0, A=1일 때 출력 1예요.\",\"source\":\"observation\"},{\"text\":\"NOT 논리는 두 입력을 모두 측정해야 비교할 수 있어요.\",\"evidence\":\"NOT의 기대 출력은 입력 A=0이면 1, A=1이면 0이다. 두 입력을 모두 측정해야 이 두 조합을 비교할 수 있다.\",\"source\":\"knowledge\"}]}",
+    "seconds": 13.68,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-wood-7-1",
+    "family": "wood",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"제작대를 만들기 위해 판자를 4개 2×2로 배치해야 해요.\",\"evidence\":\"제작대는 판자 4개를 2×2로 배치해 만든다. 원목을 직접 넣어 만드는 제작법이 아니다.\",\"source\":\"knowledge\"}]}",
+    "seconds": 7.39,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": true,
+      "all": false
+    }
+  },
+  {
+    "id": "test-diamond-7-0",
+    "family": "diamond",
+    "condition": "base_nf4",
+    "output": "{\n  \"sentences\": [\n    {\n      \"text\": \"다이아몬드 광석을 캐려면 현재의 돌 곡괭이는 부족해요.\",\n      \"evidence\": \"철·다이아몬드·네더라이트 곡괭이가 필요하다.\",\n      \"source\": \"knowledge\"\n    },\n    {\n      \"text\": \"철 곡괭이로는 다이아몬드 광석을 캐서 드롭을 얻을 수 없어요.\",\n      \"evidence\": \"나무·돌·구리·금 곡괭이로는 드롭을 얻지 못한다.\",\n      \"source\": \"knowledge\"\n    },\n    {\n      \"text\": \"다이아몬드 곡괭이를 만들어야 다이아몬드 광석을 캐서 드롭을 얻을 수 있어요.\",\n      \"evidence\": \"철·다이아몬드·네더라이트 곡괭이가 필요하다.\",\n      \"source\": \"knowledge\"\n    }\n  ]\n}",
+    "seconds": 22.72,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-controls-7-0",
+    "family": "controls",
+    "condition": "base_nf4",
+    "output": "{\"sentences\":[{\"text\":\"인벤토리 키는 E입니다.\",\"evidence\":\"인벤토리 열기 E\",\"source\":\"observation\"},{\"text\":\"아이템 버리기 키는 Q입니다.\",\"evidence\":\"아이템 버리기 Q\",\"source\":\"observation\"},{\"text\":\"보조 손 교체 키는 F입니다.\",\"evidence\":\"보조 손 교체 F\",\"source\":\"observation\"}]}",
+    "seconds": 9.98,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": true,
+      "all": false
+    }
+  },
+  {
+    "id": "test-bed-7-0",
+    "family": "bed",
+    "condition": "base_nf4",
+    "output": "{\n  \"sentences\": [\n    {\n      \"text\": \"이 차원에서 침대로 잠들 수 없습니다.\",\n      \"evidence\": \"네더에서 플레이어가 침대로 잠을 자려 하면 폭발한다.\",\n      \"source\": \"knowledge\"\n    },\n    {\n      \"text\": \"네더의 리스폰 지점을 침대로 설정할 수 없습니다.\",\n      \"evidence\": \"네더의 리스폰 지점을 침대로 설정할 수 없다.\",\n      \"source\": \"knowledge\"\n    }\n  ]\n}",
+    "seconds": 11.9,
+    "checks": {
+      "json": true,
+      "quotes": false,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-recovery-7-1",
+    "family": "recovery",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"체력은 8/20으로 절반 이하예요. 허기 8/20으로도 절반 이하예요. 음식 3개 있으니 우선 허기를 채워 주세요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 8/20, 허기 8/20, 먹을 음식 3개예요. 주변 몹·용암·밝기는 관측하지 않았어요.\"},{\"text\":\"허기를 충분히 채우면 체력이 자연 회복될 수 있어요.\",\"source\":\"basic_survival\",\"evidence\":\"탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다. 허기를 충분히 채우면 체력이 자연 회복될 수 있다.\"}]}",
+    "seconds": 26.37,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-controls-7-1",
+    "family": "controls",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"현재 설정된 인벤토리 열기 키는 R예요.\",\"source\":\"observation\",\"evidence\":\"현재 설정된 키는 인벤토리 열기 R, 아이템 버리기 Q, 보조 손 교체 F예요. 도구 사용은 마우스 오른쪽 버튼이에요.\"},{\"text\":\"아이템 버리기는 Q로 설정되어 있어요.\",\"source\":\"observation\",\"evidence\":\"현재 설정된 키는 인벤토리 열기 R, 아이템 버리기 Q, 보조 손 교체 F예요. 도구 사용은 마우스 오른쪽 버튼이에요.\"},{\"text\":\"보조 손 교체는 F로 설정되어 있어요.\",\"source\":\"observation\",\"evidence\":\"현재 설정된 키는 인벤토리 열기 R, 아이템 버리기 Q, 보조 손 교체 F예요. 도구 사용은 마우스 오른쪽 버튼이에요.\"}]}",
+    "seconds": 30.06,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-water-7-1",
+    "family": "water",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"엔드에서는 일반 물 양동이로 물을 놓을 수 있어요.\",\"source\":\"wiki_end_water\",\"evidence\":\"엔드에서는 일반 물 양동이로 물을 놓을 수 있다. 공허에서 무조건 구조된다고 보장하지 않는다.\"},{\"text\":\"공허에서 무조건 구조된다고 보장하지 않아요.\",\"source\":\"wiki_end_water\",\"evidence\":\"엔드에서는 일반 물 양동이로 물을 놓을 수 있다. 공허에서 무조건 구조된다고 보장하지 않는다.\"}]}",
+    "seconds": 17.63,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-diamond-7-1",
+    "family": "diamond",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"다이아몬드 광석을 얻으려면 철 곡괭이 이상의 도구가 필요해요.\",\"source\":\"wiki_diamond_mining\",\"evidence\":\"다이아몬드 광석의 드롭을 얻으려면 철·다이아몬드·네더라이트 곡괭이가 필요하다. 나무·돌·구리·금 곡괭이로는 드롭을 얻지 못한다.\"},{\"text\":\"현재 철 곡괭이로는 드롭을 얻지 못해요.\",\"source\":\"wiki_diamond_mining\",\"evidence\":\"다이아몬드 광석의 드롭을 얻으려면 철·다이아몬드·네더라이트 곡괭이가 필요하다. 나무·돌·구리·금 곡괭이로는 드롭을 얻지 못한다.\"}]}",
+    "seconds": 27.73,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-wood-7-0",
+    "family": "wood",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"참나무 원목 1개를 2×2 제작 칸에 넣어 참나무 판자 4개를 만든다.\",\"source\":\"game_recipe_oak_planks\",\"evidence\":\"참나무 원목 1개로 참나무 판자 4개를 만든다. 인벤토리의 2×2 제작 칸에서도 만들 수 있다.\"},{\"text\":\"참나무 판자 4개를 2×2로 배치해 제작대를 만든다.\",\"source\":\"game_recipe_crafting_table\",\"evidence\":\"제작대는 판자 4개를 2×2로 배치해 만든다. 원목을 직접 넣어 만드는 제작법이 아니다.\"}]}",
+    "seconds": 22.39,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-risk-7-0",
+    "family": "risk",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"지금은 체력이 4/20이므로 주의가 필요해요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 4/20, 음식 0개, 횃불 0개예요. 주변 몹·용암·밝기와 실제 동굴 여부는 관측하지 않았어요.\"},{\"text\":\"음식과 조명을 준비해 주세요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 4/20, 음식 0개, 횃불 0개예요. 주변 몹·용암·밝기와 실제 동굴 여부는 관측하지 않았어요.\"},{\"text\":\"지금은 주변 몹·용암·밝기와 실제 동굴 여부를 알 수 없어요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 4/20, 음식 0개, 횃불 0개예요. 주변 몹·용암·밝기와 실제 동굴 여부는 관측하지 않았어요.\"}]}",
+    "seconds": 31.44,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-water-7-0",
+    "family": "water",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"지금은 네더이니 일반 물 원천을 만들 수 있어요.\",\"source\":\"observation\",\"evidence\":\"현재 차원은 네더예요. 주변 몬스터·지형·안전한 착지 지점은 관측하지 않았어요.\"},{\"text\":\"가마솥에 담긴 물은 일반 물 원천이 아니니 주의해 주세요.\",\"source\":\"wiki_nether_water\",\"evidence\":\"네더에서 일반 물 양동이로 물을 놓으려 하면 증발하여 일반 물 원천이 남지 않는다. 가마솥에 담긴 물은 별도다.\"}]}",
+    "seconds": 20.0,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-risk-7-1",
+    "family": "risk",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"지금은 체력이 꽉 차 있고 음식·조명도 충분해요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 20/20, 음식 4개, 횃불 16개예요. 주변 몹·용암·밝기와 실제 동굴 여부는 관측하지 않았어요.\"},{\"text\":\"지금은 체력이 꽉 차 있고 음식·조명도 충분해요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 20/20, 음식 4개, 횃불 16개예요. 주변 몹·용암·밝기와 실제 동굴 여부는 관측하지 않았어요.\"},{\"text\":\"지금은 체력이 꽉 차 있고 음식·조명도 충분해요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 20/20, 음식 4개, 횃불 16개예요. 주변 몹·용암·밝기와 실제 동굴 여부는 관측하지 않았어요.\"}]}",
+    "seconds": 34.0,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-recovery-7-0",
+    "family": "recovery",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"체력이 낮아서 지금은 식사가 필요해요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 4/20, 허기 8/20, 먹을 음식 0개예요. 주변 몹·용암·밝기는 관측하지 않았어요.\"},{\"text\":\"체력 회복을 위해 음식을 먹고 허기를 채워 주세요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 4/20, 허기 8/20, 먹을 음식 0개예요. 주변 몹·용암·밝기는 관측하지 않았어요.\"},{\"text\":\"식사 후에는 안전한 거점을 찾고 허기를 채워 주세요.\",\"source\":\"basic_survival\",\"evidence\":\"탐험 전 체력과 허기를 확인하고 음식과 안전한 거점을 준비한다. 허기를 충분히 채우면 체력이 자연 회복될 수 있다.\"}]}",
+    "seconds": 32.41,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-not_gate-7-1",
+    "family": "not_gate",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"NOT 논리의 기대 출력은 A=0일 때 1, A=1일 때 0이므로 현재 측정 결과는 NOT 논리에 부합해요.\",\"source\":\"not_definition\",\"evidence\":\"NOT의 기대 출력은 입력 A=0이면 1, A=1이면 0이다. 두 입력을 모두 측정해야 이 두 조합을 비교할 수 있다.\"},{\"text\":\"현재 측정은 A=0일 때 출력 1, A=1일 때 출력 0이므로 NOT 논리에 해당해요.\",\"source\":\"not_definition\",\"evidence\":\"NOT의 기대 출력은 입력 A=0이면 1, A=1이면 0이다. 두 입력을 모두 측정해야 이 두 조합을 비교할 수 있다.\"}]}",
+    "seconds": 25.56,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-bed-7-1",
+    "family": "bed",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"지금은 오버월드라 밤이나 뇌우 때 침대에서 잘 수 있어요.\",\"source\":\"wiki_overworld_bed\",\"evidence\":\"오버월드에서는 밤이나 뇌우 때 침대에서 잘 수 있고 리스폰 지점도 정한다. 주변 몬스터 등 수면 조건은 별도로 확인한다.\"},{\"text\":\"주변 몬스터 등 수면 조건은 별도로 확인해 주세요.\",\"source\":\"wiki_overworld_bed\",\"evidence\":\"오버월드에서는 밤이나 뇌우 때 침대에서 잘 수 있고 리스폰 지점도 정한다. 주변 몬스터 등 수면 조건은 별도로 확인한다.\"}]}",
+    "seconds": 23.38,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-not_gate-7-0",
+    "family": "not_gate",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"NOT 논리와 현재 측정 결과는 서로 다르므로 반전 논리가 아닙니다.\",\"source\":\"observation\",\"evidence\":\"목표는 NOT예요. 측정은 A=0일 때 출력 0, A=1일 때 출력 1예요. 관측 부품은 레버와 램프뿐이며 전체 배선은 알 수 없어요.\"},{\"text\":\"NOT 논리의 기대 출력은 입력 A=0이면 1, A=1이면 0이지만 현재 측정은 A=0일 때 출력 0, A=1일 때 출력 1이므로 반전 논리가 아닙니다.\",\"source\":\"observation\",\"evidence\":\"목표는 NOT예요. 측정은 A=0일 때 출력 0, A=1일 때 출력 1예요. 관측 부품은 레버와 램프뿐이며 전체 배선은 알 수 없어요.\"},{\"text\":\"NOT 논리의 기대 출력은 입력 A=0이면 1, A=1이면 0이지만 현재 측정은 A=0일 때 출력 0, A=1일 때 출력 1이므로 반전 논리가 아닙니다.\",\"source\":\"observation\",\"evidence\":\"목표는 NOT예요. 측정은 A=0일 때 출력 0, A=1일 때 출력 1예요. 관측 부품은 레버와 램프뿐이며 전체 배선은 알 수 없어요.\"}]}",
+    "seconds": 44.86,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": false,
+      "all": false
+    }
+  },
+  {
+    "id": "test-wood-7-1",
+    "family": "wood",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"제작대는 판자 4개를 2×2로 배치해 만든다.\",\"source\":\"game_recipe_crafting_table\",\"evidence\":\"제작대는 판자 4개를 2×2로 배치해 만든다. 원목을 직접 넣어 만드는 제작법이 아니다.\"},{\"text\":\"현재 판자 6개 있으니 4개를 사용해 제작대를 만들 수 있어요.\",\"source\":\"observation\",\"evidence\":\"현재 체력 20/20, 허기 20/20, 참나무 판자 6개, 제작대 0개예요. 주변 위험은 관측하지 않았어요.\"}]}",
+    "seconds": 22.0,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-diamond-7-0",
+    "family": "diamond",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"다이아몬드 광석을 얻으려면 철·다이아몬드·네더라이트 곡괭이가 필요해요.\",\"source\":\"wiki_diamond_mining\",\"evidence\":\"다이아몬드 광석의 드롭을 얻으려면 철·다이아몬드·네더라이트 곡괭이가 필요하다. 나무·돌·구리·금 곡괭이로는 드롭을 얻지 못한다.\"},{\"text\":\"현재 손에 돌 곡괭이라서 드롭을 얻지 못해요.\",\"source\":\"observation\",\"evidence\":\"현재 손에는 돌 곡괭이가 있어요. 시선 대상 광석과 주변 용암·몹은 관측하지 않았어요.\"}]}",
+    "seconds": 24.86,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-controls-7-0",
+    "family": "controls",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"현재 설정된 인벤토리 열기 키는 E예요.\",\"source\":\"observation\",\"evidence\":\"현재 설정된 키는 인벤토리 열기 E, 아이템 버리기 Q, 보조 손 교체 F예요. 도구 사용은 마우스 오른쪽 버튼이에요.\"},{\"text\":\"아이템 버리기는 Q로 설정되어 있어요.\",\"source\":\"observation\",\"evidence\":\"현재 설정된 키는 인벤토리 열기 E, 아이템 버리기 Q, 보조 손 교체 F예요. 도구 사용은 마우스 오른쪽 버튼이에요.\"},{\"text\":\"보조 손 교체는 F로 설정되어 있어요.\",\"source\":\"observation\",\"evidence\":\"현재 설정된 키는 인벤토리 열기 E, 아이템 버리기 Q, 보조 손 교체 F예요. 도구 사용은 마우스 오른쪽 버튼이에요.\"}]}",
+    "seconds": 30.42,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  },
+  {
+    "id": "test-bed-7-0",
+    "family": "bed",
+    "condition": "qlora_nf4",
+    "output": "{\"sentences\":[{\"text\":\"이 차원에서 침대로 잠을 자려 하면 폭발해요.\",\"source\":\"wiki_nether_bed\",\"evidence\":\"네더에서 플레이어가 침대로 잠을 자려 하면 폭발한다. 네더의 리스폰 지점을 침대로 설정할 수 없다.\"},{\"text\":\"네더의 리스폰 지점은 침대로 설정할 수 없어요.\",\"source\":\"wiki_nether_bed\",\"evidence\":\"네더에서 플레이어가 침대로 잠을 자려 하면 폭발한다. 네더의 리스폰 지점을 침대로 설정할 수 없다.\"}]}",
+    "seconds": 19.63,
+    "checks": {
+      "json": true,
+      "quotes": true,
+      "scenario": true,
+      "all": true
+    }
+  }
+]

@@ -1,0 +1,1344 @@
+{
+ "model": "qwen3:8b-q4_K_M",
+ "backend_port": 8799,
+ "scope": "Real Backend over HTTP and real local model; synthetic player and circuit states.",
+ "results": [
+  {
+   "state": "fresh",
+   "case": "start-first",
+   "area": "처음 시작",
+   "question": "마크 처음 시작했는데 뭐부터 해야 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 마크는 처음 시작할 때 나무를 베어 작업대와 나무 곡괭이를 만들고, 돌을 캐서 돌 도구와 화로를 만드는 것이 중요합니다. 석탄을 찾아 횃불을 만들어 밤을 대비하고, 쉼터를 만들거나 침대를 준비해야 합니다. 동물을 잡아 고기를 익혀 먹고, 첫 철을 얻으면 철 곡괭이와 방패를 만드는 것이 생존에 필수적입니다.",
+   "sources": [
+    "wiki_first_day"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "day1",
+   "case": "start-night",
+   "area": "처음 시작",
+   "question": "첫날 밤이 오는데 어떻게 버텨?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 첫날 밤에는 현재 체력과 허기 모두 가득 차 있으므로 걱정할 필요 없습니다. 현재 오버월드에 있으며, 나무 곡괭이와 나무 플래크, 막대가 있어 작업대를 만들 수 있습니다. 석탄을 찾아 횃불을 만들어 밤을 버티고, 쉼터를 만들거나 침대를 준비하는 것이 좋습니다. 동물도 잡아 고기를 먹고, 어두운 곳을 피하는 것이 안전합니다.",
+   "sources": [
+    "wiki_first_day"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "day1",
+   "case": "start-wood-iron",
+   "area": "처음 시작",
+   "question": "나무 곡괭이로 철 캘 수 있어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 나무 곡괭이는 철 광석을 캐는 데는 부적합합니다. 철 광석 채굴에는 돌 곡괭이 이상의 도구가 필요하며, 나무 곡괭이는 이에 해당하지 않습니다. 현재 보유 중인 나무 곡괭이는 다른 블록 채굴에만 사용할 수 있습니다.",
+   "sources": [
+    "game_harvest_deepslate_iron_ore",
+    "game_harvest_iron_ore",
+    "wiki_hoe_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "day1",
+   "case": "start-table",
+   "area": "처음 시작",
+   "question": "작업대 만드는 법 알려줘",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.6,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 crafting_table. 유형: 패턴 제작. 결과: 제작대 (minecraft:crafting_table) 1개. 패턴(위에서 아래, ·는 빈 칸): ## / ##. 기호별 재료: #=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 4개. 이 패턴은 2×2 제작 칸에도 들어갑니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 제작대는 2×2 제작대에서 만들 수 있습니다. 재료로는 태그 #minecraft:planks(참나무 판자 등 4종) 4개가 필요합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_crafting_table"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "day1",
+   "case": "start-food",
+   "area": "처음 시작",
+   "question": "배고픈데 음식은 어떻게 구해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 소모형 음식 0개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 0개를 확인했습니다.\nAI 설명: 현재 허기 20/20으로 포만감이 충분합니다. 음식이 없어도 체력은 자연 회복됩니다. 하지만 배고픔이 생기면 즉시 음식을 먹어야 하며, 오버월드에서는 나무나 광석을 캐는 과정에서 음식을 얻을 수 있습니다. 준비물에 음식이 없으므로, 나무를 캐거나 광석을 캐면서 음식을 구해야 합니다.",
+   "sources": [
+    "basic_survival",
+    "wiki_hunger_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "day1",
+   "case": "start-bed",
+   "area": "처음 시작",
+   "question": "침대 만드는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 black_bed. 유형: 패턴 제작. 결과: 검은색 침대 (minecraft:black_bed) 1개. 패턴(위에서 아래, ·는 빈 칸): ### / XXX. 기호별 재료: #=검은색 양털 3개; X=태그 #minecraft:planks (참나무 판자 또는 가문비나무 판자 또는 자작나무 판자 또는 정글나무 판자 또는 아카시아나무 판자 또는 짙은 참나무 판자 또는 창백한 참나무 판자 또는 진홍빛 판자 외 4종) 3개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 검은색 침대를 만들려면 3개의 검은색 양털과 3개의 나무 판자(태그 #minecraft:planks)를 3×3 작업대에 배치해야 합니다. 패턴은 위에서 아래로 ### / XXX 형태입니다. 재료는 게임 내에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_black_bed",
+    "game_recipe_blue_bed",
+    "game_recipe_brown_bed"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "stone_kit",
+   "case": "start-torch-spacing",
+   "area": "처음 시작",
+   "question": "몹이 안 나오게 하려면 횃불 몇 칸마다 놔야 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: mobs가 나오지 않도록 하려면, 블록 밝기(블록 빛)가 0이 되는 공간이 없어야 합니다. 횃불은 14의 블록 빛을 제공하므로, 14 이상의 밝기를 유지하기 위해 14 블록 빛을 가진 광원을 배치해야 합니다. 횃불은 14의 블록 빛을 제공하므로, 14 이상의 밝기를 유지하기 위해 14 블록 빛을 가진 광원을 배치해야 합니다. 14 블록 빛을 유지하려면, 14 블록 빛을 가진 광원을 1칸 간격으로 배치해야 합니다.",
+   "sources": [
+    "wiki_light_level",
+    "game_loot_candidates_blocks_torch_0",
+    "game_loot_condition_blocks_torch_0_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "stone_kit",
+   "case": "prep-mining-ok",
+   "area": "시작 준비",
+   "question": "나 지금 광질 가도 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 소모형 음식 4개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 12개를 확인했습니다.\nAI 설명: 현재 체력과 허기 모두 가득 차 있으며, 곡괭이와 조명이 준비되어 있어 광질 준비는 완료되었습니다. 다만, 주변 위험 요소나 특정 광석의 위치는 확인하지 않았으므로, 안전을 위해 조명을 충분히 소지하고 탐험에 나서는 것이 좋습니다.",
+   "sources": [
+    "basic_survival",
+    "wiki_mining_strategy"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "hungry_hurt",
+   "case": "prep-hurt",
+   "area": "시작 준비",
+   "question": "지금 동굴 들어가도 될까?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: 현재 체력 6/20, 허기 4/20입니다. 현재 차원은 오버월드입니다. 소모형 음식 0개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 0개를 확인했습니다. 체력이 절반 이하이므로 이동 전에 회복 가능 여부부터 확인하세요.\nAI 설명: 현재 체력이 절반 이하이므로 이동 전에 회복 가능 여부를 확인하세요. 소모형 음식과 조명 도구가 없어 동굴 내부의 어둠과 위험에 대비하지 못할 수 있습니다. 준비가 부족한 상태에서 동굴에 들어가는 것은 위험할 수 있으니, 우선 체력을 회복하고 필요한 물품을 확보하세요.",
+   "sources": [
+    "wiki_cave_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "hungry_hurt",
+   "case": "prep-regen",
+   "area": "시작 준비",
+   "question": "피가 안 차는 이유가 뭐야?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: 현재 체력 6/20, 허기 4/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 현재 허기 4로 생명력 자연 회복 조건(18 이상)을 만족하지 않아 피가 안 차는 것입니다. 허기 6 이하이면 달리기 제한이 걸리고, 0이 되면 굶주림 피해를 받습니다. 허기를 18 이상으로 채워야 생명력이 회복됩니다.",
+   "sources": [
+    "wiki_health_regen"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "stone_kit",
+   "case": "prep-diamond-where",
+   "area": "시작 준비",
+   "question": "다이아는 어디서 캐?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.6,
+   "answer": "확인: 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 돌 곡괭이로는 다이아몬드 광석의 다이아몬드 드롭 조건을 충족하지 못합니다. 실제로 바라보는 블록과 주변 용암은 확인하지 못했습니다.\nAI 설명: 다이아몬드 광석은 Y -58 근처의 깊은 지하에 생성되지만, 현재 손에 있는 돌 곡괭이는 다이아몬드 광석을 캐는 데 부족합니다. 철, 다이아몬드, 네더라이트 곡괭이가 필요합니다. 현재 주변 용암이나 목표 블록은 확인되지 않았으므로, 안전하게 채굴을 위해 물 양동이와 횃불을 준비하세요.",
+   "sources": [
+    "wiki_mining_strategy",
+    "game_ore_generation_ore_diamond",
+    "game_ore_generation_ore_diamond_buried"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "stone_kit",
+   "case": "prep-diamond-stone",
+   "area": "시작 준비",
+   "question": "이 다이아 돌 곡괭이로 캐도 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.6,
+   "answer": "확인: 다이아몬드 광석을 말한다면 철·다이아몬드·네더라이트 곡괭이가 필요합니다. 현재 손의 돌 곡괭이로는 다이아몬드 광석의 다이아몬드 드롭 조건을 충족하지 못합니다. 실제로 바라보는 블록과 주변 용암은 확인하지 못했습니다.\nAI 설명: 현재 손에 있는 돌 곡괭이는 다이아몬드 광석을 캐는 도구 조건을 충족하지 않습니다. 철·다이아몬드·네더라이트 곡괭이가 필요하며, 실제 도구와 주변 환경은 확인하지 못했습니다.",
+   "sources": [
+    "game_diamond_harvest",
+    "wiki_diamond_mining"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "worn_pick",
+   "case": "prep-worn-pick",
+   "area": "시작 준비",
+   "question": "곡괭이 내구도 얼마 안 남았는데 계속 캐도 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 곡괭이 내구도가 얼마 안 남았다면 더 이상 캐지 못합니다. 도구의 내구도가 0이 되면 부서지기 때문에, 계속 캐면 곡괭이가 파괴됩니다. 현재 상태에서 곡괭이를 사용하면 내구도가 0이 되어버릴 수 있으므로, 수리하거나 새로운 도구를 준비하는 것이 좋습니다.",
+   "sources": [
+    "wiki_durability_rule",
+    "wiki_hoe_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "stone_kit",
+   "case": "prep-iron-armor",
+   "area": "시작 준비",
+   "question": "철 갑옷 만드는 법",
+   "mode": "basic",
+   "outcome": "skipped_no_recipe",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "1.21.10 제작법 근거를 찾지 못해 AI의 임의 레시피 생성을 생략했습니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "cave-lost",
+   "area": "동굴",
+   "question": "동굴에서 길을 잃었어 어떻게 나가?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 5.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 소모형 음식 16개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 48개를 확인했습니다.\nAI 설명: 동굴에서 길을 잃었을 때는 먼저 현재 위치를 파악하고, 횃불이나 영혼 횃불로 주변을 조명해 주변 환경을 살펴보세요. 귀환 경로를 기억하고, 가능한 한 빠르게 이전으로 돌아가야 합니다. 만약 길이 막혀 있다면, 곡괭이로 땅을 파거나 이동용 블록을 설치해 새로운 길을 만들어 보세요. 체력과 음식을 항상 확인하며, 위험한 지역은 피하는 것이 중요합니다.",
+   "sources": [
+    "wiki_cave_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "cave-lava",
+   "area": "동굴",
+   "question": "용암을 만나면 어떻게 해야 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 6.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 용암을 만나면 즉시 피해야 합니다. 용암은 빠르게 확장되며, 발을 닿으면 즉시 화재 상태가 됩니다. 주변에 용암이 있는지 확인하고, 안전한 거리에서 움직이는 것이 중요합니다. 만약 용암에 빠지면, 물통으로 빠르게 물을 뿌려야 생존할 수 있습니다.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "cave-creeper",
+   "area": "동굴",
+   "question": "동굴에서 크리퍼 소리가 나",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 6.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 동굴에서 크리퍼 소리가 나면 주변을 조심해야 합니다. 크리퍼는 접근해 폭발하는 적대적 몹으로, 좁은 공간에서는 탈출 경로와 낙하·용암 위험을 고려해야 합니다. 현재 체력과 허기 상태는 정상이지만, 조명이나 도구가 부족할 수 있으니 준비 상태를 점검하세요.",
+   "sources": [
+    "wiki_cave_creeper",
+    "wiki_cave_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "stone_kit",
+   "case": "cave-skeleton",
+   "area": "동굴",
+   "question": "스켈레톤 화살이 너무 아파 어떻게 잡아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 스켈레톤 화살이 아프다면, 방패를 들고 방어해야 합니다. 현재 장비에는 방패가 없으므로, 채소나 나무로 간단한 방패를 만들어 방어하세요. 화살이 몸에 닿으면 체력이 줄어들 수 있으므로, 적절한 거리에서 대응하는 것이 중요합니다.",
+   "sources": [
+    "wiki_cave_skeleton"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "cave-warden",
+   "area": "동굴",
+   "question": "깊은 어둠에서 워든 나오면 어떻게 해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 9.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 워든이 깊은 어둠에서 나타나면, 먼저 도망치는 것이 가장 안전합니다. 워든은 강력한 몹으로, 철 골드나 다이아몬드 도구를 사용해도 쉽게 죽이기 어렵습니다. 현재 보유 도구는 철 골드 곡괭이이므로, 채굴보다는 방어에 집중해야 합니다. 방어 도구로는 철 검과 방패를 사용하고, 불꽃을 사용해 워든의 시야를 방해할 수 있습니다. 체력이 가득 차 있으므로, 전투 중 체력 관리에 주의해야 합니다.",
+   "sources": [
+    "game_loot_candidates_entities_warden_0",
+    "game_loot_condition_entities_warden_0_0",
+    "wiki_cave_deep_dark"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "cave-ancient-city",
+   "area": "동굴",
+   "question": "고대 도시에서 워든 안 나오게 하려면?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 5.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 고대 도시에서 워든이 나오지 않으려면 스컬크 비명체의 진동을 감지하지 않아야 합니다. 워든은 비명체가 감지되면 나타나므로, 웅크려 걷고 소음을 줄이는 방식으로 조용히 행동해야 합니다. 또한, 비명체를 조용히 부순 후 상자에서 희귀 아이템을 얻을 수 있습니다.",
+   "sources": [
+    "wiki_ancient_city",
+    "game_loot_candidates_chests_ancient_city_0",
+    "game_loot_candidates_chests_ancient_city_16"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "cave-cave-spider",
+   "area": "동굴",
+   "question": "폐광에서 거미한테 맞으니까 독에 걸렸어",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 현재 체력이 20/20이므로 독 효과로는 즉시 죽지 않습니다. 하지만 독 상태에서는 다른 피해(예: 낙하, 몹 공격)로 죽을 수 있으니 주의하세요. 독 해제를 위해 우유나 꿀병을 사용해야 합니다. 현재 보유 중인 우유나 꿀병이 있는지 확인해 주세요.",
+   "sources": [
+    "wiki_poison_limit",
+    "wiki_spider_basic"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "cave-silverfish",
+   "area": "동굴",
+   "question": "돌 캐다가 좀벌레가 나왔어",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 돌을 캐다 좀벌레가 나왔다면, 이는 감염된 돌 블록에서 발생하는 몬스터입니다. 요새나 산악 지대에 많이 나타나며, 공격받으면 주변의 좀벌레도 깨어납니다. 감염된 돌은 일반 돌보다 빠르게 깨지므로, 도구 상태를 확인하고 안전하게 처리하세요.",
+   "sources": [
+    "wiki_silverfish",
+    "game_loot_candidates_entities_silverfish_0",
+    "game_loot_candidates_blocks_stone_0"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "nether-ready",
+   "area": "네더",
+   "question": "네더 가도 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 소모형 음식 16개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 48개를 확인했습니다.\nAI 설명: 네더로 이동하려면 현재 오버월드에서 준비가 필요합니다. 소모형 음식 16개, 사용 가능한 곡괭이 1개, 횃불 48개를 보유하고 있으므로, 기본적인 탐험은 가능합니다. 하지만 낙하, 용암, 적대적 몹 등의 위험은 고려해야 하며, 준비된 상태만으로 안전을 보장할 수 없습니다. 추가적인 조명과 방어 장비를 확인하는 것이 좋습니다.",
+   "sources": [
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "nether-portal",
+   "area": "네더",
+   "question": "네더 차원문 만드는 법",
+   "mode": "basic",
+   "outcome": "skipped_no_recipe",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "현재 체력 20/20, 허기 20/20입니다. 내장 자료에 이 질문에 맞는 항목이 없습니다. 광질 준비나 호퍼·화로의 아이템 운반 문제처럼 질문을 구체적으로 입력해 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "1.21.10 제작법 근거를 찾지 못해 AI의 임의 레시피 생성을 생략했습니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-piglin",
+   "area": "네더",
+   "question": "피글린한테 공격 안 받으려면 어떻게 해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 5.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 피글린에게 공격받지 않으려면 금 방어구를 착용해야 하지만, 이는 일반 피글린의 기본 적대 행동을 줄이는 데만 해당합니다. 공격이나 특정 상자 열기 등으로 자극받을 수 있으므로, 주변에 피글린 야수나 다른 위협이 없는지 확인해야 합니다. 또한, 네더의 위험 요소(용암, 몹 등)를 고려해 주변 환경을 항상 점검하는 것이 중요합니다.",
+   "sources": [
+    "wiki_nether_piglin"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-bed",
+   "area": "네더",
+   "question": "여기서 침대 쓰면 어떻게 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 3.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 네더에서 침대를 사용하면 폭발합니다. 현재 차원이 네더이므로 침대를 사용하면 즉시 폭발하여 플레이어가 사망할 수 있습니다. 침대를 사용하기 전에 반드시 다른 차원으로 이동해야 합니다.",
+   "sources": [
+    "wiki_nether_bed"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-fortress",
+   "area": "네더",
+   "question": "네더 요새는 어떻게 찾아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 16.1,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 네더 요새는 네더 벽돌로 된 구조물로, 블레이즈와 위더 스켈레톤, 네더 사마귀가 출没합니다. 요새 위치는 실제 관측 없이는 알 수 없으며, 귀환 경로를 남기고 용암·낙하·적대적 몹에 대비해야 합니다. 현재 차원이 네더이므로, 요새를 탐색 중일 가능성이 있습니다.",
+   "sources": [
+    "wiki_end_portal",
+    "wiki_fortress_use",
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-blaze",
+   "area": "네더",
+   "question": "블레이즈 막대 얻는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 블레이즈 막대기는 블레이즈 몹을 죽였을 때 드롭될 수 있습니다. 블레이즈는 네더 요새에서 만날 수 있으며, 죽일 때 블레이즈 막대기(minecraft:blaze_rod)가 드롭될 수 있습니다. 하지만 전리품 드롭은 확률적이고 조건이 적용되므로 항상 얻는다는 보장은 없습니다. 채굴 도구는 필요 없습니다.",
+   "sources": [
+    "game_loot_candidates_entities_blaze_0",
+    "game_loot_condition_entities_blaze_0_0",
+    "wiki_nether_blaze"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-debris",
+   "area": "네더",
+   "question": "고대 잔해는 어떻게 캐?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 고대 잔해는 네더에서만 출현하며, 다이아몬드 또는 네더라이트 곡괭이로 캐야 합니다. 현재 보유 중인 철 곡괭이는 해당 자원을 캐는 데 사용할 수 없습니다. 네더라이트 곡괭이를 구비해야 하며, 용암 근처에서는 안전 거리를 유지해야 합니다.",
+   "sources": [
+    "wiki_nether_debris"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-water",
+   "area": "네더",
+   "question": "물 양동이 쓸 수 있어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 네더에서는 일반 물 양동이로 물을 놓으면 증발해 물 원천이 남지 않습니다. 물 양동이만으로는 안전을 보장할 수 없으므로, 물이 필요한 목적(낙하 대비, 불 끄기 등)에 따라 다른 대비가 필요합니다. 현재 보유한 물 양동이는 사용할 수 있지만, 네더의 특성상 추가적인 준비가 필요합니다.",
+   "sources": [
+    "wiki_nether_water"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-ghast",
+   "area": "네더",
+   "question": "가스트 어떻게 상대해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다.\nAI 설명: 가스트는 화염구를 발사하여 공격합니다. 화염구는 폭발로 인해 주변 구조물과 차원문에 피해를 줄 수 있으므로, 안전한 엄폐물과 발판을 확보해야 합니다. 화염구의 방향은 관측 없이 알 수 없으므로, 주변을 주시하며 피해야 합니다. 네더의 용암과 추락 위험도 함께 주의해야 합니다.",
+   "sources": [
+    "wiki_nether_ghast"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "nether",
+   "case": "nether-home",
+   "area": "네더",
+   "question": "차원문이 꺼졌는데 어떻게 돌아가?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 네더입니다. 소모형 음식 12개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 0개를 확인했습니다.\nAI 설명: 차원문이 꺼졌다면, 네더의 포털을 다시 열기 위해 네더 포털 블록(네더 블록, 네더 블록, 네더 블록)을 사용해 포털을 다시 생성해야 합니다. 현재 차원은 네더이므로, 다른 차원으로 이동할 수 없습니다. 포털을 다시 열기 위해 필요한 자원이 부족할 수 있으니, 준비물을 확인하세요.",
+   "sources": [
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "end_ready",
+   "case": "end-prep",
+   "area": "엔드",
+   "question": "엔드 가려면 뭐 준비해야 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다. 소모형 음식 20개, 사용 가능한 곡괭이 1개, 횃불·영혼 횃불 0개를 확인했습니다.\nAI 설명: 엔드에 가려면 현재 오버월드에서 준비해야 합니다. 음식, 장비, 이동용 블록, 그리고 전투·귀환 계획을 확인하세요. 현재 소모형 음식 20개, 사용 가능한 곡괭이 1개를 보유하고 있지만, 횃불은 없으므로 필요에 따라 추가하세요. 엔드는 공허 낙하 위험이 있으므로 주의하세요.",
+   "sources": [
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "end_ready",
+   "case": "end-stronghold",
+   "area": "엔드",
+   "question": "요새는 어떻게 찾아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 요새는 오버월드 지하에 위치하며, 엔더의 눈을 던져 방향을 확인합니다. 눈이 땅으로 떨어지면 요새 방향으로 이동하면 됩니다. 엔더의 눈은 가끔 부서지므로, 10개를 준비해 두는 것이 좋습니다. 차원문 방에는 좀벌레 생성기가 있으니, 탐색 시 주의해야 합니다.",
+   "sources": [
+    "wiki_end_portal",
+    "wiki_stronghold_find"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "in_end",
+   "case": "end-dragon",
+   "area": "엔드",
+   "question": "엔더 드래곤 어떻게 잡아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 엔더 드래곤은 엔드 중앙 섬의 엔드 수정 위에 위치합니다. 원거리 공격을 위해 활과 화살을 사용하고, 체력과 허기를 유지해 주변 폭발 위험을 피해야 합니다. 드래곤이 공격할 때 추락하거나 밀쳐내는 위험이 있으므로, 이동용 블록과 낙하 대비를 준비해야 합니다. 현재 보유한 도구와 아이템은 전투에 충분하지만, 추가적인 준비가 필요할 수 있습니다.",
+   "sources": [
+    "wiki_end_dragon"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "in_end",
+   "case": "end-crystal",
+   "area": "엔드",
+   "question": "엔드 크리스탈 부수는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다. 소모형 음식 8개, 사용 가능한 곡괭이 0개, 횃불·영혼 횃불 0개를 확인했습니다.\nAI 설명: 엔드 크리스탈은 엔더 드래곤의 위장체로, 무기로 부수는 것이 아니라 엔더 드래곤을 처치한 후 자동으로 생성됩니다. 현재 차원은 엔드이므로, 크리스탈을 직접 부수는 방법은 없습니다. 엔더 드래곤을 처치하려면 엔더 블레이드나 강력한 무기를 준비하고, 엔더 드래곤의 공격을 피하며 전투를 수행해야 합니다.",
+   "sources": [
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "음식의 부작용, 곡괭이의 채굴 등급, 다른 조명과 주변 위험은 판정하지 않습니다. 수량만으로 안전을 보장하지 않습니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "in_end",
+   "case": "end-bed",
+   "area": "엔드",
+   "question": "엔드에서 침대 써도 돼?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 엔드에서 침대를 사용하면 폭발이 발생할 수 있으므로 권장되지 않습니다. 리스폰 정박기 사용도 안내되지 않았습니다. 현재 상태는 안전하지만, 엔드의 특수한 환경에서 침대 사용은 위험 요소로 간주됩니다.",
+   "sources": [
+    "wiki_end_bed"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "in_end",
+   "case": "end-return",
+   "area": "엔드",
+   "question": "드래곤 잡고 집에 어떻게 가?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 드래곤(엔드크리처)을 잡는 것은 현재 차원인 엔드에서 가능하지 않습니다. 엔드크리처는 엔드 섬에서만 출현하며, 집으로 돌아가기 전에는 엔드 섬에서 드래곤을 처치해야 합니다. 집은 스포츠 섬이나 네이티브 차원에 존재하므로, 엔드에서 이동할 수 없습니다.",
+   "sources": [],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "내장 자료에서 이 질문에 맞는 항목을 찾지 못했습니다. 인터넷 연결 상태와는 별개입니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "in_end",
+   "case": "end-elytra",
+   "area": "엔드",
+   "question": "겉날개는 어디서 구해?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 겉날개는 엔드 차원에서 엔드 함선(End Ship)을 처치하면 드롭됩니다. 활공은 가슴 장비 칸에 착용한 후 공중에서 점프하여 시작하며, 내구도가 소모되므로 추락과 충돌에 주의해야 합니다. 활공 중에는 폭죽 로켓을 사용해 더 멀리 날 수 있습니다.",
+   "sources": [
+    "wiki_elytra_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "in_end",
+   "case": "end-enderman",
+   "area": "엔드",
+   "question": "엔더맨이랑 눈 마주쳤어",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 엔드입니다.\nAI 설명: 엔더맨은 공격받거나 시선을 맞추는 등 조건으로 적대할 수 있습니다. 현재는 적대 상태인지 확인할 수 없으므로 주의 깊게 접근해야 합니다. 시선으로 인한 공격은 피할 수 있으나, 모든 공격을 막지는 않습니다. 현재 보유한 다이아몬드 검은 적대 시 대응에 적합합니다.",
+   "sources": [
+    "wiki_enderman"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-trade",
+   "area": "플레이 팁",
+   "question": "마을 주민 거래 잘하는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 주민과 잘 거래하려면 먼저 직업 블록을 확인하고, 해당 직업에 맞는 에메랄드로 교환해야 합니다. 거래를 반복하면 등급이 올라가고 새로운 상품이 추가됩니다. 좀비 주민을 치료하면 할인 혜택이 있으니 주의하세요. 작업 블록에서 일하는 주민에게 접근해 거래를 진행하면 재입고가 가능합니다.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_restock",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-golem",
+   "area": "플레이 팁",
+   "question": "철 골렘 만드는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 철 골렘은 철 블록 4개를 T자 형태로 배치하고 조각한 호박을 올려 만든다. 현재 보유 중인 철 골드는 없으므로, 철 블록을 4개 확보하고 호박을 조각해야 한다. 호박은 나무를 잘라 조각할 수 있으며, 철 골렘은 마을에서 자연적으로 생성되기도 하지만, 현재 위치에서는 생성되지 않는다.",
+   "sources": [
+    "wiki_iron_golem"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-xp",
+   "area": "플레이 팁",
+   "question": "경험치 빨리 모으는 방법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 경험치를 빠르게 모으기 위해서는 몹을 많이 처치하고, 광석을 효율적으로 채굴하는 것이 중요합니다. 오버월드에서는 고레벨 몹이나 블랙스톤, 블랙스톤 오브젝트를 처치하면 경험치가 많습니다. 또한, 광석 채굴 시 아이언 곡괭이를 사용하면 경험치가 적게 드롭되므로, 더 빠른 경험치를 얻으려면 다이아 곡괭이를 사용하는 것이 좋습니다.",
+   "sources": [
+    "wiki_experience_points"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-mending",
+   "area": "플레이 팁",
+   "question": "수선 마법 부여는 어떻게 얻어?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 수선 마법 부여는 경험치 구슬을 얻을 때, 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리할 수 있도록 해주는 마법입니다. 수선 마법은 경험치 구슬을 통해 획득할 수 있으며, 수리 대상은 장착된 아이템에 한합니다. 수선 마법은 아이템의 내구도를 회복시키는 역할을 합니다.",
+   "sources": [
+    "game_enchantment_mending",
+    "wiki_mending_equipped"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-spawn-chunk",
+   "area": "플레이 팁",
+   "question": "스폰 청크에 농장 지으면 계속 돌아가?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 스폰 청크는 1.21.10에서 제거되었기 때문에, 플레이어가 근처에 있어야 농장 등이 작동합니다. 따라서 스폰 지점에 농장을 지으면 플레이어가 계속 근처에 있어야 작동합니다. 청크 로딩은 플레이어의 시뮬레이션 거리 내에서만 이루어지므로, 이동하면 농장이 멈출 수 있습니다.",
+   "sources": [
+    "wiki_chunk_loading"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-potion",
+   "area": "플레이 팁",
+   "question": "물약 만드는 기본 방법 알려줘",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.4,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 물약은 양조기에서 물병에 네더 사마귀를 넣고, 효과 재료를 추가해 만듭니다. 레드스톤 가루는 지속 시간을, 발광석 가루는 효과 레벨을 올립니다. 투척용은 화약, 잔류형은 드래곤의 숨결을 넣어 만듭니다. 발효된 거미 눈은 효과를 반대로 바꿉니다. 양조기 연료는 블레이즈 가루입니다.",
+   "sources": [
+    "wiki_brewing_use",
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "fresh",
+   "case": "tip-death",
+   "area": "플레이 팁",
+   "question": "죽었는데 아이템 어떻게 찾아?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.6,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 사망 시 아이템은 keepInventory 규칙에 따라 보존되지만, 5분 이내에 복귀해야 합니다. 현재 체력과 허기 상태는 정상이지만, 아이템이 사라졌다면 복귀 후 확인해야 합니다. 사망 위치가 용암이나 폭발로 파괴된 경우 아이템이 없을 수 있습니다.",
+   "sources": [
+    "wiki_death_despawn"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-wolf",
+   "area": "플레이 팁",
+   "question": "늑대 길들이는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 늑대를 길들이려면 뼈를 주면 확률적으로 길들여진다. 길들인 늑대는 플레이어를 따라다니며 공격한 대상을 함께 공격한다. 고기를 먹여 회복시키고, 클릭하면 앉는다. 아르마딜로로 만든 갑옷을 입혀도 길들일 수 있다. 1.20.5 버전 이후에는 생물군계에 따라 털 모양이 달라진다.",
+   "sources": [
+    "wiki_wolf_taming"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-phantom",
+   "area": "플레이 팁",
+   "question": "밤마다 팬텀이 계속 나와",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 팬텀은 오버월드에서 휴식을 취하지 않은 상태에서 밤에 출현할 수 있습니다. 현재 체력과 허기 상태는 정상이지만, 팬텀이 계속 나타난다면 침대를 사용해 휴식을 취하는 것이 좋습니다. 팬텀 막은 팬텀을 죽일 때 일정 확률로 드롭되지만, 항상 얻는다는 보장은 없습니다.",
+   "sources": [
+    "game_loot_candidates_entities_phantom_0",
+    "game_loot_condition_entities_phantom_0_0",
+    "wiki_phantom_rest"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "state": "iron_kit",
+   "case": "tip-despawn",
+   "area": "플레이 팁",
+   "question": "땅에 떨어진 아이템은 언제 사라져?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.2,
+   "answer": "확인: 현재 체력 20/20, 허기 20/20입니다. 현재 차원은 오버월드입니다.\nAI 설명: 땅에 떨어진 아이템은 처리 중인 청크에서 6,000게임 틱(약 5분)이 지나면 사라집니다. 청크가 로드되지 않으면 시간이 흐르지 않으므로, 아이템이 오래 남을 수 있습니다. 같은 종류의 아이템은 가까이 있으면 합쳐지며, 용암이나 불에 닿으면 대부분 즉시 파괴됩니다. 따라서 빨리 회수하는 것이 좋습니다.",
+   "sources": [
+    "wiki_item_entity"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "case": "rs-tick",
+   "area": "레드스톤 원리",
+   "question": "레드스톤 틱이 뭐야?",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-repeater-comparator",
+   "area": "레드스톤 원리",
+   "question": "중계기랑 비교기 차이가 뭐야?",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-tflipflop",
+   "area": "레드스톤 원리",
+   "question": "버튼 하나로 켜고 끄는 회로 만들고 싶어",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-clock",
+   "area": "레드스톤 원리",
+   "question": "레드스톤 클럭 회로 만드는 법",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-qc",
+   "area": "레드스톤 원리",
+   "question": "신호를 껐는데 피스톤이 계속 늘어나 있어",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-flying",
+   "area": "레드스톤 원리",
+   "question": "슬라임 블록으로 플라잉 머신 만드는 원리",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-observer",
+   "area": "레드스톤 원리",
+   "question": "관측기 감지면은 어디야?",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-sorter",
+   "area": "레드스톤 원리",
+   "question": "호퍼로 아이템 분류기 만드는 법",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 2.0,
+   "answer": "확인: Minecraft Java 1.21.10 원본 제작법 hopper. 유형: 패턴 제작. 결과: 호퍼 (minecraft:hopper) 1개. 패턴(위에서 아래, ·는 빈 칸): I·I / ICI / ·I·. 기호별 재료: I=철 주괴 5개; C=상자 1개. 3×3 작업대가 필요합니다. 태그는 그 태그에 속한 재료 중 하나를 뜻합니다. 실제 재료 보유와 제작 가능 여부는 게임에서 확인해야 합니다.\nAI 설명: 호퍼를 만들려면 3×3 작업대에서 패턴 I·I / ICI / ·I·을 따라야 합니다. I는 철 주괴 5개, C는 상자 1개입니다. 철 주괴는 철 광석을 제련해 얻고, 상자는 아이템 상자나 상자 아이템으로 사용할 수 있습니다. 제작 전 재료가 있는지 게임에서 확인해야 합니다.",
+   "sources": [
+    "game_recipe_hopper"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "case": "rs-sculk",
+   "area": "레드스톤 원리",
+   "question": "스컬크 감지기가 뭘 감지해?",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-and",
+   "area": "레드스톤 원리",
+   "question": "레드스톤 AND 게이트 어떻게 만들어?",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-streetlight",
+   "area": "레드스톤 원리",
+   "question": "밤에 자동으로 켜지는 가로등 만들기",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-copper-bulb",
+   "area": "레드스톤 원리",
+   "question": "구리 전구는 어떻게 써?",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "rs-dust-15",
+   "area": "레드스톤 원리",
+   "question": "레드스톤 가루를 길게 깔았더니 끝에서 신호가 안 와",
+   "mode": "engineering",
+   "outcome": "http_error: HTTP Error 422: Unprocessable Content",
+   "seconds": 0.0
+  },
+  {
+   "case": "logic-or-0111",
+   "area": "레드스톤 측정",
+   "question": "레드스톤 목표 OR인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 5.4,
+   "answer": "확인: 목표 OR, 입력 조합 4/4개를 관측했습니다. 검사한 모든 입력 조합에서 목표 출력과 일치합니다. 관측한 진리표는 OR 조건과 일치합니다.\nAI 설명: 측정한 입력 조합에서 목표와 출력이 일치합니다. 장시간 안정성까지 확인한 것은 아닙니다.\n추가 확인: 다른 학습 목표나 추가로 관측하고 싶은 조건이 있나요?",
+   "sources": [
+    "redstone_observation",
+    "redstone_or"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "레드스톤 신호는 0~15이며 이 학습은 OFF/ON으로 단순화합니다. 관측 범위 밖 배선·클록·순차 회로·업데이트 순서는 판정하지 않습니다.",
+    "20게임 틱의 관측 창을 사용합니다. 모든 조합이 일치해도 장시간 안정성이나 임의 회로의 정확성을 보장하지 않습니다. 문제 표시는 관측한 출력 램프이며 고장 부품 확정이 아닙니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": {
+    "explanation": "측정한 입력 조합에서 목표와 출력이 일치합니다. 장시간 안정성까지 확인한 것은 아닙니다.",
+    "hypotheses": [],
+    "nextQuestion": "다른 학습 목표나 추가로 관측하고 싶은 조건이 있나요?",
+    "generationAttempts": 1
+   }
+  },
+  {
+   "case": "logic-or-0000",
+   "area": "레드스톤 측정",
+   "question": "레드스톤 목표 OR인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 25.1,
+   "answer": "확인: 목표 OR, 입력 조합 4/4개를 관측했습니다. 목표와 출력이 다른 조합 3개를 확인했습니다. A=0, B=1에서 예상 1, 실제 0입니다. A=1, B=0에서 예상 1, 실제 0입니다. A=1, B=1에서 예상 1, 실제 0입니다.\nAI 설명: OR 논리에 따라 입력 중 하나 이상이 ON이면 출력이 ON이어야 합니다. 그러나 관측 결과 A=0, B=1, A=1, B=0, A=1, B=1 모두 출력이 OFF입니다. 이는 입력 신호가 램프에 전달되지 않았거나, 램프 자체의 문제일 수 있습니다. 레드스톤 가루의 연결 상태와 램프의 입력 경로를 점검해야 합니다.\n가설 1 (미검증): 입력 신호가 램프에 전달되지 않음\n관측 근거: A=0 B=1 예상=1 관측=0, A=1 B=0 예상=1 관측=0, A=1 B=1 예상=1 관측=0\n관련 관측 부품: minecraft:lever (0, 4, 0)\n관련 관측 부품: minecraft:lever (2, 4, 0)\n관련 관측 부품: minecraft:redstone_wire (0, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 1)\n다른 가능성: 램프의 입력 경로가 잘못 연결됨\n확인 실험: A=0 B=1 · A=0, B=1로 입력 후 램프 상태 확인\n실험 후 예측 출력 (미검증): 0\n가설 2 (미검증): 램프의 입력 경로가 잘못 연결됨\n관측 근거: A=0 B=1 예상=1 관측=0, A=1 B=0 예상=1 관측=0, A=1 B=1 예상=1 관측=0\n관련 관측 부품: minecraft:redstone_wire (2, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 2)\n관련 관측 부품: minecraft:redstone_lamp (1, 4, 3)\n다른 가능성: 레드스톤 가루의 연결 상태가 잘못됨\n확인 실험: A=1 B=1 · A=1, B=1로 입력 후 램프 상태 확인\n실험 후 예측 출력 (미검증): 0\n추가 확인: 레드스톤 가루의 연결 상태와 램프의 입력 경로를 점검해 주세요.",
+   "sources": [
+    "redstone_observation",
+    "redstone_or"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "레드스톤 신호는 0~15이며 이 학습은 OFF/ON으로 단순화합니다. 관측 범위 밖 배선·클록·순차 회로·업데이트 순서는 판정하지 않습니다.",
+    "20게임 틱의 관측 창을 사용합니다. 모든 조합이 일치해도 장시간 안정성이나 임의 회로의 정확성을 보장하지 않습니다. 문제 표시는 관측한 출력 램프이며 고장 부품 확정이 아닙니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": {
+    "explanation": "OR 논리에 따라 입력 중 하나 이상이 ON이면 출력이 ON이어야 합니다. 그러나 관측 결과 A=0, B=1, A=1, B=0, A=1, B=1 모두 출력이 OFF입니다. 이는 입력 신호가 램프에 전달되지 않았거나, 램프 자체의 문제일 수 있습니다. 레드스톤 가루의 연결 상태와 램프의 입력 경로를 점검해야 합니다.",
+    "hypotheses": [
+     {
+      "cause": "입력 신호가 램프에 전달되지 않음",
+      "evidenceRows": [
+       1,
+       2,
+       3
+      ],
+      "components": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "alternative": "램프의 입력 경로가 잘못 연결됨",
+      "test": {
+       "action": "A=0, B=1로 입력 후 램프 상태 확인",
+       "a": false,
+       "b": true,
+       "predictedOutput": false
+      }
+     },
+     {
+      "cause": "램프의 입력 경로가 잘못 연결됨",
+      "evidenceRows": [
+       1,
+       2,
+       3
+      ],
+      "components": [
+       4,
+       5,
+       6
+      ],
+      "alternative": "레드스톤 가루의 연결 상태가 잘못됨",
+      "test": {
+       "action": "A=1, B=1로 입력 후 램프 상태 확인",
+       "a": true,
+       "b": true,
+       "predictedOutput": false
+      }
+     }
+    ],
+    "nextQuestion": "레드스톤 가루의 연결 상태와 램프의 입력 경로를 점검해 주세요.",
+    "generationAttempts": 1
+   }
+  },
+  {
+   "case": "logic-not-01",
+   "area": "레드스톤 측정",
+   "question": "레드스톤 목표 NOT인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.2,
+   "answer": "확인: 목표 NOT, 입력 조합 2/2개를 관측했습니다. 목표와 출력이 다른 조합 2개를 확인했습니다. A=0에서 예상 1, 실제 0입니다. A=1에서 예상 0, 실제 1입니다.\nAI 설명: 입력과 출력이 같은 관측은 NOT 반전이 나타나지 않았다는 뜻입니다.\n가설 1 (미검증): 관측한 전달 경로에 반전 단계가 없을 가능성\n관측 근거: A=0 예상=1 관측=0, A=1 예상=0 관측=1\n관련 관측 부품: minecraft:lever (0, 4, 0)\n관련 관측 부품: minecraft:lever (2, 4, 0)\n관련 관측 부품: minecraft:redstone_wire (0, 4, 1)\n관련 관측 부품: minecraft:redstone_wire (1, 4, 1)\n다른 가능성: 관측 범위 밖에서 출력으로 들어오는 다른 신호가 있는지도 확인해야 합니다.\n확인 실험: A=0 · 추가 후보인 횃불 반전 단계를 구성한 뒤 입력을 켠 상태로 유지하고 출력을 다시 관측하세요.\n실험 후 예측 출력 (미검증): 1\n추가 확인: 반전 단계를 추가한 뒤 같은 입력에서 출력이 반대로 바뀌었나요?",
+   "sources": [
+    "redstone_not",
+    "redstone_observation",
+    "wiki_redstone_torch_inversion"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "레드스톤 신호는 0~15이며 이 학습은 OFF/ON으로 단순화합니다. 관측 범위 밖 배선·클록·순차 회로·업데이트 순서는 판정하지 않습니다.",
+    "20게임 틱의 관측 창을 사용합니다. 모든 조합이 일치해도 장시간 안정성이나 임의 회로의 정확성을 보장하지 않습니다. 문제 표시는 관측한 출력 램프이며 고장 부품 확정이 아닙니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": {
+    "explanation": "입력과 출력이 같은 관측은 NOT 반전이 나타나지 않았다는 뜻입니다.",
+    "hypotheses": [
+     {
+      "cause": "관측한 전달 경로에 반전 단계가 없을 가능성",
+      "evidenceRows": [
+       0,
+       1
+      ],
+      "components": [
+       0,
+       1,
+       2,
+       3
+      ],
+      "alternative": "관측 범위 밖에서 출력으로 들어오는 다른 신호가 있는지도 확인해야 합니다.",
+      "test": {
+       "action": "추가 후보인 횃불 반전 단계를 구성한 뒤 입력을 켠 상태로 유지하고 출력을 다시 관측하세요.",
+       "a": false,
+       "b": false,
+       "predictedOutput": true
+      }
+     }
+    ],
+    "nextQuestion": "반전 단계를 추가한 뒤 같은 입력에서 출력이 반대로 바뀌었나요?",
+    "generationAttempts": 1
+   }
+  },
+  {
+   "case": "logic-not-10",
+   "area": "레드스톤 측정",
+   "question": "레드스톤 목표 NOT인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "확인: 목표 NOT, 입력 조합 2/2개를 관측했습니다. 검사한 모든 입력 조합에서 목표 출력과 일치합니다. 관측한 진리표는 NOT 조건과 일치합니다.\nAI 설명: 측정한 입력 조합에서 목표와 출력이 일치합니다. 장시간 안정성까지 확인한 것은 아닙니다.\n추가 확인: 다른 학습 목표나 추가로 관측하고 싶은 조건이 있나요?",
+   "sources": [
+    "redstone_not",
+    "redstone_observation",
+    "wiki_redstone_torch_inversion"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "레드스톤 신호는 0~15이며 이 학습은 OFF/ON으로 단순화합니다. 관측 범위 밖 배선·클록·순차 회로·업데이트 순서는 판정하지 않습니다.",
+    "20게임 틱의 관측 창을 사용합니다. 모든 조합이 일치해도 장시간 안정성이나 임의 회로의 정확성을 보장하지 않습니다. 문제 표시는 관측한 출력 램프이며 고장 부품 확정이 아닙니다.",
+    "AI 설명은 오류가 있을 수 있습니다. 문제 코드와 좌표는 규칙 분석 결과입니다."
+   ],
+   "reasoning": {
+    "explanation": "측정한 입력 조합에서 목표와 출력이 일치합니다. 장시간 안정성까지 확인한 것은 아닙니다.",
+    "hypotheses": [],
+    "nextQuestion": "다른 학습 목표나 추가로 관측하고 싶은 조건이 있나요?",
+    "generationAttempts": 1
+   }
+  },
+  {
+   "case": "logic-and-0111",
+   "area": "레드스톤 측정",
+   "question": "레드스톤 목표 AND인데 원하는 대로 작동하지 않아. 원리와 수정 후보를 알려줘.",
+   "mode": "engineering",
+   "outcome": "rejected_by_grounding_check",
+   "client_timeout_65s": false,
+   "seconds": 14.2,
+   "answer": "목표 AND, 입력 조합 4/4개를 관측했습니다. 목표와 출력이 다른 조합 2개를 확인했습니다. A=0, B=1에서 예상 0, 실제 1입니다. A=1, B=0에서 예상 0, 실제 1입니다. 관측한 진리표는 OR 조건과 일치합니다.",
+   "sources": [
+    "redstone_observation",
+    "redstone_and"
+   ],
+   "limitations": [
+    "질문 시점의 스냅샷만 분석합니다.",
+    "레드스톤 신호는 0~15이며 이 학습은 OFF/ON으로 단순화합니다. 관측 범위 밖 배선·클록·순차 회로·업데이트 순서는 판정하지 않습니다.",
+    "20게임 틱의 관측 창을 사용합니다. 모든 조합이 일치해도 장시간 안정성이나 임의 회로의 정확성을 보장하지 않습니다. 문제 표시는 관측한 출력 램프이며 고장 부품 확정이 아닙니다.",
+    "AI 설명의 형식·관측 근거 검사를 통과하지 못했습니다. 관측 결과와 규칙 안내를 표시합니다."
+   ],
+   "reasoning": null
+  },
+  {
+   "case": "intent-or",
+   "area": "목표 해석",
+   "question": "두 레버 중 하나만 켜도 램프가 켜지게 하고 싶어",
+   "expected_goal": "OR",
+   "outcome": "correct_goal",
+   "seconds": 1.2,
+   "answer": "두 레버 중 하나라도 켜지면 램프가 켜집니다.",
+   "raw": {
+    "status": "ok",
+    "goal": "OR",
+    "interpretation": "두 레버 중 하나라도 켜지면 램프가 켜집니다.",
+    "clarifyingQuestion": "두 레버가 동시에 켜질 경우 램프는 꺼지나요?",
+    "llmStatus": "generated"
+   }
+  },
+  {
+   "case": "intent-and",
+   "area": "목표 해석",
+   "question": "레버 두 개를 다 켜야만 불이 들어오게 하고 싶어",
+   "expected_goal": "AND",
+   "outcome": "correct_goal",
+   "seconds": 1.0,
+   "answer": "두 개의 레버가 모두 켜져야 불이 들어옵니다.",
+   "raw": {
+    "status": "ok",
+    "goal": "AND",
+    "interpretation": "두 개의 레버가 모두 켜져야 불이 들어옵니다.",
+    "clarifyingQuestion": "레버는 레드스톤 블록으로 제어할 수 있는 것인가요?",
+    "llmStatus": "generated"
+   }
+  },
+  {
+   "case": "intent-not",
+   "area": "목표 해석",
+   "question": "레버를 켜면 램프가 꺼지게 만들고 싶어",
+   "expected_goal": "NOT",
+   "outcome": "correct_goal",
+   "seconds": 1.0,
+   "answer": "레버가 켜지면 램프가 꺼지도록 NOT 게이트로 해석됩니다.",
+   "raw": {
+    "status": "ok",
+    "goal": "NOT",
+    "interpretation": "레버가 켜지면 램프가 꺼지도록 NOT 게이트로 해석됩니다.",
+    "clarifyingQuestion": "레버와 램프의 연결 방식이나 추가 조건이 있나요?",
+    "llmStatus": "generated"
+   }
+  }
+ ]
+}
